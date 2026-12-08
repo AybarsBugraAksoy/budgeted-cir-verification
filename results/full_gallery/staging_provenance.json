@@ -1,0 +1,14 @@
+{
+  "purpose": "Full pinned official PinPoint gallery image staging only; no model inference or held-out scoring",
+  "repository_commit": "059d6e4ae191d3f0775cbe2e9cf77baa0e714126",
+  "index_sha256": "eb8a387ca71f70c85d84bb4f764b461bcca2a3500a773f80fbc33f18f533d095",
+  "signature_count": 109600,
+  "image_root": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images",
+  "cdn_resolution_route": "736x",
+  "workers": 24,
+  "max_attempts": 5,
+  "pid": 2399819,
+  "script_sha256": "a261a6c7d8ab5102d836fdfdc32f3595f5b6abbe805041dd5f2c8ed69a452c86",
+  "journal_semantics": "Append-only completed attempts; latest record per signature on resume; successes hash-verified before reuse",
+  "failed_image_policy": "Preserve explicit failed records; never substitute images or relabel candidates"
+}

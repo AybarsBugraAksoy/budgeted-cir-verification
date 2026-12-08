@@ -1,0 +1,20 @@
+{
+  "attempted": 109600,
+  "decoded": 109598,
+  "failed": 2,
+  "official_signature_set_exact": true,
+  "sorted_unique_manifest": true,
+  "all_successful_paths_exist": true,
+  "unique_image_file_hashes": 109598,
+  "exact_byte_duplicate_groups": 0,
+  "signatures_in_byte_duplicate_groups": 0,
+  "duplicate_image_bytes_excess_signatures": 0,
+  "manifest_sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234",
+  "failed_signatures": [
+    "1269714db704dc89eb1fcfe18fbc8c4e",
+    "a5b5625b26942bd4d5cd5513b235bc83"
+  ],
+  "content_hash_duplicate_groups": {},
+  "pilot_images_hash_verified_against_full": 1500,
+  "pilot_files_sharing_hardlink_inode": 1500
+}

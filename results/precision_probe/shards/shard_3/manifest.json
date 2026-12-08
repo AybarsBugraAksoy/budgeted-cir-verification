@@ -1,0 +1,39 @@
+{
+  "cache_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_3/precision_scores.jsonl",
+  "central_directory": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe",
+  "expected_judgments": 450,
+  "inputs_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_3/inputs.jsonl",
+  "manifest_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_3/manifest.json",
+  "query_count": 9,
+  "query_ids": [
+    "00658",
+    "00659",
+    "02204",
+    "02560",
+    "02564",
+    "03353",
+    "03365",
+    "03366",
+    "03488"
+  ],
+  "role": "precision-probe-shard",
+  "shard_id": 3,
+  "source_artifacts": [
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/manifest.json",
+      "sha256": "a53d4d173474156e0fd52b696c2bce8ea0e85df7765baa190d1cdd9801270474"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/inputs.jsonl",
+      "sha256": "9d359e0e40f4480999d83e5671157588662bd99d766154cd2af813c291683186"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/all_images.json",
+      "sha256": "96ae69b2b7464d3a79c502165ac9e765f7a15a0ae3e02994d18ce288bc27114b"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/queries.jsonl",
+      "sha256": "df039788feb22da6f45da85d61409513911fb4156c866a327d2c0b6411f93667"
+    }
+  ]
+}

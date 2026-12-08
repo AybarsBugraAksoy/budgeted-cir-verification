@@ -1,0 +1,37 @@
+{
+  "event": "complete",
+  "selected_queries": 12,
+  "successful_contexts": 72,
+  "expected_contexts": 72,
+  "actual_new_image_slots": 720,
+  "new_contexts_this_process": 72,
+  "wall_seconds": 272.4968356192112,
+  "resumed_before_this_process": false,
+  "wall_seconds_scope": "Final process interval from model construction through completion; excludes initial contract validation and prior-process wall on resume",
+  "label_counts": {
+    "I": 8,
+    "F": 9,
+    "B": 8,
+    "A": 5,
+    "E": 12,
+    "H": 12,
+    "C": 6,
+    "G": 6,
+    "D": 5,
+    "U": 1
+  },
+  "answer_format_guard_failures": 0,
+  "invalid_global_greedy_tokens": 0,
+  "logical_reused_pointwise_judgments": 240,
+  "confirmatory_AP_claim": false,
+  "run_fingerprint": "b181b094a9a7ee39602ce83e64fedbbe21ef0090491a316834c613cdd568c0b3",
+  "model_runtime": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.3",
+    "cuda": "12.1",
+    "cudnn": 90100,
+    "gpu_name": "NVIDIA A100-SXM-64GB",
+    "gpu_total_memory_bytes": 68099571712,
+    "model_load_seconds": 17.72331776842475
+  }
+}

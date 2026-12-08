@@ -1,0 +1,149 @@
+{
+  "study": "original50_candidate_breadth_development",
+  "created_utc": "2026-11-22T20:42:27.628690+00:00",
+  "scope": "Locally frozen exploratory development; old heldout outputs already observed and never reused here",
+  "split": "development",
+  "expected_inputs": 216,
+  "expected_families": 36,
+  "expected_reference_components": 36,
+  "top_k": 50,
+  "expected_new_judgments": 6480,
+  "new_candidate_ranks": [
+    21,
+    50
+  ],
+  "reused_original_top20_judgments": 4320,
+  "primary_method": "original50",
+  "primary_control": "original20",
+  "secondary_equal_budget_control": "disagreement50",
+  "unscored_pool_diagnostic": [
+    20,
+    50,
+    100
+  ],
+  "bootstrap_replicates": 2000,
+  "seed": 586,
+  "advancement_gate": {
+    "mean_ap10_difference_at_least": 0.01,
+    "worst_wording_ap10_difference_at_least": 0.0,
+    "mean_ap10_ci95_lower_strictly_above": 0.0,
+    "all_conditions_required": true,
+    "worst_wording_ci_role": "Report descriptively; point guard is not formal noninferiority"
+  },
+  "source_artifacts": [
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/research/breadth_study_plan.md",
+      "sha256": "05038e69e3543603be3a297626b61dd05e816a79eb4e0486ee1e3777110a9e7c"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/audit_candidate_breadth.py",
+      "sha256": "fd9208797eecae7d64694286d04133dcb7d15d53e5fd2207a8e9613f65cb7cb1"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/prepare_breadth_scoring.py",
+      "sha256": "0d2a4f445d30929cf74145079d3aa5c3c2bf7f0b014b564d8825c59cf5edbb67"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_breadth_verifier.py",
+      "sha256": "c5d902a3322e2d77b567e953c44b0f8424a6225a9ccaabef235af0ae8d12e7b2"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/merge_breadth_scores.py",
+      "sha256": "5078e5a09c80c7a1664d748ec69dae818564b5502900a7f6a3d38645eb2fceee"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/analyze_candidate_breadth.py",
+      "sha256": "623f4079992e27cb4114968d1ac9e4c89273565c51b05c90f46c06026c273369"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/slurm/breadth_verifier.sbatch",
+      "sha256": "2ac464cd2414a5196f8bd520f89d55c9397d6e6c195fdacacfd066369fe2049c"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_local_verifier.py",
+      "sha256": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/budgeted_cir.py",
+      "sha256": "190be5ea810c333c31aa8d7cef14bc42273d3702610931f12e9737d3400e8b41"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/coverage/top100_manifest.jsonl",
+      "sha256": "7c48a3f548b8c5c6a23b6e813034b27e2ee9a2b723fc7b6e337fdd5ed36dd908"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/coverage/coverage_summary.json",
+      "sha256": "c713088b392c4ed76a573dfc54ee50e2b151b4a51bea7bd0c86cc7e3158e6177"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/shards/shards.json",
+      "sha256": "64ab7eabf2a1454f8f714c74f06cb03cf455b2e798b0fa554b23eec1795f2403"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/model_scores.jsonl",
+      "sha256": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/policy_comparison.json",
+      "sha256": "cf71940847b9ab1ca91610f7f7857f460b186207845ba3187f95794016cb0daf"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/lincir/retrieval_manifest.jsonl",
+      "sha256": "0095b3994bba957a3a1a32a8d3e8c705f2e5799a4f77bc28963e9b11f852ff7a"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shards.json",
+      "sha256": "6364187632bb0effce0fd704bd7bc9f424f7b7a5e9b8a319ae68b7139863b3f8"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/full_gallery/full_gallery_manifest.jsonl",
+      "sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/shards/shard_0/inputs.jsonl",
+      "sha256": "b363fdfff31ec77e94fb55dabd9dbff95486a89e489eb04ae978d2cbe26830fc"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/shards/shard_1/inputs.jsonl",
+      "sha256": "8307f5a7d1ef8d2d22e375705b55bbba4d6971e7c79d8b904a9e14647784d958"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/shards/shard_2/inputs.jsonl",
+      "sha256": "50b6eda6bf6b92588629acd9a2316fc74de9a56c31dbe39398136fea46b3a134"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/shards/shard_3/inputs.jsonl",
+      "sha256": "0018b1bf83222717c8a3c36a49a87a30b59762344d664c3072f96b21c75eaf33"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/model_scores.jsonl.provenance.json",
+      "sha256": "e19866280f609de98590a5fbb5da7d92d5531bcd2a4ae1213297137900dd9a7d"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_1/model_scores.jsonl.provenance.json",
+      "sha256": "2aeeaac193c0ac0f6231b56ad3e29e6ed086bca0e11c9c95335f268bc7d7a7ea"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_2/model_scores.jsonl.provenance.json",
+      "sha256": "c5c40cbee9c6df774d3a961ede8689741740be9dedb33e60795e1a5d04464f42"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/model_scores.jsonl.provenance.json",
+      "sha256": "b5b06e26e50debf48abbe832585c3180dee4d85d2948f416a7db98153534e9e8"
+    }
+  ],
+  "inference": {
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "frozen_collector": "scripts/run_local_verifier.py",
+    "batch_size": 2,
+    "min_pixels": 200704,
+    "max_pixels": 401408,
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "generation_used": false,
+    "internal_rewrites_used": false
+  },
+  "outcome_access": "No new original50 metrics before complete strict6480-judgment merge",
+  "fresh_validation_if_gate_passes": "New96componentdisjoint supplementalAPcohort; notsixwordingrobustness or crossdatasetvalidation"
+}

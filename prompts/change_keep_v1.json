@@ -1,0 +1,28 @@
+{
+  "schema_version": "change_keep_prompt_v1",
+  "labels": ["True", "False"],
+  "answer_token_ids": {"True": 2514, "False": 4049},
+  "evidence_policy": "Only the listed predicates are mandatory. Source spans and reference observations explain their grounding; they do not create additional requirements.",
+  "channels": {
+    "change": {
+      "system_prompt": "Compare the reference image and candidate image. Judge ONLY the requested-change predicates in the CHECK LIST. The original instruction is context: do not judge retained properties or add omitted requirements to this channel. Source instruction spans and reference observations explain the predicates and do not add independent constraints. Answer True only if the candidate satisfies every listed requested-change predicate; otherwise answer False. Answer with exactly one token: True or False.",
+      "clause_order": ["requested_changes"],
+      "user_template": "Original modification instruction: {instruction}\nCHECK LIST — requested changes only:\n{clauses}\nDoes the candidate satisfy every predicate in this CHECK LIST? Answer True or False."
+    },
+    "keep": {
+      "system_prompt": "Compare the reference image and candidate image. Judge ONLY the required-retention predicates in the CHECK LIST. Do not reject a candidate for failing a requested change in this channel, and do not require incidental background, pose, lighting or other omitted properties to remain unchanged. The original instruction is context. Source instruction spans and reference observations explain the predicates and do not add independent constraints. Answer True only if the candidate satisfies every listed required-retention predicate; otherwise answer False. Answer with exactly one token: True or False.",
+      "clause_order": ["required_keeps"],
+      "user_template": "Original modification instruction: {instruction}\nCHECK LIST — required retained properties only:\n{clauses}\nDoes the candidate satisfy every predicate in this CHECK LIST? Answer True or False."
+    },
+    "joint_forward": {
+      "system_prompt": "Compare the reference image and candidate image. Judge all predicates in the CHECK LIST together: requested changes AND required retained properties must be satisfied. Only the listed predicates are mandatory; do not add omitted background, pose, lighting or other requirements. The original instruction is context. Source instruction spans and reference observations explain the predicates and do not add independent constraints. Answer True only if the candidate satisfies every listed predicate; otherwise answer False. Answer with exactly one token: True or False.",
+      "clause_order": ["requested_changes", "required_keeps"],
+      "user_template": "Original modification instruction: {instruction}\nCHECK LIST — requested changes and required retained properties:\n{clauses}\nDoes the candidate satisfy every predicate in this CHECK LIST? Answer True or False."
+    },
+    "joint_reverse": {
+      "system_prompt": "Compare the reference image and candidate image. Judge all predicates in the CHECK LIST together: requested changes AND required retained properties must be satisfied. Only the listed predicates are mandatory; do not add omitted background, pose, lighting or other requirements. The original instruction is context. Source instruction spans and reference observations explain the predicates and do not add independent constraints. Answer True only if the candidate satisfies every listed predicate; otherwise answer False. Answer with exactly one token: True or False.",
+      "clause_order": ["required_keeps", "requested_changes"],
+      "user_template": "Original modification instruction: {instruction}\nCHECK LIST — requested changes and required retained properties:\n{clauses}\nDoes the candidate satisfy every predicate in this CHECK LIST? Answer True or False."
+    }
+  }
+}

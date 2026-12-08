@@ -1,0 +1,7 @@
+{
+  "shared_original_judgments": 240,
+  "exactly_equal": 210,
+  "max_absolute_difference": 0.028844276009571956,
+  "mean_absolute_difference": 0.0012108842973276366,
+  "interpretation": "Original prompt and image pairs are unchanged; bfloat16 batch-shape/hardware numerical differences prevent attributing every cross-run score change solely to rewrite edits."
+}

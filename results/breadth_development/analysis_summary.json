@@ -1,0 +1,140 @@
+{
+  "study_type": "PRESPECIFIED_EXPLORATORY_DEVELOPMENT_BREADTH_STUDY",
+  "query_count": 216,
+  "families": 36,
+  "reference_components": 36,
+  "fresh_validation": false,
+  "old_heldout_inputs_used": false,
+  "new_physical_judgments": 6480,
+  "reused_original_judgments": 4320,
+  "protocol_sha256": "cdfd14328954ccc67f3ea6f2062c5111ffbe3ffe3bb3d3f979efa411cabf7f45",
+  "new_score_cache_sha256": "93715b1407465b9ed2a3c174be46220c61ea2e2dc788763b648195cd23a4ae0a",
+  "old_development_cache_sha256": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73",
+  "analysis_script_sha256": "623f4079992e27cb4114968d1ac9e4c89273565c51b05c90f46c06026c273369",
+  "summaries": {
+    "retrieval20": {
+      "mean_ap10": 0.12939194993841158,
+      "worst_wording_ap10": 0.04369708994708995,
+      "ap10_range": 0.19862709435626102,
+      "explicit_negative_rate10": 0.16666666666666666,
+      "unjudged_rate10": 0.6814814814814815,
+      "shortlist_hit": 0.7592592592592591,
+      "shortlist_positive_recall": 0.3236259429059137,
+      "shortlist_ap10_ceiling": 0.36865997942386836
+    },
+    "original20": {
+      "mean_ap10": 0.2095353121529819,
+      "worst_wording_ap10": 0.0997661302175191,
+      "ap10_range": 0.23343088624338623,
+      "explicit_negative_rate10": 0.09953703703703706,
+      "unjudged_rate10": 0.6935185185185186,
+      "shortlist_hit": 0.7592592592592591,
+      "shortlist_positive_recall": 0.3236259429059137,
+      "shortlist_ap10_ceiling": 0.36865997942386836
+    },
+    "disagreement50": {
+      "mean_ap10": 0.21086548645521314,
+      "worst_wording_ap10": 0.10066054894179895,
+      "ap10_range": 0.23842188418577306,
+      "explicit_negative_rate10": 0.09768518518518521,
+      "unjudged_rate10": 0.6921296296296298,
+      "shortlist_hit": 0.7592592592592591,
+      "shortlist_positive_recall": 0.3236259429059137,
+      "shortlist_ap10_ceiling": 0.36865997942386836
+    },
+    "retrieval50": {
+      "mean_ap10": 0.12939194993841158,
+      "worst_wording_ap10": 0.04369708994708995,
+      "ap10_range": 0.19862709435626102,
+      "explicit_negative_rate10": 0.16666666666666666,
+      "unjudged_rate10": 0.6814814814814815,
+      "shortlist_hit": 0.898148148148148,
+      "shortlist_positive_recall": 0.5155206135103796,
+      "shortlist_ap10_ceiling": 0.5674456202233978
+    },
+    "original50": {
+      "mean_ap10": 0.24394279844139297,
+      "worst_wording_ap10": 0.12900946747011563,
+      "ap10_range": 0.2354834166176758,
+      "explicit_negative_rate10": 0.07314814814814814,
+      "unjudged_rate10": 0.6796296296296295,
+      "shortlist_hit": 0.898148148148148,
+      "shortlist_positive_recall": 0.5155206135103796,
+      "shortlist_ap10_ceiling": 0.5674456202233978
+    }
+  },
+  "contrasts": {
+    "original50_minus_original20": {
+      "mean_ap10": {
+        "difference": 0.03440748628841111,
+        "ci95": [
+          0.008916286605305702,
+          0.06260165439418222
+        ],
+        "reference_groups": 36,
+        "intents": 36,
+        "bootstrap_replicates": 2000,
+        "bootstrap_seed": 586,
+        "interval_warning": null
+      },
+      "worst_wording_ap10": {
+        "difference": 0.029243337252596504,
+        "ci95": [
+          -0.002681285824514986,
+          0.06301537392220259
+        ],
+        "reference_groups": 36,
+        "intents": 36,
+        "bootstrap_replicates": 2000,
+        "bootstrap_seed": 586,
+        "interval_warning": null
+      }
+    },
+    "original50_minus_disagreement50": {
+      "mean_ap10": {
+        "difference": 0.03307731198617994,
+        "ci95": [
+          0.008459172683348037,
+          0.06003619167252809
+        ],
+        "reference_groups": 36,
+        "intents": 36,
+        "bootstrap_replicates": 2000,
+        "bootstrap_seed": 586,
+        "interval_warning": null
+      },
+      "worst_wording_ap10": {
+        "difference": 0.02834891852831667,
+        "ci95": [
+          -0.006932891803840883,
+          0.06242922361845971
+        ],
+        "reference_groups": 36,
+        "intents": 36,
+        "bootstrap_replicates": 2000,
+        "bootstrap_seed": 586,
+        "interval_warning": null
+      }
+    }
+  },
+  "advancement_gate_checks": {
+    "mean_point_gain_at_least_one_pp": true,
+    "worst_wording_point_not_lower": true,
+    "mean_nominal_ci_lower_strictly_positive": true
+  },
+  "advancement_gate_met": true,
+  "diagnostic_counts": {
+    "inputs_helped": 87,
+    "inputs_harmed": 58,
+    "inputs_unchanged": 71,
+    "zero_positive_top20_inputs": 52,
+    "zero_positive_top20_recovered_in_top50": 30
+  },
+  "diagnostic_promotions": {
+    "new_candidates_in_final_top10": 899,
+    "new_known_positives_in_final_top10": 174,
+    "new_explicit_negatives_in_final_top10": 59,
+    "new_unjudged_in_final_top10": 666
+  },
+  "scope": "Exploratory development only. Selected public-label cohort and realized frozen scores; old top20 originals reused exactly. Nominal component-bootstrap intervals omit annotation and numerical rerun uncertainty. Worst-wording point gate is not a formal no-loss or noninferiority guarantee. Fresh validation is required before generalization claims. Generation/review are absent from original-only breadth; per-policy deployment latency is unmeasured."
+}

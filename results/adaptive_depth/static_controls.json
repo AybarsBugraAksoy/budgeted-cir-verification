@@ -1,0 +1,82 @@
+{
+  "development": {
+    "actions": {
+      "20": {
+        "explicit_negative_rate10": 0.09953703703703703,
+        "logical_checks_per_query": 20,
+        "logical_checks_total": 4320,
+        "mean_ap10": 0.2095353121529819,
+        "unjudged_rate10": 0.6935185185185185,
+        "worst_wording_ap10": 0.09976613021751911
+      },
+      "30": {
+        "explicit_negative_rate10": 0.08287037037037039,
+        "logical_checks_per_query": 30,
+        "logical_checks_total": 6480,
+        "mean_ap10": 0.22383820747949384,
+        "unjudged_rate10": 0.6935185185185185,
+        "worst_wording_ap10": 0.1131900352733686
+      },
+      "40": {
+        "explicit_negative_rate10": 0.07777777777777778,
+        "logical_checks_per_query": 40,
+        "logical_checks_total": 8640,
+        "mean_ap10": 0.2370901949600142,
+        "unjudged_rate10": 0.6824074074074075,
+        "worst_wording_ap10": 0.1118743438733518
+      },
+      "50": {
+        "explicit_negative_rate10": 0.07314814814814816,
+        "logical_checks_per_query": 50,
+        "logical_checks_total": 10800,
+        "mean_ap10": 0.243942798441393,
+        "unjudged_rate10": 0.6796296296296297,
+        "worst_wording_ap10": 0.1290094674701156
+      }
+    },
+    "component_count": 36,
+    "family_count": 36,
+    "query_count": 216
+  },
+  "interpretation": "Descriptive cached-score replay, not new validation; logical check counts are not measured runtime or end-to-end efficiency.",
+  "retrospective_supplement": {
+    "actions": {
+      "20": {
+        "explicit_negative_rate10": 0.07604166666666666,
+        "logical_checks_per_query": 20,
+        "logical_checks_total": 1920,
+        "mean_ap10": 0.2787503297036407,
+        "unjudged_rate10": 0.6843750000000001,
+        "worst_wording_ap10": null
+      },
+      "30": {
+        "explicit_negative_rate10": 0.06145833333333334,
+        "logical_checks_per_query": 30,
+        "logical_checks_total": 2880,
+        "mean_ap10": 0.2793198181085706,
+        "unjudged_rate10": 0.6916666666666668,
+        "worst_wording_ap10": null
+      },
+      "40": {
+        "explicit_negative_rate10": 0.06145833333333334,
+        "logical_checks_per_query": 40,
+        "logical_checks_total": 3840,
+        "mean_ap10": 0.27152788275804146,
+        "unjudged_rate10": 0.6885416666666666,
+        "worst_wording_ap10": null
+      },
+      "50": {
+        "explicit_negative_rate10": 0.06145833333333334,
+        "logical_checks_per_query": 50,
+        "logical_checks_total": 4800,
+        "mean_ap10": 0.27340082744131605,
+        "unjudged_rate10": 0.6822916666666666,
+        "worst_wording_ap10": null
+      }
+    },
+    "component_count": 96,
+    "family_count": 96,
+    "query_count": 96
+  },
+  "schema_version": "adaptive_depth_inputs_v1"
+}

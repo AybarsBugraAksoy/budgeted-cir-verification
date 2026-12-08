@@ -1,0 +1,38 @@
+{
+  "reviewer": "AI assistant, not human/group certification",
+  "reviewed_inputs": 12,
+  "reviewed_rewrites": 24,
+  "source_sha256": "389f687431f09c29bf2f9b579f94c0b74b932514f70fc8a006eab95681195d8c",
+  "status": "rejected_for_equivalence_controlled_scoring",
+  "hard_flagged_rewrites": 3,
+  "additional_scope_ambiguity_rewrites": 1,
+  "flags": {
+    "03166": {
+      "flagged_view_indices": [
+        2
+      ],
+      "reason": "Design was narrowed to a bamboo surface pattern."
+    },
+    "03168": {
+      "flagged_view_indices": [
+        2
+      ],
+      "reason": "Design was narrowed to a bamboo surface pattern."
+    },
+    "03170": {
+      "flagged_view_indices": [
+        2
+      ],
+      "reason": "Create a wind chime drops the explicit same-reference-object constraint."
+    },
+    "03171": {
+      "flagged_view_indices": [
+        2
+      ],
+      "reason": "Adds all-parts quantifier; possible strengthening of component scope.",
+      "severity": "scope_ambiguity"
+    }
+  },
+  "action": "Preserve V1 raw generations and regenerate from each original instruction alone with stronger generic constraints; no benchmark variant substitution.",
+  "time_utc": "2026-11-21T03:45:46.795483+00:00"
+}

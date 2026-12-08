@@ -1,0 +1,321 @@
+{
+  "screen_date_client": "2026-11-21",
+  "reviewer_type": "AI assistant, single reviewer",
+  "scope": "Six seeded strict development metadata families only; no held-out families or scores inspected",
+  "family_sampling": "random.Random(586).sample(sorted(development_intent_ids), 6)",
+  "candidate_sampling": "First two distinct canonical positive signatures and first canonical negative signature; deterministic, not a random sample of annotations",
+  "families_screened": 6,
+  "instructions_read": 36,
+  "positive_images_screened": 12,
+  "negative_images_screened": 6,
+  "reference_images_screened": 6,
+  "unique_images_downloaded": 24,
+  "images_successfully_decoded": 24,
+  "flag_counts_among_six_families": {
+    "core_object_edit_consistent": 6,
+    "wording_retention_strength_variation": 2,
+    "observed_negation_drift": 0,
+    "possible_positive_object_mismatch": 1,
+    "strict_retention_conflict": 2,
+    "nonvisual_style_unverifiable": 1,
+    "exact_identity_ambiguous": 1,
+    "sampled_negative_ambiguous": 0
+  },
+  "interpretation": "Descriptive feasibility flags only, not a population error-rate estimate. Metadata consistency is insufficient to certify semantic equivalence or label correctness. No eligibility or annotation is modified.",
+  "observations": [
+    {
+      "screen_index": 1,
+      "intent_id": "mf_64a2bee1ba8968c0",
+      "split": "development",
+      "reference_signature": "280408c808b01f4b42d5d947a4f28d43",
+      "query_ids": [
+        "query_01896",
+        "query_01897",
+        "query_01898",
+        "query_01899",
+        "query_01900",
+        "query_01901"
+      ],
+      "instructions": [
+        "Design an elegant tablescape using this",
+        "Elegant tablescape with these plates",
+        "Style a classy table around this china",
+        "How would you set an elegant table using the plates from the image?",
+        "Create a refined dinner setting that incorporates these plates",
+        "I'm seeking inspiration for an elegant, cohesive tablescape featuring these plates as the central element"
+      ],
+      "sampled_positive_signatures": [
+        "0da99fd6ce35b0b4856003aaafb4ad56",
+        "2a0e0c9875c778a6bcd1add6491168e0"
+      ],
+      "sampled_negative_signature": "06e1cdf8e3d5d290c1d94e78ac9accda",
+      "positive_count": 3,
+      "negative_count": 26,
+      "contact_sheet": "results/data_audit/semantic_screen_1.png",
+      "reference_description": "A small stack of white floral china plates with pink rose motifs and gold edging.",
+      "positive_descriptions": [
+        "An elegant floral-china table setting with a cup, flowers and instructional overlay.",
+        "An elegant floral-china table setting with cups, candles, glasses and roses."
+      ],
+      "negative_description": "A single decorated floral plate on a wooden surface, without a table setting.",
+      "core_object_edit_consistent": true,
+      "wording_retention_strength_variation": false,
+      "observed_negation_drift": false,
+      "possible_positive_object_mismatch": false,
+      "strict_retention_conflict": false,
+      "nonvisual_style_unverifiable": false,
+      "exact_identity_ambiguous": true,
+      "sampled_negative_ambiguous": false,
+      "observation": "The sampled positives satisfy the broad elegant-tablescape intent. Their floral plate patterns are not visibly identical to the reference. Exact plate identity required by a literal reading of these plates cannot be certified. The negative lacks the requested composed table setting.",
+      "recommended_followup": "Clarify whether plate style similarity is sufficient or the original plate design must be preserved; inspect all three annotated positives before semantic approval.",
+      "screening_status": "AI-assisted visual feasibility observation; not human-validated and not an annotation decision",
+      "images_visually_inspected": 4,
+      "benchmark_labels_changed": false
+    },
+    {
+      "screen_index": 2,
+      "intent_id": "mf_21b4a2a6e5b03554",
+      "split": "development",
+      "reference_signature": "1b9b337abcb48dae228b3ae66eaf86a9",
+      "query_ids": [
+        "query_03166",
+        "query_03167",
+        "query_03168",
+        "query_03169",
+        "query_03170",
+        "query_03171"
+      ],
+      "instructions": [
+        "Turn this object into a bamboo design",
+        "make this chime from bamboo",
+        "Turn these chimes into a bamboo design",
+        "Can you convert this item to a bamboo style?",
+        "Show the same wind chime rendered with bamboo materials",
+        "Please transform the depicted wind chime so its components are crafted from bamboo"
+      ],
+      "sampled_positive_signatures": [
+        "1b23863c84f9a3703f7c2172a4d753bf",
+        "70c587adae91379382c3895412734b2f"
+      ],
+      "sampled_negative_signature": "02392959cb5db39556077a5b5f4a64d1",
+      "positive_count": 8,
+      "negative_count": 29,
+      "contact_sheet": "results/data_audit/semantic_screen_2.png",
+      "reference_description": "A hanging wind chime with black metal-looking tubes and a wooden frame and clapper.",
+      "positive_descriptions": [
+        "A hanging bamboo-tube wind chime.",
+        "A hanging bamboo-tube wind chime with a domed cap."
+      ],
+      "negative_description": "Several feathered dreamcatchers rather than tubular wind chimes.",
+      "core_object_edit_consistent": true,
+      "wording_retention_strength_variation": false,
+      "observed_negation_drift": false,
+      "possible_positive_object_mismatch": false,
+      "strict_retention_conflict": false,
+      "nonvisual_style_unverifiable": false,
+      "exact_identity_ambiguous": false,
+      "sampled_negative_ambiguous": false,
+      "observation": "All six instructions retain the wind-chime material-conversion intent. Both positives visibly show bamboo wind chimes, while the sampled negative changes object category. Positive shapes differ, so this screen supports broad material/category compatibility only.",
+      "recommended_followup": "A feasible positive-control case for verifier development, subject to review of the six uninspected positives and remaining negatives.",
+      "screening_status": "AI-assisted visual feasibility observation; not human-validated and not an annotation decision",
+      "images_visually_inspected": 4,
+      "benchmark_labels_changed": false
+    },
+    {
+      "screen_index": 3,
+      "intent_id": "mf_9479c64c82de809b",
+      "split": "development",
+      "reference_signature": "0b13dec3d4a417dd1e003d4f962582e7",
+      "query_ids": [
+        "query_07253",
+        "query_07254",
+        "query_07255",
+        "query_07256",
+        "query_07257",
+        "query_07258"
+      ],
+      "instructions": [
+        "Make the skirt a solid grey color instead of plaid.",
+        "make the skirt solid grey not plaid",
+        "turn the skirt in the photo into a plain grey",
+        "Can you change the plaid skirt in the image to a solid grey?",
+        "convert the plaid grey mini skirt from the picture into a flat solid grey color",
+        "I am looking for the same skirt shown but with the plaid pattern removed and replaced by a uniform solid grey color"
+      ],
+      "sampled_positive_signatures": [
+        "0820ea3658b17d33e16bf58fdca77bce",
+        "93b5b37272a6f36cdfd865ecdb3b2977"
+      ],
+      "sampled_negative_signature": "005cbbf867034aaa8a38f8364dfb4cae",
+      "positive_count": 5,
+      "negative_count": 31,
+      "contact_sheet": "results/data_audit/semantic_screen_3.png",
+      "reference_description": "A person in a blue sweater and a short grey plaid skirt with front buttons.",
+      "positive_descriptions": [
+        "A visible solid dark-grey skirt worn by a person.",
+        "A close-up of grey cable-knit fabric, with no identifiable skirt shape or wearer visible."
+      ],
+      "negative_description": "A person wearing a visibly plaid skirt and a cream sweater.",
+      "core_object_edit_consistent": true,
+      "wording_retention_strength_variation": false,
+      "observed_negation_drift": false,
+      "possible_positive_object_mismatch": true,
+      "strict_retention_conflict": false,
+      "nonvisual_style_unverifiable": false,
+      "exact_identity_ambiguous": false,
+      "sampled_negative_ambiguous": false,
+      "observation": "All six wordings consistently request removing plaid while keeping a grey skirt; no negation reversal was observed. Positive 1 is compatible at the broad object/color level. Positive 2 provides only knitted texture, insufficient visible evidence of the skirt category. This is a possible positive object mismatch, not an adjudicated relabeling. The sampled negative retains plaid.",
+      "recommended_followup": "Review the texture-only positive at full resolution with independent human judgment and inspect all positives before allowing this family into a semantic benchmark.",
+      "screening_status": "AI-assisted visual feasibility observation; not human-validated and not an annotation decision",
+      "images_visually_inspected": 4,
+      "benchmark_labels_changed": false
+    },
+    {
+      "screen_index": 4,
+      "intent_id": "mf_11a98b11939fc66c",
+      "split": "development",
+      "reference_signature": "a0450936b6deb8655ce33b351519ec98",
+      "query_ids": [
+        "query_00986",
+        "query_00987",
+        "query_00988",
+        "query_00989",
+        "query_00990",
+        "query_00991"
+      ],
+      "instructions": [
+        "Make this scene cooler toned",
+        "cool down this image",
+        "Make the colors cooler, keep the scene",
+        "Can you make this painting cooler in tone?",
+        "Same seascape, recolored toward a cooler color palette rather than the current one.",
+        "Apply a cool color grade to this seascape painting—dial down warm tones, emphasize cool tones, keep the composition unchanged"
+      ],
+      "sampled_positive_signatures": [
+        "1c25ebad28c5209f466d187455b7d6ea",
+        "33d8e69b9e275808f4d1c0ebf1575ff1"
+      ],
+      "sampled_negative_signature": "018a136e090a2e6fca08be23600aaeb6",
+      "positive_count": 18,
+      "negative_count": 44,
+      "contact_sheet": "results/data_audit/semantic_screen_4.png",
+      "reference_description": "A painted sunset seascape with a sun near the horizon and a central warm reflection on calm blue water.",
+      "positive_descriptions": [
+        "A nighttime sea/shoreline painting with a starry sky and a diagonal illuminated coast.",
+        "A moonlit beach painting with waves, a visible shore and foreground flowers."
+      ],
+      "negative_description": "A warm sunset-over-water painting with a bright yellow sun and reddish sky.",
+      "core_object_edit_consistent": true,
+      "wording_retention_strength_variation": true,
+      "observed_negation_drift": false,
+      "possible_positive_object_mismatch": false,
+      "strict_retention_conflict": true,
+      "nonvisual_style_unverifiable": false,
+      "exact_identity_ambiguous": false,
+      "sampled_negative_ambiguous": false,
+      "observation": "The shared broad edit is a cooler-toned seascape. Wordings 3, 5 and 6 explicitly retain the scene or composition, while shorter variants leave this implicit. Both sampled positives change visible scene layout and content rather than only color grading. Thus positive compatibility depends on how strictly the retained-composition requirement is interpreted. The sampled negative remains warm-toned.",
+      "recommended_followup": "Resolve the retention requirement and review labels across all wordings; do not attribute disagreement on this case solely to linguistic instability.",
+      "screening_status": "AI-assisted visual feasibility observation; not human-validated and not an annotation decision",
+      "images_visually_inspected": 4,
+      "benchmark_labels_changed": false
+    },
+    {
+      "screen_index": 5,
+      "intent_id": "mf_e227b24c0c461053",
+      "split": "development",
+      "reference_signature": "14e97b684ac833b1a90c00f31bbb3cc5",
+      "query_ids": [
+        "query_03364",
+        "query_03365",
+        "query_03366",
+        "query_03367",
+        "query_03368",
+        "query_03369"
+      ],
+      "instructions": [
+        "Convert to Carolina style",
+        "Carolina-style BBQ sauce",
+        "Make this BBQ sauce Carolina style",
+        "Can you turn this sauce into Carolina style?",
+        "Show this barbecue sauce converted from Kansas City to Carolina style",
+        "I’d like a Carolina-style rendition of this barbecue sauce, preserving the sauce context while changing the regional style."
+      ],
+      "sampled_positive_signatures": [
+        "0348e1355442ea0c72a1a51abec057f9",
+        "1107b7d333212e02fbc3d3cd694c5638"
+      ],
+      "sampled_negative_signature": "0534ca4e01dd01be42bbc7de3e0f311f",
+      "positive_count": 8,
+      "negative_count": 34,
+      "contact_sheet": "results/data_audit/semantic_screen_5.png",
+      "reference_description": "A jar of red-brown sauce with text identifying Kansas City BBQ sauce.",
+      "positive_descriptions": [
+        "A spoonful of reddish translucent sauce with flakes above a sauce container.",
+        "A jar of orange sauce with a wooden utensil."
+      ],
+      "negative_description": "A bottle explicitly labeled hot sauce / Dream Reaper.",
+      "core_object_edit_consistent": true,
+      "wording_retention_strength_variation": false,
+      "observed_negation_drift": false,
+      "possible_positive_object_mismatch": false,
+      "strict_retention_conflict": false,
+      "nonvisual_style_unverifiable": true,
+      "exact_identity_ambiguous": false,
+      "sampled_negative_ambiguous": false,
+      "observation": "All six instructions request Carolina-style BBQ sauce. Both positives are sauce images, but the regional recipe/style is not established by visible appearance alone in these samples. The hot-sauce label distinguishes the sampled negative from the desired BBQ sauce context. No claim is made about recipe correctness or Carolina subtype.",
+      "recommended_followup": "Consult source descriptions or annotation rationale for regional style; use this as an ambiguity example rather than a visually certified positive-control case.",
+      "screening_status": "AI-assisted visual feasibility observation; not human-validated and not an annotation decision",
+      "images_visually_inspected": 4,
+      "benchmark_labels_changed": false
+    },
+    {
+      "screen_index": 6,
+      "intent_id": "mf_141a9b03f9ecebea",
+      "split": "development",
+      "reference_signature": "2d4c36870d718e3d8fdb87f5440ee93f",
+      "query_ids": [
+        "query_01278",
+        "query_01279",
+        "query_01280",
+        "query_01281",
+        "query_01282",
+        "query_01283"
+      ],
+      "instructions": [
+        "Make this interior midnight blue",
+        "recolor this interior midnight blue",
+        "Turn the car's interior midnight blue",
+        "Could you change this car interior to a midnight-blue color?",
+        "Same classic car cabin, just recolored to a midnight blue shade",
+        "Please render the existing interior in a midnight blue palette while keeping materials and details unchanged"
+      ],
+      "sampled_positive_signatures": [
+        "b2c578ec27079b1b50bc8daf9b3381df",
+        "f5285ad5b6edbcc0ce05325374bcbf9a"
+      ],
+      "sampled_negative_signature": "04e3564a9ef680dff105e4e11327deba",
+      "positive_count": 2,
+      "negative_count": 40,
+      "contact_sheet": "results/data_audit/semantic_screen_6.png",
+      "reference_description": "A red classic convertible cabin with a light steering wheel and wood-like dashboard trim.",
+      "positive_descriptions": [
+        "A different classic-car cabin with teal/blue bench upholstery and wood-like dashboard trim.",
+        "A dark blue/grey classic-car cabin with bucket seats and a different dashboard layout."
+      ],
+      "negative_description": "An exterior photograph of a dark classic car with people nearby; the cabin is not shown clearly.",
+      "core_object_edit_consistent": true,
+      "wording_retention_strength_variation": true,
+      "observed_negation_drift": false,
+      "possible_positive_object_mismatch": false,
+      "strict_retention_conflict": true,
+      "nonvisual_style_unverifiable": false,
+      "exact_identity_ambiguous": false,
+      "sampled_negative_ambiguous": false,
+      "observation": "The shared broad intent is a blue car interior. Wordings 5 and 6 explicitly retain the same cabin or existing materials/details. Both positives change visible cabin layout from the reference; the first appears teal or medium blue rather than clearly midnight blue, while color interpretation for the second is lighting-sensitive. Therefore the strict retained-details reading is not satisfied visibly. The negative supplies an exterior view instead of the requested interior.",
+      "recommended_followup": "Clarify acceptable car identity, retained geometry and the midnight-blue color range before using this family to evaluate paraphrase invariance.",
+      "screening_status": "AI-assisted visual feasibility observation; not human-validated and not an annotation decision",
+      "images_visually_inspected": 4,
+      "benchmark_labels_changed": false
+    }
+  ]
+}

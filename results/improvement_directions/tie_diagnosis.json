@@ -1,0 +1,1153 @@
+{
+  "status": "PASS",
+  "document_date": "2026-11-23",
+  "extension_after_initial_diagnostic_observed": true,
+  "new_neural_judgments": 0,
+  "new_policy_replays": 0,
+  "new_fits": 0,
+  "current_collector_casts_returned_logits_to_float32": true,
+  "current_binary_score_uses_stable_python_sigmoid_of_margin": true,
+  "journal_schema": {
+    "results/development_full/shards/shard_0/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    },
+    "results/development_full/shards/shard_1/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    },
+    "results/development_full/shards/shard_2/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    },
+    "results/development_full/shards/shard_3/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    },
+    "results/breadth_development/shards/shard_0/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    },
+    "results/breadth_development/shards/shard_1/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    },
+    "results/breadth_development/shards/shard_2/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    },
+    "results/breadth_development/shards/shard_3/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    },
+    "results/breadth_fresh/shards/shard_0/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    },
+    "results/breadth_fresh/shards/shard_1/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    },
+    "results/breadth_fresh/shards/shard_2/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    },
+    "results/breadth_fresh/shards/shard_3/model_scores.jsonl.judgments.jsonl": {
+      "row_fields": [
+        "candidate_id",
+        "query_id",
+        "result",
+        "run_fingerprint",
+        "view_index"
+      ],
+      "result_fields": [
+        "false_logit",
+        "false_logprob",
+        "image_grid_thw",
+        "input_tokens",
+        "label_token_ids",
+        "score",
+        "scoring_position",
+        "top_logprobs_truncation",
+        "true_logit",
+        "true_logprob"
+      ]
+    }
+  },
+  "development": {
+    "20": {
+      "candidate_judgments": 4320,
+      "support_category_counts": {
+        "interior": 4320
+      },
+      "global_distinct_support_levels": 127,
+      "global_distinct_raw_margins": 127,
+      "per_input_distinct_support_levels": {
+        "min": 10,
+        "median": 16.0,
+        "mean": 16.09722222222222,
+        "max": 20
+      },
+      "most_frequent_support_values": [
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 107
+        },
+        {
+          "support": 0.5621765008857981,
+          "support_class": "interior",
+          "count": 97
+        },
+        {
+          "support": 0.5,
+          "support_class": "interior",
+          "count": 97
+        },
+        {
+          "support": 0.4378234991142019,
+          "support_class": "interior",
+          "count": 95
+        },
+        {
+          "support": 0.32082130082460697,
+          "support_class": "interior",
+          "count": 93
+        },
+        {
+          "support": 0.46879062662624377,
+          "support_class": "interior",
+          "count": 92
+        },
+        {
+          "support": 0.24508501313237172,
+          "support_class": "interior",
+          "count": 90
+        },
+        {
+          "support": 0.34864513533394575,
+          "support_class": "interior",
+          "count": 88
+        },
+        {
+          "support": 0.1645164628965632,
+          "support_class": "interior",
+          "count": 88
+        },
+        {
+          "support": 0.4073334000459302,
+          "support_class": "interior",
+          "count": 87
+        },
+        {
+          "support": 0.37754066879814546,
+          "support_class": "interior",
+          "count": 87
+        },
+        {
+          "support": 0.29421497216298875,
+          "support_class": "interior",
+          "count": 87
+        }
+      ],
+      "repeated_support_group_count": 685,
+      "most_frequent_repeated_group_support_values": [
+        {
+          "support": 0.4378234991142019,
+          "support_class": "interior",
+          "count": 21
+        },
+        {
+          "support": 0.34864513533394575,
+          "support_class": "interior",
+          "count": 20
+        },
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 19
+        },
+        {
+          "support": 0.29421497216298875,
+          "support_class": "interior",
+          "count": 19
+        },
+        {
+          "support": 0.5621765008857981,
+          "support_class": "interior",
+          "count": 18
+        },
+        {
+          "support": 0.7057850278370112,
+          "support_class": "interior",
+          "count": 17
+        },
+        {
+          "support": 0.46879062662624377,
+          "support_class": "interior",
+          "count": 17
+        },
+        {
+          "support": 0.7772998611746911,
+          "support_class": "interior",
+          "count": 16
+        },
+        {
+          "support": 0.4073334000459302,
+          "support_class": "interior",
+          "count": 16
+        },
+        {
+          "support": 0.24508501313237172,
+          "support_class": "interior",
+          "count": 16
+        },
+        {
+          "support": 0.1645164628965632,
+          "support_class": "interior",
+          "count": 16
+        },
+        {
+          "support": 0.0953494648991095,
+          "support_class": "interior",
+          "count": 16
+        }
+      ],
+      "boundary10_11_tied_inputs": 51,
+      "boundary_tie_support_category_counts": {
+        "interior": 51
+      },
+      "boundary_tie_support_values": [
+        {
+          "support": 0.6513548646660542,
+          "support_class": "interior",
+          "count": 4
+        },
+        {
+          "support": 0.37754066879814546,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.24508501313237172,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.04208772791561884,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.7057850278370112,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.5621765008857981,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.5,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.34864513533394575,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.29421497216298875,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.18242552380635632,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.1645164628965632,
+          "support_class": "interior",
+          "count": 2
+        }
+      ],
+      "tied_maximum_inputs": 27,
+      "maximum_tie_support_category_counts": {
+        "interior": 27
+      },
+      "equal_support_groups_with_distinct_raw_margins": 0,
+      "probability_collision_groups": [],
+      "boundary_tied_inputs_with_distinct_raw_margins": 0,
+      "stored_logits_on_bf16_grid": 8640,
+      "stored_logit_count": 8640,
+      "raw_margin_recovery_without_new_GPU": "No tied-support group contains different stored raw margins."
+    },
+    "50": {
+      "candidate_judgments": 10800,
+      "support_category_counts": {
+        "interior": 10800
+      },
+      "global_distinct_support_levels": 131,
+      "global_distinct_raw_margins": 131,
+      "per_input_distinct_support_levels": {
+        "min": 18,
+        "median": 32.0,
+        "mean": 31.38888888888889,
+        "max": 44
+      },
+      "most_frequent_support_values": [
+        {
+          "support": 0.29421497216298875,
+          "support_class": "interior",
+          "count": 217
+        },
+        {
+          "support": 0.32082130082460697,
+          "support_class": "interior",
+          "count": 214
+        },
+        {
+          "support": 0.34864513533394575,
+          "support_class": "interior",
+          "count": 210
+        },
+        {
+          "support": 0.4378234991142019,
+          "support_class": "interior",
+          "count": 208
+        },
+        {
+          "support": 0.24508501313237172,
+          "support_class": "interior",
+          "count": 208
+        },
+        {
+          "support": 0.46879062662624377,
+          "support_class": "interior",
+          "count": 207
+        },
+        {
+          "support": 0.5621765008857981,
+          "support_class": "interior",
+          "count": 206
+        },
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 204
+        },
+        {
+          "support": 0.18242552380635632,
+          "support_class": "interior",
+          "count": 203
+        },
+        {
+          "support": 0.1645164628965632,
+          "support_class": "interior",
+          "count": 203
+        },
+        {
+          "support": 0.5,
+          "support_class": "interior",
+          "count": 202
+        },
+        {
+          "support": 0.4073334000459302,
+          "support_class": "interior",
+          "count": 196
+        }
+      ],
+      "repeated_support_group_count": 2596,
+      "most_frequent_repeated_group_support_values": [
+        {
+          "support": 0.29421497216298875,
+          "support_class": "interior",
+          "count": 62
+        },
+        {
+          "support": 0.34864513533394575,
+          "support_class": "interior",
+          "count": 56
+        },
+        {
+          "support": 0.4378234991142019,
+          "support_class": "interior",
+          "count": 55
+        },
+        {
+          "support": 0.1645164628965632,
+          "support_class": "interior",
+          "count": 55
+        },
+        {
+          "support": 0.46879062662624377,
+          "support_class": "interior",
+          "count": 54
+        },
+        {
+          "support": 0.18242552380635632,
+          "support_class": "interior",
+          "count": 54
+        },
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 52
+        },
+        {
+          "support": 0.37754066879814546,
+          "support_class": "interior",
+          "count": 52
+        },
+        {
+          "support": 0.4073334000459302,
+          "support_class": "interior",
+          "count": 51
+        },
+        {
+          "support": 0.32082130082460697,
+          "support_class": "interior",
+          "count": 51
+        },
+        {
+          "support": 0.24508501313237172,
+          "support_class": "interior",
+          "count": 51
+        },
+        {
+          "support": 0.22270013882530884,
+          "support_class": "interior",
+          "count": 51
+        }
+      ],
+      "boundary10_11_tied_inputs": 76,
+      "boundary_tie_support_category_counts": {
+        "interior": 76
+      },
+      "boundary_tie_support_values": [
+        {
+          "support": 0.7310585786300049,
+          "support_class": "interior",
+          "count": 6
+        },
+        {
+          "support": 0.32082130082460697,
+          "support_class": "interior",
+          "count": 6
+        },
+        {
+          "support": 0.5926665999540697,
+          "support_class": "interior",
+          "count": 4
+        },
+        {
+          "support": 0.7772998611746911,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.7057850278370112,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.6513548646660542,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.37754066879814546,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.34864513533394575,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.24508501313237172,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.1480471980316895,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.8354835371034369,
+          "support_class": "interior",
+          "count": 2
+        }
+      ],
+      "tied_maximum_inputs": 29,
+      "maximum_tie_support_category_counts": {
+        "interior": 29
+      },
+      "equal_support_groups_with_distinct_raw_margins": 0,
+      "probability_collision_groups": [],
+      "boundary_tied_inputs_with_distinct_raw_margins": 0,
+      "stored_logits_on_bf16_grid": 21600,
+      "stored_logit_count": 21600,
+      "raw_margin_recovery_without_new_GPU": "No tied-support group contains different stored raw margins."
+    }
+  },
+  "retrospective_supplement": {
+    "20": {
+      "candidate_judgments": 1920,
+      "support_category_counts": {
+        "interior": 1920
+      },
+      "global_distinct_support_levels": 116,
+      "global_distinct_raw_margins": 116,
+      "per_input_distinct_support_levels": {
+        "min": 10,
+        "median": 16.0,
+        "mean": 15.822916666666666,
+        "max": 20
+      },
+      "most_frequent_support_values": [
+        {
+          "support": 0.5926665999540697,
+          "support_class": "interior",
+          "count": 51
+        },
+        {
+          "support": 0.5621765008857981,
+          "support_class": "interior",
+          "count": 51
+        },
+        {
+          "support": 0.679178699175393,
+          "support_class": "interior",
+          "count": 48
+        },
+        {
+          "support": 0.7310585786300049,
+          "support_class": "interior",
+          "count": 47
+        },
+        {
+          "support": 0.46879062662624377,
+          "support_class": "interior",
+          "count": 46
+        },
+        {
+          "support": 0.4073334000459302,
+          "support_class": "interior",
+          "count": 42
+        },
+        {
+          "support": 0.6224593312018546,
+          "support_class": "interior",
+          "count": 41
+        },
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 41
+        },
+        {
+          "support": 0.4378234991142019,
+          "support_class": "interior",
+          "count": 41
+        },
+        {
+          "support": 0.7057850278370112,
+          "support_class": "interior",
+          "count": 40
+        },
+        {
+          "support": 0.37754066879814546,
+          "support_class": "interior",
+          "count": 40
+        },
+        {
+          "support": 0.34864513533394575,
+          "support_class": "interior",
+          "count": 39
+        }
+      ],
+      "repeated_support_group_count": 308,
+      "most_frequent_repeated_group_support_values": [
+        {
+          "support": 0.679178699175393,
+          "support_class": "interior",
+          "count": 14
+        },
+        {
+          "support": 0.4378234991142019,
+          "support_class": "interior",
+          "count": 12
+        },
+        {
+          "support": 0.5621765008857981,
+          "support_class": "interior",
+          "count": 11
+        },
+        {
+          "support": 0.5926665999540697,
+          "support_class": "interior",
+          "count": 10
+        },
+        {
+          "support": 0.46879062662624377,
+          "support_class": "interior",
+          "count": 10
+        },
+        {
+          "support": 0.7057850278370112,
+          "support_class": "interior",
+          "count": 9
+        },
+        {
+          "support": 0.37754066879814546,
+          "support_class": "interior",
+          "count": 9
+        },
+        {
+          "support": 0.6224593312018546,
+          "support_class": "interior",
+          "count": 8
+        },
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 8
+        },
+        {
+          "support": 0.2689414213699951,
+          "support_class": "interior",
+          "count": 8
+        },
+        {
+          "support": 0.7310585786300049,
+          "support_class": "interior",
+          "count": 7
+        },
+        {
+          "support": 0.6513548646660542,
+          "support_class": "interior",
+          "count": 7
+        }
+      ],
+      "boundary10_11_tied_inputs": 23,
+      "boundary_tie_support_category_counts": {
+        "interior": 23
+      },
+      "boundary_tie_support_values": [
+        {
+          "support": 0.32082130082460697,
+          "support_class": "interior",
+          "count": 4
+        },
+        {
+          "support": 0.4073334000459302,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.08509904500702024,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.7310585786300049,
+          "support_class": "interior",
+          "count": 1
+        },
+        {
+          "support": 0.5621765008857981,
+          "support_class": "interior",
+          "count": 1
+        },
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 1
+        },
+        {
+          "support": 0.46879062662624377,
+          "support_class": "interior",
+          "count": 1
+        },
+        {
+          "support": 0.37754066879814546,
+          "support_class": "interior",
+          "count": 1
+        },
+        {
+          "support": 0.24508501313237172,
+          "support_class": "interior",
+          "count": 1
+        },
+        {
+          "support": 0.18242552380635632,
+          "support_class": "interior",
+          "count": 1
+        },
+        {
+          "support": 0.1645164628965632,
+          "support_class": "interior",
+          "count": 1
+        },
+        {
+          "support": 0.06008665017400762,
+          "support_class": "interior",
+          "count": 1
+        }
+      ],
+      "tied_maximum_inputs": 12,
+      "maximum_tie_support_category_counts": {
+        "interior": 12
+      },
+      "equal_support_groups_with_distinct_raw_margins": 0,
+      "probability_collision_groups": [],
+      "boundary_tied_inputs_with_distinct_raw_margins": 0,
+      "stored_logits_on_bf16_grid": 3840,
+      "stored_logit_count": 3840,
+      "raw_margin_recovery_without_new_GPU": "No tied-support group contains different stored raw margins."
+    },
+    "50": {
+      "candidate_judgments": 4800,
+      "support_category_counts": {
+        "interior": 4800
+      },
+      "global_distinct_support_levels": 127,
+      "global_distinct_raw_margins": 127,
+      "per_input_distinct_support_levels": {
+        "min": 16,
+        "median": 32.0,
+        "mean": 30.90625,
+        "max": 42
+      },
+      "most_frequent_support_values": [
+        {
+          "support": 0.5926665999540697,
+          "support_class": "interior",
+          "count": 108
+        },
+        {
+          "support": 0.5621765008857981,
+          "support_class": "interior",
+          "count": 105
+        },
+        {
+          "support": 0.46879062662624377,
+          "support_class": "interior",
+          "count": 105
+        },
+        {
+          "support": 0.34864513533394575,
+          "support_class": "interior",
+          "count": 104
+        },
+        {
+          "support": 0.32082130082460697,
+          "support_class": "interior",
+          "count": 103
+        },
+        {
+          "support": 0.4073334000459302,
+          "support_class": "interior",
+          "count": 101
+        },
+        {
+          "support": 0.4378234991142019,
+          "support_class": "interior",
+          "count": 99
+        },
+        {
+          "support": 0.37754066879814546,
+          "support_class": "interior",
+          "count": 98
+        },
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 93
+        },
+        {
+          "support": 0.5,
+          "support_class": "interior",
+          "count": 93
+        },
+        {
+          "support": 0.2689414213699951,
+          "support_class": "interior",
+          "count": 87
+        },
+        {
+          "support": 0.6224593312018546,
+          "support_class": "interior",
+          "count": 86
+        }
+      ],
+      "repeated_support_group_count": 1114,
+      "most_frequent_repeated_group_support_values": [
+        {
+          "support": 0.5926665999540697,
+          "support_class": "interior",
+          "count": 28
+        },
+        {
+          "support": 0.4378234991142019,
+          "support_class": "interior",
+          "count": 28
+        },
+        {
+          "support": 0.5621765008857981,
+          "support_class": "interior",
+          "count": 27
+        },
+        {
+          "support": 0.46879062662624377,
+          "support_class": "interior",
+          "count": 27
+        },
+        {
+          "support": 0.4073334000459302,
+          "support_class": "interior",
+          "count": 27
+        },
+        {
+          "support": 0.34864513533394575,
+          "support_class": "interior",
+          "count": 27
+        },
+        {
+          "support": 0.32082130082460697,
+          "support_class": "interior",
+          "count": 27
+        },
+        {
+          "support": 0.37754066879814546,
+          "support_class": "interior",
+          "count": 26
+        },
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 25
+        },
+        {
+          "support": 0.5,
+          "support_class": "interior",
+          "count": 25
+        },
+        {
+          "support": 0.679178699175393,
+          "support_class": "interior",
+          "count": 23
+        },
+        {
+          "support": 0.6224593312018546,
+          "support_class": "interior",
+          "count": 23
+        }
+      ],
+      "boundary10_11_tied_inputs": 44,
+      "boundary_tie_support_category_counts": {
+        "interior": 44
+      },
+      "boundary_tie_support_values": [
+        {
+          "support": 0.6513548646660542,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.5926665999540697,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.04208772791561884,
+          "support_class": "interior",
+          "count": 3
+        },
+        {
+          "support": 0.8670357598021706,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.7057850278370112,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.6224593312018546,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.5621765008857981,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.5312093733737563,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.5,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.4378234991142019,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.11920292202211755,
+          "support_class": "interior",
+          "count": 2
+        },
+        {
+          "support": 0.033085978388704126,
+          "support_class": "interior",
+          "count": 2
+        }
+      ],
+      "tied_maximum_inputs": 7,
+      "maximum_tie_support_category_counts": {
+        "interior": 7
+      },
+      "equal_support_groups_with_distinct_raw_margins": 0,
+      "probability_collision_groups": [],
+      "boundary_tied_inputs_with_distinct_raw_margins": 0,
+      "stored_logits_on_bf16_grid": 9600,
+      "stored_logit_count": 9600,
+      "raw_margin_recovery_without_new_GPU": "No tied-support group contains different stored raw margins."
+    }
+  },
+  "source_hashes_unchanged": true,
+  "source_sha256": {
+    "research/improvement_diagnostic_spec_2026_11_23.md": "7a8f6d2033339667bca68b2f279ef0531d4b40d0c97b733eef577f28d5a24d9a",
+    "research/improvement_tie_diagnostic_addendum_2026_11_23.md": "88700475bea6d8ce3cd2a16dc959a7b7a449f4776dd87a311e8d03d35dc198fd",
+    "results/adaptive_depth/development_inputs.jsonl": "0bebc9e18f0bf9e4ffa0bb08b366691eac98a4938fdc435ee83c91cca0911093",
+    "results/adaptive_depth/retrospective_supplement_inputs.jsonl": "884726039929b95ba9a441d2653852294ee73f2717b4b14b6ea442ca648dd884",
+    "results/breadth_development/shards/shard_0/model_scores.jsonl.judgments.jsonl": "568833a1d257a78be32b22e5e786ccfa0cc8c405ec266b8c50c69e19579e874d",
+    "results/breadth_development/shards/shard_1/model_scores.jsonl.judgments.jsonl": "6d11ba8fde6de96670f3f89d69f300799ada450032de20610f1dc2f1c10e9a2a",
+    "results/breadth_development/shards/shard_2/model_scores.jsonl.judgments.jsonl": "db6c9c4dcfdcb172d3b083306012752fb50ae2cb00bc6f0a085811d99122d966",
+    "results/breadth_development/shards/shard_3/model_scores.jsonl.judgments.jsonl": "77bd95d9aebed8154d7f8d353290a7e055e5a396b59360a5345916e30cbe4a3d",
+    "results/breadth_fresh/shards/shard_0/model_scores.jsonl.judgments.jsonl": "187f20a70612a2cb75ed69a2648ac6e5d6d5670bd9aa671e9fa65529b9896018",
+    "results/breadth_fresh/shards/shard_1/model_scores.jsonl.judgments.jsonl": "eda35bfee2e8734289380108b78a786c1529b48eb2572d98783490394a495710",
+    "results/breadth_fresh/shards/shard_2/model_scores.jsonl.judgments.jsonl": "741d37130d2f886f927bea5b5f54eb7dbf6652f623af1685afd702cfdefd8842",
+    "results/breadth_fresh/shards/shard_3/model_scores.jsonl.judgments.jsonl": "f5824a45ac8a59d8f11867e6671d6f0ad8ccb094427ae791999046dc3c5a9b97",
+    "results/development_full/shards/shard_0/model_scores.jsonl.judgments.jsonl": "9ee58e98f4047803a2fc1d4c559080477d29226be4644232490d8241da98ae38",
+    "results/development_full/shards/shard_1/model_scores.jsonl.judgments.jsonl": "775b3c9d602875d29393fae911e2dae94cb3a91cd3f78b07ad01691b7d01e131",
+    "results/development_full/shards/shard_2/model_scores.jsonl.judgments.jsonl": "146ec5e2924bf0524a198b64054343c4922130b1db9dcf46af0e07678f663cad",
+    "results/development_full/shards/shard_3/model_scores.jsonl.judgments.jsonl": "54aea7d5b222f446232af5f433d09aa9ae247f1521c8e76eac3970a2aa033b5e",
+    "results/improvement_directions/empirical_diagnosis.json": "68a8e2a373894406ea34df42a675f82565f6144cf6d086ff61d134130f51dbae",
+    "scripts/diagnose_improvement_opportunities.py": "9ae4dafa3bcde1f05de021aa58e26180b4d2b8fd3f6f20d19b59ff5149104dc4",
+    "scripts/diagnose_verifier_ties.py": "e5763f58c55f89827a62c313c6bf36c248f007743f22002fd50452ad6e01c68c",
+    "scripts/run_local_verifier.py": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4",
+    "src/budgeted_cir.py": "190be5ea810c333c31aa8d7cef14bc42273d3702610931f12e9737d3400e8b41"
+  },
+  "interpretation": "Stored resolution is compatible with BF16 final logits. Probability saturation and duplicate margins are distinguished; no full-precision or semantic improvement has been demonstrated."
+}

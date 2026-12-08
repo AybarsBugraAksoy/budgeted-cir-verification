@@ -1,0 +1,161 @@
+{
+  "experiment": "Frozen query-only LinCIR retrieval for fresh supplemental candidate-breadth AP validation",
+  "split": "fresh_supplemental_ap_validation",
+  "protocol": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_fresh/protocol.json",
+    "sha256": "5cb71955c38ef3be8a6ff12888a90a2a3305d7d340ea7e28b277f51b0db34d44"
+  },
+  "n_queries": 96,
+  "n_reference_components": 96,
+  "evaluation_wordings_per_component": 1,
+  "native_six_wording_robustness_evaluation": false,
+  "old_study_components_disjoint": true,
+  "full_release_index_scope": true,
+  "n_gallery_images": 109598,
+  "n_failed_gallery_downloads": 2,
+  "failed_gallery": [
+    {
+      "signature": "1269714db704dc89eb1fcfe18fbc8c4e",
+      "error": "403 Client Error: Forbidden for url: https://i.pinimg.com/736x/12/69/71/1269714db704dc89eb1fcfe18fbc8c4e.jpg",
+      "http_status": 403
+    },
+    {
+      "signature": "a5b5625b26942bd4d5cd5513b235bc83",
+      "error": "403 Client Error: Forbidden for url: https://i.pinimg.com/736x/a5/b5/62/a5b5625b26942bd4d5cd5513b235bc83.jpg",
+      "http_status": 403
+    }
+  ],
+  "top_k": 50,
+  "original_public_labels_preserved": true,
+  "sources": {
+    "lincir_repository": {
+      "url": "https://github.com/navervision/lincir",
+      "revision": "1dec42d118da816be2a43fd43cc0746e05f63881"
+    },
+    "clip": {
+      "repo": "openai/clip-vit-large-patch14",
+      "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41"
+    },
+    "phi": {
+      "repo": "navervision/zeroshot-cir-models",
+      "revision": "5118df4683de6efa09f8e5336d86ca626ed21c44",
+      "file": "lincir_large.pt",
+      "sha256": "5ba98d52db7a5e9a78f9ba7436991235477b89544caf246e4659642bf9b409bd"
+    },
+    "tokenizer": {
+      "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+      "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+      "subfolder": "tokenizer_2"
+    }
+  },
+  "official_repository_revision": "1dec42d118da816be2a43fd43cc0746e05f63881",
+  "compatibility_adaptations": [
+    "Removed unsupported return_dict=False keyword from official CLIPEncoder call; BaseModelOutput[0] preserves last_hidden_state"
+  ],
+  "compatibility_preflight": {
+    "development_query_id": "00656",
+    "exact_query_embedding_match": true,
+    "maximum_embedding_absolute_difference": 0.0,
+    "exact_original_top20_identity_order_match": true,
+    "excluded_from_fresh_outputs": true
+  },
+  "query_template": "a photo of $ that {instruction}",
+  "pseudo_token_id": 259,
+  "phi_input_normalized": false,
+  "final_embeddings_normalized": true,
+  "reference_images_excluded_from_shortlists": true,
+  "truncated_query_ids": [],
+  "retrieval_profile": {
+    "clip": {
+      "repo": "openai/clip-vit-large-patch14",
+      "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41"
+    },
+    "clip_sha256": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "processor": {
+      "_processor_class": null,
+      "do_resize": true,
+      "size": {
+        "shortest_edge": 224
+      },
+      "resample": 3,
+      "do_center_crop": true,
+      "crop_size": {
+        "height": 224,
+        "width": 224
+      },
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_normalize": true,
+      "image_mean": [
+        0.48145466,
+        0.4578275,
+        0.40821073
+      ],
+      "image_std": [
+        0.26862954,
+        0.26130258,
+        0.27577711
+      ],
+      "do_convert_rgb": true,
+      "image_processor_type": "CLIPImageProcessor"
+    },
+    "dtype": "float16",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.3",
+    "normalized_output": "float32_l2",
+    "tf32": false
+  },
+  "model_hashes": {
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "phi": "5ba98d52db7a5e9a78f9ba7436991235477b89544caf246e4659642bf9b409bd"
+  },
+  "tokenizer_file_hashes": {
+    "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+    "special_tokens_map.json": "f118ab3a983206e4f32583448de6bd6aae4ee21869135cef1f5848a753cdaab6",
+    "tokenizer_config.json": "c9d23941f76a41cbd50eda9290f57be7828f0a7a677939e9ef181f7e12bd1bdf",
+    "vocab.json": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349"
+  },
+  "embedding_cache": {
+    "matrix_path": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/lincir/gallery_embeddings.npy",
+    "matrix_sha256": "073cc0e4e189141ca6047ca3dde4da6c49b34e44781484e7a64ae71da5024df7",
+    "read_only": true,
+    "gallery_images_reencoded": 0
+  },
+  "selection_manifest": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_fresh/selection/manifest.jsonl",
+    "sha256": "f6cc6d7d8510a988d8da99005fa2144d0c266c844609d55550232d09f2e5c7d1"
+  },
+  "selection_record": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_fresh/selection/selection.json",
+    "sha256": "270f4b2f90e6dbf4e672a7c0fbe46ef6c176ba3456a5be404de566b3c4e7af51"
+  },
+  "output_hashes": {
+    "retrieval.json": "f9f23f5c263f77730a6a7f45f317d68ff096df3d2672c4ffec204056127643f0",
+    "retrieval_manifest.jsonl": "ce7bd17ecbcaabff748903786d4ed063bb6acd73efb70ab7c0034d45e79b0afa",
+    "query_embeddings.npz": "6fb9dd79ab493b32ed137b6b708ba8a3ff8331e187d05033ead4f15fa667c860"
+  },
+  "script_sha256": "3720f6bed8922a0887e898d3d70f9e430367931bda019801df67c5a3a21fe5d7",
+  "python": "3.11.7",
+  "torch": "2.5.1+cu121",
+  "transformers": "4.57.3",
+  "cuda": "12.1",
+  "cudnn": 90100,
+  "gpu": "NVIDIA A100-SXM-64GB",
+  "dtype": "float16",
+  "attention": "eager",
+  "tf32": false,
+  "seed": 0,
+  "started_utc": "2026-11-22T20:59:26.501909+00:00",
+  "completed_utc": "2026-11-22T21:00:11.413787+00:00",
+  "timings_seconds": {
+    "setup_and_development_preflight": 37.627671770751476,
+    "fresh_queries_and_ranking": 3.9562049359083176,
+    "total": 44.91187335550785
+  },
+  "peak_vram_bytes": 1250923520,
+  "limitations": [
+    "Fresh same-release supplemental AP inputs, not an external benchmark or native six-wording robustness study.",
+    "Selected incomplete-family components and public labels are not independently human certified.",
+    "Global public release metadata and released-baseline auditing preceded this new-method query reservation."
+  ]
+}

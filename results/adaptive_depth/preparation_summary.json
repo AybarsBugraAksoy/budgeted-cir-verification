@@ -1,0 +1,62 @@
+{
+  "actions": [
+    20,
+    30,
+    40,
+    50
+  ],
+  "artifact_sha256": {
+    "development_inputs.jsonl": "0bebc9e18f0bf9e4ffa0bb08b366691eac98a4938fdc435ee83c91cca0911093",
+    "retrospective_supplement_inputs.jsonl": "884726039929b95ba9a441d2653852294ee73f2717b4b14b6ea442ca648dd884",
+    "static_controls.json": "523b9b74ca0516d0c5ef19d3c77b466fdf7e14a77d9670e313612645f512f10e"
+  },
+  "checks": {
+    "development_all_six_native_wordings_retained": true,
+    "exact_reproduction_of_original20_and_original50_rankings": true,
+    "feature_function_receives_no_labels_or_post20_verifier_scores": true,
+    "public_label_and_component_metadata_alignment": true,
+    "real_cache_full50_score_and_identity_alignment": true,
+    "reference_excluded_and_unique_candidates": true,
+    "source_hashes_unchanged_during_preparation": true,
+    "supplement_components_disjoint_from_development": true
+  },
+  "development_counts": {
+    "components": 36,
+    "families": 36,
+    "native_wordings_per_family": 6,
+    "queries": 216
+  },
+  "feature_names": [
+    "p0_max",
+    "p0_mean",
+    "p0_std",
+    "p0_binary_entropy_mean",
+    "p0_fraction_ge_0_5",
+    "p0_sorted_rank10",
+    "p0_gap_rank10_rank11",
+    "p0_gap_rank1_rank2",
+    "retrieval_gap20_21",
+    "retrieval_gap20_50",
+    "retrieval_gap1_20",
+    "p0_retrieval_rank_correlation"
+  ],
+  "new_inference_calls": 0,
+  "retrospective_supplement_counts": {
+    "components": 96,
+    "families": 96,
+    "queries": 96,
+    "wordings_per_component": 1
+  },
+  "schema_version": "adaptive_depth_inputs_v1",
+  "source_sha256": {
+    "results/breadth_development/coverage/top100_manifest.jsonl": "7c48a3f548b8c5c6a23b6e813034b27e2ee9a2b723fc7b6e337fdd5ed36dd908",
+    "results/breadth_development/novel_scores.jsonl": "93715b1407465b9ed2a3c174be46220c61ea2e2dc788763b648195cd23a4ae0a",
+    "results/breadth_development/rankings.jsonl": "1333b83ad4dd3653936eb7fc3573118ea1e10b02a3997576e513ee9bbbad7a58",
+    "results/breadth_fresh/lincir/retrieval_manifest.jsonl": "ce7bd17ecbcaabff748903786d4ed063bb6acd73efb70ab7c0034d45e79b0afa",
+    "results/breadth_fresh/model_scores.jsonl": "2ed44c677be172ff7fcfdba50a007866bf28d3c290dc878ed91378c91cc0f5fe",
+    "results/breadth_fresh/rankings.jsonl": "634265c2bd8dd230b1d22a7ca42af2c39c4e1d4f27c2807165ac6aaa423406b0",
+    "results/development_full/model_scores.jsonl": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73"
+  },
+  "status": "PASS",
+  "supplement_scope": "Previously observed same-PinPoint supplement; retrospective descriptive controls only; excluded from router selection."
+}

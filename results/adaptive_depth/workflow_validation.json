@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "document_date": "2026-11-23",
+  "frozen_source_count": 29,
+  "pre_fit_tests_passed": 222,
+  "development_inputs": 216,
+  "retrospective_supplement_inputs": 96,
+  "online_simulation_inputs": 312,
+  "independent_audit_passed": true,
+  "feasibility_passed": false,
+  "new_neural_judgments": 0,
+  "actual_GPU_runtime_savings_measured": false,
+  "untouched_confirmation": false,
+  "historical_artifacts_preserved": true,
+  "active_user_job_lines": [],
+  "report_pages": 9,
+  "source_artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "8d1620a87ef949cf897dc4a63a950c71f52e6a7f23c26c3c44793e578058502e"
+    },
+    {
+      "path": "output/pdf/group_12_adaptive_depth_results.pdf",
+      "sha256": "8318cfae093ab7fe4abf6bdf8ab3c4065fa8a09e296ee0732d6b11ce8a76de5b"
+    },
+    {
+      "path": "research/adaptive_depth_results_explained.md",
+      "sha256": "ee4369f9c035262c3e701013ceed017970ed2505f375cdde31c744a6c6ce07e3"
+    },
+    {
+      "path": "research/current_run_handoff.md",
+      "sha256": "1eb04ce8665c27e652a3d7b09b35cb54a15d349c66a7b20d56d111e9d9c1d9a3"
+    },
+    {
+      "path": "results/adaptive_depth/adaptive_depth_architecture.pdf",
+      "sha256": "cead1fe5a7b863eb5807c21aa5a8f8231ac12cbdb8d6ed87e42040dda8dd9aa7"
+    },
+    {
+      "path": "results/adaptive_depth/adaptive_depth_architecture.png",
+      "sha256": "aae3fbb9a42c3e25f73c8799332ec2a45f37cff5a4c344950dd968b28e8820b3"
+    },
+    {
+      "path": "results/adaptive_depth/adaptive_depth_results.pdf",
+      "sha256": "5b7111498f7ec79e3fda74b1331b40d5420a10f6ad4a742a48683cb248c60949"
+    },
+    {
+      "path": "results/adaptive_depth/adaptive_depth_results.png",
+      "sha256": "e36552dc33d68d9babbba8e23368266c3871b2e551c1fa9185942e1c7ea0b131"
+    },
+    {
+      "path": "results/adaptive_depth/analysis.json",
+      "sha256": "b82e83c6b176515d219b8b6ada4125c5db9dad652ad9db871090aadebbc0404c"
+    },
+    {
+      "path": "results/adaptive_depth/component_metrics.jsonl",
+      "sha256": "c47ef1207e8738432f579ea6830fbfc26e2a2164942eff4da700545d5dc93a2a"
+    },
+    {
+      "path": "results/adaptive_depth/final_model.json",
+      "sha256": "b7629d4fae822c309f53ca4bcd89a5cc3af64e131cf0df5c08af00f28b25cc4b"
+    },
+    {
+      "path": "results/adaptive_depth/independent_audit.json",
+      "sha256": "f5dd61eac7f42ec81e2cafc2c299feb2372348d40b34c3b25ccd52a95dbfadb4"
+    },
+    {
+      "path": "results/adaptive_depth/inner_selection.json",
+      "sha256": "65ef44a0aec69ef1f207bf3ab2414728a0b34d4cc86c81c3f14dd22774d3cd4c"
+    },
+    {
+      "path": "results/adaptive_depth/nested_cv_predictions.jsonl",
+      "sha256": "37922af830ec733730d349f78b11ac7d4106b21a3728a1fe2b099eac5cc2cf80"
+    },
+    {
+      "path": "results/adaptive_depth/online_replay_validation.json",
+      "sha256": "74c1f18edbc573d44e5a270386cc2c3824a3ad922cba6139014076bd41f817c7"
+    },
+    {
+      "path": "results/adaptive_depth/outer_folds.json",
+      "sha256": "5f280078fd11bf3424558980512c724ff11d70ab1d74545f625e4aab039b85a1"
+    },
+    {
+      "path": "results/adaptive_depth/pdf_review/visual_review.json",
+      "sha256": "53b517c61d3084b838e8f921b3aa38e5758b897ef404669f07f7d35e430d5325"
+    },
+    {
+      "path": "results/adaptive_depth/per_query_policy_metrics.csv",
+      "sha256": "a958c7257431932295d32f2fd946b18aebce6286503f6b95bf2f7a276e7046b7"
+    },
+    {
+      "path": "results/adaptive_depth/protocol.json",
+      "sha256": "6bad689ddd11e67d58a6f031e89d80d8f1d57de3437ad1949a6838a0afe5c7db"
+    },
+    {
+      "path": "results/adaptive_depth/report_validation.json",
+      "sha256": "f19cc8078d689e7c4fda121db6adf066af2fa1cda27ab6b92bd81e49b4bafc87"
+    },
+    {
+      "path": "results/adaptive_depth/retrospective_predictions.jsonl",
+      "sha256": "a9c7ed75c535e0658116dbce043bbe22f0ad23344a963ad86a3ab9c871f96565"
+    },
+    {
+      "path": "scripts/build_adaptive_depth_report.py",
+      "sha256": "4b3271dcfc49969184a3c7e02010689c7d5cdc078506b65745b76750aa469dc6"
+    },
+    {
+      "path": "scripts/validate_adaptive_depth_deliverables.py",
+      "sha256": "23699218d1746f96c9cc6b6e4fc5601672c5f0087d08215967dfdb58ccd78edf"
+    },
+    {
+      "path": "scripts/validate_adaptive_depth_pipeline.py",
+      "sha256": "9d4c3e0605b6ed1137b786371dd1aa676773a4d5133b200dd861ae15ff84cf06"
+    }
+  ]
+}

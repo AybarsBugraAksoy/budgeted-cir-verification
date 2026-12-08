@@ -1,0 +1,121 @@
+{
+  "status": "AUTHORIZED_POST_COLLECTION_AUDITOR_IMPLEMENTATION_CORRECTION",
+  "recorded_utc": "2026-11-22T23:21:55.025147+00:00",
+  "reason": "The original independent auditor used default ASCII-escaped JSON for collector input fingerprints, while the already frozen collector uses ensure_ascii=False. All input field values match; only serialization of Unicode differs.",
+  "authorization": "Root explicitly authorized a separately named correction, preservation of the frozen original and FAIL, regression tests, and unchanged-evidence hashes. No user confirmation was required.",
+  "original_auditor": {
+    "path": "scripts/audit_gca_smoke_independent.py",
+    "sha256": "4fd3ee59dc00fca24ce980007e9980be46a9e380629b65c3a57784e9f028db95"
+  },
+  "corrected_auditor": {
+    "path": "scripts/audit_gca_smoke_corrected.py",
+    "sha256": "2e6cf5051433514643e205730831009d9b0c24a8de8a5e31d0d610da1107bf45"
+  },
+  "original_failed_audit": {
+    "path": "results/gca_smoke/runtime_audit/independent_audit_original_fail.json",
+    "sha256": "00dee23de60e73b26486668e2aa33e5a04d73f81d64c00e4fa39fcd1fb4b4946"
+  },
+  "frozen_protocol_sha256": "aca378f73f2c37359e76cd787cbdb2c5c062bac9281a820bebf3774f65540228",
+  "diagnostic_input_fingerprint_mismatches": 12,
+  "affected_query_ids": [
+    "03357",
+    "04281"
+  ],
+  "all_actual_input_values_equal_frozen_inputs": true,
+  "all_recorded_input_fingerprints_match_frozen_collector_UTF8_convention": true,
+  "controller_context_ID_fingerprint_convention_changed": false,
+  "corrected_checks": [
+    "Collector configuration fingerprint",
+    "Collector per-context input fingerprint"
+  ],
+  "unchanged_artifacts": [
+    {
+      "path": "results/gca_smoke/protocol.json",
+      "sha256_before": "aca378f73f2c37359e76cd787cbdb2c5c062bac9281a820bebf3774f65540228",
+      "sha256_after": "aca378f73f2c37359e76cd787cbdb2c5c062bac9281a820bebf3774f65540228"
+    },
+    {
+      "path": "results/gca_smoke/manifest.json",
+      "sha256_before": "a9900e3f8bac192d4a3a3cf49b194bc86f63e495be6e721439f4c503d31be1dd",
+      "sha256_after": "a9900e3f8bac192d4a3a3cf49b194bc86f63e495be6e721439f4c503d31be1dd"
+    },
+    {
+      "path": "results/gca_smoke/inputs.jsonl",
+      "sha256_before": "83df22c6dfba7d1fb2988def4509aa5e3095a850c5c21dd28d58c445c7291ff4",
+      "sha256_after": "83df22c6dfba7d1fb2988def4509aa5e3095a850c5c21dd28d58c445c7291ff4"
+    },
+    {
+      "path": "results/gca_smoke/setwise_scores.jsonl",
+      "sha256_before": "f35e8b9bbd1a437547681a415b53d7f8f62b1e219991f5cab44f2bc387fca25e",
+      "sha256_after": "f35e8b9bbd1a437547681a415b53d7f8f62b1e219991f5cab44f2bc387fca25e"
+    },
+    {
+      "path": "results/gca_smoke/setwise_scores.jsonl.judgments.jsonl",
+      "sha256_before": "f35e8b9bbd1a437547681a415b53d7f8f62b1e219991f5cab44f2bc387fca25e",
+      "sha256_after": "f35e8b9bbd1a437547681a415b53d7f8f62b1e219991f5cab44f2bc387fca25e"
+    },
+    {
+      "path": "results/gca_smoke/setwise_scores.jsonl.batches.jsonl",
+      "sha256_before": "fdfa1f86caf6dad71a1ac83f898bb1392bae52ab666bcb48b9774e397ec6f1d7",
+      "sha256_after": "fdfa1f86caf6dad71a1ac83f898bb1392bae52ab666bcb48b9774e397ec6f1d7"
+    },
+    {
+      "path": "results/gca_smoke/setwise_scores.jsonl.provenance.json",
+      "sha256_before": "387e5d12a506a608bd73ca291ef89067f520a0155fe9c868e2a188f64f216576",
+      "sha256_after": "387e5d12a506a608bd73ca291ef89067f520a0155fe9c868e2a188f64f216576"
+    },
+    {
+      "path": "results/gca_smoke/setwise_scores.jsonl.summary.json",
+      "sha256_before": "b4ff7e5aaefcc2bcfd7cee45f451858a99f5cf972cfb089ada87e2b64ffe7d19",
+      "sha256_after": "b4ff7e5aaefcc2bcfd7cee45f451858a99f5cf972cfb089ada87e2b64ffe7d19"
+    },
+    {
+      "path": "results/gca_smoke/analysis_summary.json",
+      "sha256_before": "eec125b0cb365abdd1aeab567c390ebd1c9599717f04508cda33f4d3c66a63c9",
+      "sha256_after": "eec125b0cb365abdd1aeab567c390ebd1c9599717f04508cda33f4d3c66a63c9"
+    },
+    {
+      "path": "results/gca_smoke/controller_results.jsonl",
+      "sha256_before": "f8e883e7b9dcffb77091199046b58a060887e898ddae944705286246e9c065ad",
+      "sha256_after": "f8e883e7b9dcffb77091199046b58a060887e898ddae944705286246e9c065ad"
+    },
+    {
+      "path": "results/gca_smoke/per_query_policy_metrics.csv",
+      "sha256_before": "99e6bea4a0ef1372c8b41e40584399f31de5722cbc4e4810ddf5ec3abdbbb5e0",
+      "sha256_after": "99e6bea4a0ef1372c8b41e40584399f31de5722cbc4e4810ddf5ec3abdbbb5e0"
+    },
+    {
+      "path": "src/grouped_setwise_admission.py",
+      "sha256_before": "85ffb2f7839bc88697e49c3fc59f242670a6b29f7a725f0b4e0d781caf8d2e54",
+      "sha256_after": "85ffb2f7839bc88697e49c3fc59f242670a6b29f7a725f0b4e0d781caf8d2e54"
+    },
+    {
+      "path": "src/gca_verifier.py",
+      "sha256_before": "4a0e9e478c7ccc0c01ca015595fa9d7d05ca7be47a71fc3b21c6c26b64d99509",
+      "sha256_after": "4a0e9e478c7ccc0c01ca015595fa9d7d05ca7be47a71fc3b21c6c26b64d99509"
+    },
+    {
+      "path": "scripts/run_gca_setwise_pilot.py",
+      "sha256_before": "d2b6196d83a7e12a82fb40c7476493e5bd49fff6e5624d5274c3f3890986dc78",
+      "sha256_after": "d2b6196d83a7e12a82fb40c7476493e5bd49fff6e5624d5274c3f3890986dc78"
+    },
+    {
+      "path": "scripts/run_local_verifier.py",
+      "sha256_before": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4",
+      "sha256_after": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4"
+    },
+    {
+      "path": "prompts/gca_setwise_v1.json",
+      "sha256_before": "6ac0c356220436fc1411b05a5c7e09eebdda226361b88cc911bfe995ca646b7b",
+      "sha256_after": "6ac0c356220436fc1411b05a5c7e09eebdda226361b88cc911bfe995ca646b7b"
+    },
+    {
+      "path": "scripts/audit_gca_smoke_independent.py",
+      "sha256_before": "4fd3ee59dc00fca24ce980007e9980be46a9e380629b65c3a57784e9f028db95",
+      "sha256_after": "4fd3ee59dc00fca24ce980007e9980be46a9e380629b65c3a57784e9f028db95"
+    }
+  ],
+  "gpu_rerun_performed": false,
+  "method_or_evidence_changed": false,
+  "scope": "Correction of the independent validator after collection, not a retrospectively frozen validator or a method/evaluation amendment. Actual-output PASS requires a complete corrected rerun; the original FAIL remains archived."
+}

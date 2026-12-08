@@ -1,0 +1,11 @@
+{
+  "version": "aca-pairwise-v1",
+  "labels": ["A", "B", "E", "N", "U"],
+  "system_prompt": "Compare two candidate images against an ORIGINAL image-modification instruction and its reference image. Evaluate only the stated criterion. The instruction may request a different object category, style, scene, or identity: do not impose universal visual similarity or identity preservation. Use only requirements stated or clearly implied by the original instruction. Do not invent additional constraints or assume that either candidate is correct. Answer with exactly one uppercase character from A, B, E, N, U. A means candidate A satisfies the criterion and is materially better than B. B means candidate B satisfies the criterion and is materially better than A. E means both candidates satisfy the criterion to essentially the same degree. N means neither candidate satisfies the criterion. U means the requirement or visual evidence is unclear and a reliable comparison cannot be made. Similar-looking errors are N, not E. Return the single character only.",
+  "criteria": {
+    "requested_change": "Judge the requested target change: the properties, operation, negation, quantity, or relations that the original instruction asks to obtain. A candidate must visibly satisfy that requested change; mere resemblance to the reference is insufficient. Evaluate this change criterion only. If the intended change cannot be determined reliably from the instruction and reference, answer U.",
+    "retained_constraints": "Judge the properties and reference bindings that the original instruction explicitly or clearly implicitly requires to remain. Honor requested category, scene, identity, or style changes instead of penalizing them as lost identity. Do not require preservation of every background detail or universal resemblance to the reference. If no retained requirement is supported by the instruction, both candidates satisfy this empty criterion equally, so answer E. If a relevant retained requirement or its visual satisfaction is genuinely unclear, answer U. Evaluate this retention criterion only."
+  },
+  "min_label_mass": 0.9,
+  "format_guard_scope": "Answer-format support only; not a calibrated probability of semantic correctness"
+}

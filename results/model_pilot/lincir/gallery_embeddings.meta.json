@@ -1,0 +1,26 @@
+{
+  "fingerprint": "ea837337a203b8c0b6f99c2dfc5d7cfe288e567d74c519427fb82a6c00146c1b",
+  "n_images": 1500,
+  "dimension": 768,
+  "sources": {
+    "lincir_repository": {
+      "url": "https://github.com/navervision/lincir",
+      "revision": "1dec42d118da816be2a43fd43cc0746e05f63881"
+    },
+    "clip": {
+      "repo": "openai/clip-vit-large-patch14",
+      "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41"
+    },
+    "phi": {
+      "repo": "navervision/zeroshot-cir-models",
+      "revision": "5118df4683de6efa09f8e5336d86ca626ed21c44",
+      "file": "lincir_large.pt",
+      "sha256": "5ba98d52db7a5e9a78f9ba7436991235477b89544caf246e4659642bf9b409bd"
+    },
+    "tokenizer": {
+      "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+      "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+      "subfolder": "tokenizer_2"
+    }
+  }
+}

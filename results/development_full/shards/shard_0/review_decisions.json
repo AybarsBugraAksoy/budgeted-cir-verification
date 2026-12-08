@@ -1,0 +1,660 @@
+{
+  "source_generation_sha256": "dc7ed4bc32ae658caa3529f4628f8cf3a77ce09b6edaf134d20803556f8d1c78",
+  "reviewer": "AI source-only reviewer; project context; not independent human",
+  "decisions": [
+    {
+      "query_id": "00854",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "00855",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "00856",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform the surface into flooring.",
+          "after": "Transform this surface into flooring.",
+          "reason": "Retain the explicit this-surface reference binding."
+        },
+        {
+          "view_index": 2,
+          "before": "Convert the surface into flooring.",
+          "after": "Convert this surface into flooring.",
+          "reason": "Retain the explicit this-surface reference binding."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "00857",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "00858",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "00859",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please transform this surface into a functional floor, maintaining the color scheme and the material's appearance appropriate for everyday use.",
+          "after": "Please turn this surface into practical flooring that keeps the image's color palette and material aesthetic and is suitable for regular foot traffic.",
+          "reason": "Retain regular foot traffic explicitly instead of the broader everyday-use condition."
+        },
+        {
+          "view_index": 2,
+          "before": "Please reevaluate this surface as a practical flooring option, ensuring it retains the color scheme and material's aesthetic suitable for regular foot traffic.",
+          "after": "Reinterpret this surface as practical flooring suitable for regular foot traffic, preserving the image's color palette and material aesthetic.",
+          "reason": "Preserve the requested reinterpretation rather than changing it to reevaluation of an option."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "00962",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Add geometric patterns to this.",
+          "after": "Enhance this by introducing geometric design.",
+          "reason": "Preserve broad geometric design rather than narrowing the request to patterns."
+        },
+        {
+          "view_index": 2,
+          "before": "Introduce geometric shapes to this.",
+          "after": "Give this a geometric design enhancement.",
+          "reason": "Preserve broad geometric design rather than narrowing the request to added shapes."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "00963",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "00964",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "00965",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "00966",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "00967",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "01509",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "01510",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "neutral tones for the interior decor",
+          "after": "Interior decor that is earthy and neutral.",
+          "reason": "Restore earthy as well as neutral without limiting the request to tones."
+        },
+        {
+          "view_index": 2,
+          "before": "a calming palette for the room's decor",
+          "after": "An earthy, neutral style of interior decor.",
+          "reason": "Restore earthy and neutral and remove the added calming mood."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "01511",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "01512",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "What interior designs align with the image?",
+          "after": "Which home interior designs match the aesthetic shown in the image?",
+          "reason": "Retain the home-interior target and explicit aesthetic relation."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "01513",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "A room styled with the same color palette and material aesthetic as this.",
+          "after": "A room styled with a color palette and material aesthetic like this.",
+          "reason": "Keep the source similarity wording rather than strengthen like to the same."
+        },
+        {
+          "view_index": 2,
+          "before": "This room should be styled with the same color palette and material aesthetic.",
+          "after": "A room whose color palette and material aesthetic are like this.",
+          "reason": "Keep this as the reference comparison rather than changing it to the target room."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "01514",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "02316",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "02317",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "02318",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Locate loungewear in this color.",
+          "after": "Locate loungewear in this shade.",
+          "reason": "Preserve the specific shade rather than broaden it to a color."
+        },
+        {
+          "view_index": 2,
+          "before": "Search for loungewear in this tone.",
+          "after": "Look for loungewear in this shade.",
+          "reason": "Preserve the specific shade rather than broaden it to a tone."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "02319",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you display loungewear that complements the color scheme shown?",
+          "after": "Could you display loungewear that matches the color scheme shown here?",
+          "reason": "Matching a palette must not become merely complementing it."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "02320",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Clothing items in the color range of the reference.",
+          "after": "Loungewear items in the color palette of this reference.",
+          "reason": "Retain loungewear instead of broadening the object category to clothing."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "02321",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "04285",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "04286",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "A deep navy velvet fabric with a gold ring.",
+          "after": "Gold ring, deep navy velvet.",
+          "reason": "Keep the underspecified fragment without introducing a fabric object attached to a ring."
+        },
+        {
+          "view_index": 2,
+          "before": "The deep navy velvet has a gold ring.",
+          "after": "Deep navy velvet and a gold ring.",
+          "reason": "Preserve the two requested properties without asserting a new ownership relation."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "04287",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Ensure the seat is made of deep navy velvet and the ring is gold.",
+          "after": "Change the seat to deep navy velvet and make the ring gold.",
+          "reason": "Preserve the requested seat material/color without requiring the whole seat to be constructed of velvet."
+        },
+        {
+          "view_index": 2,
+          "before": "The seat should be upholstered in deep navy velvet and the ring should be gold.",
+          "after": "The seat should be deep navy velvet, and the ring should be gold.",
+          "reason": "Keep the material/color request without introducing an explicit upholstery procedure."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "04288",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "04289",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Update the upholstery to deep navy velvet and refurbish the metal foot ring in gold.",
+          "after": "Replace the upholstery with deep navy velvet, and give the metal foot ring a gold finish.",
+          "reason": "Retain replacement and the gold refinishing requirement rather than general refurbishment."
+        },
+        {
+          "view_index": 2,
+          "before": "Upgrade the upholstery to deep navy velvet and resurface the metal foot ring in gold.",
+          "after": "Switch the upholstery to deep navy velvet and refinish the metal foot ring in gold.",
+          "reason": "Retain the specified edits without adding an upgrade judgment or general resurfacing."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "04290",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "06287",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Enhance the lighting to create a more intense contrast and pronounced shadows.",
+          "after": "Make the lighting more dramatic, increase its contrast, and deepen the shadows.",
+          "reason": "Retain dramatic lighting and explicitly deeper shadows."
+        },
+        {
+          "view_index": 2,
+          "before": "Increase the lighting's intensity to produce sharper contrasts and darker shadows.",
+          "after": "Create more dramatic, high-contrast lighting with deeper shadows.",
+          "reason": "Remove the added requirement to increase overall lighting intensity and retain the requested contrast and depth."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "06288",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Intense lighting creating pronounced contrasts and darker shadows.",
+          "after": "Dramatic lighting with high contrast and deeper shadows.",
+          "reason": "Dramatic lighting should not become simply more intense illumination."
+        },
+        {
+          "view_index": 2,
+          "before": "High-impact lighting with significant differences in light and shadow.",
+          "after": "High-contrast, dramatic lighting featuring deeper shadows.",
+          "reason": "Retain dramatic lighting and the explicitly deeper shadows."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "06289",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "06290",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Can you transform the bodybuilding photo into a high-contrast look by enhancing the shadows?",
+          "after": "Can you give the bodybuilding photo a high-contrast appearance with deeper, darker shadows?",
+          "reason": "General enhancement of shadows does not explicitly retain deeper and darker."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "06291",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Enhance the contrast and apply strong, focused lighting to accentuate the muscle shadows.",
+          "after": "Increase contrast and use hard directional lighting to give the muscles in the image deeper, carved shadows.",
+          "reason": "Retain hard directional lighting and deeper carved muscle shadows."
+        },
+        {
+          "view_index": 2,
+          "before": "Boost the contrast and employ sharp, directional lighting to emphasize the carved muscle shadows.",
+          "after": "Use hard directional light and stronger contrast so the pictured muscles have deeper carved shadows.",
+          "reason": "Retain the requested increase in shadow depth rather than only emphasizing existing shadows."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "06292",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Enhance the gym image with striking, high-contrast lighting, focusing on accentuating specular highlights and deepening shadows to create a more sculpted and atmospheric look.",
+          "after": "Apply dramatic, high-contrast lighting to the provided gym image, accentuating specular highlights and deepening the shadows for a more sculpted, moody look.",
+          "reason": "Preserve both sculpted and moody rather than the broader atmospheric effect."
+        },
+        {
+          "view_index": 2,
+          "before": "Utilize bold, high-contrast lighting techniques in the gym image, highlighting specular reflections and increasing shadow depth to achieve a more dramatic and moody visual effect.",
+          "after": "Use dramatic, high-contrast lighting on the provided gym image to emphasize specular highlights and deepen shadows, producing a more sculpted and moody effect.",
+          "reason": "Restore the sculpted effect and the specific specular-highlights condition."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "06341",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "06342",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "heavier layered gold necklaces from the photo",
+          "after": "layered gold necklaces from the photo, made chunkier",
+          "reason": "Keep visible chunkiness rather than substitute physical weight."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "06343",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Increase the thickness of each layer on the gold necklace to enhance its statement-making appeal.",
+          "after": "Make the gold necklace layers thicker to give them more of a statement-making effect.",
+          "reason": "Avoid adding an explicit each-layer quantifier while preserving the thicker statement effect."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "06344",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you display thicker, more prominent gold chains similar to those in the picture?",
+          "after": "Could you display bolder, heavier layered gold chains similar to those in the image?",
+          "reason": "Restore layered and retain bolder and heavier."
+        },
+        {
+          "view_index": 2,
+          "before": "Please present sturdier, more substantial gold chains akin to the ones shown.",
+          "after": "Please show layered gold chains like the pictured ones, but bolder and heavier.",
+          "reason": "Restore layered and remove the added durability implication of sturdier."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "06345",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Locate gold necklaces with thicker chains and larger pendants, similar to the picture, for a bold appearance.",
+          "after": "Locate layered gold necklaces matching the picture, with thicker chains and larger pendants for a bold appearance.",
+          "reason": "Restore the layered necklace requirement."
+        },
+        {
+          "view_index": 2,
+          "before": "Search for gold necklaces featuring thicker chains and bigger pendants, resembling the image, to achieve a striking effect.",
+          "after": "Search for layered gold necklaces resembling the image but featuring thicker chains and bigger pendants for a bolder look.",
+          "reason": "Restore the layered necklace requirement."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "06346",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I want a similar layered gold necklace with chunky chain links and bold statement pendants for a more striking appearance.",
+          "after": "I want the same layered gold necklace style shown, with chunky chain links and prominent statement pendants for a stronger visual impact.",
+          "reason": "Preserve the explicit same displayed style instead of a merely similar necklace."
+        },
+        {
+          "view_index": 2,
+          "before": "I'm looking for a layered gold necklace with chunky chain links and eye-catching statement pendants to enhance the visual appeal.",
+          "after": "I'm looking for the displayed layered gold necklace style, kept the same but upgraded with chunky chain links and prominent statement pendants for greater visual impact.",
+          "reason": "Restore the displayed-reference binding, same-style condition and prominent pendants."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "07889",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform the collar by removing any pattern and paint it solid teal.",
+          "after": "Remove the pattern from the collar and change it to a solid teal color.",
+          "reason": "Remove the added painting procedure; the source specifies an outcome rather than a technique."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "07890",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "collar made of solid teal material",
+          "after": "a version of the collar in a solid teal color",
+          "reason": "Do not turn a color-version request into a material-construction requirement."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "07891",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please remove the pattern from the dog collar and change it to teal.",
+          "after": "Please remove the pattern from the pictured dog collar and make it teal.",
+          "reason": "Retain the pictured-collar reference binding."
+        },
+        {
+          "view_index": 2,
+          "before": "Please ensure the dog collar has no pattern and is colored teal.",
+          "after": "Please make the dog collar shown in the picture teal and free of patterns.",
+          "reason": "Retain the pictured-collar reference binding."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "07892",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "07893",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "07894",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Create a version of the same dog collar that eliminates all patterns and paints it a consistent solid teal.",
+          "after": "Create a version of the same dog collar shown with all prints removed and a uniform solid teal color.",
+          "reason": "Preserve the shown same collar and all-prints removal without adding painting."
+        },
+        {
+          "view_index": 2,
+          "before": "Design a dog collar identical to the original but remove all patterns and give it a uniform teal finish.",
+          "after": "Show the same dog collar with every print removed and the color made uniformly solid teal.",
+          "reason": "Retain prints rather than broaden to every kind of pattern; preserve same-collar identity."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "07907",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Remove the leaves but keep the branches.",
+          "after": "Simplify the background by taking away the leaves so that only the branches remain.",
+          "reason": "Retain background scope and the only-branches condition."
+        },
+        {
+          "view_index": 2,
+          "before": "Eliminate the foliage, focusing on the branches.",
+          "after": "Remove the leaves from the background, leaving just the branches.",
+          "reason": "Keep the removal limited to leaves and retain only the branches rather than merely focus on them."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "07908",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Eliminate the leaves but retain the branches.",
+          "after": "Remove the leaves and leave only the branches.",
+          "reason": "Retain the explicit only-branches restriction."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "07909",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please remove the leaves but retain the branches.",
+          "after": "Please clear away the leaves so that only branches remain.",
+          "reason": "Retain just branches rather than merely preserve branches among other objects."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "07910",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    },
+    {
+      "query_id": "07911",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Remove all foliage from the background but keep the visible tree branches.",
+          "after": "Simplify the background in the provided image by removing all foliage and leaving only the visible tree branches.",
+          "reason": "Retain provided-image binding and all-foliage/only-visible-branches scope."
+        },
+        {
+          "view_index": 2,
+          "before": "Eliminate the foliage in the background while preserving the visible tree branches.",
+          "after": "Remove all foliage from the provided image's background, retaining only its visible tree branches.",
+          "reason": "Retain all foliage, only visible tree branches and the provided-image reference."
+        }
+      ],
+      "notes": "Source-only AI review of this instruction and its two rewrites. Ambiguity is retained; no image, candidate label, ranking or model-score information was used. Corrections are conservative wording safeguards, not adjudicated semantic error counts."
+    },
+    {
+      "query_id": "07912",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both rewrites retain the source request and its stated constraints under source-only AI review. No image, candidate label, ranking or model-score information was used; this is not independent human certification."
+    }
+  ]
+}

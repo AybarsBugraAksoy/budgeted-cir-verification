@@ -1,0 +1,13 @@
+{
+  "queries": 12,
+  "families": 2,
+  "gallery": 1500,
+  "all_images_present_decoded": true,
+  "all_known_labels_in_gallery": true,
+  "no_query_label_conflicts": true,
+  "development_only": true,
+  "source_instruction_hashes_valid": true,
+  "rewrites_pending": true,
+  "queries_sha256": "0097531e964b39c9e37884d5f25c65755d80a7abd596aa9666a6a13c00db37f7",
+  "gallery_manifest_sha256": "6f5c5912ab867b75e02afa188821cdef2ded43b760899f9dc69b7ec47a0d3d81"
+}

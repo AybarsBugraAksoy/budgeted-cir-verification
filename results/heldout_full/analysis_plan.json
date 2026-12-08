@@ -1,0 +1,70 @@
+{
+  "expected_inputs": 774,
+  "expected_intents": 129,
+  "expected_reference_components": 123,
+  "shard_count": 8,
+  "physical_judgments": 46440,
+  "gallery_images": 109598,
+  "seed": 586,
+  "bootstrap_replicates": 2000,
+  "random_seeds": 10,
+  "primary_hypothesis": {
+    "controls": [
+      "random",
+      "entropy",
+      "head_margin"
+    ],
+    "metric": "worst_wording_ap10",
+    "all_lower_bounds_strictly_positive": true,
+    "mean_noninferiority_control": "entropy",
+    "mean_noninferiority_margin": -0.01
+  },
+  "overall_decision": "All three worst-wording lower bounds >0 AND mean D-minus-entropy lower bound >-0.01",
+  "bootstrap_unit": "Whole reference components; retain every family/wording and equal intent weighting with a varying resampled denominator",
+  "component_family_sizes": {
+    "1": 122,
+    "7": 1
+  },
+  "secondary_cost_controls": [
+    "original",
+    "two_view"
+  ],
+  "secondary_decision_role": "None; separate descriptive intervals with no simultaneous coverage or primary-success claim",
+  "finite_seed_scope": "Random-selector family minima/ranges computed per seed before averaging; reference bootstrap does not separately capture finite-seed Monte Carlo uncertainty",
+  "semantic_scope": "Public labels and AI source-only review; no independent human semantic certification",
+  "analysis_script_sha256": "48129a8874f10b460e1ce6f141072b295ca51ea055e4d9428ab5c25bdaa3efb6",
+  "policy_implementation_sha256": "190be5ea810c333c31aa8d7cef14bc42273d3702610931f12e9737d3400e8b41",
+  "runtime_audit_helper_sha256": "78a40828d09b3635211466869627b54d9eb3c7494c09409c2bf3c2bb9b9cd62b",
+  "dependency_hashes": {
+    "src/budgeted_cir.py": "190be5ea810c333c31aa8d7cef14bc42273d3702610931f12e9737d3400e8b41",
+    "scripts/analyze_model_pilot.py": "78a40828d09b3635211466869627b54d9eb3c7494c09409c2bf3c2bb9b9cd62b",
+    "scripts/curate_heldout_rewrites.py": "6c669f9875bd624dbf0e0666a97704aaf5815f63637fafecf2796e4039338814",
+    "scripts/heldout_contracts.py": "b571030b564e250e0c2e721a4b9754e274ad887caff9c722bd12268dbcc3e4be",
+    "scripts/prepare_heldout_shards.py": "df4436825afb25f802dd11a51f84da5c5038636c57cb5af61e436573cd60c513",
+    "scripts/merge_heldout_scores.py": "49c50da4742a1d64a9d6c49e8f1d5a306776c99145ce03570fc97ab7b0f9e42e",
+    "scripts/prepare_development_shards.py": "0938d286707e8b3af8f8ff5acf164bc7d36eaf332fbc8f3a9429ea16d8c84860",
+    "scripts/curate_development_rewrites.py": "fe9d740a3d3be492737035b243c5d727bdebc5adecad2fdfb75cfbacc87ee22d",
+    "scripts/merge_development_scores.py": "1c15d5236879e74ea733d7d2b3de2a0434686997eb9f8f12a82be7ebc76c347d",
+    "scripts/summarize_verifier_run.py": "013ec959ac769cbf7a7b8832f06d4292488e3d88cbdc5cc3c72989f24b47bbc7"
+  },
+  "protocol_sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46",
+  "protocol_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/protocol.json",
+  "protocol": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/protocol.json",
+    "sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46"
+  },
+  "frozen_files": {
+    "src/budgeted_cir.py": "190be5ea810c333c31aa8d7cef14bc42273d3702610931f12e9737d3400e8b41",
+    "scripts/analyze_model_pilot.py": "78a40828d09b3635211466869627b54d9eb3c7494c09409c2bf3c2bb9b9cd62b",
+    "scripts/curate_heldout_rewrites.py": "6c669f9875bd624dbf0e0666a97704aaf5815f63637fafecf2796e4039338814",
+    "scripts/heldout_contracts.py": "b571030b564e250e0c2e721a4b9754e274ad887caff9c722bd12268dbcc3e4be",
+    "scripts/prepare_heldout_shards.py": "df4436825afb25f802dd11a51f84da5c5038636c57cb5af61e436573cd60c513",
+    "scripts/merge_heldout_scores.py": "49c50da4742a1d64a9d6c49e8f1d5a306776c99145ce03570fc97ab7b0f9e42e",
+    "scripts/prepare_development_shards.py": "0938d286707e8b3af8f8ff5acf164bc7d36eaf332fbc8f3a9429ea16d8c84860",
+    "scripts/curate_development_rewrites.py": "fe9d740a3d3be492737035b243c5d727bdebc5adecad2fdfb75cfbacc87ee22d",
+    "scripts/merge_development_scores.py": "1c15d5236879e74ea733d7d2b3de2a0434686997eb9f8f12a82be7ebc76c347d",
+    "scripts/summarize_verifier_run.py": "013ec959ac769cbf7a7b8832f06d4292488e3d88cbdc5cc3c72989f24b47bbc7",
+    "scripts/analyze_heldout_full.py": "48129a8874f10b460e1ce6f141072b295ca51ea055e4d9428ab5c25bdaa3efb6"
+  },
+  "created_utc": "2026-11-21T20:42:44.028342+00:00"
+}

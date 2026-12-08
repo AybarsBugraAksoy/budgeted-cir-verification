@@ -1,0 +1,29 @@
+{
+  "metadata_only": true,
+  "performance_outcomes_accessed": false,
+  "cohort": "same-gallery supplemental PinPoint; one input per distinct component",
+  "gallery_manifest_sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234",
+  "unique_scoring_image_paths": 4249,
+  "shards": [
+    {
+      "shard_id": 0,
+      "image_path_count": 1201,
+      "all_match_staged_gallery_hash_dimensions_bytes": true
+    },
+    {
+      "shard_id": 1,
+      "image_path_count": 1136,
+      "all_match_staged_gallery_hash_dimensions_bytes": true
+    },
+    {
+      "shard_id": 2,
+      "image_path_count": 1199,
+      "all_match_staged_gallery_hash_dimensions_bytes": true
+    },
+    {
+      "shard_id": 3,
+      "image_path_count": 1149,
+      "all_match_staged_gallery_hash_dimensions_bytes": true
+    }
+  ]
+}

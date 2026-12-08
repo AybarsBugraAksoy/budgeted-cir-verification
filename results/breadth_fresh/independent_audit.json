@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "auditor": "independent reconstruction without importing project analyzer or metric/core implementation",
+  "study": "fresh",
+  "input_count": 96,
+  "unique_successful_original_view_judgments": 4800,
+  "expected_journal_keys_exact": true,
+  "all_saved_rankings_reconstructed_exactly": true,
+  "public_positive_negative_sets_unchanged": true,
+  "absent_positives_retained_in_denominators": true,
+  "zero_positive_shortlists_retained": true,
+  "per_query_metric_max_absolute_error": 0,
+  "per_family_mean_and_min_validated": false,
+  "maximum_logit_to_binary_score_absolute_error": 0,
+  "baseline_and_new_inference_profiles_equal": true,
+  "batch_count_matches_physical_judgments": true,
+  "paired_bootstrap_intervals_reconstructed": true,
+  "independent_summaries": {
+    "retrieval20": {
+      "mean_ap10": 0.18053927213246404,
+      "explicit_negative_rate10": 0.10520833333333333,
+      "unjudged_rate10": 0.7083333333333334,
+      "shortlist_hit": 0.7604166666666666,
+      "known_positive_recall": 0.36834702588473694,
+      "positive_first_ap10_ceiling": 0.402897652116402
+    },
+    "original20": {
+      "mean_ap10": 0.27875032970364066,
+      "explicit_negative_rate10": 0.07604166666666666,
+      "unjudged_rate10": 0.6843749999999997,
+      "shortlist_hit": 0.7604166666666666,
+      "known_positive_recall": 0.36834702588473694,
+      "positive_first_ap10_ceiling": 0.402897652116402
+    },
+    "original50": {
+      "mean_ap10": 0.273400827441316,
+      "explicit_negative_rate10": 0.06145833333333334,
+      "unjudged_rate10": 0.6822916666666662,
+      "shortlist_hit": 0.8541666666666666,
+      "known_positive_recall": 0.4848731807833175,
+      "positive_first_ap10_ceiling": 0.5243344907407407
+    }
+  },
+  "independent_contrasts": {
+    "original20": {
+      "mean_ap10": {
+        "difference": -0.005349502262324686,
+        "ci95": [
+          -0.030087655772667865,
+          0.01992298463318583
+        ]
+      }
+    }
+  },
+  "independent_diagnostic_counts": {
+    "inputs_helped": 29,
+    "inputs_harmed": 35,
+    "inputs_unchanged": 32,
+    "zero_positive_top20": 23,
+    "zero_positive_top50": 14,
+    "zero_positive_top20_recovered_in_top50": 9
+  },
+  "independent_new_candidate_promotions": {
+    "new_candidates_in_top10": 405,
+    "new_known_positives_in_top10": 52,
+    "new_explicit_negatives_in_top10": 19,
+    "new_unjudged_in_top10": 334
+  },
+  "independent_decision_checks": {
+    "mean_point_gain_at_least_one_pp": false,
+    "mean_nominal_ci_lower_strictly_positive": false
+  },
+  "independent_decision_met": false,
+  "analysis_summary_sha256": "0751da8c3096e1319cb341241171445e3b76c2ecac2c5f54b1a8d7c7f4c61754",
+  "new_score_cache_sha256": "2ed44c677be172ff7fcfdba50a007866bf28d3c290dc878ed91378c91cc0f5fe",
+  "journal_sha256": {
+    "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_fresh/shards/shard_0/model_scores.jsonl.judgments.jsonl": "187f20a70612a2cb75ed69a2648ac6e5d6d5670bd9aa671e9fa65529b9896018",
+    "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_fresh/shards/shard_1/model_scores.jsonl.judgments.jsonl": "eda35bfee2e8734289380108b78a786c1529b48eb2572d98783490394a495710",
+    "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_fresh/shards/shard_2/model_scores.jsonl.judgments.jsonl": "741d37130d2f886f927bea5b5f54eb7dbf6652f623af1685afd702cfdefd8842",
+    "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_fresh/shards/shard_3/model_scores.jsonl.judgments.jsonl": "f5824a45ac8a59d8f11867e6671d6f0ad8ccb094427ae791999046dc3c5a9b97"
+  },
+  "scope": "Arithmetic, identity, logit and realized-cache verification; not independent human semantic certification or a new model run."
+}

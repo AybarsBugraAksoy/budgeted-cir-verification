@@ -1,0 +1,157 @@
+{
+  "actual_judgment_count": 4800,
+  "baseline_top20_scores_reused": false,
+  "generation_used": false,
+  "gpu_forward_seconds": 962.9547822903842,
+  "heldout_inputs_used": false,
+  "inference_profile": {
+    "attention_implementation": "sdpa",
+    "batch_size": 2,
+    "dtype": "bfloat16",
+    "max_pixels": 401408,
+    "min_pixels": 200704,
+    "model_files": {
+      "chat_template.json": {
+        "bytes": 1050
+      },
+      "config.json": {
+        "bytes": 1374
+      },
+      "generation_config.json": {
+        "bytes": 216
+      },
+      "merges.txt": {
+        "bytes": 1671839
+      },
+      "model-00001-of-00005.safetensors": {
+        "bytes": 3900233256
+      },
+      "model-00002-of-00005.safetensors": {
+        "bytes": 3864726320
+      },
+      "model-00003-of-00005.safetensors": {
+        "bytes": 3864726424
+      },
+      "model-00004-of-00005.safetensors": {
+        "bytes": 3864733680
+      },
+      "model-00005-of-00005.safetensors": {
+        "bytes": 1089994880
+      },
+      "model.safetensors.index.json": {
+        "bytes": 57619
+      },
+      "preprocessor_config.json": {
+        "bytes": 350
+      },
+      "source.json": {
+        "bytes": 1323
+      },
+      "tokenizer.json": {
+        "bytes": 7031645
+      },
+      "tokenizer_config.json": {
+        "bytes": 5702
+      },
+      "vocab.json": {
+        "bytes": 2776833
+      }
+    },
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "model_path": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/models/qwen2.5-vl-7b",
+    "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "packages": {
+      "Pillow": "13.0.0",
+      "torch": "2.5.1+cu121",
+      "transformers": "4.57.3"
+    },
+    "seed": 586,
+    "system_prompt": "Judge whether a candidate image satisfies an image modification request. Compare the reference image with the candidate. Require the requested change and preserve attributes the request implies should stay the same. Answer with exactly one token: True or False."
+  },
+  "input_count": 96,
+  "max_worker_wall_seconds": 718.1167775243521,
+  "merge_script_sha256": "5078e5a09c80c7a1664d748ec69dae818564b5502900a7f6a3d38645eb2fceee",
+  "merged_cache_sha256": "2ed44c677be172ff7fcfdba50a007866bf28d3c290dc878ed91378c91cc0f5fe",
+  "peak_memory_allocated_bytes": 17025883648,
+  "preprocessing_seconds": 341.7336207702756,
+  "protocol_sha256": "7e1f3c1be2dbb89d32bc589e912a726b94da3cb75aaa61c6615f0e1d9d275301",
+  "reference_component_count": 96,
+  "shards": [
+    {
+      "answer_label_mass_mean": 0.9994006085096754,
+      "answer_label_mass_min": 0.9968084861929978,
+      "batch_stats_sha256": "22c34d7a25439ffcde3345cb3dd2a45dbbd2b2d952efc51519ab86b15c94dbce",
+      "gpu_forward_seconds": 237.45772307366133,
+      "inputs": 24,
+      "journal_sha256": "187f20a70612a2cb75ed69a2648ac6e5d6d5670bd9aa671e9fa65529b9896018",
+      "judgments": 1200,
+      "model_scores_sha256": "ff6aef3588a4e02952aa419b23d06386826cec7deedbe2fa0c4f5d6e39781488",
+      "peak_memory_allocated_bytes": 17024569344,
+      "preprocessing_seconds": 83.70590646006167,
+      "provenance_sha256": "4ac4d48c86955149f0fbe05607114dd32a5d15734e1ab25af460f794ceeef5fe",
+      "run_fingerprint": "5fa4d2d210e95caeed368d4e4f2dba76ae738ba15cd0bff06a1ebcf87a0d1447",
+      "shard_id": 0,
+      "slurm_job_id": "65157209",
+      "summary_sha256": "53ebab4609e5b9788b60fa8f874da8a5d73a5afc2e732b26da7c37c3c3cad790",
+      "worker_wall_seconds": 707.4630900267512
+    },
+    {
+      "answer_label_mass_mean": 0.9992676275390605,
+      "answer_label_mass_min": 0.9963625619464263,
+      "batch_stats_sha256": "66e9e3f1d1580178599bb8c17ef4d011cad6befecdf15f43210a7dd97431e16c",
+      "gpu_forward_seconds": 242.65439182333648,
+      "inputs": 24,
+      "journal_sha256": "eda35bfee2e8734289380108b78a786c1529b48eb2572d98783490394a495710",
+      "judgments": 1200,
+      "model_scores_sha256": "fa71e1dc7eee02e3252812c058a9e435035cd6595a371a882318804b6ac76a1b",
+      "peak_memory_allocated_bytes": 17023918592,
+      "preprocessing_seconds": 84.81077184155583,
+      "provenance_sha256": "a1984c663d9d02b6ab6463723aea926bf276407518c2d25cf87773b923f51579",
+      "run_fingerprint": "af0f6c2259a6c9ee5ab7011c448e09852097846a4e681ad4e58019f4b28fdbb7",
+      "shard_id": 1,
+      "slurm_job_id": "65157209",
+      "summary_sha256": "df83e572ddf2068dddae199197f92e1880e8ce90446c99d3499fdde81b5e555c",
+      "worker_wall_seconds": 713.3281711451709
+    },
+    {
+      "answer_label_mass_mean": 0.9992974398594532,
+      "answer_label_mass_min": 0.9968017331847512,
+      "batch_stats_sha256": "c298e0136f044ba668bbd3c5cfeb8cb3e4cd0ec3a2aa8c651f3f7ee2cca919be",
+      "gpu_forward_seconds": 239.37177327647805,
+      "inputs": 24,
+      "journal_sha256": "741d37130d2f886f927bea5b5f54eb7dbf6652f623af1685afd702cfdefd8842",
+      "judgments": 1200,
+      "model_scores_sha256": "912f1f465e1b8aedd32a512f9b87be2e93c2e37356ed814c966575ef3a4dd103",
+      "peak_memory_allocated_bytes": 17024166912,
+      "preprocessing_seconds": 85.84289381839335,
+      "provenance_sha256": "9cfbf198b805b9b1abc84bea1442f6df20c43d58a00ee757b05305ddf7223655",
+      "run_fingerprint": "1bf692684bd044bf9729c90d4a2276f61fc7cba5b6b4d80f4e2f445bed7cb2f2",
+      "shard_id": 2,
+      "slurm_job_id": "65157209",
+      "summary_sha256": "ae8f16d0b23b1ae25ffae398767be01748b19d2a75ae7aee0c6f0360434d1a23",
+      "worker_wall_seconds": 710.7862096671015
+    },
+    {
+      "answer_label_mass_mean": 0.9993819532138285,
+      "answer_label_mass_min": 0.9966543515998285,
+      "batch_stats_sha256": "a4f8bdedfff11569a6934b0b54e5a858da5f70154bca426c324398bf38b586e0",
+      "gpu_forward_seconds": 243.4708941169083,
+      "inputs": 24,
+      "journal_sha256": "f5824a45ac8a59d8f11867e6671d6f0ad8ccb094427ae791999046dc3c5a9b97",
+      "judgments": 1200,
+      "model_scores_sha256": "7d0cabda292d817639a4f3d88a69de584085ea816732f2ed7435d405c2a79185",
+      "peak_memory_allocated_bytes": 17025883648,
+      "preprocessing_seconds": 87.37404865026474,
+      "provenance_sha256": "5a8679cd4a7c60e29225e442eb1afe6d615d567ac97f5d863c3322e090e43aaa",
+      "run_fingerprint": "1aafc4159417e3ba4f879bc29d90df9826bb74a9db6a37d4b422e98aaf470702",
+      "shard_id": 3,
+      "slurm_job_id": "65157209",
+      "summary_sha256": "f9763a2a3ef480d17904edabf9d910b8d7a8aa571e1f47170e08c18fd399d503",
+      "worker_wall_seconds": 718.1167775243521
+    }
+  ],
+  "shards_plan_sha256": "2454f33b31ac71b00c78cb6ac220e00f371333481db132b120d380eaf0214deb",
+  "split": "fresh_external",
+  "study": "breadth_fresh_supplemental_ap_validation",
+  "sum_worker_wall_seconds": 2849.6942483633757
+}

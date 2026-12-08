@@ -1,0 +1,1343 @@
+{
+  "source_generation_sha256": "ce458c5ee4178c38b95cf8d3d08496cf30696119f825bfd87f2f4cfab863fdf2",
+  "reviewer": "Root AI source-only reviewer with project context; no human certification",
+  "decisions": [
+    {
+      "query_id": "01308",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform the arch into a floral design.",
+          "after": "Render this arch floral.",
+          "reason": "Preserve this-reference binding and leave floral broad rather than resolving it to a design."
+        },
+        {
+          "view_index": 2,
+          "before": "Alter the arch to feature a floral motif.",
+          "after": "Change this arch to be floral.",
+          "reason": "Preserve this-reference and avoid narrowing floral to a motif."
+        }
+      ],
+      "notes": "Source-only AI review: Arch reference, floral target and stated coverage/silhouette checked."
+    },
+    {
+      "query_id": "01309",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "floral-themed version of this arch",
+          "after": "version of this arch that is floral",
+          "reason": "Preserve broad floral wording instead of resolving it to a theme."
+        },
+        {
+          "view_index": 2,
+          "before": "arch with a floral motif",
+          "after": "This arch in a floral version.",
+          "reason": "Restore this-reference binding and preserve the broad floral target."
+        }
+      ],
+      "notes": "Source-only AI review: Arch reference, floral target and stated coverage/silhouette checked."
+    },
+    {
+      "query_id": "01310",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Decorate the arch with flowers.",
+          "after": "Cover this arch with flowers.",
+          "reason": "Restore this-reference and the covering operation, rather than generic decoration."
+        },
+        {
+          "view_index": 2,
+          "before": "Adorn the arch with floral decorations.",
+          "after": "Add a covering of flowers to this arch.",
+          "reason": "Preserve coverage with actual flowers, not unspecified floral decorations."
+        }
+      ],
+      "notes": "Source-only AI review: Arch reference, floral target and stated coverage/silhouette checked."
+    },
+    {
+      "query_id": "01311",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Can you display the arch adorned with flowers?",
+          "after": "Could you display this arch transformed into a flower-covered arch?",
+          "reason": "Restore this-reference and flower-covered target."
+        },
+        {
+          "view_index": 2,
+          "before": "Please present the arch decorated with floral elements.",
+          "after": "Please show this arch after transforming it into a flower-covered arch.",
+          "reason": "Preserve this-reference and actual flower coverage rather than generic floral elements."
+        }
+      ],
+      "notes": "Source-only AI review: Arch reference, floral target and stated coverage/silhouette checked."
+    },
+    {
+      "query_id": "01312",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "The identical arch silhouette as seen in the image, decorated with flowers along its curve.",
+          "after": "The identical ceremony arch silhouette as seen in the image, decorated with flowers along its curve.",
+          "reason": "Restore the ceremony qualifier of the reference arch."
+        },
+        {
+          "view_index": 2,
+          "before": "The same arch silhouette as depicted in the image, embellished with flowers along its curve.",
+          "after": "The same ceremony arch silhouette as depicted in the image, embellished with flowers along its curve.",
+          "reason": "Restore the ceremony qualifier while retaining same silhouette and curve placement."
+        }
+      ],
+      "notes": "Source-only AI review: Arch reference, floral target and stated coverage/silhouette checked."
+    },
+    {
+      "query_id": "01313",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Could you illustrate instances where this arch has been transformed into a floral display through the addition of flowers?",
+          "after": "Could you illustrate instances where this arch has been transformed into a floral installation by adding flowers to its structure?",
+          "reason": "Preserve installation target and flowers added to the structure."
+        }
+      ],
+      "notes": "Source-only AI review: Arch reference, floral target and stated coverage/silhouette checked."
+    },
+    {
+      "query_id": "01356",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Add stripes to the shirt.",
+          "after": "Add stripes to this shirt.",
+          "reason": "Restore explicit this-shirt binding."
+        },
+        {
+          "view_index": 2,
+          "before": "Include stripes on the shirt.",
+          "after": "Include stripes on this shirt.",
+          "reason": "Restore explicit this-shirt binding."
+        }
+      ],
+      "notes": "Source-only AI review: Shirt/blouse reference, pattern operation and stated retained attributes checked."
+    },
+    {
+      "query_id": "01357",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "shirt with a striped pattern",
+          "after": "this shirt with a striped pattern",
+          "reason": "Restore this-shirt reference binding."
+        },
+        {
+          "view_index": 2,
+          "before": "striped shirt",
+          "after": "a striped version of this shirt",
+          "reason": "Restore the version-of-this-shirt relation."
+        }
+      ],
+      "notes": "Source-only AI review: Shirt/blouse reference, pattern operation and stated retained attributes checked."
+    },
+    {
+      "query_id": "01358",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Shirt/blouse reference, pattern operation and stated retained attributes checked."
+    },
+    {
+      "query_id": "01359",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Shirt/blouse reference, pattern operation and stated retained attributes checked."
+    },
+    {
+      "query_id": "01360",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Shirt/blouse reference, pattern operation and stated retained attributes checked."
+    },
+    {
+      "query_id": "01361",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Shirt/blouse reference, pattern operation and stated retained attributes checked."
+    },
+    {
+      "query_id": "01706",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Cake target and the source artwork relation checked without borrowing other instructions."
+    },
+    {
+      "query_id": "01707",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Design a cake based on the style of this art.",
+          "after": "Design a cake inspired by this art.",
+          "reason": "Preserve broad inspiration rather than limiting the inspiration to style."
+        }
+      ],
+      "notes": "Source-only AI review: Cake target and the source artwork relation checked without borrowing other instructions."
+    },
+    {
+      "query_id": "01708",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Create a cake that aligns with the artwork.",
+          "after": "Create a cake that matches this artwork.",
+          "reason": "Restore this-artwork binding and matching rather than loose alignment."
+        },
+        {
+          "view_index": 2,
+          "before": "Design a cake that corresponds to the artwork.",
+          "after": "Design a cake matching this artwork.",
+          "reason": "Preserve this-artwork matching constraint."
+        }
+      ],
+      "notes": "Source-only AI review: Cake target and the source artwork relation checked without borrowing other instructions."
+    },
+    {
+      "query_id": "01709",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you suggest a cake design inspired by this artwork?",
+          "after": "Could you suggest a cake design based on this artwork?",
+          "reason": "Keep based-on relation rather than replacing it with broader inspiration."
+        },
+        {
+          "view_index": 2,
+          "before": "What cake design could be created to reflect the style of this artwork?",
+          "after": "What cake design would you create based on this artwork?",
+          "reason": "Avoid limiting the artwork-based design to style alone."
+        }
+      ],
+      "notes": "Source-only AI review: Cake target and the source artwork relation checked without borrowing other instructions."
+    },
+    {
+      "query_id": "01710",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Cake target and the source artwork relation checked without borrowing other instructions."
+    },
+    {
+      "query_id": "01711",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you suggest a cake design that captures the essence of this artwork?",
+          "after": "Could you suggest a cake concept that translates this artwork’s aesthetics into an edible, cohesive design?",
+          "reason": "Restore edible/cohesive constraints and translate-aesthetics operation."
+        },
+        {
+          "view_index": 2,
+          "before": "What edible design could embody the artistic style of this piece?",
+          "after": "What cake concept would translate the aesthetics of this artwork into an edible and cohesive design?",
+          "reason": "Restore cake category, edible/cohesive target, and artwork aesthetics."
+        }
+      ],
+      "notes": "Source-only AI review: Cake target and the source artwork relation checked without borrowing other instructions."
+    },
+    {
+      "query_id": "01795",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Locate a scene that features this light as a focal point.",
+          "after": "Find a dressed scene that takes inspiration from this light.",
+          "reason": "Preserve dressed scene and inspiration without making the light a focal point."
+        },
+        {
+          "view_index": 2,
+          "before": "Search for a setting where this light is used decoratively.",
+          "after": "Locate a dressed scene inspired by this light.",
+          "reason": "Preserve dressed scene and broad light inspiration without adding decorative use."
+        }
+      ],
+      "notes": "Source-only AI review: Styled/dressed scene and the source lighting relation checked; native ambiguity retained."
+    },
+    {
+      "query_id": "01796",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "scene with the lighting approach as depicted in the image",
+          "after": "dressed scene using the lighting approach depicted in the image",
+          "reason": "Restore dressed-scene qualifier."
+        },
+        {
+          "view_index": 2,
+          "before": "image featuring the lighting approach used in the scene",
+          "after": "a dressed scene with the image’s lighting approach",
+          "reason": "Restore dressed scene and the direction of the image-to-scene lighting relation."
+        }
+      ],
+      "notes": "Source-only AI review: Styled/dressed scene and the source lighting relation checked; native ambiguity retained."
+    },
+    {
+      "query_id": "01797",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Display the interior with a stylish lighting setup.",
+          "after": "Display a styled interior in this lighting.",
+          "reason": "Style modifies the interior, not the lighting; preserve this-lighting reference."
+        },
+        {
+          "view_index": 2,
+          "before": "Present the interior illuminated by a stylish lighting arrangement.",
+          "after": "Show a styled interior under this lighting.",
+          "reason": "Preserve styled interior and this lighting rather than inventing a stylish lighting arrangement."
+        }
+      ],
+      "notes": "Source-only AI review: Styled/dressed scene and the source lighting relation checked; native ambiguity retained."
+    },
+    {
+      "query_id": "01798",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Which room in the reference photo best captures the light?",
+          "after": "Which dressed room captures the light shown in this reference photo?",
+          "reason": "Keep dressed room as target; do not require that room to be in the reference photo."
+        },
+        {
+          "view_index": 2,
+          "before": "What room in the reference photo most effectively captures the light?",
+          "after": "What dressed room would capture the light in this reference photo?",
+          "reason": "Preserve dressed-room target and light reference instead of selecting a room within the source photo."
+        }
+      ],
+      "notes": "Source-only AI review: Styled/dressed scene and the source lighting relation checked; native ambiguity retained."
+    },
+    {
+      "query_id": "01799",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "A carefully selected interior scene illuminated with the identical lighting style as the reference image.",
+          "after": "A curated interior scene illuminated with the same lighting aesthetic as the reference image.",
+          "reason": "Retain curated without resolving it to scene selection."
+        },
+        {
+          "view_index": 2,
+          "before": "The interior scene should be designed with the same lighting aesthetic as the reference image.",
+          "after": "The curated interior scene should be lit with the same lighting aesthetic as the reference image.",
+          "reason": "Restore curated scene qualifier and the illumination relation."
+        }
+      ],
+      "notes": "Source-only AI review: Styled/dressed scene and the source lighting relation checked; native ambiguity retained."
+    },
+    {
+      "query_id": "01800",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "I need an interior arrangement that reflects the same lighting aesthetic as depicted in the image.",
+          "after": "I need a fully styled interior composition illuminated by the same lighting aesthetic depicted in the image.",
+          "reason": "Restore fully styled composition and illumination by the same lighting aesthetic."
+        }
+      ],
+      "notes": "Source-only AI review: Styled/dressed scene and the source lighting relation checked; native ambiguity retained."
+    },
+    {
+      "query_id": "02040",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Create a lively booth for this festival.",
+          "after": "Develop a vibrant booth for this festival.",
+          "reason": "Preserve ambiguous vibrant rather than interpreting it only as lively."
+        },
+        {
+          "view_index": 2,
+          "before": "Design a colorful booth for this festival.",
+          "after": "Create a vibrant booth for this festival.",
+          "reason": "Preserve vibrant rather than narrowing it to colorful."
+        }
+      ],
+      "notes": "Source-only AI review: Booth target, event/palette/material-aesthetic scope checked."
+    },
+    {
+      "query_id": "02041",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "This booth features vibrant hues.",
+          "after": "Vibrant booth using this palette.",
+          "reason": "Restore this-palette constraint, not merely vibrant hues."
+        }
+      ],
+      "notes": "Source-only AI review: Booth target, event/palette/material-aesthetic scope checked."
+    },
+    {
+      "query_id": "02042",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Design a festival booth that reflects the colors seen in this scene.",
+          "after": "Design a festival booth inspired by the colors in this scene.",
+          "reason": "Preserve broad color inspiration rather than a potentially stronger reflection requirement."
+        },
+        {
+          "view_index": 2,
+          "before": "Create a festival booth that captures the color palette of this scene.",
+          "after": "Create a festival booth taking inspiration from this scene’s colors.",
+          "reason": "Retain inspiration rather than requiring the booth to capture the full palette."
+        }
+      ],
+      "notes": "Source-only AI review: Booth target, event/palette/material-aesthetic scope checked."
+    },
+    {
+      "query_id": "02043",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Booth target, event/palette/material-aesthetic scope checked."
+    },
+    {
+      "query_id": "02044",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Booth target, event/palette/material-aesthetic scope checked."
+    },
+    {
+      "query_id": "02045",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please suggest a visually striking festival booth design that maintains the same color scheme and material feel as the image.",
+          "after": "Please suggest a visually striking festival booth design that faithfully carries over this image’s color palette and material aesthetic.",
+          "reason": "Preserve material aesthetic without interpreting it as physical feel."
+        },
+        {
+          "view_index": 2,
+          "before": "Could you propose a festive booth design that accurately reflects the color palette and material texture seen in the image?",
+          "after": "Could you propose an eye-catching festival booth design that accurately preserves this image’s color palette and material aesthetic?",
+          "reason": "Restore eye-catching festival-booth target and preserve material aesthetic rather than texture."
+        }
+      ],
+      "notes": "Source-only AI review: Booth target, event/palette/material-aesthetic scope checked."
+    },
+    {
+      "query_id": "02172",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "display sculptures resembling human figures",
+          "after": "Display similar people-based sculptures.",
+          "reason": "Restore similar relation and avoid narrowing broad people-based wording."
+        },
+        {
+          "view_index": 2,
+          "before": "present sculptures that mimic people",
+          "after": "Present sculptures based on people that are similar.",
+          "reason": "Restore similarity requirement and retain sculpture category."
+        }
+      ],
+      "notes": "Source-only AI review: Sculpture category, similarity and material-aesthetic scope checked."
+    },
+    {
+      "query_id": "02173",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "human figures made to match the material aesthetic of the image",
+          "after": "human-figure sculptures matching the material aesthetic of the image",
+          "reason": "Restore sculpture category rather than generic human figures."
+        }
+      ],
+      "notes": "Source-only AI review: Sculpture category, similarity and material-aesthetic scope checked."
+    },
+    {
+      "query_id": "02174",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Display similar items featuring human figures.",
+          "after": "Display pieces like this, but with human figures.",
+          "reason": "Restore explicit this-piece comparison."
+        },
+        {
+          "view_index": 2,
+          "before": "Present items resembling these but with human figures.",
+          "after": "Present pieces resembling this one, but with human figures.",
+          "reason": "Retain singular reference this rather than changing it to these."
+        }
+      ],
+      "notes": "Source-only AI review: Sculpture category, this-reference/aesthetic, similarity and stated figures checked."
+    },
+    {
+      "query_id": "02175",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What sculptures resembling this feature human figures?",
+          "after": "What sculptures resembling this include people or human forms?",
+          "reason": "Retain the source alternative people or human forms."
+        },
+        {
+          "view_index": 2,
+          "before": "Are there sculptures like this that incorporate human forms?",
+          "after": "Are there sculptures like this that incorporate people or human forms?",
+          "reason": "Preserve the full stated target alternative."
+        }
+      ],
+      "notes": "Source-only AI review: Sculpture category, this-reference/aesthetic, similarity and stated figures checked."
+    },
+    {
+      "query_id": "02176",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Sculptures in the image that feature human figures.",
+          "after": "Sculptures with the image’s aesthetic that feature people.",
+          "reason": "Target sculptures share the image aesthetic; they need not already be in the image."
+        },
+        {
+          "view_index": 2,
+          "before": "Sculptures in the image that include people.",
+          "after": "Sculptures in the image’s aesthetic that include people.",
+          "reason": "Restore aesthetic-of-image relation instead of sculptures located within the image."
+        }
+      ],
+      "notes": "Source-only AI review: Sculpture category, this-reference/aesthetic, similarity and stated figures checked."
+    },
+    {
+      "query_id": "02177",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please find sculptures that match the color scheme and shape of this piece, incorporating human figures.",
+          "after": "Please find sculptures matching this work’s color palette and form, incorporating human figures.",
+          "reason": "Retain broad form rather than resolving it to shape alone."
+        }
+      ],
+      "notes": "Source-only AI review: Sculpture category, this-reference/aesthetic, similarity and stated figures checked."
+    },
+    {
+      "query_id": "02232",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Glove category, pattern/textile approach and palette/material aesthetic checked without resolving source ambiguity."
+    },
+    {
+      "query_id": "02233",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "gloves adopting the textile style seen in the reference image",
+          "after": "gloves adopting the textile approach of the reference image",
+          "reason": "Retain textile approach without narrowing it to style."
+        },
+        {
+          "view_index": 2,
+          "before": "gloves featuring the textile design from the reference image",
+          "after": "gloves featuring the reference image’s textile approach",
+          "reason": "Preserve broad textile approach rather than design alone."
+        }
+      ],
+      "notes": "Source-only AI review: Glove category, pattern/textile approach and palette/material aesthetic checked without resolving source ambiguity."
+    },
+    {
+      "query_id": "02234",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I would like gloves made using this textile method.",
+          "after": "I would like gloves using this textile approach.",
+          "reason": "Do not resolve textile approach into a production method."
+        },
+        {
+          "view_index": 2,
+          "before": "Could you provide gloves crafted in this textile technique?",
+          "after": "Could you provide gloves in this textile approach?",
+          "reason": "Keep source textile approach ambiguous rather than specific technique."
+        }
+      ],
+      "notes": "Source-only AI review: Glove category, pattern/textile approach and palette/material aesthetic checked without resolving source ambiguity."
+    },
+    {
+      "query_id": "02235",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What would the gloves appear as if made with this textile method?",
+          "after": "What would gloves look like with this textile approach?",
+          "reason": "Retain broad textile approach, not a production method."
+        },
+        {
+          "view_index": 2,
+          "before": "Could you describe how the gloves might look when crafted using this textile technique?",
+          "after": "How would gloves appear using this textile approach?",
+          "reason": "Preserve the visual question and textile approach without adding technique or a description requirement."
+        }
+      ],
+      "notes": "Source-only AI review: Glove category, pattern/textile approach and palette/material aesthetic checked without resolving source ambiguity."
+    },
+    {
+      "query_id": "02236",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Gloves made using the textile method depicted in the image.",
+          "after": "Gloves made with the textile approach of the image.",
+          "reason": "Preserve textile approach instead of resolving it to a method."
+        },
+        {
+          "view_index": 2,
+          "before": "The gloves were created with the textile technique shown in the picture.",
+          "after": "Gloves crafted using the image’s textile approach.",
+          "reason": "Retain textile approach and source-image relation without asserting a technique."
+        }
+      ],
+      "notes": "Source-only AI review: Glove category, pattern/textile approach and palette/material aesthetic checked without resolving source ambiguity."
+    },
+    {
+      "query_id": "02237",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please display gloves with the pattern seen in the image, maintaining the same color scheme and material feel.",
+          "after": "Please display examples of gloves featuring the image’s pattern, keeping the color palette and material aesthetic consistent.",
+          "reason": "Restore examples and material aesthetic rather than physical feel."
+        },
+        {
+          "view_index": 2,
+          "before": "Could you present gloves featuring the pattern from the image, ensuring the color and material remain identical?",
+          "after": "Could you present examples of gloves using the image’s pattern while keeping its color palette and material aesthetic consistent?",
+          "reason": "Preserve examples, palette and aesthetic consistency rather than identical physical material."
+        }
+      ],
+      "notes": "Source-only AI review: Glove category, pattern/textile approach and palette/material aesthetic checked without resolving source ambiguity."
+    },
+    {
+      "query_id": "02376",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Apparel conversion, material-aesthetic reference and retained properties checked."
+    },
+    {
+      "query_id": "02377",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Apparel conversion, material-aesthetic reference and retained properties checked."
+    },
+    {
+      "query_id": "02378",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Modify the image's material aesthetic to resemble clothing.",
+          "after": "Convert the image’s material aesthetic into clothing.",
+          "reason": "Preserve conversion to clothing rather than mere resemblance."
+        }
+      ],
+      "notes": "Source-only AI review: Apparel conversion, material-aesthetic reference and retained properties checked."
+    },
+    {
+      "query_id": "02379",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What kind of clothing could match the material aesthetic of this interior?",
+          "after": "What clothing could this interior’s material aesthetic be transformed into?",
+          "reason": "Keep the requested aesthetic-to-apparel transformation rather than generic matching."
+        },
+        {
+          "view_index": 2,
+          "before": "Could the material aesthetic of this interior inspire new clothing designs?",
+          "after": "What apparel could be created by translating this interior’s material aesthetic into clothing?",
+          "reason": "Restore transformation into apparel rather than broad inspiration alone."
+        }
+      ],
+      "notes": "Source-only AI review: Apparel conversion, material-aesthetic reference and retained properties checked."
+    },
+    {
+      "query_id": "02380",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform the upholstery's material aesthetic into a wearable garment.",
+          "after": "Transform this upholstery’s material aesthetic into a wearable garment.",
+          "reason": "Restore explicit this-upholstery binding."
+        },
+        {
+          "view_index": 2,
+          "before": "Convert the upholstery's material look into a fashion item.",
+          "after": "Convert this upholstery’s material aesthetic into a wearable piece of clothing.",
+          "reason": "Retain this-reference, material aesthetic and wearable clothing rather than any fashion item."
+        }
+      ],
+      "notes": "Source-only AI review: Apparel conversion, material-aesthetic reference and retained properties checked."
+    },
+    {
+      "query_id": "02381",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Apparel conversion, material-aesthetic reference and retained properties checked."
+    },
+    {
+      "query_id": "02632",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Construct a building modeled after this structure.",
+          "after": "Construct a building based on this structure.",
+          "reason": "Retain the source based-on relation without requiring a modeled copy."
+        },
+        {
+          "view_index": 2,
+          "before": "Create a building inspired by this structure.",
+          "after": "Create a building based on this structure.",
+          "reason": "Keep based-on relation rather than loosening it to inspiration."
+        }
+      ],
+      "notes": "Source-only AI review: Building target, reference relation, form/structural pattern and conceptual scope checked."
+    },
+    {
+      "query_id": "02633",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "building designed to reflect the structural style seen in the image",
+          "after": "building designed based on the structural aesthetic of the image",
+          "reason": "Preserve structural aesthetic and based-on relation."
+        },
+        {
+          "view_index": 2,
+          "before": "construction inspired by the visual appeal of the image's structure",
+          "after": "a building based on the image’s structural aesthetic",
+          "reason": "Restore building category and structural aesthetic rather than generic construction/visual appeal."
+        }
+      ],
+      "notes": "Source-only AI review: Building target, reference relation, form/structural pattern and conceptual scope checked."
+    },
+    {
+      "query_id": "02634",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Building target, reference relation, form/structural pattern and conceptual scope checked."
+    },
+    {
+      "query_id": "02635",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you create a building that mirrors the shape of the image?",
+          "after": "Could you create a building modeled after the form shown in the image?",
+          "reason": "Retain broad form and modeled-after relation rather than exact shape mirroring."
+        },
+        {
+          "view_index": 2,
+          "before": "Is it possible to design a structure that imitates the form of the image?",
+          "after": "Is it possible to design a building modeled after the form of the image?",
+          "reason": "Restore building category and modeled-after form relation."
+        }
+      ],
+      "notes": "Source-only AI review: Building target, reference relation, form/structural pattern and conceptual scope checked."
+    },
+    {
+      "query_id": "02636",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "A structure adhering to the reference's architectural blueprint.",
+          "after": "A building adhering to this reference’s structural pattern.",
+          "reason": "Retain building and structural pattern; do not reinterpret the reference as an architectural blueprint."
+        },
+        {
+          "view_index": 2,
+          "before": "A construction that mirrors the reference's building design.",
+          "after": "A building that follows the structural pattern of this reference.",
+          "reason": "Preserve reference structural pattern without assuming a building design in it."
+        }
+      ],
+      "notes": "Source-only AI review: Building target, reference relation, form/structural pattern and conceptual scope checked."
+    },
+    {
+      "query_id": "02637",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please develop architectural ideas for a building inspired by this reference, maintaining its pattern language.",
+          "after": "Please develop architectural concepts for a building derived from this reference, maintaining its pattern language.",
+          "reason": "Preserve concepts and derived-from relation, rather than broad inspiration."
+        },
+        {
+          "view_index": 2,
+          "before": "Please generate architectural designs for a building based on this reference, keeping its pattern language intact.",
+          "after": "Please generate architectural concepts for a building based on this reference, keeping its pattern language intact.",
+          "reason": "Preserve concept-stage output instead of substituting designs."
+        }
+      ],
+      "notes": "Source-only AI review: Building target, reference relation, form/structural pattern and conceptual scope checked."
+    },
+    {
+      "query_id": "03532",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Shoe/sneaker binding, mature/minimal style and light monochrome constraints checked."
+    },
+    {
+      "query_id": "03533",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "A light-colored monochrome sneaker designed for maturity.",
+          "after": "A mature sneaker in light monochrome.",
+          "reason": "Retain ambiguous mature appearance without adding a designed-for-maturity purpose."
+        }
+      ],
+      "notes": "Source-only AI review: Shoe/sneaker binding, mature/minimal style and light monochrome constraints checked."
+    },
+    {
+      "query_id": "03534",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Alter the sneaker's design to appear more mature with a light monochrome palette.",
+          "after": "Alter this sneaker’s design to look mature in a light monochrome palette.",
+          "reason": "Restore this-reference and avoid adding the comparative more mature."
+        },
+        {
+          "view_index": 2,
+          "before": "Enhance the sneaker's look by making it mature and using a light monochrome color scheme.",
+          "after": "Give this sneaker a mature look using a light monochrome color scheme.",
+          "reason": "Restore explicit this-sneaker binding."
+        }
+      ],
+      "notes": "Source-only AI review: Shoe/sneaker binding, mature/minimal style and light monochrome constraints checked."
+    },
+    {
+      "query_id": "03535",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What changes could be made to this shoe to give it a more mature appearance with light, monochromatic tones?",
+          "after": "What changes could give this shoe a mature appearance using light, single-color tones?",
+          "reason": "Preserve mature target without adding comparative maturity."
+        },
+        {
+          "view_index": 2,
+          "before": "How might we update this shoe to achieve a sophisticated look with soft, uniform colors?",
+          "after": "How might we restyle this shoe into a mature look using light, single-color tones?",
+          "reason": "Keep mature, light and single-color constraints rather than sophistication/softness."
+        }
+      ],
+      "notes": "Source-only AI review: Shoe/sneaker binding, mature/minimal style and light monochrome constraints checked."
+    },
+    {
+      "query_id": "03536",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "A sleek, minimalist version of this shoe in a soft monochrome color scheme.",
+          "after": "A refined, minimalist version of this shoe in a light monochrome palette.",
+          "reason": "Preserve refined and light rather than adding sleek or substituting soft colors."
+        },
+        {
+          "view_index": 2,
+          "before": "This shoe features a refined, understated design with a light monochrome color palette.",
+          "after": "This shoe in a refined, minimal design with a light monochrome color palette.",
+          "reason": "Preserve minimal design rather than resolving it to understated."
+        }
+      ],
+      "notes": "Source-only AI review: Shoe/sneaker binding, mature/minimal style and light monochrome constraints checked."
+    },
+    {
+      "query_id": "03537",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Shoe/sneaker binding, mature/minimal style and light monochrome constraints checked."
+    },
+    {
+      "query_id": "03717",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "style them using an outfit",
+          "after": "style these using an outfit",
+          "reason": "Preserve explicit these-reference binding."
+        },
+        {
+          "view_index": 2,
+          "before": "style these outfits",
+          "after": "pair these with an outfit",
+          "reason": "Restore generic these as the styling target rather than outfits."
+        }
+      ],
+      "notes": "Source-only AI review: Source referents and direction of outfit pairing checked without adding ownership."
+    },
+    {
+      "query_id": "03718",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "pair of sneakers with this outfit",
+          "after": "an outfit paired with these sneakers",
+          "reason": "Restore outfit as target and these sneakers as reference."
+        },
+        {
+          "view_index": 2,
+          "before": "sneakers to match this outfit",
+          "after": "an outfit to wear with these sneakers",
+          "reason": "Preserve target outfit and reference sneakers instead of reversing them."
+        }
+      ],
+      "notes": "Source-only AI review: Source referents and direction of outfit pairing checked without adding ownership."
+    },
+    {
+      "query_id": "03719",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Combine these sneakers with your outfit.",
+          "after": "Combine these sneakers with an outfit.",
+          "reason": "Avoid adding ownership of a particular existing outfit."
+        },
+        {
+          "view_index": 2,
+          "before": "Match these sneakers with your ensemble.",
+          "after": "Match these sneakers with an ensemble.",
+          "reason": "Do not restrict the outfit to the viewer’s own ensemble."
+        }
+      ],
+      "notes": "Source-only AI review: Source referents and direction of outfit pairing checked without adding ownership."
+    },
+    {
+      "query_id": "03720",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What clothing items would complement these sneakers?",
+          "after": "What outfit would complement these sneakers?",
+          "reason": "Preserve an outfit rather than only individual clothing items."
+        }
+      ],
+      "notes": "Source-only AI review: Source referents and direction of outfit pairing checked without adding ownership."
+    },
+    {
+      "query_id": "03721",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Outfit target and source sneaker/palette/aesthetic relation checked."
+    },
+    {
+      "query_id": "03722",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please present outfit suggestions that complement the runners' color scheme and maintain the same aesthetic.",
+          "after": "Please present coordinated outfit suggestions that complement these runners’ color scheme while maintaining the same aesthetic.",
+          "reason": "Restore these-runners binding and coordinated outfit scope."
+        },
+        {
+          "view_index": 2,
+          "before": "Show coordinated outfit ideas that align with the runners' color palette and retain the same style.",
+          "after": "Show coordinated outfit ideas that align with these runners’ color palette and retain the same aesthetic.",
+          "reason": "Restore explicit these-reference and preserve aesthetic terminology."
+        }
+      ],
+      "notes": "Source-only AI review: Outfit target and source sneaker/palette/aesthetic relation checked."
+    },
+    {
+      "query_id": "06773",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Enhance the 'glass skin' effect by adding more dewy and shiny elements.",
+          "after": "Enhance the 'glass skin' effect by increasing dewiness and shine.",
+          "reason": "Preserve increased skin qualities rather than adding unspecified dewy/shiny elements."
+        }
+      ],
+      "notes": "Source-only AI review: Glass-skin target, source face/photo binding, dewiness/shine and stated comparison checked."
+    },
+    {
+      "query_id": "06774",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Glass-skin target, source face/photo binding, dewiness/shine and stated comparison checked."
+    },
+    {
+      "query_id": "06775",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Enhance the skin's appearance to make it look more dewy and glossy.",
+          "after": "Enhance the skin’s appearance to make it look even dewier and shinier like glass.",
+          "reason": "Restore explicit glass comparison and both increased qualities."
+        },
+        {
+          "view_index": 2,
+          "before": "Achieve a skin texture that reflects light as if it were made of glass.",
+          "after": "Make the skin look still dewier and shinier, resembling glass.",
+          "reason": "Restore comparative dewiness and shininess rather than reflection alone."
+        }
+      ],
+      "notes": "Source-only AI review: Glass-skin target, source face/photo binding, dewiness/shine and stated comparison checked."
+    },
+    {
+      "query_id": "06776",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Glass-skin target, source face/photo binding, dewiness/shine and stated comparison checked."
+    },
+    {
+      "query_id": "06777",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Enhance the brightness of the face in the photo to create a more pronounced glass skin effect.",
+          "after": "Enhance the luminosity of the face in the photo to create a stronger glass skin sheen.",
+          "reason": "Preserve luminosity and specific sheen target."
+        },
+        {
+          "view_index": 2,
+          "before": "Boost the light intensity on the face in the photo to achieve a more noticeable glass skin shine.",
+          "after": "Boost luminosity on the face in the photo to achieve a stronger glass skin sheen.",
+          "reason": "Do not reinterpret face luminosity as a change to incident light intensity."
+        }
+      ],
+      "notes": "Source-only AI review: Glass-skin target, source face/photo binding, dewiness/shine and stated comparison checked."
+    },
+    {
+      "query_id": "06778",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Glass-skin target, source face/photo binding, dewiness/shine and stated comparison checked."
+    },
+    {
+      "query_id": "07103",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Increase the flair on the jeans significantly.",
+          "after": "Increase the flare on the jeans to make it more exaggerated.",
+          "reason": "Correct flare/flair meaning drift and retain the exaggeration comparison."
+        },
+        {
+          "view_index": 2,
+          "before": "Enhance the flare on the jeans considerably.",
+          "after": "Enhance the flare on the jeans to make it more exaggerated.",
+          "reason": "Preserve the more-exaggerated target rather than an unspecified enhancement."
+        }
+      ],
+      "notes": "Source-only AI review: Jeans reference, degree of flare and any retained wash/thigh fit checked."
+    },
+    {
+      "query_id": "07104",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Jeans reference, degree of flare and any retained wash/thigh fit checked."
+    },
+    {
+      "query_id": "07105",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Jeans reference, degree of flare and any retained wash/thigh fit checked."
+    },
+    {
+      "query_id": "07106",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Please make the lower legs wider to achieve a bold bell-bottom effect.",
+          "after": "Please widen the lower legs so the denim takes on a dramatic bell-bottom shape.",
+          "reason": "Restore denim and dramatic bell-bottom target."
+        }
+      ],
+      "notes": "Source-only AI review: Jeans reference, degree of flare and any retained wash/thigh fit checked."
+    },
+    {
+      "query_id": "07107",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Jeans reference, degree of flare and any retained wash/thigh fit checked."
+    },
+    {
+      "query_id": "07108",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I desire jeans that maintain the identical wash and fit up to the thigh, but dramatically expand into wide bell-bottom flares beneath the knee.",
+          "after": "I desire jeans that maintain the same wash and fit through the thigh, then dramatically expand into oversized bell-bottom flares below the knee.",
+          "reason": "Restore fit through the thigh and oversized flares below the knee."
+        },
+        {
+          "view_index": 2,
+          "before": "I am looking for jeans that retain the same wash and fit through the thigh, but transform into loose bell-bottom flares below the knee.",
+          "after": "I am looking for jeans that retain the same wash and fit through the thigh, then flare out dramatically into oversized bell bottoms below the knee.",
+          "reason": "Keep oversized dramatic flares rather than merely loose bell bottoms."
+        }
+      ],
+      "notes": "Source-only AI review: Jeans reference, degree of flare and any retained wash/thigh fit checked."
+    },
+    {
+      "query_id": "07151",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Take out the glitter below the eye, but retain it on the eyelid.",
+          "after": "Take out the glitter below the eye, but retain it only on the eyelid.",
+          "reason": "Restore only-on-eyelid scope."
+        }
+      ],
+      "notes": "Source-only AI review: Removal below eyes and retained eyelid/upper-eyelid sparkle scope checked."
+    },
+    {
+      "query_id": "07152",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Removal below eyes and retained eyelid/upper-eyelid sparkle scope checked."
+    },
+    {
+      "query_id": "07153",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Removal below eyes and retained eyelid/upper-eyelid sparkle scope checked."
+    },
+    {
+      "query_id": "07154",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Removal below eyes and retained eyelid/upper-eyelid sparkle scope checked."
+    },
+    {
+      "query_id": "07155",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Removal below eyes and retained eyelid/upper-eyelid sparkle scope checked."
+    },
+    {
+      "query_id": "07156",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Eliminate all sparkle beneath the eyes, while keeping shimmering pigment confined solely to the upper eyelids.",
+          "after": "Eliminate all sparkle beneath the eyes, while keeping shimmering pigment present exclusively across the upper eyelids.",
+          "reason": "Preserve explicit across-upper-eyelids spatial scope."
+        },
+        {
+          "view_index": 2,
+          "before": "Remove all sparkle under the eyes, but maintain shimmering pigment exclusively on the upper eyelids.",
+          "after": "Remove all sparkle under the eyes, but maintain shimmering pigment exclusively across the upper eyelids.",
+          "reason": "Retain across scope as well as exclusive upper-eyelid placement."
+        }
+      ],
+      "notes": "Source-only AI review: Removal below eyes and retained eyelid/upper-eyelid sparkle scope checked."
+    },
+    {
+      "query_id": "07781",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Text-removal categories and any same-image/portrait preservation checked."
+    },
+    {
+      "query_id": "07782",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Text-removal categories and any same-image/portrait preservation checked."
+    },
+    {
+      "query_id": "07783",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Please eliminate any text or logos from the image.",
+          "after": "Please eliminate any words or logos from the picture.",
+          "reason": "Keep words-or-logos scope instead of expanding words to all text."
+        }
+      ],
+      "notes": "Source-only AI review: Text-removal categories and any same-image/portrait preservation checked."
+    },
+    {
+      "query_id": "07784",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you remove all text from the image?",
+          "after": "Could you deliver the same image with all text removed?",
+          "reason": "Restore same-image preservation constraint."
+        },
+        {
+          "view_index": 2,
+          "before": "Please take out any written content from the picture.",
+          "after": "Please provide the same picture after removing every piece of text.",
+          "reason": "Preserve same image rather than generic text removal."
+        }
+      ],
+      "notes": "Source-only AI review: Text-removal categories and any same-image/portrait preservation checked."
+    },
+    {
+      "query_id": "07785",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Remove all text and signatures from the portrait to achieve a clean background.",
+          "after": "Return the provided portrait with a clean background by removing all lettering and initials.",
+          "reason": "Preserve provided portrait and lettering/initials scope rather than substituting signatures."
+        },
+        {
+          "view_index": 2,
+          "before": "Erase any writing and initials from the portrait to leave a clear background.",
+          "after": "Erase all lettering and initials from the provided portrait, leaving a clean background.",
+          "reason": "Restore provided reference and exact removal categories."
+        }
+      ],
+      "notes": "Source-only AI review: Text-removal categories and any same-image/portrait preservation checked."
+    },
+    {
+      "query_id": "07786",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please create a text-only version of the image, eliminating all text, labels, and any written elements.",
+          "after": "Please create a text-free version of the exact image, removing all titles, names, initials, and visible typography.",
+          "reason": "Correct text-only reversal and restore exact-image preservation and enumerated removals."
+        },
+        {
+          "view_index": 2,
+          "before": "Remove all textual content, including titles, names, and any other visible text from the image.",
+          "after": "Produce a version of the exact image without text, removing every title, name, initial, and visible typographic element.",
+          "reason": "Restore exact image, explicit initials and all visible typography."
+        }
+      ],
+      "notes": "Source-only AI review: Text-removal categories and any same-image/portrait preservation checked."
+    },
+    {
+      "query_id": "07841",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Highlight the softness of the dog's fur.",
+          "after": "Highlight the fluffiness of the dog’s fur.",
+          "reason": "Preserve fluffiness rather than substituting tactile softness."
+        }
+      ],
+      "notes": "Source-only AI review: Dog/reference qualifiers, coat volume and fluffiness checked."
+    },
+    {
+      "query_id": "07842",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Dog/reference qualifiers, coat volume and fluffiness checked."
+    },
+    {
+      "query_id": "07843",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Dog/reference qualifiers, coat volume and fluffiness checked."
+    },
+    {
+      "query_id": "07844",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Dog/reference qualifiers, coat volume and fluffiness checked."
+    },
+    {
+      "query_id": "07845",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Highlight a more voluminous coat on the black and white border collie depicted.",
+          "after": "Highlight a fuller, puffier coat on the black and white border collie depicted.",
+          "reason": "Preserve both fullness and puffiness."
+        },
+        {
+          "view_index": 2,
+          "before": "Accentuate a fluffier coat on the black and white border collie shown.",
+          "after": "Accentuate a fuller and puffier coat on the black and white border collie shown.",
+          "reason": "Restore fuller coat as well as puffier texture."
+        }
+      ],
+      "notes": "Source-only AI review: Dog/reference qualifiers, coat volume and fluffiness checked."
+    },
+    {
+      "query_id": "07846",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please make the dog's fur appear significantly fluffier and more voluminous in the image.",
+          "after": "Please make the dog in the provided image look noticeably fluffier and more voluminous, emphasizing its fur.",
+          "reason": "Retain provided-image dog binding and explicit fur emphasis."
+        },
+        {
+          "view_index": 2,
+          "before": "Enhance the dog's fur to be noticeably fluffier and fuller in the picture.",
+          "after": "Enhance the dog in the provided image with a noticeably fluffier, fuller coat, emphasizing the fur.",
+          "reason": "Preserve source-image dog binding, coat volume and fur emphasis."
+        }
+      ],
+      "notes": "Source-only AI review: Dog/reference qualifiers, coat volume and fluffiness checked."
+    }
+  ]
+}

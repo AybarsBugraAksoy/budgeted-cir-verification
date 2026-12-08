@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "document_date": "2026-11-23",
+  "pages": 9,
+  "pdf": "output/pdf/group_12_adaptive_depth_results.pdf",
+  "pdf_sha256": "8318cfae093ab7fe4abf6bdf8ab3c4065fa8a09e296ee0732d6b11ce8a76de5b",
+  "source_sha256": "ee4369f9c035262c3e701013ceed017970ed2505f375cdde31c744a6c6ce07e3",
+  "analysis_sha256": "b82e83c6b176515d219b8b6ada4125c5db9dad652ad9db871090aadebbc0404c",
+  "independent_audit_sha256": "f5dd61eac7f42ec81e2cafc2c299feb2372348d40b34c3b25ccd52a95dbfadb4",
+  "online_replay_validation_sha256": "74c1f18edbc573d44e5a270386cc2c3824a3ad922cba6139014076bd41f817c7",
+  "protocol_sha256": "6bad689ddd11e67d58a6f031e89d80d8f1d57de3437ad1949a6838a0afe5c7db",
+  "builder_sha256": "4b3271dcfc49969184a3c7e02010689c7d5cdc078506b65745b76750aa469dc6",
+  "feasibility_passed": false,
+  "actual_new_GPU_latency_measured": false,
+  "untouched_confirmation": false,
+  "historical_artifacts_preserved": true
+}

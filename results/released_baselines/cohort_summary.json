@@ -1,0 +1,316 @@
+{
+  "description": "Released ranking reanalysis on metadata-consistent exact-six DEVELOPMENT families; not semantically certified.",
+  "n_intents": 36,
+  "n_wordings": 216,
+  "n_reference_images": 36,
+  "n_components": 36,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 58612,
+  "bootstrap_unit": "reference_image",
+  "estimand": "equal-weighted intent mean",
+  "ci_method": "paired reference-cluster percentile bootstrap",
+  "cohort_filter": {
+    "eligible": true,
+    "split": "development/dev",
+    "family_size": 6
+  },
+  "split_exclusions": {
+    "ineligible": 6645,
+    "nondevelopment": 774
+  },
+  "label_cleaning_entry_counts": {
+    "duplicate_positive_entries_removed": 0,
+    "duplicate_negative_entries_removed": 0,
+    "positive_entries_outside_gallery_or_reference_removed": 0,
+    "negative_entries_outside_gallery_removed": 0
+  },
+  "structural_comparison_all_query_ids_no_test_labels_used": {
+    "queries_in_both_files": 7635,
+    "same_top50_pool": 7635,
+    "same_top20_pool": 1,
+    "duplicates_in_rankings": 0
+  },
+  "inputs": {
+    "manifest": {
+      "path": "results/data_audit/strict_manifest.jsonl",
+      "sha256": "fd57e9eff51ee459862607693d9a05e88097e07f7b727796c19cb4e44d70d858"
+    },
+    "gallery": {
+      "path": "external/pinpoint-dataset/index_signatures.txt",
+      "sha256": "eb8a387ca71f70c85d84bb4f764b461bcca2a3500a773f80fbc33f18f533d095"
+    },
+    "retrieval": {
+      "path": "external/pinpoint-dataset/standardized_results/bge_vl_mllm_s1_retrieval_results_licensed.json",
+      "sha256": "dcf23ff0789f6c68cc5e9abc126958e590942c6de9bdf76d1d1f149090cb89c9"
+    },
+    "released_rerank": {
+      "path": "external/pinpoint-dataset/standardized_results/bge_vl_mllm_s1_retrieval_results_licensed_reranked.json",
+      "sha256": "d47b422b0b3403e8fee9a04a1c56f29234e13d8fb1fef8e462b0a2322075a193"
+    }
+  },
+  "summary": [
+    {
+      "method": "retrieval",
+      "metric": "mean_ap10",
+      "value": 0.2506138385566847,
+      "ci95_low": 0.17658474464352786,
+      "ci95_high": 0.3319560131419252
+    },
+    {
+      "method": "retrieval",
+      "metric": "worst_ap10",
+      "value": 0.1347883597883598,
+      "ci95_low": 0.08116515101410936,
+      "ci95_high": 0.19840305335096997
+    },
+    {
+      "method": "retrieval",
+      "metric": "ap_range10",
+      "value": 0.21987185846560844,
+      "ci95_low": 0.16695117302322166,
+      "ci95_high": 0.2772493294385655
+    },
+    {
+      "method": "retrieval",
+      "metric": "explicit_negative_rate10",
+      "value": 0.1166666666666667,
+      "ci95_low": 0.07222222222222223,
+      "ci95_high": 0.16944444444444437
+    },
+    {
+      "method": "retrieval",
+      "metric": "unjudged_fraction10",
+      "value": 0.6601851851851852,
+      "ci95_low": 0.5958101851851849,
+      "ci95_high": 0.7245370370370369
+    },
+    {
+      "method": "retrieval",
+      "metric": "hit20",
+      "value": 0.8518518518518519,
+      "ci95_low": 0.75,
+      "ci95_high": 0.9444444444444444
+    },
+    {
+      "method": "retrieval",
+      "metric": "recall20",
+      "value": 0.4481067313669652,
+      "ci95_low": 0.3504863405694911,
+      "ci95_high": 0.5503307105162002
+    },
+    {
+      "method": "retrieval",
+      "metric": "ap_ceiling20",
+      "value": 0.5028733098177542,
+      "ci95_low": 0.40177138447971794,
+      "ci95_high": 0.6058902391975307
+    },
+    {
+      "method": "retrieval",
+      "metric": "hit50",
+      "value": 0.925925925925926,
+      "ci95_low": 0.8472222222222223,
+      "ci95_high": 0.9861111111111113
+    },
+    {
+      "method": "retrieval",
+      "metric": "recall50",
+      "value": 0.5967811523001579,
+      "ci95_low": 0.4889773498106833,
+      "ci95_high": 0.7028003260614736
+    },
+    {
+      "method": "retrieval",
+      "metric": "ap_ceiling50",
+      "value": 0.6448155496766605,
+      "ci95_low": 0.5336462926219872,
+      "ci95_high": 0.7499930188124632
+    },
+    {
+      "method": "released_rerank",
+      "metric": "mean_ap10",
+      "value": 0.2772116680605713,
+      "ci95_low": 0.20166621958925887,
+      "ci95_high": 0.35883782561378463
+    },
+    {
+      "method": "released_rerank",
+      "metric": "worst_ap10",
+      "value": 0.1660931988536155,
+      "ci95_low": 0.10555293072089945,
+      "ci95_high": 0.23402923831569664
+    },
+    {
+      "method": "released_rerank",
+      "metric": "ap_range10",
+      "value": 0.2609806731334509,
+      "ci95_low": 0.2003384888484715,
+      "ci95_high": 0.3294202399323928
+    },
+    {
+      "method": "released_rerank",
+      "metric": "explicit_negative_rate10",
+      "value": 0.07314814814814814,
+      "ci95_low": 0.037500000000000006,
+      "ci95_high": 0.11666666666666667
+    },
+    {
+      "method": "released_rerank",
+      "metric": "unjudged_fraction10",
+      "value": 0.6583333333333334,
+      "ci95_low": 0.5833217592592594,
+      "ci95_high": 0.7337962962962964
+    },
+    {
+      "method": "released_rerank",
+      "metric": "hit20",
+      "value": 0.875,
+      "ci95_low": 0.7824074074074073,
+      "ci95_high": 0.9583333333333334
+    },
+    {
+      "method": "released_rerank",
+      "metric": "recall20",
+      "value": 0.4654871816238775,
+      "ci95_low": 0.37439667571977503,
+      "ci95_high": 0.5587402606801363
+    },
+    {
+      "method": "released_rerank",
+      "metric": "ap_ceiling20",
+      "value": 0.5257220017636683,
+      "ci95_low": 0.42209192203115814,
+      "ci95_high": 0.6304338899911816
+    },
+    {
+      "method": "released_rerank",
+      "metric": "hit50",
+      "value": 0.925925925925926,
+      "ci95_low": 0.8472222222222223,
+      "ci95_high": 0.9861111111111113
+    },
+    {
+      "method": "released_rerank",
+      "metric": "recall50",
+      "value": 0.5967811523001579,
+      "ci95_low": 0.4889773498106833,
+      "ci95_high": 0.7028003260614736
+    },
+    {
+      "method": "released_rerank",
+      "metric": "ap_ceiling50",
+      "value": 0.6448155496766605,
+      "ci95_low": 0.5336462926219872,
+      "ci95_high": 0.7499930188124632
+    }
+  ],
+  "paired_deltas": [
+    {
+      "metric": "mean_ap10",
+      "delta": 0.026597829503886602,
+      "ci95_low": -0.03890685332667874,
+      "ci95_high": 0.09019631476990661,
+      "delta_percentage_points": 2.65978295038866,
+      "ci95_low_percentage_points": -3.8906853326678736,
+      "ci95_high_percentage_points": 9.01963147699066
+    },
+    {
+      "metric": "worst_ap10",
+      "delta": 0.03130483906525573,
+      "ci95_low": -0.024321903935185196,
+      "ci95_high": 0.08522430279982357,
+      "delta_percentage_points": 3.130483906525573,
+      "ci95_low_percentage_points": -2.4321903935185194,
+      "ci95_high_percentage_points": 8.522430279982357
+    },
+    {
+      "metric": "ap_range10",
+      "delta": 0.04110881466784243,
+      "ci95_low": -0.006948086603468535,
+      "ci95_high": 0.09253558338844793,
+      "delta_percentage_points": 4.110881466784242,
+      "ci95_low_percentage_points": -0.6948086603468535,
+      "ci95_high_percentage_points": 9.253558338844794
+    },
+    {
+      "metric": "explicit_negative_rate10",
+      "delta": -0.04351851851851852,
+      "ci95_low": -0.06574074074074074,
+      "ci95_high": -0.022685185185185183,
+      "delta_percentage_points": -4.351851851851852,
+      "ci95_low_percentage_points": -6.5740740740740735,
+      "ci95_high_percentage_points": -2.268518518518518
+    },
+    {
+      "metric": "unjudged_fraction10",
+      "delta": -0.0018518518518518391,
+      "ci95_low": -0.039814814814814754,
+      "ci95_high": 0.03380787037037066,
+      "delta_percentage_points": -0.18518518518518393,
+      "ci95_low_percentage_points": -3.9814814814814756,
+      "ci95_high_percentage_points": 3.380787037037066
+    },
+    {
+      "metric": "hit20",
+      "delta": 0.023148148148148143,
+      "ci95_low": -0.02777777777777768,
+      "ci95_high": 0.06944444444444409,
+      "delta_percentage_points": 2.3148148148148144,
+      "ci95_low_percentage_points": -2.777777777777768,
+      "ci95_high_percentage_points": 6.944444444444409
+    },
+    {
+      "metric": "recall20",
+      "delta": 0.017380450256912244,
+      "ci95_low": -0.0230303787275644,
+      "ci95_high": 0.049775248305950114,
+      "delta_percentage_points": 1.7380450256912243,
+      "ci95_low_percentage_points": -2.30303787275644,
+      "ci95_high_percentage_points": 4.977524830595011
+    },
+    {
+      "metric": "ap_ceiling20",
+      "delta": 0.022848691945914164,
+      "ci95_low": -0.020133790784832257,
+      "ci95_high": 0.05933481224279826,
+      "delta_percentage_points": 2.2848691945914164,
+      "ci95_low_percentage_points": -2.0133790784832257,
+      "ci95_high_percentage_points": 5.933481224279826
+    },
+    {
+      "metric": "hit50",
+      "delta": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "delta_percentage_points": 0.0,
+      "ci95_low_percentage_points": 0.0,
+      "ci95_high_percentage_points": 0.0
+    },
+    {
+      "metric": "recall50",
+      "delta": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "delta_percentage_points": 0.0,
+      "ci95_low_percentage_points": 0.0,
+      "ci95_high_percentage_points": 0.0
+    },
+    {
+      "metric": "ap_ceiling50",
+      "delta": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "delta_percentage_points": 0.0,
+      "ci95_low_percentage_points": 0.0,
+      "ci95_high_percentage_points": 0.0
+    }
+  ],
+  "limitations": [
+    "Published rankings reused; no new model inference.",
+    "Release reranks a 50-candidate pool; it does not evaluate the proposed 20-candidate/50-judgment method.",
+    "No per-wording verifier scores exist in the released ranking files; allocation hypothesis remains untested.",
+    "Family membership and release references need semantic/image validation.",
+    "No held-out split relevance metrics were computed by this script.",
+    "All-third-check averaging is not an oracle performance bound."
+  ]
+}

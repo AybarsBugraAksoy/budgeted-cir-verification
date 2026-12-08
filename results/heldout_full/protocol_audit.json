@@ -1,0 +1,133 @@
+{
+  "audit_type": "Read-only frozen held-out protocol and metadata audit",
+  "audited_at_utc": "2026-11-21T19:31:04.678068+00:00",
+  "status": "PASS_METADATA_AND_FROZEN_SPECIFICATION",
+  "protocol_file": "results/heldout_full/protocol.json",
+  "protocol_sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46",
+  "rubric_file": "research/heldout_review_rubric.md",
+  "rubric_sha256": "e241456c970e92db10891b6733f7b022374fae70e61663226531c808a3cf6d36",
+  "new_heldout_model_outputs_inspected": false,
+  "query_inspection_scope": "IDs, family IDs, reference-component IDs, reference signatures and split flags only; no instruction text, labels, candidates, rankings or scores inspected.",
+  "checks": {
+    "protocol_sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46",
+    "expected_protocol_sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46",
+    "all_frozen_file_hashes_match": true,
+    "frozen_files_mismatching": [],
+    "expected_queries_hash_matches": true,
+    "strict_manifest_hash_matches": true,
+    "release_index_hash_matches": true,
+    "gallery_manifest_hash_matches": true,
+    "rubric_hash_matches": true,
+    "development_provenance_hash_matches": true,
+    "common_generation_profile_equals_development": true,
+    "common_score_profile_equals_development": true,
+    "common_runtime_profile_equals_development": true,
+    "metadata_counts": {
+      "inputs": 774,
+      "unique_query_ids": 774,
+      "intents": 129,
+      "components": 123,
+      "wordings_per_intent": {
+        "6": 129
+      },
+      "component_input_size_histogram": {
+        "6": 122,
+        "42": 1
+      },
+      "split_values": [
+        "heldout"
+      ]
+    },
+    "no_intent_crosses_components": true,
+    "exact_strict_heldout_query_ids": true,
+    "development_component_overlap": [],
+    "judgment_arithmetic_matches": true
+  },
+  "fixed_settings": {
+    "candidate_count": {
+      "recorded": 20,
+      "matches_prior_plan": true
+    },
+    "third_checks": {
+      "recorded": 10,
+      "matches_prior_plan": true
+    },
+    "random_seeds": {
+      "recorded": 10,
+      "matches_prior_plan": true
+    },
+    "seed": {
+      "recorded": 586,
+      "matches_prior_plan": true
+    },
+    "bootstrap_replicates": {
+      "recorded": 2000,
+      "matches_prior_plan": true
+    },
+    "head_margin_scale": {
+      "recorded": 0.1,
+      "matches_prior_plan": true
+    },
+    "collection_judgments": {
+      "recorded": 46440,
+      "matches_prior_plan": true
+    },
+    "logical_50check_judgments": {
+      "recorded": 38700,
+      "matches_prior_plan": true
+    },
+    "expected_inputs": {
+      "recorded": 774,
+      "matches_prior_plan": true
+    },
+    "expected_intents": {
+      "recorded": 129,
+      "matches_prior_plan": true
+    },
+    "expected_reference_components": {
+      "recorded": 123,
+      "matches_prior_plan": true
+    },
+    "externally_preregistered": {
+      "recorded": false,
+      "matches_prior_plan": true
+    }
+  },
+  "primary_decision": "All three paired worst-wording AP lower bounds >0 AND disagreement-minus-entropy mean-AP lower bound >-0.01.",
+  "bootstrap_check": "Frozen paired_group_bootstrap resamples components, retaining all their intent differences and averaging intents equally. This supports the one seven-family component without treating its families as independent clusters.",
+  "component_structure": {
+    "one_family_components": 122,
+    "seven_family_components": 1,
+    "total_components": 123,
+    "total_intents": 129
+  },
+  "temporal_check": {
+    "protocol_created_utc": "2026-11-21T19:28:20.212748+00:00",
+    "retrieval_job": "65057192",
+    "retrieval_job_start_utc": "2026-11-21T19:28:21+00:00",
+    "evidence_command": "TZ=UTC sacct -j 65057192 -X --noheader --parsable2 --format=JobID,Submit,Start,State",
+    "protocol_created_before_first_job_start": true
+  },
+  "review_boundary": "All eight source-only review ledgers must close before any held-out verifier scoring, as explicitly required by the protocol; raw text generations are preserved.",
+  "declared_gallery_availability": {
+    "attempted": 109600,
+    "decoded": 109598,
+    "label_sets_unchanged": true,
+    "manifest": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/full_gallery/full_gallery_manifest.jsonl",
+    "manifest_sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234",
+    "missing_negative_inputs": 6,
+    "missing_positive_inputs": 0,
+    "missing_reference_inputs": 0
+  },
+  "availability_note": "The declared missing-image label counts were not recomputed by this source-only reviewer from held-out relevance sets.",
+  "observations": [
+    "Generation, scoring and runtime profiles exactly match the completed development provenance.",
+    "All frozen code/rubric/prompt hashes and expected input/gallery/strict-manifest hashes match current files.",
+    "No eligible development reference component appears in the intended held-out metadata.",
+    "The intended 774 unique IDs equal the strict held-out cohort and form 129 complete six-wording intents.",
+    "The protocol records local post-development freezing, AI source-only review, public-label limitations, no outcome-based revisions and no external preregistration.",
+    "Successful future data collection and adherence must still be checked against this frozen specification; this audit does not certify semantic equivalence or model performance."
+  ],
+  "protocol_mutated": false,
+  "rubric_mutated": false
+}

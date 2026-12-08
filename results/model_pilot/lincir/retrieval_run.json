@@ -1,0 +1,87 @@
+{
+  "experiment": "restricted-gallery frozen LinCIR ViT-L development pilot",
+  "full_gallery_benchmark": false,
+  "n_gallery_images": 1500,
+  "n_queries": 12,
+  "n_intents": 2,
+  "top_k": 20,
+  "references_excluded_from_shortlists": true,
+  "sources": {
+    "lincir_repository": {
+      "url": "https://github.com/navervision/lincir",
+      "revision": "1dec42d118da816be2a43fd43cc0746e05f63881"
+    },
+    "clip": {
+      "repo": "openai/clip-vit-large-patch14",
+      "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41"
+    },
+    "phi": {
+      "repo": "navervision/zeroshot-cir-models",
+      "revision": "5118df4683de6efa09f8e5336d86ca626ed21c44",
+      "file": "lincir_large.pt",
+      "sha256": "5ba98d52db7a5e9a78f9ba7436991235477b89544caf246e4659642bf9b409bd"
+    },
+    "tokenizer": {
+      "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+      "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+      "subfolder": "tokenizer_2"
+    }
+  },
+  "official_repo_commit": "1dec42d118da816be2a43fd43cc0746e05f63881",
+  "compatibility_adaptations": [
+    "Removed unsupported return_dict=False keyword from official CLIPEncoder call; BaseModelOutput[0] preserves last_hidden_state"
+  ],
+  "compatibility_validation": {
+    "test": "Inject ordinary dollar-token embedding; compare with native CLIP text forward without attention_mask",
+    "query_id": "03166",
+    "cosine_similarity": 1.0,
+    "max_absolute_difference": 0.0,
+    "minimum_cosine": 0.99999,
+    "passed": true
+  },
+  "model_paths": {
+    "clip": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/models/lincir_clip",
+    "phi": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/models/lincir_phi/lincir_large.pt",
+    "tokenizer": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/models/lincir_tokenizer/tokenizer_2"
+  },
+  "input_hashes": {
+    "queries": "0097531e964b39c9e37884d5f25c65755d80a7abd596aa9666a6a13c00db37f7",
+    "gallery_manifest": "6f5c5912ab867b75e02afa188821cdef2ded43b760899f9dc69b7ec47a0d3d81",
+    "phi": "5ba98d52db7a5e9a78f9ba7436991235477b89544caf246e4659642bf9b409bd",
+    "clip_weights": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "official_models_source": "eb1395e26ac886f7a7224f2a9b7dab734021f249ab6b4f1d4b15779465f0e6c0",
+    "official_injection_source": "a65af380928ea00866b4cc3ef730936c6544f4f0d465dda92150df19a5ca3d6c"
+  },
+  "gallery_cache_fingerprint": "ea837337a203b8c0b6f99c2dfc5d7cfe288e567d74c519427fb82a6c00146c1b",
+  "gallery_cache_reused": true,
+  "gallery_embedding_sha256": "58a4c043f78f16f4307d6a4091a4c0285c81caad40b6cbaaaccb0b854fd4ca6d",
+  "query_embedding_sha256": "58b3cb753c9563a279cc75683d6dc6f997e3e6eb993cd792cff57dc52188af77",
+  "query_template": "a photo of $ that {instruction}",
+  "placeholder_token_id": 259,
+  "tokenizer_special_placeholder_id": 49408,
+  "phi_input_normalized": false,
+  "final_embeddings_normalized": true,
+  "truncated_query_ids": [],
+  "excluded_gallery_decode_failures": [],
+  "missing_gallery_positives": {},
+  "device": "cuda:0",
+  "dtype": "float16",
+  "python": "3.11.7",
+  "torch": "2.5.1+cu121",
+  "transformers": "4.57.3",
+  "seed": 0,
+  "tf32": false,
+  "timings_seconds": {
+    "model_load": 67.83803103584796,
+    "gallery_encoding_or_load": 11.26038361620158,
+    "queries_and_retrieval": 14.896078088320792,
+    "total": 97.2017457075417
+  },
+  "gpu_name": "NVIDIA A100-SXM-64GB",
+  "peak_vram_bytes": 917902336,
+  "limitations": [
+    "Small development-only panel; no held-out evaluation.",
+    "Label-informed restricted gallery construction is a pipeline diagnostic, not an unbiased benchmark.",
+    "Results are not comparable with full-gallery published PinPoint scores."
+  ]
+}

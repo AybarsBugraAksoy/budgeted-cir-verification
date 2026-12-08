@@ -1,0 +1,42 @@
+{
+  "role": "DEVELOPMENT_ONLY_EXECUTION_SMOKE_NOT_CONFIRMATORY_EVALUATION",
+  "selection_seed": "aca-smoke-v1",
+  "selection_rule": "First2 development intent IDs by SHA256(seed + ':' + intent_id), all6 wordings",
+  "selected_intent_ids": [
+    "mf_03f22a0b5a422a1d",
+    "mf_a05af409730c006b"
+  ],
+  "query_ids": [
+    "03352",
+    "03353",
+    "03354",
+    "03355",
+    "03356",
+    "03357",
+    "04279",
+    "04280",
+    "04281",
+    "04282",
+    "04283",
+    "04284"
+  ],
+  "new_setwise_model_outputs_previously_observed": false,
+  "source_artifacts": [
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/coverage/top100_manifest.jsonl",
+      "sha256": "7c48a3f548b8c5c6a23b6e813034b27e2ee9a2b723fc7b6e337fdd5ed36dd908"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/model_scores.jsonl",
+      "sha256": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/prepare_gca_smoke.py",
+      "sha256": "8722dad8f85c66a10dc38c89af8250af9f7749269342724d4b6fcc957956055a"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/grouped_setwise_admission.py",
+      "sha256": "85ffb2f7839bc88697e49c3fc59f242670a6b29f7a725f0b4e0d781caf8d2e54"
+    }
+  ]
+}

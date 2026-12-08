@@ -1,0 +1,36 @@
+% Editable vector diagram of implemented policies; no external image assets.
+% Panels separate the primary policy from the fitted adaptive-depth experiment.
+\begin{tikzpicture}[
+  box/.style={draw=navy,rounded corners=2pt,align=center,fill=navy!3,
+    minimum height=1.25cm,text width=3.1cm,inner sep=2pt,font=\footnotesize},
+  learned/.style={box,draw=teal,fill=teal!12,line width=1pt},
+  arr/.style={-{Latex[length=1.8mm]},thick,draw=navy},
+  node distance=0.22cm]
+\node[anchor=west,font=\bfseries\small,text=navy] at (-1.57,1.02)
+  {A. Primary: disagreement allocation (50 logical checks; no parameter fitting)};
+\node[box] (input) {Reference image $I_r$\\instruction $t$\\fixed gallery $\mathcal G$};
+\node[box,right=of input] (retrieve) {Frozen LinCIR/CLIP\\retrieve top 20\\candidates};
+\node[box,right=of retrieve] (initial) {Frozen Qwen\\$p_{i0},p_{i1}$ for 20\\40 initial checks};
+\node[box,right=of initial] (select) {Select 10 largest\\$|p_{i0}-p_{i1}|$; Qwen\\$p_{i2}$: 10 extra checks};
+\node[box,right=of select] (rank) {Selected: mean of 3\\Others: mean of 2\\rank 20; output top 10};
+\draw[arr] (input)--(retrieve);
+\draw[arr] (retrieve)--(initial);
+\draw[arr] (initial)--(select);
+\draw[arr] (select)--(rank);
+\node[anchor=west,font=\bfseries\small,text=navy] at (-1.57,-1.12)
+  {B. Secondary: adaptive depth (separate experiment; fitted router shown in teal)};
+\node[box,below=0.95cm of input] (inputb) {Same input:\\$I_r$, $t$, gallery $\mathcal G$};
+\node[box,right=of inputb] (early) {Frozen LinCIR top 50\\+ frozen Qwen $p_{i0}$\\for first 20 only};
+\node[learned,right=of early] (router) {12 available features\\3 ridge gain predictors\\choose $K\in\{20,30,40,50\}$};
+\node[box,right=of router] (extra) {Frozen Qwen scores\\remaining prefix\\$K-20$ checks};
+\node[box,right=of extra] (rankb) {Globally rank all $K$\\by original-wording\\support; output top 10};
+\draw[arr] (inputb)--(early);
+\draw[arr] (early)--(router);
+\draw[arr] (router)--(extra);
+\draw[arr] (extra)--(rankb);
+\node[font=\small,align=center,anchor=north,text=teal] (training)
+  at ($(router.south)+(0,-0.38)$)
+  {Training folds only: AP gains from labeled development caches\\
+   $\longrightarrow$ feature scaling, ridge coefficients and hyperparameter selection};
+\draw[arr,dashed,draw=teal] (training.north)--(router.south);
+\end{tikzpicture}

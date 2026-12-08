@@ -1,0 +1,14 @@
+{
+  "script_sha256": "2e3a60fda84d6c0e9ac9c6544680684d2a5dd36d6d92d6e94462936dd289a363",
+  "analysis_sources": [
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/analysis_summary.json",
+      "sha256": "5437cc84e678a43cf2ea14e88eb09968a748a72c0f844bd2ebfa2eb3be99f73e"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_fresh/analysis_summary.json",
+      "sha256": "0751da8c3096e1319cb341241171445e3b76c2ecac2c5f54b1a8d7c7f4c61754"
+    }
+  ],
+  "scope": "Actual paired mean differences; cohort AP levels are not a training progression"
+}

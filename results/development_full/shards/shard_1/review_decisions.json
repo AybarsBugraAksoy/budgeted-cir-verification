@@ -1,0 +1,746 @@
+{
+  "source_generation_sha256": "55005a9b211e95bed5da8be9553aa70cb7024a06991ae89eb0cd32dd34db8998",
+  "reviewer": "AI source-only reviewer with project context; no human validation",
+  "review_scope": "Each generated rewrite compared with its own current t0 only; no image labels, scored cache or method metrics inspected.",
+  "semantic_equivalence_note": "Source-only AI judgments preserve ambiguity; they do not constitute human certification or cross-benchmark-wording validation.",
+  "decisions": [
+    {
+      "query_id": "00656",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform this item into a lighting fixture.",
+          "after": "Transform this item into lighting.",
+          "reason": "Retain the ambiguous lighting target instead of narrowing it to a fixture."
+        },
+        {
+          "view_index": 2,
+          "before": "Convert this item into a light source.",
+          "after": "Convert this item into lighting.",
+          "reason": "Retain lighting rather than resolving the target to a light source."
+        }
+      ],
+      "notes": "Source lighting remains broad; both views corrected without adding a fixture type, appearance, or light-source interpretation."
+    },
+    {
+      "query_id": "00657",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "transform this into a lighting setup.",
+          "after": "Transform this into lighting.",
+          "reason": "Do not add a multi-item lighting setup to the unspecified lighting target."
+        },
+        {
+          "view_index": 2,
+          "before": "change this into a lighting arrangement.",
+          "after": "Convert this into lighting.",
+          "reason": "Do not introduce a spatial arrangement absent from the source."
+        }
+      ],
+      "notes": "Source this/lighting ambiguity retained; setup and arrangement interpretations removed."
+    },
+    {
+      "query_id": "00658",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve converting this piece/item into a light; generic item keeps the same this-bound referent without added visual constraints."
+    },
+    {
+      "query_id": "00659",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What modifications would make this suitable as a light fixture?",
+          "after": "What changes would transform this into a light fixture?",
+          "reason": "Preserve conversion into a light fixture rather than merely suitability for use as one."
+        },
+        {
+          "view_index": 2,
+          "before": "Can you suggest changes to convert this into a functional light fixture?",
+          "after": "How could this be converted into a light fixture?",
+          "reason": "Remove the added functional qualifier while retaining the light-fixture target."
+        }
+      ],
+      "notes": "Both retain this-bound transformation into a light fixture; no suitability-only or added functional requirement."
+    },
+    {
+      "query_id": "00660",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Design lighting that matches the colors, material aesthetic, and silhouette depicted in the reference.",
+          "after": "Design lighting based on the colors, material aesthetic, and silhouette shown in this reference.",
+          "reason": "Keep based-on scope and explicit this-reference binding rather than strengthening it to matching."
+        },
+        {
+          "view_index": 2,
+          "before": "Develop lighting that aligns with the colors, material aesthetic, and silhouette presented in the reference.",
+          "after": "Develop lighting based on the colors, material aesthetic, and silhouette shown in this reference.",
+          "reason": "Preserve the three design cues and their explicit reference binding without strengthening correspondence."
+        }
+      ],
+      "notes": "All three source cues retained: colors, material aesthetic, silhouette; this-reference and based-on scope preserved."
+    },
+    {
+      "query_id": "00661",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please create a lighting fixture that mirrors the form language of the image and maintains the color and material aesthetics.",
+          "after": "Please create a lighting fixture that translates the image's form language into an illuminated object while preserving the image's colors and material aesthetic.",
+          "reason": "Retain translation into an illuminated object, plural colors, and material aesthetic rather than an exact mirror."
+        },
+        {
+          "view_index": 2,
+          "before": "Design a lighting fixture that reflects the form language of the image and preserves its color and material characteristics.",
+          "after": "Design a lighting fixture that turns the form language shown in the image into an illuminated object while keeping the colors and material aesthetic of the image.",
+          "reason": "Keep material aesthetic rather than actual material characteristics and retain the illuminated-object outcome."
+        }
+      ],
+      "notes": "Form language, illuminated-object outcome, plural colors, and material aesthetic retained; no physical-material reinterpretation."
+    },
+    {
+      "query_id": "01659",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Design a high-end seat based on the style of this artwork.",
+          "after": "Design a high-end seat inspired by this artwork.",
+          "reason": "Keep the broad artwork inspiration instead of limiting inspiration to its style."
+        }
+      ],
+      "notes": "Luxury/high-end seat retained with broad inspiration from this artwork; no chair type or extra material/color requirement."
+    },
+    {
+      "query_id": "01660",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Seat styled like the artwork depicted",
+          "after": "Seat styled in the aesthetic of this artwork.",
+          "reason": "Retain explicit this-artwork binding and the aesthetic target."
+        }
+      ],
+      "notes": "Seat and artwork aesthetic preserved, with explicit this-artwork binding retained in the corrected second view."
+    },
+    {
+      "query_id": "01661",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Create a luxurious seat drawing inspiration from this artwork.",
+          "after": "Create a fancy seat inspired by this artwork.",
+          "reason": "Preserve fancy rather than resolving it to luxury."
+        },
+        {
+          "view_index": 2,
+          "before": "Design a sophisticated seat based on the style of this artwork.",
+          "after": "Design a fancy seat drawing inspiration from this artwork.",
+          "reason": "Preserve fancy instead of replacing it with sophisticated, and keep broad artwork inspiration."
+        }
+      ],
+      "notes": "Fancy is retained without interpreting it specifically as luxury or sophistication; this-artwork inspiration preserved."
+    },
+    {
+      "query_id": "01662",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Would it be possible to design elegant seating based on this artwork?",
+          "after": "Would it be possible to design luxe seating based on this artwork?",
+          "reason": "Retain the luxe constraint rather than weakening it to elegance."
+        }
+      ],
+      "notes": "Luxe/luxurious seating and this-artwork basis retained; elegance-only weakening corrected."
+    },
+    {
+      "query_id": "01663",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Design a seat that mirrors the material and stylistic elements of the reference image.",
+          "after": "Design a seat that echoes the material aesthetic and overall style of the reference image.",
+          "reason": "Preserve material aesthetic and overall style instead of material and stylistic elements."
+        },
+        {
+          "view_index": 2,
+          "before": "Craft a seat that reflects the material and overall style of the reference image.",
+          "after": "Craft a seat that reflects the material aesthetic and overall style of the reference image.",
+          "reason": "Retain an aesthetic-of-material request without introducing an actual material-matching requirement."
+        }
+      ],
+      "notes": "Material aesthetic and overall style remain aesthetic cues; no physical-material substitution or added luxury requirement."
+    },
+    {
+      "query_id": "01664",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please create a high-end seating concept that draws inspiration directly from this artwork, adapting its detailing approach into a sophisticated piece.",
+          "after": "Please create a premium seating concept directly inspired by this artwork, translating its detailing approach into a luxurious piece.",
+          "reason": "Retain premium concept, direct inspiration, detailing approach, and the explicitly luxurious outcome."
+        },
+        {
+          "view_index": 2,
+          "before": "Develop a premium seating concept that is inspired by this artwork, translating its detailing approach into a luxurious piece.",
+          "after": "Propose a premium seating concept that takes direct inspiration from this artwork and translates its detailing approach into a luxurious piece.",
+          "reason": "Restore direct inspiration while retaining premium seating, detailing, and luxurious result."
+        }
+      ],
+      "notes": "Premium seating concept, direct artwork inspiration, detailing approach and luxurious output all retained."
+    },
+    {
+      "query_id": "01723",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both retain living-room design inspired by this pattern; no added palette, furniture or literal-pattern requirement identified."
+    },
+    {
+      "query_id": "01724",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Maintain the living room's aesthetic as depicted in the image.",
+          "after": "Create a living room in the aesthetic of the image.",
+          "reason": "The source derives a living room from an image aesthetic; it does not assume an existing room whose style must be maintained."
+        },
+        {
+          "view_index": 2,
+          "before": "Retain the living room's visual style consistent with the image.",
+          "after": "Design a living room using the aesthetic of the image.",
+          "reason": "Restore the living-room target instead of a preservation instruction about an assumed existing room."
+        }
+      ],
+      "notes": "Terse source aesthetic-to-living-room request retained; corrections avoid assuming the image already depicts a room to maintain."
+    },
+    {
+      "query_id": "01725",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Style the living room using this pattern.",
+          "after": "Give a living room a style built around this pattern.",
+          "reason": "Preserve styling around the pattern without requiring literal application of the pattern."
+        },
+        {
+          "view_index": 2,
+          "before": "Apply this pattern to style the living room.",
+          "after": "Use this pattern as the basis for styling a living room.",
+          "reason": "Avoid adding a requirement to apply the pattern itself to the room."
+        }
+      ],
+      "notes": "Living-room styling remains based around this pattern without requiring literal placement/application of the pattern."
+    },
+    {
+      "query_id": "01726",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you suggest a design for a living room using this pattern?",
+          "after": "Could you suggest a living-room design based on this pattern?",
+          "reason": "Keep broad based-on scope rather than implying literal use of the pattern."
+        },
+        {
+          "view_index": 2,
+          "before": "What design ideas can you offer for a living room featuring this pattern?",
+          "after": "What design would you propose for a living room based on this pattern?",
+          "reason": "Remove the added requirement that the pattern visibly feature in the room."
+        }
+      ],
+      "notes": "Question requests a living-room design based on this pattern; no added visible-pattern requirement."
+    },
+    {
+      "query_id": "01727",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Maintain the color scheme and layout as seen in the image.",
+          "after": "Design a living room that preserves the image's color palette and form.",
+          "reason": "Restore the living-room target and preserve form rather than interpreting it as layout."
+        },
+        {
+          "view_index": 2,
+          "before": "Keep the color palette and design elements consistent with the picture.",
+          "after": "Create a living room while retaining the color palette and form shown in the image.",
+          "reason": "Restore the living-room target and the explicit form constraint, rather than unspecified design elements."
+        }
+      ],
+      "notes": "Living-room target, color palette and ambiguous form retained verbatim rather than interpreting form as layout."
+    },
+    {
+      "query_id": "01728",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please suggest a living-room design that incorporates this pattern's color scheme and geometric shapes into furniture, textiles, and decor.",
+          "after": "Please suggest a living-room scheme that translates this pattern's palette and geometry into furniture, textiles, and decor.",
+          "reason": "Preserve geometry and the scheme-level request without reducing geometry to shapes."
+        },
+        {
+          "view_index": 2,
+          "before": "Could you propose a living-room layout that reflects the pattern's color palette and geometric forms through furniture, textiles, and decor?",
+          "after": "Propose a living-room design using this pattern's palette and geometry in its furniture, textiles, and decor.",
+          "reason": "Preserve this-pattern binding and all three output categories without narrowing the scheme to layout."
+        }
+      ],
+      "notes": "Scheme/design retains this pattern palette and geometry translated into all three source categories: furniture, textiles, decor."
+    },
+    {
+      "query_id": "03484",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both retain this chair and a Scandinavian style/design request; no added color, material or form constraint identified."
+    },
+    {
+      "query_id": "03485",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform this chair into a Scandinavian style.",
+          "after": "Transform this chair so it is Scandinavian.",
+          "reason": "Retain the source bare Scandinavian request rather than resolving it into a specific design/style interpretation."
+        },
+        {
+          "view_index": 2,
+          "before": "Give this chair a Scandinavian design.",
+          "after": "Modify this chair to be Scandinavian.",
+          "reason": "Conservatively preserve the ambiguous source adjective and explicit chair binding."
+        }
+      ],
+      "notes": "Bare Scandinavian wording remains intentionally unresolved; this-chair binding preserved."
+    },
+    {
+      "query_id": "03486",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform the chair into a Nordic style.",
+          "after": "Transform this chair into a Nordic style.",
+          "reason": "Restore explicit this-chair reference binding while retaining Nordic."
+        },
+        {
+          "view_index": 2,
+          "before": "Alter the chair to reflect a Nordic style.",
+          "after": "Alter this chair to reflect a Nordic style.",
+          "reason": "Restore explicit this-chair binding without replacing Nordic with a different regional label."
+        }
+      ],
+      "notes": "Nordic retained as written; both corrected views keep this-chair binding."
+    },
+    {
+      "query_id": "03487",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What would this chair appear like under a Scandinavian design?",
+          "after": "How might this chair appear in a Scandinavian aesthetic?",
+          "reason": "Preserve the source aesthetic request rather than changing the noun to design."
+        },
+        {
+          "view_index": 2,
+          "before": "Could you describe how this chair would fit within a Scandinavian style?",
+          "after": "What would this chair look like with a Scandinavian aesthetic?",
+          "reason": "Retain restyling of this chair instead of asking whether it fits a surrounding style."
+        }
+      ],
+      "notes": "Both retain how this chair would look with a Scandinavian aesthetic; no fit-in-a-surrounding-room requirement."
+    },
+    {
+      "query_id": "03488",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "The chair displayed in a Scandinavian style",
+          "after": "The same chair displayed in Scandinavian style.",
+          "reason": "Restore the explicit same-chair identity constraint."
+        },
+        {
+          "view_index": 2,
+          "before": "A chair styled in a Scandinavian manner",
+          "after": "The same chair styled in a Scandinavian manner.",
+          "reason": "Replace indefinite a-chair with the required same-chair binding."
+        }
+      ],
+      "notes": "Explicit same chair retained in both corrected variants; Scandinavian style preserved."
+    },
+    {
+      "query_id": "03489",
+      "status": "pass",
+      "edits": [],
+      "notes": "Item in the image and its overall form/general shape retained; no inferred chair category added."
+    },
+    {
+      "query_id": "04279",
+      "status": "pass",
+      "edits": [],
+      "notes": "Brown applies to watch face and tan to leather strap in both; material and attribute-role bindings preserved."
+    },
+    {
+      "query_id": "04280",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "brown dial on a tan leather strap",
+          "after": "A brown dial paired with a tan leather strap.",
+          "reason": "Preserve the two attribute-role bindings without adding an on-the-strap spatial relation."
+        }
+      ],
+      "notes": "Brown dial and tan leather strap retained; corrected second view avoids adding a spatial mounting relation."
+    },
+    {
+      "query_id": "04281",
+      "status": "pass",
+      "edits": [],
+      "notes": "Brown dial and tan leather strap preserved with no attribute-role swap or extra constraints."
+    },
+    {
+      "query_id": "04282",
+      "status": "pass",
+      "edits": [],
+      "notes": "Brown dial, tan leather band, and requested modification preserved in both views."
+    },
+    {
+      "query_id": "04283",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "The identical watch, featuring a brown dial and a tan leather strap.",
+          "after": "The same watch featuring a brown dial and a tan leather strap.",
+          "reason": "Retain the explicit same-watch wording without strengthening it to identical."
+        }
+      ],
+      "notes": "Same-watch binding and both color/material roles retained; no stronger identical-object wording required."
+    },
+    {
+      "query_id": "04284",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please recolor the dial to brown and switch the strap to a tan shade, keeping all other details unchanged.",
+          "after": "Please recolor only the dial to brown and change the strap to tan, keeping all other details untouched.",
+          "reason": "Retain only, the two color-role bindings, and the untouched-details constraint."
+        },
+        {
+          "view_index": 2,
+          "before": "Please change the dial to brown and update the strap to a tan shade, ensuring no other details are altered.",
+          "after": "Please change only the dial to brown and recolor the strap a tan shade, leaving every other detail unchanged.",
+          "reason": "Retain the source only modifier and unchanged remainder without introducing a strap material."
+        }
+      ],
+      "notes": "Only-dial modifier, brown dial, tan strap, and untouched remaining details retained; no leather material inferred."
+    },
+    {
+      "query_id": "04662",
+      "status": "pass",
+      "edits": [],
+      "notes": "These boots and Western night-out styling retained; no person, bar or gender requirement introduced."
+    },
+    {
+      "query_id": "04663",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "these boots have a Western night look.",
+          "after": "A Western night look with these boots.",
+          "reason": "Retain the terse target-look request rather than asserting that the current boots already have that look."
+        },
+        {
+          "view_index": 2,
+          "before": "the boots exhibit a Western night aesthetic.",
+          "after": "A Western night aesthetic featuring these boots.",
+          "reason": "Keep explicit these-boots binding and avoid a factual description of their current state."
+        }
+      ],
+      "notes": "Terse Western-night-look request retained with these boots; corrections avoid describing their already-existing aesthetic."
+    },
+    {
+      "query_id": "04664",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What outfit should I pair with these boots for a Western bar?",
+          "after": "How could these boots be worn to a Western bar?",
+          "reason": "Preserve wearing these boots to the specified bar without adding a required outfit category."
+        },
+        {
+          "view_index": 2,
+          "before": "How can I style these boots for a Western bar setting?",
+          "after": "What is a way to wear these boots to a Western bar?",
+          "reason": "Preserve the occasion without introducing a visible bar-setting requirement."
+        }
+      ],
+      "notes": "Wearing these boots to a Western bar retained without adding a visible bar background or an outfit-only restriction."
+    },
+    {
+      "query_id": "04665",
+      "status": "pass",
+      "edits": [],
+      "notes": "Outfit/attire/ensemble paired with these boots for a Western night out retained; no gender/scene additions."
+    },
+    {
+      "query_id": "04666",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Display a person wearing those boots for a Western-themed evening outing.",
+          "after": "Display someone wearing these boots for a Western-themed night out.",
+          "reason": "Preserve these boots and night-out timing instead of those boots and an evening outing."
+        },
+        {
+          "view_index": 2,
+          "before": "Present a model sporting those boots for a Western-themed night out.",
+          "after": "Show a person wearing these boots for a Western-themed night out.",
+          "reason": "Do not narrow someone to a model; preserve the explicit boots binding and wearing condition."
+        }
+      ],
+      "notes": "Someone/person wearing these boots and Western-themed night out retained; model-only and evening-only changes removed."
+    },
+    {
+      "query_id": "04667",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I'd like some styling suggestions that match these boots for a Western-themed evening.",
+          "after": "I'd like styling suggestions that coordinate these boots for a Western night out.",
+          "reason": "Retain coordination, these boots, and a night out instead of a generic themed evening."
+        },
+        {
+          "view_index": 2,
+          "before": "Could you suggest outfits that complement these boots for a Western night out?",
+          "after": "Could you suggest styling ideas that coordinate these boots for a Western night out?",
+          "reason": "Retain broad styling ideas rather than limiting the request to outfits."
+        }
+      ],
+      "notes": "Broad styling ideas coordinated with these boots for a Western night out retained; no outfit-only or generic-evening interpretation."
+    },
+    {
+      "query_id": "06359",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform the jacket into a plain denim style, removing the shearling trim.",
+          "after": "Transform the jacket into a plain denim jacket, removing the shearling trim.",
+          "reason": "Keep the explicit denim-jacket target rather than a denim-like style."
+        }
+      ],
+      "notes": "Simple/plain/basic denim jacket and removal of shearling trim retained; first view restored from style to jacket."
+    },
+    {
+      "query_id": "06360",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "denim jacket made of plain fabric without shearling lining",
+          "after": "A plain denim jacket with no shearling.",
+          "reason": "Preserve absence of shearling anywhere rather than only in the lining; remove added plain-fabric interpretation."
+        }
+      ],
+      "notes": "Plain denim jacket without shearling retained globally, not just absence of a lining."
+    },
+    {
+      "query_id": "06361",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "change the jacket to a simple denim style without shearling",
+          "after": "Change the jacket to a simple denim one without shearling.",
+          "reason": "Retain the denim-one target rather than resolving the change to a denim style."
+        }
+      ],
+      "notes": "Basic/simple/plain denim-one/version target and no shearling retained; no added wash, color or trucker look."
+    },
+    {
+      "query_id": "06362",
+      "status": "pass",
+      "edits": [],
+      "notes": "Jacket in the photo, plain/simple denim style, and absence of shearling retained; source style ambiguity remains."
+    },
+    {
+      "query_id": "06363",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "display the identical jacket silhouette from the image, but with a sleek denim design without any shearling trim.",
+          "after": "display the same jacket silhouette from the image, but as a clean denim design without shearling trim.",
+          "reason": "Retain same silhouette and clean denim design instead of introducing sleekness."
+        },
+        {
+          "view_index": 2,
+          "before": "present the same jacket silhouette as seen in the image, featuring a clean denim style devoid of shearling trim.",
+          "after": "present the same jacket silhouette from the image as a clean denim design with no shearling trim.",
+          "reason": "Preserve the ambiguous clean-denim-design noun phrase rather than substituting style."
+        }
+      ],
+      "notes": "Same jacket silhouette, image binding, clean denim design and no shearling trim retained; no added sleekness."
+    },
+    {
+      "query_id": "06364",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I would like a jacket similar to the one in the image, maintaining the denim wash but eliminating all shearling elements to achieve a straightforward trucker style.",
+          "after": "I would like a version of the jacket in the image that keeps its denim wash, removes all shearling details, and has a simple trucker look.",
+          "reason": "Retain a version of the reference jacket, its denim wash, all-shearling removal, and simple trucker look."
+        },
+        {
+          "view_index": 2,
+          "before": "I prefer a jacket that mirrors the denim wash seen in the image, but with no shearling details included, aiming for a classic trucker appearance.",
+          "after": "Give me a version of the jacket from the image that retains the denim wash and removes all shearling details for a simple trucker look.",
+          "reason": "Restore source-jacket binding and simple trucker look; remove the added classic qualifier."
+        }
+      ],
+      "notes": "Version of reference jacket, retained denim wash, removal of all shearling details and simple trucker look retained."
+    },
+    {
+      "query_id": "06425",
+      "status": "pass",
+      "edits": [],
+      "notes": "Hair/pattern binding and simple buzz cut preserved; elimination of finger-wave pattern retained; no color added."
+    },
+    {
+      "query_id": "06426",
+      "status": "pass",
+      "edits": [],
+      "notes": "Simple/basic/straightforward lavender buzz cut with no finger waves retained; no quantity or spatial scope added."
+    },
+    {
+      "query_id": "06427",
+      "status": "pass",
+      "edits": [],
+      "notes": "Hair in photo/picture/image and plain/simple buzzcut without waves retained; no lavender constraint added."
+    },
+    {
+      "query_id": "06428",
+      "status": "pass",
+      "edits": [],
+      "notes": "Uniform/consistent buzz cut and image hairstyle binding retained; any/all finger-wave removal preserves absence under negation. Lexical equivalence remains an AI judgment."
+    },
+    {
+      "query_id": "06429",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform the sculpted finger wave pattern in the image into a uniform lavender buzz cut across the entire area.",
+          "after": "Replace the sculpted finger wave pattern in the picture with a uniform lavender buzz cut all over.",
+          "reason": "Retain the explicit all-over scope rather than an unspecified entire area."
+        },
+        {
+          "view_index": 2,
+          "before": "Substitute the intricate sculpted finger wave pattern in the photo with a consistent lavender buzz cut throughout.",
+          "after": "Substitute the sculpted finger wave pattern in the photo with a consistent lavender buzz cut all over.",
+          "reason": "Remove added intricate adjective and preserve all-over scope."
+        }
+      ],
+      "notes": "Sculpted finger-wave replacement, lavender buzz cut and all-over spatial scope retained; added intricate descriptor removed."
+    },
+    {
+      "query_id": "06430",
+      "status": "pass",
+      "edits": [],
+      "notes": "Hair in image, finger-wave-texture removal, neat/clean/tidy uniform/even buzz cut and lavender retained."
+    },
+    {
+      "query_id": "07529",
+      "status": "pass",
+      "edits": [],
+      "notes": "Gem-covered nails receive an increase in rhinestone encrustation; no full-coverage or all-nails requirement added."
+    },
+    {
+      "query_id": "07530",
+      "status": "pass",
+      "edits": [],
+      "notes": "Increased rhinestones remain limited to the gem accent nails; no other nail subset or color requirement introduced."
+    },
+    {
+      "query_id": "07531",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Enhance the density of the rhinestone accents on the nails.",
+          "after": "Make the rhinestone accent nails still denser and fully blinged.",
+          "reason": "Retain the accent-nail subset, comparative density, and fully-blinged goal."
+        },
+        {
+          "view_index": 2,
+          "before": "Fully cover the nails with rhinestones for maximum bling.",
+          "after": "Make the rhinestone accent nails even denser, giving those accent nails a fully blinged look.",
+          "reason": "Do not expand accent-nail modification to all nails; retain increased density and fully-blinged result."
+        }
+      ],
+      "notes": "Rhinestone accent-nail subset, increased density and fully-blinged goal retained without expanding to all nails."
+    },
+    {
+      "query_id": "07532",
+      "status": "pass",
+      "edits": [],
+      "notes": "Gem-covered nails and heavier rhinestone coverage/density retained; no added total-coverage condition."
+    },
+    {
+      "query_id": "07533",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Boost the rhinestone density on the jeweled accent nails until they seem fully covered.",
+          "after": "Boost the rhinestone coverage on the jeweled accent nails until they look packed.",
+          "reason": "Keep the packed target without strengthening it to complete coverage."
+        }
+      ],
+      "notes": "Jeweled accent nails and increase until packed retained; full-coverage strengthening removed from second view."
+    },
+    {
+      "query_id": "07534",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I desire variations of the manicure featuring accent nails with highly saturated rhinestones for a more densely encrusted appearance.",
+          "after": "I would like versions of the manicure in which the gem-covered accent nails are saturated with rhinestones for a fuller encrusted look.",
+          "reason": "Saturation applies to rhinestone coverage on gem-covered accent nails, not to rhinestone color/intensity."
+        },
+        {
+          "view_index": 2,
+          "before": "I would like alternate versions of the manicure with accent nails adorned by densely saturated rhinestones for a fuller encrusted effect.",
+          "after": "Give me manicure versions whose gem-covered accent nails are saturated with rhinestones for a fuller encrusted look.",
+          "reason": "Restore gem-covered accent-nail binding and correct the shifted saturation scope."
+        }
+      ],
+      "notes": "Manicure versions retain gem-covered accent nails saturated with rhinestones for fuller encrustation; saturation scope corrected."
+    }
+  ]
+}

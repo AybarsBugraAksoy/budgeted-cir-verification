@@ -1,0 +1,367 @@
+{
+  "all_reviews_closed_before_scoring": true,
+  "analysis_plan": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/analysis_plan.json",
+    "sha256": "53b2c6bc1eb53f30ab9597751654c9cea75530da43679094408ae8b335429d16"
+  },
+  "closed_utc": "2026-11-21T20:53:24.413783+00:00",
+  "development_inputs_used": false,
+  "expected_judgments": 46440,
+  "heldout_inputs_used": true,
+  "input_count": 774,
+  "protocol": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/protocol.json",
+    "sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46"
+  },
+  "review_rubric": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/research/heldout_review_rubric.md",
+    "sha256": "e241456c970e92db10891b6733f7b022374fae70e61663226531c808a3cf6d36"
+  },
+  "rewrite_strings": 1548,
+  "scope": "Frozen source-only AI-assisted text review; no independent semantic certification or automatic-deployment claim",
+  "score_artifacts_present_when_closed": false,
+  "shard_count": 8,
+  "shard_plan": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shards.json",
+    "sha256": "70cd762837d81a6efde938ec4ca703d5cd50a2d00dc406c610442f2fd9a86914"
+  },
+  "shards": [
+    {
+      "decisions": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/review_decisions.json",
+        "sha256": "e56eb02c82951f6fb4d9d766891f343a1d829b859b86bf801851f519013b4ed3"
+      },
+      "generation_attempts": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/generated_rewrites.jsonl.attempts.jsonl",
+        "sha256": "4c5fb7f49070cd26258b5a140a571f2fd4af36b03b42cad9bce5a20c11cb9d20"
+      },
+      "generation_journal": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/generated_rewrites.jsonl.judgments.jsonl",
+        "sha256": "ee60c087f9912590324fc53ffe3d9eedee9095dbd0e949c03e94003488bd0b2c"
+      },
+      "generation_provenance": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/generated_rewrites.jsonl.provenance.json",
+        "sha256": "0caf10a28588081ff9fb492ac5a55b939f7f3cb02114e77358290b54b65026d6"
+      },
+      "generation_summary": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/generated_rewrites.jsonl.summary.json",
+        "sha256": "0a4c72629a3f582aca38f171cca2cde8d680412092bb719db6e8ce04adac1ce2"
+      },
+      "input_count": 102,
+      "shard_id": 0,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/generated_rewrites.jsonl",
+          "sha256": "aa3dbc12224f39a9ab47030fc7b38a94e63780a77148825759969ee79557d6b2"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/inputs.jsonl",
+          "sha256": "7472822d2bd8a327a51f9a5f1335b758a4bc8374db06edb50cbd8a43d0deef29"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/reviewed_rewrites.jsonl",
+          "sha256": "a8f80b968f678a4dbe04927b796e9555a8798058e192984fc1ff84714e604699"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/rewrite_review.json",
+          "sha256": "ad99a6d3170f346a386212ee7e20eaaecdf5d897d7ce7d0caa54c45228609417"
+        }
+      }
+    },
+    {
+      "decisions": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_1/review_decisions.json",
+        "sha256": "2e1674e0c3e276a630109e7f3b2c3cdf1e49d7b76d844170d1045034eaa855b5"
+      },
+      "generation_attempts": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_1/generated_rewrites.jsonl.attempts.jsonl",
+        "sha256": "213f9c58b58eb7fe4da926e87031c9a9b4c36b1480ca9d10bfc8801e1fa03d8c"
+      },
+      "generation_journal": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_1/generated_rewrites.jsonl.judgments.jsonl",
+        "sha256": "47e5a055b2e13e8b47d5d53e2b4dbde929e336aa035a712e3c9650852c0ab689"
+      },
+      "generation_provenance": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_1/generated_rewrites.jsonl.provenance.json",
+        "sha256": "8b4a673130617ebceadecfac6371c1d8198ea60c2d95b557f676a8aab140b4ab"
+      },
+      "generation_summary": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_1/generated_rewrites.jsonl.summary.json",
+        "sha256": "17937eaeaa5a4e30fd1873ac1a761fdee3e29e8239692102d91a611113b6cd03"
+      },
+      "input_count": 96,
+      "shard_id": 1,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_1/generated_rewrites.jsonl",
+          "sha256": "5b532ddde15e007bd6469b768e44f608136c3fb4e8b9c24512244799a1ccec3f"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_1/inputs.jsonl",
+          "sha256": "7bcdf613b48e3a34555e3b120212173327c31d5b20960c2a9da2f75480a01295"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_1/reviewed_rewrites.jsonl",
+          "sha256": "50d8ecf33f505fa144e992eadf5f70b9646fcd938fa25c1826a3f4030b48a4ff"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_1/rewrite_review.json",
+          "sha256": "759b5be42b91f392964a99d54dda3f2feae9b65d4bdcbdb0b86d20ecff40061f"
+        }
+      }
+    },
+    {
+      "decisions": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/review_decisions.json",
+        "sha256": "0b9ef5c3bc73276539acba1e2ba4257bb5c9f11d765a86816462a58a004939f2"
+      },
+      "generation_attempts": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/generated_rewrites.jsonl.attempts.jsonl",
+        "sha256": "2c44e74fe506ae0faa88047924cca15ca190fe72b8dbf660b074a4cfbd84fd14"
+      },
+      "generation_journal": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/generated_rewrites.jsonl.judgments.jsonl",
+        "sha256": "e6f776778aa7e25c4de6c0ae0f14fa1ec045a08e9c2aa42f4cd189f3c42fc35a"
+      },
+      "generation_provenance": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/generated_rewrites.jsonl.provenance.json",
+        "sha256": "94deabedef399d46f64b7f5883715fe09296f9a76a7ebc5e17337d947d9a702b"
+      },
+      "generation_summary": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/generated_rewrites.jsonl.summary.json",
+        "sha256": "1b8f12b4b7b78c1ceb8a2e32c57eda2fde2f017de8f2875f91aa161294ac1a70"
+      },
+      "input_count": 96,
+      "shard_id": 2,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/generated_rewrites.jsonl",
+          "sha256": "8409b9b0a7d6a4f22244ad4cd8907374252340897f19eb2bd4fb8f7eb338fbc8"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/inputs.jsonl",
+          "sha256": "60cf73f5e99eea3438d97e254d446fc680e7111b64eb2452248b89cb766bd40a"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/reviewed_rewrites.jsonl",
+          "sha256": "fd49de3ca64971e3d9702bbe45dda31b4d2180ab6f157f6ce06ec95222a38518"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/rewrite_review.json",
+          "sha256": "c6c0a21b98a4483d9638ba07364187adb3c93ff07265dc00143d29ef22ebd570"
+        }
+      }
+    },
+    {
+      "decisions": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/review_decisions.json",
+        "sha256": "863599de4c28b1e2da8496076985078ac5c1aa50ff000d1256bc09c597806021"
+      },
+      "generation_attempts": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/generated_rewrites.jsonl.attempts.jsonl",
+        "sha256": "5ce0d6b04d4002df9429be72d822b3cbcb03f761272deee455da125f1f4a8dd8"
+      },
+      "generation_journal": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/generated_rewrites.jsonl.judgments.jsonl",
+        "sha256": "0e9251c9175376794024110368929709338eb93a7bd383b7627b6b21039126f2"
+      },
+      "generation_provenance": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/generated_rewrites.jsonl.provenance.json",
+        "sha256": "72381f528c60e973e0481a77ae6b9689382b464e3350791bc7157b575aeb72e2"
+      },
+      "generation_summary": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/generated_rewrites.jsonl.summary.json",
+        "sha256": "3ba20df56bb037dd4d6f6c6588eb9a5500d8180f082a03f16c78e3ce322c137b"
+      },
+      "input_count": 96,
+      "shard_id": 3,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/generated_rewrites.jsonl",
+          "sha256": "94274d5d21f5bad3dc642494bb9f7298a349da7f5c41a16b73ab3c79ae175c9e"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/inputs.jsonl",
+          "sha256": "e88ee084c33e7d246668c8506a8589769db3883584b03303f4cb290e2705954f"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/reviewed_rewrites.jsonl",
+          "sha256": "ae8d087a4ba1996bf786f8d84813a4328c32e6fd20a40897487b68f18038a4bf"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/rewrite_review.json",
+          "sha256": "69dbde7006e867b821a73328d41bf124c2b29522b7e0a9a775e447b5075860b9"
+        }
+      }
+    },
+    {
+      "decisions": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/review_decisions.json",
+        "sha256": "7141cf6669d03b7a20892191424b515e7c486339179ffacf9763b2bab0218fca"
+      },
+      "generation_attempts": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/generated_rewrites.jsonl.attempts.jsonl",
+        "sha256": "a046ebbc72c7596821f74de692d6ad4b56628e999058460954c1c731b70dd9f8"
+      },
+      "generation_journal": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/generated_rewrites.jsonl.judgments.jsonl",
+        "sha256": "538b4b6c80ab4d991d02e0b7ef6ec02da0f345a158c58448ff4b4f3c4ae31680"
+      },
+      "generation_provenance": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/generated_rewrites.jsonl.provenance.json",
+        "sha256": "de3c42d1425c783ebe25ad1a31d6104d32154da15d1c809b3af729b413c3b7b1"
+      },
+      "generation_summary": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/generated_rewrites.jsonl.summary.json",
+        "sha256": "b2d0c1b4ad6283d2c0750693f92420d769a3ee70e23f76cc22411db8e3f03ed4"
+      },
+      "input_count": 96,
+      "shard_id": 4,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/generated_rewrites.jsonl",
+          "sha256": "854b555703ccc4f6ad7bf7255b37fbcac9a3d29eadca55baaf81313dc33f17e9"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/inputs.jsonl",
+          "sha256": "58ad5e34220c1c182de091877a2ed8488b29f5a3b57b679894b437cf8be1eec8"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/reviewed_rewrites.jsonl",
+          "sha256": "e887e1737ed7acae3185e26c60145f5ff784d3e4f850dc2e40a91eeeee326903"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/rewrite_review.json",
+          "sha256": "eae510bfa3d1f411694a7922cffb5fa5abfe83dff4a0060dee1a7c4e3237299d"
+        }
+      }
+    },
+    {
+      "decisions": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_5/review_decisions.json",
+        "sha256": "9ed653353fe6c215d6d0bf5aeff17d5d0a8da662d3f186adb4b810ba1c10151f"
+      },
+      "generation_attempts": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_5/generated_rewrites.jsonl.attempts.jsonl",
+        "sha256": "940924cd723e80a529bee2b0ce3b579772401f14e2fcdc80746671d617a8d3a2"
+      },
+      "generation_journal": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_5/generated_rewrites.jsonl.judgments.jsonl",
+        "sha256": "e6624957d82a9c90619a93c294b6f5939e9abc6d052f22bd4d19effd4f43b320"
+      },
+      "generation_provenance": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_5/generated_rewrites.jsonl.provenance.json",
+        "sha256": "81cd6917ab837fbe6d8b009f9601fa071e35f4db2c6b830e81c4c463d14350c7"
+      },
+      "generation_summary": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_5/generated_rewrites.jsonl.summary.json",
+        "sha256": "360779f417ec7c0fa3d5084ca7ae066529bb90037ec9eb6772671eede8e3a15d"
+      },
+      "input_count": 96,
+      "shard_id": 5,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_5/generated_rewrites.jsonl",
+          "sha256": "ca3c19aa1acdd6b0dae863165b8a9f9a5562378f4433b34dae9c07e678e2e6cb"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_5/inputs.jsonl",
+          "sha256": "79ca6034c69cb974054e50e5266aeb576e5264be0dd34a0a3e00e726be3e9615"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_5/reviewed_rewrites.jsonl",
+          "sha256": "2ab52016de3bef0258fd4352f41287556bc6fce0207a4b0b00353df4833b756c"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_5/rewrite_review.json",
+          "sha256": "e313ed436d14b69d0a781e9c234912ed0cb9c0193944e3e97403e641d6133cc1"
+        }
+      }
+    },
+    {
+      "decisions": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_6/review_decisions.json",
+        "sha256": "244d3cb049a5b4d65538f9942739166f26937f3b3baffdbe6021bef4f633b698"
+      },
+      "generation_attempts": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_6/generated_rewrites.jsonl.attempts.jsonl",
+        "sha256": "408d37253478deb7adaae01cb46e09b838ef28d5c0582653a87cb984b6dcf41f"
+      },
+      "generation_journal": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_6/generated_rewrites.jsonl.judgments.jsonl",
+        "sha256": "da27659de2cf18d2546e508b98a75b95a01e547420e959c38881b27ac7aadfbe"
+      },
+      "generation_provenance": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_6/generated_rewrites.jsonl.provenance.json",
+        "sha256": "72ed3360de9a096f264ee4eefb8ea7fde2ced6a1dd26939743edc68845bbb350"
+      },
+      "generation_summary": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_6/generated_rewrites.jsonl.summary.json",
+        "sha256": "c414b3ba07ea5e5117bef99db36d0173a25e6d0eb3dc6193db7c5349d32021e8"
+      },
+      "input_count": 96,
+      "shard_id": 6,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_6/generated_rewrites.jsonl",
+          "sha256": "ce458c5ee4178c38b95cf8d3d08496cf30696119f825bfd87f2f4cfab863fdf2"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_6/inputs.jsonl",
+          "sha256": "0d4d73c25bf1a5423dbebdf89e6c80a31394ab82bab6cf41196c63d6baa8d9b1"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_6/reviewed_rewrites.jsonl",
+          "sha256": "518f2b099101fbc0ad9a216c8357801a0dc9be2468b7b889ae7b9b9ac6e13148"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_6/rewrite_review.json",
+          "sha256": "8b2579a549bfc8650063d5a6dc00475b7574a6d13063ca22ac49bd58e03a28b4"
+        }
+      }
+    },
+    {
+      "decisions": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_7/review_decisions.json",
+        "sha256": "44f23084783ce0d28c60870bd58285fd9761fcd28566ee5287256f4aa5315802"
+      },
+      "generation_attempts": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_7/generated_rewrites.jsonl.attempts.jsonl",
+        "sha256": "6dd8a23ffe4fe0e0282879484cbf0863163cdcae02fed9d6fafc4f377fa7cecb"
+      },
+      "generation_journal": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_7/generated_rewrites.jsonl.judgments.jsonl",
+        "sha256": "55fc32c91d6166fb846e11d6fa08f1577783d31c3c6ded340876d8bae908846e"
+      },
+      "generation_provenance": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_7/generated_rewrites.jsonl.provenance.json",
+        "sha256": "d98baf38936c9ee6bbdf7963dc8a68bc005d4f71b4e6eb3538053cc7f8e769bb"
+      },
+      "generation_summary": {
+        "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_7/generated_rewrites.jsonl.summary.json",
+        "sha256": "aebc9a7fc1320f851f047942c0a330a5ba090b0806d02c8603c2000143696ed7"
+      },
+      "input_count": 96,
+      "shard_id": 7,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_7/generated_rewrites.jsonl",
+          "sha256": "b44ba9dc56e7b2b89a4324f7bf7c5b4f40ac6c091f062f904ece93b7a7cb0d97"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_7/inputs.jsonl",
+          "sha256": "59831148d9ab68d744fa364f9c695fc8f04a3eb4f9edc1fd85f3c904b9fce2eb"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_7/reviewed_rewrites.jsonl",
+          "sha256": "bb5b12e9a6ae384877f0b01ecc7cdd4a861ebf02d6734139d863c5866d9eb5a8"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_7/rewrite_review.json",
+          "sha256": "a8a4166db06620c3372c6bff925fde34ed21180790c3d67eaee940269f8933d4"
+        }
+      }
+    }
+  ],
+  "split": "heldout"
+}

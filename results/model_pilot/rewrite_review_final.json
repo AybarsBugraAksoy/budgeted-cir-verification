@@ -1,0 +1,268 @@
+{
+  "reviewed_utc": "2026-11-21T04:05:19.836444+00:00",
+  "reviewer": "AI research assistant, not independent group/human certification",
+  "scope": "controlled reviewed-paraphrase allocation diagnostic; not fully automatic end-to-end CIR",
+  "source_generation_file": "results/model_pilot/generated_rewrites_v2.jsonl",
+  "source_generation_sha256": "39233a91a67005abcc53d434f62646fa95771fd394634794173423d4a89c2ca1",
+  "scored_rewrite_file": "results/model_pilot/reviewed_rewrites_final.jsonl",
+  "source_sha256": "6741efb823a0519606f34c51a09ae0f839d207c103bc0b15ecdfba631c3db7ba",
+  "inputs_reviewed": 12,
+  "rewrites_reviewed": 24,
+  "rewrites_edited": 12,
+  "passed_for_diagnostic_scoring": true,
+  "original_generations_preserved": true,
+  "reviews": [
+    {
+      "query_id": "03166",
+      "instruction": "Turn this object into a bamboo design",
+      "source_model_rewrites": [
+        "Transform this item into a bamboo-inspired design.",
+        "Modify this object to have a bamboo-like appearance."
+      ],
+      "scored_rewrites": [
+        "Transform this object into a bamboo design.",
+        "Modify this object into a bamboo design."
+      ],
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Modify this object to have a bamboo-like appearance.",
+          "after": "Modify this object into a bamboo design.",
+          "reason": "Conservatively preserve ambiguous design rather than narrowing it to appearance."
+        },
+        {
+          "view_index": 1,
+          "before": "Transform this item into a bamboo-inspired design.",
+          "after": "Transform this object into a bamboo design.",
+          "reason": "Second-review refinement: preserve ambiguous bamboo design without inspired qualifier."
+        }
+      ],
+      "passed_for_controlled_diagnostic": true
+    },
+    {
+      "query_id": "03167",
+      "instruction": "make this chime from bamboo",
+      "source_model_rewrites": [
+        "create a chime using bamboo",
+        "construct a chime out of bamboo"
+      ],
+      "scored_rewrites": [
+        "Create this chime using bamboo.",
+        "Construct this chime out of bamboo."
+      ],
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "create a chime using bamboo",
+          "after": "Create this chime using bamboo.",
+          "reason": "Retain this-reference binding."
+        },
+        {
+          "view_index": 2,
+          "before": "construct a chime out of bamboo",
+          "after": "Construct this chime out of bamboo.",
+          "reason": "Retain this-reference binding."
+        }
+      ],
+      "passed_for_controlled_diagnostic": true
+    },
+    {
+      "query_id": "03168",
+      "instruction": "Turn these chimes into a bamboo design",
+      "source_model_rewrites": [
+        "Transform these chimes into a bamboo-inspired design.",
+        "Modify these chimes to resemble a bamboo design."
+      ],
+      "scored_rewrites": [
+        "Transform these chimes into a bamboo design.",
+        "Give these chimes a bamboo design."
+      ],
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform these chimes into a bamboo-inspired design.",
+          "after": "Transform these chimes into a bamboo design.",
+          "reason": "Second-review refinement: preserve ambiguous bamboo design without inspired qualifier."
+        },
+        {
+          "view_index": 2,
+          "before": "Modify these chimes to resemble a bamboo design.",
+          "after": "Give these chimes a bamboo design.",
+          "reason": "Second-review refinement: preserve ambiguous bamboo design without resemble qualifier."
+        }
+      ],
+      "passed_for_controlled_diagnostic": true
+    },
+    {
+      "query_id": "03169",
+      "instruction": "Can you convert this item to a bamboo style?",
+      "source_model_rewrites": [
+        "Could we transform this item into a bamboo-inspired style?",
+        "Is it possible to give this item a bamboo aesthetic?"
+      ],
+      "scored_rewrites": [
+        "Could we transform this item into a bamboo-inspired style?",
+        "Is it possible to give this item a bamboo aesthetic?"
+      ],
+      "edits": [],
+      "passed_for_controlled_diagnostic": true
+    },
+    {
+      "query_id": "03170",
+      "instruction": "Show the same wind chime rendered with bamboo materials",
+      "source_model_rewrites": [
+        "Render the wind chime using bamboo materials.",
+        "Create a wind chime with bamboo materials."
+      ],
+      "scored_rewrites": [
+        "Render the same wind chime using bamboo materials.",
+        "Create a version of the same wind chime with bamboo materials."
+      ],
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Render the wind chime using bamboo materials.",
+          "after": "Render the same wind chime using bamboo materials.",
+          "reason": "Retain explicit same-object constraint."
+        },
+        {
+          "view_index": 2,
+          "before": "Create a wind chime with bamboo materials.",
+          "after": "Create a version of the same wind chime with bamboo materials.",
+          "reason": "Retain explicit same-object constraint."
+        }
+      ],
+      "passed_for_controlled_diagnostic": true
+    },
+    {
+      "query_id": "03171",
+      "instruction": "Please transform the depicted wind chime so its components are crafted from bamboo",
+      "source_model_rewrites": [
+        "Please modify the wind chime so that each component is made of bamboo.",
+        "Please adjust the wind chime by ensuring all its parts are crafted from bamboo."
+      ],
+      "scored_rewrites": [
+        "Please modify the depicted wind chime so its components are made of bamboo.",
+        "Please adjust the depicted wind chime so its components are crafted using bamboo."
+      ],
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please modify the wind chime so that each component is made of bamboo.",
+          "after": "Please modify the depicted wind chime so its components are made of bamboo.",
+          "reason": "Retain depicted-reference binding and avoid introducing each-component quantification."
+        },
+        {
+          "view_index": 2,
+          "before": "Please adjust the wind chime by ensuring all its parts are crafted from bamboo.",
+          "after": "Please adjust the depicted wind chime so its components are crafted using bamboo.",
+          "reason": "Retain depicted-reference binding and avoid introducing all-parts quantification."
+        }
+      ],
+      "passed_for_controlled_diagnostic": true
+    },
+    {
+      "query_id": "06425",
+      "instruction": "Remove the finger wave pattern, make the hair a simple buzz cut.",
+      "source_model_rewrites": [
+        "Eliminate the finger wave pattern and give the hair a straightforward buzz cut.",
+        "Take out the finger wave pattern and switch to a basic buzz cut."
+      ],
+      "scored_rewrites": [
+        "Eliminate the finger wave pattern and give the hair a straightforward buzz cut.",
+        "Take out the finger wave pattern and switch to a basic buzz cut."
+      ],
+      "edits": [],
+      "passed_for_controlled_diagnostic": true
+    },
+    {
+      "query_id": "06426",
+      "instruction": "simple lavender buzz cut no finger waves",
+      "source_model_rewrites": [
+        "a straightforward lavender buzz cut without finger waves",
+        "a basic lavender buzz cut without finger waves"
+      ],
+      "scored_rewrites": [
+        "a straightforward lavender buzz cut without finger waves",
+        "a basic lavender buzz cut without finger waves"
+      ],
+      "edits": [],
+      "passed_for_controlled_diagnostic": true
+    },
+    {
+      "query_id": "06427",
+      "instruction": "Change the hair in the photo to a plain buzzcut without waves",
+      "source_model_rewrites": [
+        "Alter the hairstyle in the picture to a simple buzzcut with no waves.",
+        "Modify the hair in the image to a straightforward buzzcut without any waves."
+      ],
+      "scored_rewrites": [
+        "Alter the hairstyle in the picture to a simple buzzcut with no waves.",
+        "Modify the hair in the image to a straightforward buzzcut without any waves."
+      ],
+      "edits": [],
+      "passed_for_controlled_diagnostic": true
+    },
+    {
+      "query_id": "06428",
+      "instruction": "Can you make the hairstyle from the image a uniform buzz cut without finger waves?",
+      "source_model_rewrites": [
+        "Can you transform the hairstyle in the image into a consistent buzz cut, eliminating any finger waves?",
+        "Would it be possible to give the hairstyle in the image a uniform buzz cut, removing all finger waves?"
+      ],
+      "scored_rewrites": [
+        "Can you transform the hairstyle in the image into a consistent buzz cut, eliminating any finger waves?",
+        "Would it be possible to give the hairstyle in the image a uniform buzz cut, removing all finger waves?"
+      ],
+      "edits": [],
+      "passed_for_controlled_diagnostic": true
+    },
+    {
+      "query_id": "06429",
+      "instruction": "Replace the sculpted finger wave pattern in the picture with an even lavender buzz cut all over",
+      "source_model_rewrites": [
+        "Transform the sculpted finger wave pattern in the image into a uniform lavender buzz cut across the entire area.",
+        "Substitute the intricate sculpted finger wave pattern in the photo with a consistent lavender buzz cut throughout."
+      ],
+      "scored_rewrites": [
+        "Replace the sculpted finger wave pattern in the picture with a uniform lavender buzz cut all over.",
+        "Substitute the sculpted finger wave pattern in the photo with a consistent lavender buzz cut all over."
+      ],
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform the sculpted finger wave pattern in the image into a uniform lavender buzz cut across the entire area.",
+          "after": "Replace the sculpted finger wave pattern in the picture with a uniform lavender buzz cut all over.",
+          "reason": "Conservative cleanup: retain original spatial scope rather than vague entire area."
+        },
+        {
+          "view_index": 2,
+          "before": "Substitute the intricate sculpted finger wave pattern in the photo with a consistent lavender buzz cut throughout.",
+          "after": "Substitute the sculpted finger wave pattern in the photo with a consistent lavender buzz cut all over.",
+          "reason": "Conservative cleanup: remove added intricate adjective and retain original all-over scope."
+        }
+      ],
+      "passed_for_controlled_diagnostic": true
+    },
+    {
+      "query_id": "06430",
+      "instruction": "Transform the hair shown in the provided image by removing the finger wave texture and rendering it as a neat, uniform lavender buzz cut",
+      "source_model_rewrites": [
+        "Modify the hair in the image to eliminate the finger wave texture and give it a clean, consistent lavender buzz cut.",
+        "Alter the hair in the image by taking away the finger wave texture and presenting it as a tidy, even lavender buzz cut."
+      ],
+      "scored_rewrites": [
+        "Modify the hair in the image to eliminate the finger wave texture and give it a clean, consistent lavender buzz cut.",
+        "Alter the hair in the image by taking away the finger wave texture and presenting it as a tidy, even lavender buzz cut."
+      ],
+      "edits": [],
+      "passed_for_controlled_diagnostic": true
+    }
+  ],
+  "limitations": [
+    "Editor had project context; this is not a blind independent equivalence annotation.",
+    "Manual review/correction effort is outside the automatic deployment pipeline.",
+    "No candidate relevance labels or retrieved rankings were modified.",
+    "The unfiltered model-only panel is scored separately as a quality ablation."
+  ]
+}

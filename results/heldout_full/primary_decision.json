@@ -1,0 +1,16 @@
+{
+  "protocol": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/protocol.json",
+    "sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46"
+  },
+  "worst_wording_control_lower_bound_passes": {
+    "random": true,
+    "entropy": true,
+    "head_margin": false
+  },
+  "joint_all_three_worst_wording_criterion_met": false,
+  "mean_entropy_noninferiority_margin": -0.01,
+  "mean_entropy_noninferiority_lower_bound_passes": true,
+  "overall_frozen_criterion_met": false,
+  "multiplicity_rule": "Declare the primary robustness criterion met only when all three prespecified lower bounds are strictly positive. Individual two-sided 95% percentile intervals are not simultaneous confidence intervals. Secondary comparisons do not enter this conjunction."
+}

@@ -1,0 +1,135 @@
+{
+  "study": "prospective_same_release_supplemental_breadth_AP",
+  "created_utc": "2026-11-22T20:48:15.523261+00:00",
+  "split": "fresh_supplemental_ap_validation",
+  "expected_inputs": 96,
+  "expected_reference_components": 96,
+  "evaluation_wordings_per_component": 1,
+  "top_k": 50,
+  "expected_verifier_judgments": 4800,
+  "bootstrap_replicates": 2000,
+  "seed": 586,
+  "primary_method": "original50",
+  "primary_control": "original20",
+  "primary_criterion": {
+    "mean_ap10_difference_at_least": 0.01,
+    "mean_ap10_ci95_lower_strictly_above": 0.0
+  },
+  "execution_condition": "Runonlyifdevelopmentprotocolcdfd14328954ccc67f3ea6f2062c5111ffbe3ffe3bb3d3f979efa411cabf7f45gatepasses",
+  "all_intended_inputs_retained": true,
+  "labels": "Unchangedpubliccanonicalpositivesandnegatives;unjudgednotprovenirrelevant",
+  "external_dataset_validation": false,
+  "native_six_wording_robustness_evaluation": false,
+  "method_selection": "Onlyoriginal50,noKselection/nopromptorfusionretuningonsupplement",
+  "scoring_stage": "Separateprotocolafterretrievalbindsunchangedparent,candidatemetadataandshardsbeforeQwenscores",
+  "source_artifacts": [
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/research/breadth_fresh_analysis_plan.md",
+      "sha256": "e059705456946d3a60cc28d28af4d4b123017e95981e0a146fe275c0f90bdf4c"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/prepare_breadth_fresh_selection.py",
+      "sha256": "8816102a9425f32ced36c2381b324c9f10d614621c931e8fa3098068419d5f6f"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_lincir_breadth_fresh.py",
+      "sha256": "3720f6bed8922a0887e898d3d70f9e430367931bda019801df67c5a3a21fe5d7"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/prepare_breadth_fresh_scoring.py",
+      "sha256": "aad83ba12428a7f8060f991226c92b62ac1ad3274448606f6557bc1cf4004c12"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/analyze_breadth_fresh.py",
+      "sha256": "c4a8c1d743ab7d2d1e872a4189fedc21d622362cfc23dfd95cbaa6fe8c184f06"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/slurm/breadth_fresh_retrieval.sbatch",
+      "sha256": "9d18c500bebad5e9c7be972e7bdfa6b3e160c891a719e83f9d5eb28a77059836"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/slurm/breadth_fresh_verifier.sbatch",
+      "sha256": "d516693da43228527f06a8e8288c61f97223a3cc9f5e7d4a4b437d721e91d53d"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/prepare_breadth_scoring.py",
+      "sha256": "0d2a4f445d30929cf74145079d3aa5c3c2bf7f0b014b564d8825c59cf5edbb67"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_breadth_verifier.py",
+      "sha256": "c5d902a3322e2d77b567e953c44b0f8424a6225a9ccaabef235af0ae8d12e7b2"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/merge_breadth_scores.py",
+      "sha256": "5078e5a09c80c7a1664d748ec69dae818564b5502900a7f6a3d38645eb2fceee"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_local_verifier.py",
+      "sha256": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/budgeted_cir.py",
+      "sha256": "190be5ea810c333c31aa8d7cef14bc42273d3702610931f12e9737d3400e8b41"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_lincir_full_gallery.py",
+      "sha256": "edc13f06fecb85c16a5ed170975af9efbbf061ab1da3651f60c82df23e58f2fb"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_lincir_pilot.py",
+      "sha256": "59f54f3252171aa9713a2296bf50fd7ab8b67919f6f7526df253c71a467d4e54"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_fresh/selection/manifest.jsonl",
+      "sha256": "f6cc6d7d8510a988d8da99005fa2144d0c266c844609d55550232d09f2e5c7d1"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_fresh/selection/selection.json",
+      "sha256": "270f4b2f90e6dbf4e672a7c0fbe46ef6c176ba3456a5be404de566b3c4e7af51"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_fresh/selection/screened_rows.jsonl",
+      "sha256": "8dcba8f72d2f42da14d02d3357b61deadfa68ecc961d5fe22a409658df55f483"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/data_audit/strict_manifest.jsonl",
+      "sha256": "fd57e9eff51ee459862607693d9a05e88097e07f7b727796c19cb4e44d70d858"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/data_audit/reference_comparison.csv",
+      "sha256": "026a97534a3c5ed4c64ac5cf6d897ae929e85aeb8aa8ae8b7cd464d8a960dc50"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/full_gallery/full_gallery_manifest.jsonl",
+      "sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/external/pinpoint-dataset/index_signatures.txt",
+      "sha256": "eb8a387ca71f70c85d84bb4f764b461bcca2a3500a773f80fbc33f18f533d095"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/lincir/retrieval_run.json",
+      "sha256": "a5b1e86d9dd0c51363945a336edd6b95612c4a1ffc33b249190dfb0c62b163f1"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/lincir/query_embeddings.npz",
+      "sha256": "326d14f28e86a5cdec190f0808c846808caa2efa1aeaadb6119619cad48e3f60"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/lincir/retrieval_manifest.jsonl",
+      "sha256": "0095b3994bba957a3a1a32a8d3e8c705f2e5799a4f77bc28963e9b11f852ff7a"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/model_scores.jsonl.provenance.json",
+      "sha256": "e19866280f609de98590a5fbb5da7d92d5531bcd2a4ae1213297137900dd9a7d"
+    },
+    {
+      "path": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/lincir/gallery_embeddings.npy",
+      "sha256": "073cc0e4e189141ca6047ca3dde4da6c49b34e44781484e7a64ae71da5024df7"
+    },
+    {
+      "path": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/lincir/gallery_signatures.txt",
+      "sha256": "f647fde84f0f39f62d23925d8ec389eb7762d948d1e956e2909129dd9070b820"
+    }
+  ]
+}

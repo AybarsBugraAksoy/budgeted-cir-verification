@@ -1,0 +1,43 @@
+{
+  "analysis_type": "POST_HOC_EXPLORATORY_COST_COMPARISON",
+  "comparison": "disagreement50_minus_original20",
+  "declared_after_primary_results": true,
+  "cache_sha256": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73",
+  "inputs": 216,
+  "families": 36,
+  "reference_groups": 36,
+  "heldout_inputs_used": false,
+  "logical_verifier_calls": {
+    "disagreement": 50,
+    "original": 20,
+    "ratio": 2.5
+  },
+  "contrasts": {
+    "mean_ap10": {
+      "difference": 0.0013301743022311756,
+      "ci95": [
+        -0.002244508657372421,
+        0.005086494278138205
+      ],
+      "reference_groups": 36,
+      "intents": 36,
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 586,
+      "interval_warning": null
+    },
+    "worst_wording_ap10": {
+      "difference": 0.0008944187242798387,
+      "ci95": [
+        -0.004252094356261021,
+        0.008377771807025279
+      ],
+      "reference_groups": 36,
+      "intents": 36,
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 586,
+      "interval_warning": null
+    }
+  },
+  "analysis_script_sha256": "55e1c9b95a8a524e49731615f287111518b1b4991342cd5f9588627bd5880e96",
+  "scope": "Secondary descriptive development analysis, separate from the prespecified equal-budget comparisons. Intervals are conditional on this cohort, released labels, reviewed panel and realized score cache; no multiplicity correction. Generation and untimed review are excluded from the logical call ratio. Intervals crossing zero do not establish equivalence or noninferiority."
+}

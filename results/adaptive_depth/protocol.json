@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "study": "ADAPTIVE_VERIFICATION_DEPTH_V1",
+  "created_utc": "2026-11-23T10:48:38.002487+00:00",
+  "document_date": "2026-11-23",
+  "source_artifacts": [
+    {
+      "path": "output/pdf/group_12_gca_development_results.pdf",
+      "sha256": "a4b427aeac27ee13e341a0e933550f92c7d4b3be292eaf64ca8198be6ae32f9a"
+    },
+    {
+      "path": "research/adaptive_depth_plan.md",
+      "sha256": "4d9f5b81a2fc82a447ae6fabec25599060840ef8ff5aad64dad293cd5449a1e5"
+    },
+    {
+      "path": "results/adaptive_depth/analysis_plan.json",
+      "sha256": "4037ffa47e92742b340d3d2e4a0f7a4a362c09daa70920e6cc5e41d2fcb20331"
+    },
+    {
+      "path": "results/adaptive_depth/development_inputs.jsonl",
+      "sha256": "0bebc9e18f0bf9e4ffa0bb08b366691eac98a4938fdc435ee83c91cca0911093"
+    },
+    {
+      "path": "results/adaptive_depth/pre_fit_tests.log",
+      "sha256": "fc63e2d5b8359d79bcbe725594940ee4428ec3224f897ac9a599d20c201e6118"
+    },
+    {
+      "path": "results/adaptive_depth/preparation_summary.json",
+      "sha256": "487e65330ed12d7fba41e089ee3124ee174fb1c28214340c4c90cdcd41435c05"
+    },
+    {
+      "path": "results/adaptive_depth/retrospective_supplement_inputs.jsonl",
+      "sha256": "884726039929b95ba9a441d2653852294ee73f2717b4b14b6ea442ca648dd884"
+    },
+    {
+      "path": "results/adaptive_depth/static_controls.json",
+      "sha256": "523b9b74ca0516d0c5ef19d3c77b466fdf7e14a77d9670e313612645f512f10e"
+    },
+    {
+      "path": "results/breadth_development/coverage/top100_manifest.jsonl",
+      "sha256": "7c48a3f548b8c5c6a23b6e813034b27e2ee9a2b723fc7b6e337fdd5ed36dd908"
+    },
+    {
+      "path": "results/breadth_development/novel_scores.jsonl",
+      "sha256": "93715b1407465b9ed2a3c174be46220c61ea2e2dc788763b648195cd23a4ae0a"
+    },
+    {
+      "path": "results/breadth_development/rankings.jsonl",
+      "sha256": "1333b83ad4dd3653936eb7fc3573118ea1e10b02a3997576e513ee9bbbad7a58"
+    },
+    {
+      "path": "results/breadth_fresh/lincir/retrieval_manifest.jsonl",
+      "sha256": "ce7bd17ecbcaabff748903786d4ed063bb6acd73efb70ab7c0034d45e79b0afa"
+    },
+    {
+      "path": "results/breadth_fresh/model_scores.jsonl",
+      "sha256": "2ed44c677be172ff7fcfdba50a007866bf28d3c290dc878ed91378c91cc0f5fe"
+    },
+    {
+      "path": "results/breadth_fresh/rankings.jsonl",
+      "sha256": "634265c2bd8dd230b1d22a7ca42af2c39c4e1d4f27c2807165ac6aaa423406b0"
+    },
+    {
+      "path": "results/development_full/model_scores.jsonl",
+      "sha256": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73"
+    },
+    {
+      "path": "results/gca_development/analysis_summary.json",
+      "sha256": "cbc05f2f06fc31b1f339b392d73dd666740ebb140c407d661dcce29b2327628b"
+    },
+    {
+      "path": "results/gca_development/protocol.json",
+      "sha256": "cc2d334577a4082d6a321f92bf7914cc60ee7485b65de5a47ff2777f60ec2916"
+    },
+    {
+      "path": "results/gca_development/setwise_scores.jsonl",
+      "sha256": "e154648e87d3c4f0829a24d974131041e300cb0402f1eb6b8b92b6e5cde04f50"
+    },
+    {
+      "path": "scripts/audit_adaptive_depth.py",
+      "sha256": "6c4a304da3a5ff170a8db014a4d718716f8f16e053ac3caebe168c36274aa91f"
+    },
+    {
+      "path": "scripts/evaluate_adaptive_depth.py",
+      "sha256": "b5b18708516ef45f2f49f8803bb1624eb5b4a1e8f7fbd58ad3a93ec6948b5e56"
+    },
+    {
+      "path": "scripts/freeze_adaptive_depth.py",
+      "sha256": "4fff0940fa7b6b4f8d9fa1cfb98c05230b854b4095aaee7f7ec00ec1e0adc40a"
+    },
+    {
+      "path": "scripts/prepare_adaptive_depth.py",
+      "sha256": "81282c22c08fcb734dcc94153396c0fe84ae3aadb505c19e6291357c9ae2e590"
+    },
+    {
+      "path": "src/adaptive_depth_features.py",
+      "sha256": "db22dfd9c24943b5427f64a24879714de2794568a61cfaed4e412d0ddee3ddab"
+    },
+    {
+      "path": "src/adaptive_depth_pipeline.py",
+      "sha256": "ccad6009c81f7aa248e85cd7b46d4b1edacf1e7492b1e2028f7f75bd4ab051bd"
+    },
+    {
+      "path": "src/adaptive_depth_router.py",
+      "sha256": "6a3907835e28a53460c37d645ef4fe44948563b4cef7246aa0f545d51011c5fe"
+    },
+    {
+      "path": "tests/test_adaptive_depth_audit.py",
+      "sha256": "ad24ed66cbca2dcd44f5dc31198dead21f44be7d26dd1f60c8cfaa095f393ab9"
+    },
+    {
+      "path": "tests/test_adaptive_depth_features.py",
+      "sha256": "d415c15cd160dbe3703c5dabc36422d2cded07ec28b5537626f242cd78fe4f2a"
+    },
+    {
+      "path": "tests/test_adaptive_depth_pipeline.py",
+      "sha256": "d9644cee049c7872efdcc42e20ac750f201d61321c73a3eba38b57a0e55957ca"
+    },
+    {
+      "path": "tests/test_adaptive_depth_router.py",
+      "sha256": "18c0a7d99765fc170523a0ff23523b39266b73d20e057a3a6804c2c174b42baa"
+    }
+  ],
+  "pre_fit_tests_passed": 222,
+  "all_development_labels_and_pointwise_scores_previously_observed": true,
+  "supplement_previously_observed_and_excluded_from_selection": true,
+  "frozen_before_this_controller_adaptive_fits": true,
+  "untouched_confirmation": false,
+  "scope": "Locally frozen retrospective development feasibility; no new VLM inference or latency measurement."
+}

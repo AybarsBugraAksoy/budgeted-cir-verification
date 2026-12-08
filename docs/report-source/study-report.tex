@@ -1,0 +1,213 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.8cm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,tabularx,graphicx,xcolor,tikz,fancyhdr}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\definecolor{navy}{HTML}{193C52}
+\definecolor{teal}{HTML}{267A80}
+\usepackage[colorlinks=true,urlcolor=navy,linkcolor=navy,citecolor=navy]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.13}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small Group 12 $\mid$ EEE 486/586}
+\rhead{\small Progress report $\mid$ 26 November 2026}
+\cfoot{\small\thepage}
+\newcommand{\sect}[1]{\vspace{4pt}\par{\large\bfseries\color{navy}#1}\par\vspace{3pt}}
+\newcommand{\subsect}[1]{\vspace{2pt}\par{\bfseries #1}\par}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\input{numbers.tex}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries\color{navy} When Does Extra Verification Help\\Composed Image Retrieval?}\par
+{\large Quality, Wording Robustness and Inference Cost}\par
+\vspace{4pt}
+EEE 486/586 Term Project Progress Report --- Group 12\par
+Aybars Bu\u{g}ra Aksoy, Orhun Altay,\\
+Af\c{s}in S\i dd\i k At\c{c}eken\par
+\small Theme 10: Vision + NLP
+\end{center}
+
+\sect{1. Task and revision since the proposal}
+\textbf{Problem statement.} Given a reference image $I_r$, a textual modification $t$ and a fixed image gallery $\mathcal G$, composed image retrieval (CIR) returns existing gallery images ranked by how well they satisfy the requested change and relevant retained properties. For example, ``the same chair in green fabric'' requires more than finding a green object. We investigate whether additional vision--language verification improves mean top-ten ranking quality and robustness across equivalent instructions enough to justify its cost. Neural model weights remain frozen; comparisons share the same gallery, public labels and candidate evidence within each protocol. Later studies allow verification of 20--50 candidates and global ranking; the original allocation experiment alone fixes a top-20 pool and 50 checks.
+
+The proposal asked whether paraphrase disagreement selects useful third checks. It planned approximately 1,000 intents and automatically generated rewrites. Release inconsistencies instead motivated a metadata-screened cohort of 165 complete six-wording families: 36 development families and 129 originally held-out families. Model-generated rewrites were checked and corrected against the source before scoring. The original held-out hypothesis was tested under its unchanged rule and \textbf{did not meet its overall criterion}. The primary contribution remains this controlled comparison of useful additional evidence. Breadth, comparative admission and adaptive depth examine alternative uses of computation; numeric and semantic pilots are prepared follow-ups with no results.
+
+\sect{2. Thematic literature review}
+\textbf{Retrieval and evaluation.} \textbf{P1 LinCIR}~\cite{lincir} supplies efficient language-trained zero-shot retrieval. \textbf{P2 PinPoint}~\cite{pinpoint} supplies multiple positives, explicit negatives and paraphrase tests, plus frozen VLM verification. This is the closest task/verifier precedent. Its findings motivate measuring ranking quality and linguistic robustness separately. More retrieved positives raise the attainable ceiling, but do not guarantee that verification promotes them correctly.
+
+\textbf{Budgeting and robustness.} \textbf{P3 AMBER}~\cite{amber} already allocates listwise VLM calls across candidate-subset views. \textbf{P4 UniCVR}~\cite{unicvr} uses confidence-based 20/40 candidate scoring and global/local re-scoring. Both are author preprints; adaptive computation is prior art. \textbf{P8 StaG-CoTMR}~\cite{stag} targets paraphrase consistency using edit graphs and consensus; access here is limited to publisher abstract/metadata. AMBER and UniCVR acquire different evidence from our pointwise wording rechecks.
+
+\textbf{Compositional evidence.} \textbf{P5 LM-CIR}~\cite{lmcir} already reranks 20 candidates using separate EDIT and PRESERVE scores. \textbf{P6 X$^R$}~\cite{xr} uses atomic checks within a broader agent pipeline; \textbf{P7 G-MIXER}~\cite{gmixer} combines query mixing and semantic filtering. Our pending change/keep pilot is therefore an adaptation and controlled ablation, not a new decomposition architecture. Appendix A compares all eight primary sources.
+
+\sect{3. Research gap: does disagreement identify useful extra evidence?}
+\textbf{Closest work: PinPoint}~\cite{pinpoint}. Its pointwise verifier (\S4.2.3) improves average retrieval yet can worsen linguistic sensitivity (\S5.5; limitation in \S6.3). Its reported protocol does not compare which candidates deserve another wording judgment with the pool, initial scores, aggregation and checks held fixed. The missing comparison is: \emph{does disagreement between equivalent instructions identify useful additional judgments, or merely unstable scores?} Variation alone does not establish that acting on it repairs ranking.
+
+AMBER~\cite{amber} is the closest allocation precedent, but uses listwise candidate subsets and Elo aggregation rather than pointwise wording rechecks. UniCVR~\cite{unicvr} acquires more candidates rather than another wording judgment for existing ones. Their results cannot settle this particular comparison. We test disagreement against random, entropy and head/margin selection at 50 checks, and Original20 as the economical reference. Six native incoming wordings and grouped held-out evaluation measure robustness. This is a traceable \textbf{missing-comparison contribution}; H1's negative overall outcome remains an answer. We do not claim global architectural novelty or failure of all adaptive verification.
+
+\newpage
+\sect{4. Proposed solution, architecture and falsifiable hypotheses}
+\begin{center}
+\resizebox{\linewidth}{!}{\input{architecture.tex}}
+\end{center}
+\textbf{Figure 1.} Data flow of the implemented verification policies. A shows the logical 50-check policy, evaluated by replaying a complete 60-score cache; the selector sees only the first two scores. B is a separate fitted-router experiment. Labels enter training/evaluation only; neural weights are frozen. Internal rewrites for A are prepared before verification, not other benchmark wordings.
+
+\subsect{4.1 Primary solution: isolate the value of wording-based selection}
+LinCIR's official pretrained ViT-L projection and matching CLIP encoders fix the pool, separating selection from retrieval coverage. Frozen Qwen2.5-VL-7B-Instruct judges a reference/candidate pair with an instruction. First-answer-token \texttt{True}/\texttt{False} logits give
+\[
+ p_{iv}=\sigma(z^{\rm True}_{iv}-z^{\rm False}_{iv}).
+\]
+The prompt adapts PinPoint; support is not calibrated relevance. Preparation maps incoming $t_0=t$ to two generated rewrites $t_1,t_2$, with model-assisted source review. Two wordings give $m_i=(p_{i0}+p_{i1})/2$; ten largest $|p_{i0}-p_{i1}|$ receive a third check and use the three-score mean. Others retain $m_i$; retrieval order breaks ties. Shared pools, initial scores, aggregation and budgets isolate selection against random/entropy/head-margin controls. Six-wording grouped evaluation tests robustness. \textbf{No primary component is fitted and there is no training loss}; preparation cost is separate.
+
+\textbf{H1, completed:} at 50 checks, disagreement improves worst-wording AP over random, entropy and head/margin controls, with mean-AP noninferiority to entropy at a one-percentage-point margin. All three robustness interval lower bounds must be positive, and the mean lower bound must exceed $-1$ pp. The original rule is retained despite its negative overall outcome.
+
+\subsect{4.2 Adaptive depth: secondary test of routing value}
+Twelve features from the first 20 scores and top-50 retrieval evidence predict gains for $K=30,40,50$ relative to 20. A price penalizes checks; all $K$ verified candidates can rank globally. Later scores, other benchmark wordings and labels are unavailable to the decision. Only the \textbf{three ridge regressors are learned}, with training-fold scaling, an unpenalized intercept and objective
+\[
+ \min_{b,\beta}\ \frac{1}{n}\sum_j(\Delta\mathrm{AP}_{j,K}-b-x_j^\top\beta)^2
+       +\alpha\lVert\beta\rVert_2^2,\qquad
+ K^*=\arg\max_K\{\widehat{\Delta\mathrm{AP}}_K-\lambda(K-20)/30\}.
+\]
+Here $x_j$ is training-standardized and $\widehat{\Delta\mathrm{AP}}_{20}=0$. \textbf{H2, completed:} mean depth $\le40$ with the frozen quality, negative-exposure and matched-cost guards (Appendix B.3). Nested grouped evaluation failed; a fitted router does not establish efficiency.
+
+\subsect{4.3 Prepared semantic follow-up: a controlled adaptation}
+LM-CIR motivates separately checking requested changes and justified retained properties. Our prepared adaptation takes the minimum support, with score 1/no call for empty keep and Original20 for ambiguous programs: 29 programs prepared with model assistance and seven fallbacks among 36 inputs. Program preparation is not an automatic compiler and has not undergone an independent human semantic audit.
+
+\textbf{H3, untested:} on a fixed top-20 pool, gain $\ge1$ pp mean AP over Original20 and beat joint-single, matched-call joint-mean and joint-min, without worse worst AP or negative exposure (six pilot guards, Appendix B). A separate BF16/FP32 readout probe controls numerical resolution. Neither has new scores; no semantic model is trained.
+
+\newpage
+\sect{5. Data, evaluation and completed original study}
+\subsect{5.1 Audited cohorts and independence}
+PinPoint was pinned to release revision \texttt{059d6e4} and compared with its initial release. The audit found \textbf{3,410 changed first-reference signatures}; a \textbf{754-row subset} collapses from 355 historical reference identities to one current reference. A metadata change alone is not proof of a semantic error. Public relevance labels were not repaired. Eligibility requires complete six-wording groups, compatible reference metadata and disjoint positive/negative sets; this screen is not semantic certification.
+
+The resulting 165 families contain 990 incoming wordings. Development has 36 families/36 reference components/216 inputs. The original held-out set has 129 families/123 linked-reference components/774 inputs; one component links seven families. All six wordings and linked references remain together. Retrieval attempted 109,600 gallery images and decoded 109,598; no reference or known positive was missing. The two failed negative images affect six held-out inputs and are disclosed rather than silently dropped.
+
+The breadth follow-up collected 96 additional disjoint reference components with one wording each, from the \emph{same dataset and gallery}. It can test mean quality but cannot measure six-wording robustness. Its results, like the original held-out results, are now observed and cannot serve as fresh confirmation for a newly selected method. No external-dataset or second-verifier validation has been completed.
+
+\subsect{5.2 Metrics, uncertainty and cost}
+For known-positive set $P_q$ and output ranking $r_q$, our AP@10 convention is
+\[
+ A_q=\frac{\sum_{k=1}^{10}\mathrm{Prec}_q(k)\,\mathbf1[r_q(k)\in P_q]}
+                  {\min(10,|P_q|)},\quad
+ M=\frac1F\sum_f\frac16\sum_{w=1}^6 A_{fw},\quad
+ W=\frac1F\sum_f\min_w A_{fw}.
+\]
+We also report annotated-negative fraction@10, unjudged fraction@10, positive coverage and logical verifier checks. Unjudged images are not certified negatives; reported AP measures retrieval of annotated positives. A label-only positive-first ordering is an unattainable diagnostic ceiling, not a usable method. Paired bootstrap intervals resample whole reference components, not individual wordings (2,000 replicates in the original and breadth studies; 10,000 in GCA and adaptive depth). Intervals are conditional on the cohort, fixed pipeline and public labels; exploratory follow-ups do not become independent confirmation through resampling.
+
+\textbf{Cost accounting:} a logical pointwise check evaluates one candidate with the reference and instruction. Physical cache collection may score evidence unused by a policy. A multi-candidate prompt, image presentation, wall-clock second and pointwise check are different quantities. No end-to-end deployment speedup, including rewriting/program preparation, has been established.
+
+\subsect{5.3 Original held-out evidence: H1 overall criterion not met}
+\begin{center}\small\input{heldout_table.tex}\end{center}
+\textbf{Table 1.} Completed inference on 774 inputs/129 families, with common top-20 candidates. AP columns are percentages; checks are logical calls per incoming wording. This originally held-out evaluation used the frozen reviewed rewrite panel and unchanged decision rule.
+
+Disagreement minus random worst AP is \RandomWorst{} pp and minus entropy is \EntropyWorst{} pp. However, the head/margin contrast is \HeadWorst{} pp, whose interval crosses zero. Mean noninferiority to entropy passes, but the conjunctive H1 rule \textbf{fails}. Disagreement50 mean/worst AP is 26.16/13.86\%, versus Original20 at 26.11/13.94\%; these results do not establish that extra checks outperform the economical baseline or that the methods are equivalent. The original collection contains 59,400 actual judgments across development and held-out sets, not 990 independent intents.
+
+\newpage
+\sect{6. Completed follow-ups and what they changed}
+\subsect{6.1 Breadth improves development quality, but is not confirmed}
+On the 216 development inputs, extending original-wording verification from 20 to 50 candidates raises mean AP from 20.95\% to 24.39\%: \BreadthDev{} pp. Positive hit increases from 75.93\% to 89.81\%, and known-positive recall from 32.36\% to 51.55\%. This passed the development advancement gate. However, the prospective 96-component supplement gives Original20/50 mean AP 27.88/27.34\%, a difference of \BreadthSupp{} pp. The supplementary criterion \textbf{was not met}; the interval establishes neither superiority, equivalence nor harm. Wider coverage alone is insufficient to predict better ranking.
+
+\subsect{6.2 Fixed-slot comparative admission does not solve the ranking problem}
+The group-comparative admission (GCA) controller compares proposed candidates for replacement of fixed top-20 positions. Full development collection comprises 1,296 ten-image prompts, including 72 reused pilot prompts. Mean AP is 20.85\%, compared with Original20 at 20.95\% and Original50 at 24.39\%. GCA minus Original50 is \GCADelta{} pp, and explicit-negative exposure is 2.22 pp higher. The progression gate \textbf{fails}: required conditions included a $\ge1$ pp mean gain over Original50 and a positive interval lower bound; neither was met. A sensitivity analysis excluding the 12 pilot inputs retains the negative result. This motivates allowing global ranking rather than assuming an admitted candidate deserves a protected slot. GCA's setwise calls are not matched-compute substitutes for pointwise calls.
+
+\subsect{6.3 Adaptive depth: small proxy savings, no established routing benefit}
+\begin{center}\small\input{development_table.tex}\end{center}
+\textbf{Table 2.} Completed development replay, 216 inputs/36 whole components; percentages except mean checks. Adaptive predictions are out of fold under six outer folds and five inner folds. Static rows use the same cached original-wording evidence; the blind control matches the adaptive action histogram and expected cost without query information.
+
+Adaptive depth saves 7.22\% of logical checks relative to Original50, but mean depth 46.39 exceeds the target of 40. Adaptive minus Original50 mean AP is \AdaptiveDelta{} pp; the lower bound fails the $-1$ pp guard. The worst-wording point guard also fails. Adaptive minus the matched-cost blind control is only \AdaptiveBlind{} pp, so routing advantage is inconclusive. Four of six feasibility conditions fail. No GPU deployment timing was launched after this failed screen; logical savings are not a measured speedup.
+
+\subsect{6.4 Diagnosis and prepared experiments: evidence quality is the next question}
+Post-hoc analysis finds a development positive-first top-50 AP ceiling of 56.74\% versus actual Original50 AP 24.39\%. This is diagnostic headroom, not an achievable forecast; semantic error causes have not been annotated. Both prespecified simple rank-fusion controls lose to Original50. Numerical inspection finds identical scores at ranks 10/11 in 76 of 216 development inputs, with ties also present in stored raw margins. Casting cached scores cannot recover information already lost in the answer logits. Fewer ties alone would not prove better retrieval.
+
+The precision probe plans 1,800 new forwards across six components/36 wordings, comparing full-head BF16, selected-answer BF16 and FP32 readouts on the \emph{same} hidden state. The semantic pilot separately plans 1,800 shared-channel forwards with matched joint controls. Their designs and source-only tests are prepared; no new numerical or semantic result exists. The 25 November scheduler audit confirms precision job 65190421 was \textbf{cancelled before execution} (start: None); the semantic job was not submitted. These operational outcomes are not scientific hypothesis tests.
+
+\newpage
+\sect{7. Revised objectives and success expectations}
+The project aims to determine whether disagreement between equivalent instructions helps allocate additional verification judgments. Completion is assessed through an audited evaluation, controlled comparisons, reproducible evidence and a bounded interpretation of the findings. Algorithmic improvement remains subject to the original hypothesis-specific criteria; these criteria are unchanged by revisions to future objectives.
+
+\small
+\begin{tabularx}{\linewidth}{@{}p{0.7cm}Yp{3.1cm}@{}}
+\toprule
+ & \textbf{Measurable project objective} & \textbf{Status at checkpoint}\\\midrule
+O1 & Establish an audited full-gallery evaluation with pinned models, explicit missing data and grouped units. & Completed; annotation limitations remain.\\
+O2 & Test the proposal with fair shared-evidence controls and unchanged uncertainty/decision rules. & Completed; H1 overall criterion failed.\\
+O3 & Characterize quality, wording robustness and verification cost across breadth, admission and adaptive depth. & Completed for cached quality/call comparisons; deployment latency incomplete.\\
+O4 & Identify a focused follow-up supported by measured bottlenecks and primary literature. & Prepared: numeric readout control and fixed-20 semantic evidence test.\\
+O5 & Close these pilots under frozen criteria, or document non-execution/failure; advance only eligible variants. & No scores; compute continuation must be resolved.\\
+O6 & If eligible and feasible, estimate generalization on a newly frozen, untouched cohort or external data. & Future objective; no such result claimed.\\
+\bottomrule
+\end{tabularx}
+\normalsize
+
+\subsect{What would count as a future improvement?}
+The economical Original20 verifier remains the reference. H3 must pass \emph{all six} frozen point-estimate eligibility guards, including the extra-call and minimum-aggregation controls. A six-component pilot can justify a larger experiment, not a positive population-level claim. The precision probe must meet its technical and ranking guards; merely producing FP32 values or fewer ties is insufficient. A broader follow-up must freeze cohort, comparison, effect margin, uncertainty analysis and cost accounting before new outcomes are inspected. No threshold relaxation or search on the already observed supplement can create independent confirmation.
+
+A positive algorithmic outcome requires supported improvement over the declared controls with the declared robustness and cost conditions. The completed controlled comparisons also establish a reproducible negative or mixed answer within the evaluated setting. Further claims depend on the outcomes of the prepared experiments and subsequent independent validation.
+
+\subsect{Remaining work and decision points}
+\begin{tabularx}{\linewidth}{@{}p{3.0cm}Y@{}}
+\toprule
+\textbf{Period} & \textbf{Deliverable and decision}\\\midrule
+24--26 November & Consolidate completed results, the architecture diagram, the primary-source comparison and the progress report.\\
+27 November--4 December & Resolve compute availability and close the already prepared probes if feasible. Audit actual results; retain failed/non-executed outcomes without retuning.\\
+5--11 December & Only if pilot eligibility and time permit, freeze a fresh validation comparison and measure actual deployment costs. Otherwise consolidate the negative-result analysis.\\
+12--25 December & Complete the final analysis, reproducibility package, limitations and final report.\\
+\bottomrule
+\end{tabularx}
+
+\subsect{Limits on the conclusions}
+The metadata-screened subset may favor stable records; public labels are incomplete and have not been independently reannotated. Internal rewrites and semantic programs use model-assisted generation and review without independent human semantic validation. Follow-ups reuse observed development evidence, and their conditional intervals do not account for all model-selection or design uncertainty. Fixed-slot admission and pointwise checks have different physical costs. There is no external benchmark, second verifier, automatic semantic compiler, semantic-pilot result or measured end-to-end efficiency gain. These limits define the scope of the progress contribution.
+
+
+\newpage
+\sect{Appendix A. Comparative review of eight primary sources}
+\small
+\begin{tabularx}{\linewidth}{@{}p{2.1cm}p{2.65cm}YY@{}}
+\toprule
+\textbf{Source / status} & \textbf{Task and data} & \textbf{Method and published evidence} & \textbf{Limitation / relation to our study}\\\midrule
+\textbf{P1: LinCIR}~\cite{lincir}\newline CVPR 2024 & Zero-shot CIR: CIRCO, CIRR, FashionIQ, GeneCIS. & Language-only projection training with self-masking. CIRCO mAP@5: 19.7\% (ViT-G; Fig.1); ViT-G training: 48 minutes on eight A100s. & Practical frozen first-stage retriever; does not establish which extra verifier calls are useful. Published training cost is not our inference cost.\\\addlinespace
+\textbf{P2: PinPoint}~\cite{pinpoint}\newline CVPR 2026 & CIR with multiple positives, explicit negatives and paraphrases; 7,635 reported queries, about 329k judgments. & Frozen VLM pointwise reranking. MagicLens-L example: mAP@10 15.5$\to$23.1\%, sensitivity .182$\to$.201. & Closest task/verifier precedent. Average gains can coexist with greater wording sensitivity; our screened panel cannot be compared with full-benchmark headlines.\\\addlinespace
+\textbf{P3: AMBER}~\cite{amber}\newline 2026 preprint & Listwise multimodal reranking: CIRR, CIRCO, PhotoBench. & Adaptive candidate-subset views, ranking/observation/ambiguity cues, Elo aggregation and global scheduling. At 24 calls, CIRR R@1 54.07\% versus UniRank 53.42\%. & Establishes allocation prior art. One multi-image listwise call is not one pointwise check; paraphrases are not its view definition. No verified acceptance.\\\addlinespace
+\textbf{P4: UniCVR}~\cite{unicvr}\newline 2026 preprint & Zero-shot image/multi-turn/video retrieval: FashionIQ, CIRR, CIRCO, Multi-Turn FashionIQ, WebVid-CoVR. & Trained alignment; binary assessor extends 20$\to$40 if max support $\le0.7$ (multi-turn: 10$\to$20); global/local re-scoring. Stage I$\to$II CIRCO mAP@5: 34.97$\to$43.09\%. & Establishes depth/early-stopping prior art. Full pipeline does not isolate our pointwise wording-selector comparison. Not reproduced locally.\\\addlinespace
+\textbf{P5: LM-CIR}~\cite{lmcir}\newline CIKM 2026 & Training-free CIR; FashionIQ, CIRR, CIRCO. & Target descriptions; top-20 EDIT/PRESERVE critic, weights 0.7/0.3. CIRCO ViT-L/14 mAP@5: 39.82\% (32B critic), 35.87\% (7B), Table3. & Closest semantic architecture. Full-pipeline critic ablation, not an isolated decomposition gain. Our binary channels/minimum are adaptations; H1's allocation remains distinct.\\\addlinespace
+\textbf{P6: X$^R$}~\cite{xr}\newline WWW 2026 & Zero-shot CIR: CIRCO, CIRR, FashionIQ. & Cross-modal agents, captions, atomic checks. FashionIQ mean R@10: 35.97/36.66\% at top50/100 (CLIP-B/32, InternVL3-8B; TableA.5). & Atomic-check and pool-size precedent. Model, shortlist, captions and agent costs differ; our fixed-20 matched-joint test isolates a narrower mechanism.\\\addlinespace
+\textbf{P7: G-MIXER}~\cite{gmixer}\newline CVPR 2026 & Zero-shot CIR: CIRR, CIRCO, FashionIQ, GeneCIS. & Geodesic query mixing and generated include/exclude semantic filtering. CIRCO ViT-L/14 mAP@5 28.29\%, mAP@50 32.39\%. & Motivates pool diversity plus filtering; embedding refinement is not candidate-wise VLM checking. Our fixed pool isolates scoring; query mixing is not implemented here.\\\addlinespace
+\textbf{P8: StaG-CoTMR}~\cite{stag}\newline CPNN 2026 & Paraphrase-consistent zero-shot CIR; FashionIQ. & Publisher abstract describes edit-graph normalization and consensus ranking; consistent success@10 28.59$\to$38.24\% over CoTMR. & Direct paraphrase-robustness precedent. Only abstract/metadata accessed; no claim about absent full-paper controls or local reproduction.\\
+\bottomrule
+\end{tabularx}
+\normalsize
+
+\textbf{Evidence rules.} These are primary papers, clearly separated from our measurements. P3 and P4 are preprints; P8's full text was unavailable. Published numbers describe the authors' protocols; none is a directly comparable result on our screened panel. Different data, model sizes, candidate depths and evaluation conventions prevent a ranking of our method against these publications. The accompanying source registry records official URLs, access scope and publication metadata.
+
+\newpage
+\sect{Appendix B. Primary references and prospective pilot criteria}
+\begingroup
+\small
+\renewcommand{\section}[2]{}%
+\input{references.tex}
+\endgroup
+
+\textbf{Reference completeness.} The build uses the verified source registry to populate exact titles, lead authors and official links. Full authors, pagination, available DOIs and BibTeX accompany the registry. Publication access was checked on 24 November 2026; article results are attributed in Appendix A. Registry citations are references, not extra implemented baselines.
+
+\subsect{B.1 Semantic pilot eligibility: retain the frozen six-condition rule}
+Across the six pilot components/36 wordings, require simultaneously:
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+\item Main mean AP $\ge$ Original20 mean AP $+1$ pp.
+\item Main mean AP $>$ joint-mean matched-call control.
+\item Main mean AP $>$ joint-single control.
+\item Main mean AP $>$ joint-min matched-call control.
+\item Main worst-wording AP $\ge$ Original20.
+\item Main explicit-negative exposure $\le$ Original20.
+\end{enumerate}
+The single joint check separates decomposition from wording; joint-mean and joint-min controls separate it from call count and the minimum operator. Seven fallback inputs remain in every method denominator. Main and both matched controls each use 1,040 logical checks across the panel, including 140 reused original checks; joint-single uses 720. Shared collection requires 1,800 new forwards, not a separate collection for every policy. Other original-wording depth baselines retain their actual costs. These are point-estimate progression guards, not confidence-interval claims of generalization or efficiency.
+
+\subsect{B.2 Precision probe and why it needs new inference}
+The same captured BF16 final hidden state is read by (i) the full BF16 vocabulary head, (ii) only the two BF16 answer rows and (iii) the two FP32 answer rows. The selected-row BF16 control separates GEMM shape/kernel effects from dtype effects. Stored hidden-state bits and head weights support a CPU float64 dot-product check. Old caches contain answer logits but no final hidden states, so rescoring cached probabilities cannot run this ablation. The unchanged protocol combines technical numerical checks with pointwise ranking guards at both depths 20 and 50; exact executable thresholds remain in \texttt{results/precision\_probe/protocol.json}. No result or eligibility decision exists.
+
+\subsect{B.3 Adaptive-depth success criteria}
+The unchanged six-condition rule requires mean depth $\le40$; mean-AP difference versus Original50 with 95\% interval lower bound $>-1$ pp; worst-wording AP $\ge$ Original50 $-1$ pp; negative exposure $\le$ Original50 $+0.5$ pp; at least two chosen depths; and a positive mean-AP interval lower bound versus the blind matched-cost control. Only the negative-exposure and multiple-depth conditions pass. Nested evaluation uses whole reference components, six outer folds and five inner folds, with training-only scaling and model selection.
+
+\end{document}

@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "document_date": "2026-11-23",
+  "pdf": "output/pdf/group_12_improvement_directions.pdf",
+  "pdf_sha256": "b904fc6860ff9c623b0ba8b70ab8b819bb62996f58fcd3e99193c10fdbfe26d5",
+  "pages": 8,
+  "source_sha256": "9a6393da4f63b075ca288f0acd151e4316364f3fe0da7bc9e33bf04699fe297c",
+  "source_artifacts": [
+    {
+      "path": "research/improvement_directions_2026_11_23.md",
+      "sha256": "9a6393da4f63b075ca288f0acd151e4316364f3fe0da7bc9e33bf04699fe297c"
+    },
+    {
+      "path": "research/improvement_verifier_sources_2026_11_23.md",
+      "sha256": "01547e54c661c39958738fc2c5f6000dafdadceb38d36d9686bcbe471cc8ec8b"
+    },
+    {
+      "path": "research/improvement_retrieval_sources_2026_11_23.md",
+      "sha256": "1ad0416339804d4f2a434ebeb18915e383fbbea036406ee1b4cc08b2fc15807b"
+    },
+    {
+      "path": "results/improvement_directions/empirical_diagnosis.json",
+      "sha256": "68a8e2a373894406ea34df42a675f82565f6144cf6d086ff61d134130f51dbae"
+    },
+    {
+      "path": "results/improvement_directions/tie_diagnosis.json",
+      "sha256": "c1f4802f92d5b4d745fd41e5b8cf0f482bbe9351abe62230206fbbe1e5526ac4"
+    },
+    {
+      "path": "scripts/build_improvement_directions_report.py",
+      "sha256": "5e01c2cb8b9b79c63a0ba34f0aac1d1d0fed1d2497246a898dcd63484cd5e9e1"
+    }
+  ],
+  "new_architecture_implemented": false,
+  "new_neural_judgments": 0,
+  "new_accuracy_gain_established": false,
+  "historical_frozen_sources_preserved": true
+}

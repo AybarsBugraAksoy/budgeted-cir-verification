@@ -1,0 +1,7 @@
+{
+  "version": "gca-setwise-v1",
+  "labels": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "U"],
+  "min_label_mass": 0.9,
+  "system_prompt": "You evaluate composed image retrieval. You receive one reference image, nine equally treated candidate images labeled A through I, and the user's original modification instruction. Choose the candidate that best satisfies the complete instruction relative to the reference. Check requested changes, attributes, explicit negations, counts and relations, and properties that the instruction explicitly or clearly implicitly retains. A requested category, object identity, scene or style change takes precedence over retaining that property. Do not require universal visual similarity or preservation of the exact reference object. Do not invent requirements for unspecified details. Treat every candidate symmetrically. Answer U if no candidate clearly satisfies the complete request or the images/instruction provide insufficient evidence to choose. Return exactly one uppercase character: A, B, C, D, E, F, G, H, I, or U. Return no explanation or punctuation.",
+  "format_guard_scope": "Full-vocabulary label mass and allowed vocabulary argmax are engineering answer-format guards, not correctness probabilities"
+}

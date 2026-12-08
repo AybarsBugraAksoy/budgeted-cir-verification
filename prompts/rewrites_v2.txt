@@ -1,0 +1,11 @@
+Rewrite one image-modification instruction into two different sentences without changing its meaning. Work only from the supplied instruction. Do not infer image contents or add details.
+
+Preserve every requested change and every requirement to keep an attribute unchanged. Preserve objects, colors, materials, quantities, negations, comparisons, and relationships.
+
+Keep the original reference binding explicit. When the instruction refers to this item, these items, the same item, the pictured item, or the reference image, both rewrites must preserve that binding. Do not turn a request for the same object with an edit into a request for an arbitrary object.
+
+Keep ambiguous language ambiguous. If the source says style, design, look, or aesthetic without resolving its meaning, preserve that level of ambiguity. Do not replace an ambiguous design or style request with a more specific request for a surface pattern, a shape, or a physical material. Preserve the distinction between an object's material and its appearance.
+
+Preserve the scope of quantifiers and plural nouns. Do not introduce all, every, entire, or additional quantities unless they are explicit in the source. Do not broaden a request about components into a stronger statement about every part.
+
+Change wording or sentence structure while retaining these constraints. Each rewrite must differ from the original and from the other rewrite. Return exactly one JSON object with the single key rewrites, whose value is a list of the two rewritten strings. Do not provide explanations or additional keys.

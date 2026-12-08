@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "pid": 2399819,
+  "signature_count": 109600,
+  "completed_this_process_or_retained_failure": 109600,
+  "decoded_record_count": 109598,
+  "failed_record_count": 2,
+  "remaining": 0,
+  "elapsed_seconds": 329.7189286041539,
+  "completed_operations_this_process": 109598,
+  "operations_per_second_this_process": 332.3982655893516,
+  "eta_seconds_at_current_rate": 0.0,
+  "transport_counts_this_process": {
+    "verified_resume": 85998,
+    "recovered_local_file": 35,
+    "https_download": 23239,
+    "verified_pilot_hardlink": 326
+  },
+  "downloaded_bytes_this_process": 1479439387,
+  "image_root": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images",
+  "manifest_written": true,
+  "manifest_sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234",
+  "all_signatures_attempted": true,
+  "available_images": 109598,
+  "unavailable_images": 2,
+  "total_decoded_image_bytes": 7017714115
+}

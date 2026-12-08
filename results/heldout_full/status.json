@@ -1,0 +1,96 @@
+{
+  "checked_utc": "2026-11-21T21:40:24.076658+00:00",
+  "jobs": [
+    {
+      "stage": "retrieval",
+      "job_id": "65057192",
+      "state": "COMPLETED",
+      "elapsed": "00:04:42",
+      "exit_code": "0:0"
+    },
+    {
+      "stage": "generation",
+      "job_id": "65057517",
+      "state": "COMPLETED",
+      "elapsed": "00:07:01",
+      "exit_code": "0:0"
+    },
+    {
+      "stage": "scoring",
+      "job_id": "65063204",
+      "state": "COMPLETED",
+      "elapsed": "00:31:28",
+      "exit_code": "0:0"
+    }
+  ],
+  "shards": [
+    {
+      "shard": "shard_0",
+      "inputs": 102,
+      "generated": 102,
+      "reviewed": 102,
+      "scored_inputs": 102,
+      "successful_judgments": 6120
+    },
+    {
+      "shard": "shard_1",
+      "inputs": 96,
+      "generated": 96,
+      "reviewed": 96,
+      "scored_inputs": 96,
+      "successful_judgments": 5760
+    },
+    {
+      "shard": "shard_2",
+      "inputs": 96,
+      "generated": 96,
+      "reviewed": 96,
+      "scored_inputs": 96,
+      "successful_judgments": 5760
+    },
+    {
+      "shard": "shard_3",
+      "inputs": 96,
+      "generated": 96,
+      "reviewed": 96,
+      "scored_inputs": 96,
+      "successful_judgments": 5760
+    },
+    {
+      "shard": "shard_4",
+      "inputs": 96,
+      "generated": 96,
+      "reviewed": 96,
+      "scored_inputs": 96,
+      "successful_judgments": 5760
+    },
+    {
+      "shard": "shard_5",
+      "inputs": 96,
+      "generated": 96,
+      "reviewed": 96,
+      "scored_inputs": 96,
+      "successful_judgments": 5760
+    },
+    {
+      "shard": "shard_6",
+      "inputs": 96,
+      "generated": 96,
+      "reviewed": 96,
+      "scored_inputs": 96,
+      "successful_judgments": 5760
+    },
+    {
+      "shard": "shard_7",
+      "inputs": 96,
+      "generated": 96,
+      "reviewed": 96,
+      "scored_inputs": 96,
+      "successful_judgments": 5760
+    }
+  ],
+  "successful_judgments": 46440,
+  "expected_judgments": 46440,
+  "all_review_closure_exists": true,
+  "analysis_exists": true
+}

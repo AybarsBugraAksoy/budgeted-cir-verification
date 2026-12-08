@@ -1,0 +1,2250 @@
+{
+  "closure_required_before_scoring": true,
+  "decisions_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/review_decisions.json",
+  "decisions_sha256": "7141cf6669d03b7a20892191424b515e7c486339179ffacf9763b2bab0218fca",
+  "development_inputs_used": false,
+  "heldout_inputs_used": true,
+  "inputs_corrected": 58,
+  "inputs_reviewed": 96,
+  "original_generations_preserved": true,
+  "passed_for_diagnostic_scoring": true,
+  "protocol": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/protocol.json",
+    "sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46"
+  },
+  "readonly_candidate_contract": {
+    "benchmark_wordings_substituted": false,
+    "candidate_order_changed": false,
+    "full_gallery_scope_changed": false,
+    "original_instructions_changed": false,
+    "public_labels_changed": false,
+    "reference_grouping_changed": false
+  },
+  "review_rubric": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/research/heldout_review_rubric.md",
+    "sha256": "e241456c970e92db10891b6733f7b022374fae70e61663226531c808a3cf6d36"
+  },
+  "reviewer": "AI source-only reviewer /root/heldout_data with project context; no independent human certification",
+  "reviewer_scope": "AI-assisted project-context review; not independent human certification",
+  "reviews": [
+    {
+      "edits": [],
+      "instruction": "Design a whole outfit for this vibe",
+      "notes": "Both preserve a whole outfit/entire ensemble for this vibe/mood without new color or garment constraints.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00608",
+      "scored_rewrites": [
+        "Create an entire ensemble to match this mood.",
+        "Design a full outfit to capture this feeling."
+      ],
+      "source_model_rewrites": [
+        "Create an entire ensemble to match this mood.",
+        "Design a full outfit to capture this feeling."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Complete outfit for this vibe",
+      "notes": "Both retain a complete outfit and this vibe.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00609",
+      "scored_rewrites": [
+        "Complete outfit to match this vibe.",
+        "Achieve this vibe with a complete outfit."
+      ],
+      "source_model_rewrites": [
+        "Complete outfit to match this vibe.",
+        "Achieve this vibe with a complete outfit."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Create a whole outfit built around this choker's vibe.",
+          "before": "Create an ensemble that embodies the essence of this choker.",
+          "reason": "Restore whole outfit and the broad choker-vibe relationship.",
+          "view_index": 1
+        },
+        {
+          "after": "Design a complete outfit around this choker's vibe.",
+          "before": "Design a complete outfit that reflects the style of this choker.",
+          "reason": "Preserve building around the specified choker vibe.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Build a whole outfit around this choker's vibe",
+      "notes": "Preserve whole-outfit completeness and building around this choker vibe, without strengthening it to embodiment.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00610",
+      "scored_rewrites": [
+        "Create a whole outfit built around this choker's vibe.",
+        "Design a complete outfit around this choker's vibe."
+      ],
+      "source_model_rewrites": [
+        "Create an ensemble that embodies the essence of this choker.",
+        "Design a complete outfit that reflects the style of this choker."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Which full look fits the aesthetic of this piece?",
+          "before": "Which overall design complements the aesthetic of this piece?",
+          "reason": "Retain a full look rather than broad design and retain fitting rather than complementing.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "What full look fits the aesthetic of this piece?",
+      "notes": "Keep a full look fitting this piece aesthetic rather than broad overall design.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00611",
+      "scored_rewrites": [
+        "What complete appearance aligns with the style of this item?",
+        "Which full look fits the aesthetic of this piece?"
+      ],
+      "source_model_rewrites": [
+        "What complete appearance aligns with the style of this item?",
+        "Which overall design complements the aesthetic of this piece?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Design a coordinated head-to-toe look that retains this image's aesthetic.",
+          "before": "Maintain the same aesthetic throughout your outfit.",
+          "reason": "Restore image binding, coordinated creation and head-to-toe completeness.",
+          "view_index": 1
+        },
+        {
+          "after": "Create a coordinated look from head to toe that preserves the aesthetic of this image.",
+          "before": "Ensure your entire ensemble reflects the image's style.",
+          "reason": "Restore coordinated head-to-toe look rather than merely an ensemble style.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Create a coordinated head-to-toe look that keeps this image's aesthetic",
+      "notes": "Retain creation of a coordinated head-to-toe look and this-image aesthetic; no head-to-toe completeness may be dropped.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00612",
+      "scored_rewrites": [
+        "Design a coordinated head-to-toe look that retains this image's aesthetic.",
+        "Create a coordinated look from head to toe that preserves the aesthetic of this image."
+      ],
+      "source_model_rewrites": [
+        "Maintain the same aesthetic throughout your outfit.",
+        "Ensure your entire ensemble reflects the image's style."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please suggest a cohesive, wearable outfit with clothing, shoes, and accessories that reflects the image's aesthetic while retaining its color palette.",
+          "before": "Please suggest a coordinated outfit (clothing, footwear, and accessories) that mirrors the image's style while maintaining the same color scheme.",
+          "reason": "Restore explicit wearable property and all ensemble components.",
+          "view_index": 1
+        },
+        {
+          "after": "Propose a coordinated, wearable ensemble of clothing, shoes, and accessories that reflects the image aesthetic without altering its color palette.",
+          "before": "Propose a harmonious set of apparel (clothing, shoes, and accessories) that embodies the image's aesthetic without altering the color palette.",
+          "reason": "Restore explicit wearability while retaining palette and component list.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please propose a cohesive, wearable ensemble (clothing, shoes, and accessories) that reflects the aesthetic of the image without changing the color palette of the image",
+      "notes": "Keep cohesive and wearable ensemble, clothing/shoes/accessories and unchanged image palette.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00613",
+      "scored_rewrites": [
+        "Please suggest a cohesive, wearable outfit with clothing, shoes, and accessories that reflects the image's aesthetic while retaining its color palette.",
+        "Propose a coordinated, wearable ensemble of clothing, shoes, and accessories that reflects the image aesthetic without altering its color palette."
+      ],
+      "source_model_rewrites": [
+        "Please suggest a coordinated outfit (clothing, footwear, and accessories) that mirrors the image's style while maintaining the same color scheme.",
+        "Propose a harmonious set of apparel (clothing, shoes, and accessories) that embodies the image's aesthetic without altering the color palette."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Make this using the material aesthetic of the reference image.",
+          "before": "Maintain the material appearance as seen in the reference image.",
+          "reason": "Restore generic object binding and requested construction rather than presumed maintenance.",
+          "view_index": 1
+        },
+        {
+          "after": "Give this the material aesthetic of the reference image.",
+          "before": "Ensure the material looks like it does in the reference image.",
+          "reason": "Retain this binding and ambiguous material-aesthetic phrase.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this with the material aesthetic of the reference image.",
+      "notes": "Preserve generic this and the material aesthetic of the reference; do not assume the requested target aesthetic is already maintained.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01016",
+      "scored_rewrites": [
+        "Make this using the material aesthetic of the reference image.",
+        "Give this the material aesthetic of the reference image."
+      ],
+      "source_model_rewrites": [
+        "Maintain the material appearance as seen in the reference image.",
+        "Ensure the material looks like it does in the reference image."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Use the texture approach on these frames.",
+          "before": "apply the texture method to these frames",
+          "reason": "Retain ambiguous texture approach rather than interpreting it as method.",
+          "view_index": 1
+        },
+        {
+          "after": "Apply the texture approach onto these frames.",
+          "before": "utilize the texture technique on these frames",
+          "reason": "Retain ambiguous approach rather than narrowing to technique.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "apply the texture approach to these frames",
+      "notes": "Retain ambiguous texture approach on these frames instead of interpreting it as a technique or method.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01017",
+      "scored_rewrites": [
+        "Use the texture approach on these frames.",
+        "Apply the texture approach onto these frames."
+      ],
+      "source_model_rewrites": [
+        "apply the texture method to these frames",
+        "utilize the texture technique on these frames"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Give these frames a rope-like texture",
+      "notes": "Both preserve these frames and a rope-like texture; actual rope material is not imposed.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01018",
+      "scored_rewrites": [
+        "Apply a rope-like texture to these frames.",
+        "Give these frames a texture resembling a rope."
+      ],
+      "source_model_rewrites": [
+        "Apply a rope-like texture to these frames.",
+        "Give these frames a texture resembling a rope."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you make these hand-painted frames rope-textured?",
+      "notes": "Both retain these hand-painted frames and the requested rope texture.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01019",
+      "scored_rewrites": [
+        "Could we give these hand-painted frames a rope-textured finish?",
+        "Would it be possible to apply a rope-texture to these hand-painted frames?"
+      ],
+      "source_model_rewrites": [
+        "Could we give these hand-painted frames a rope-textured finish?",
+        "Would it be possible to apply a rope-texture to these hand-painted frames?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "The same hand-painted frames, updated with a woven texture.",
+          "before": "The hand-painted frames have been updated with a woven texture.",
+          "reason": "Restore same-frame identity.",
+          "view_index": 1
+        },
+        {
+          "after": "The same hand-painted frames now feature a woven texture.",
+          "before": "The hand-painted frames now feature a woven texture.",
+          "reason": "Restore same-frame identity.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "The same hand-painted frames, now finished with a woven texture",
+      "notes": "Restore explicit same-frame identity while retaining hand painting and new woven texture.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01020",
+      "scored_rewrites": [
+        "The same hand-painted frames, updated with a woven texture.",
+        "The same hand-painted frames now feature a woven texture."
+      ],
+      "source_model_rewrites": [
+        "The hand-painted frames have been updated with a woven texture.",
+        "The hand-painted frames now feature a woven texture."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I want to add a woven natural-fiber material approach to these frames without altering their aesthetic.",
+          "before": "I want to incorporate a woven natural-fiber material into these frames without altering their aesthetic.",
+          "reason": "Retain ambiguous material approach rather than actual material.",
+          "view_index": 1
+        },
+        {
+          "after": "I would like these frames to gain a woven natural-fiber material approach while preserving their aesthetic.",
+          "before": "I would like to use a woven natural-fiber material on these frames while maintaining their current look.",
+          "reason": "Retain material-approach ambiguity and original aesthetic.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I’m looking to add a woven natural-fiber material approach to these frames while keeping their aesthetic",
+      "notes": "Preserve woven natural-fiber material approach and these frames aesthetic, rather than resolving approach to literal material.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01021",
+      "scored_rewrites": [
+        "I want to add a woven natural-fiber material approach to these frames without altering their aesthetic.",
+        "I would like these frames to gain a woven natural-fiber material approach while preserving their aesthetic."
+      ],
+      "source_model_rewrites": [
+        "I want to incorporate a woven natural-fiber material into these frames without altering their aesthetic.",
+        "I would like to use a woven natural-fiber material on these frames while maintaining their current look."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Make these jet black",
+      "notes": "Both retain generic these and the jet-black target, without inferring object category.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01188",
+      "scored_rewrites": [
+        "Ensure these are jet black.",
+        "Make sure these are jet black."
+      ],
+      "source_model_rewrites": [
+        "Ensure these are jet black.",
+        "Make sure these are jet black."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Jet-black version of these shoes",
+      "notes": "Both retain these shoes and a jet-black version/color; no gloss or other finish property is added.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01189",
+      "scored_rewrites": [
+        "These shoes in jet-black color",
+        "These shoes with a jet-black finish"
+      ],
+      "source_model_rewrites": [
+        "These shoes in jet-black color",
+        "These shoes with a jet-black finish"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Make these shoes jet black while leaving everything else unchanged.",
+          "before": "Keep the shoes jet black but maintain the rest of the design.",
+          "reason": "Retain the color-change operation and broad unchanged scope rather than existing color and design-only retention.",
+          "view_index": 1
+        },
+        {
+          "after": "These shoes should be jet black, with everything else left as it is.",
+          "before": "The shoes should be jet black; all other elements remain unchanged.",
+          "reason": "Restore these-shoes binding and broad unchanged scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make these shoes jet black, leave everything else as is",
+      "notes": "Keep recoloring these shoes to jet black and broad everything-else unchanged scope.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01190",
+      "scored_rewrites": [
+        "Make these shoes jet black while leaving everything else unchanged.",
+        "These shoes should be jet black, with everything else left as it is."
+      ],
+      "source_model_rewrites": [
+        "Keep the shoes jet black but maintain the rest of the design.",
+        "The shoes should be jet black; all other elements remain unchanged."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you turn these jet black?",
+      "notes": "Both preserve the source anaphoric objects through them/their and a jet-black color change.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01191",
+      "scored_rewrites": [
+        "Can you make them jet black?",
+        "Could you change their color to jet black?"
+      ],
+      "source_model_rewrites": [
+        "Can you make them jet black?",
+        "Could you change their color to jet black?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "These same leather dress shoes in a darker color scheme.",
+          "before": "These identical leather dress shoes, but in a more subdued color scheme.",
+          "reason": "Retain darker rather than subdued palette.",
+          "view_index": 1
+        },
+        {
+          "after": "A darker color palette for these same leather dress shoes.",
+          "before": "These same leather dress shoes, but in a richer color palette.",
+          "reason": "Retain darker rather than potentially brighter richer palette.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "These same leather dress shoes, but in a darker color palette",
+      "notes": "Retain these same leather dress shoes and darker palette; subdued or richer need not be darker.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01192",
+      "scored_rewrites": [
+        "These same leather dress shoes in a darker color scheme.",
+        "A darker color palette for these same leather dress shoes."
+      ],
+      "source_model_rewrites": [
+        "These identical leather dress shoes, but in a more subdued color scheme.",
+        "These same leather dress shoes, but in a richer color palette."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please recolor the object in the reference image to a deep jet-black shade while preserving the material aesthetic and form",
+      "notes": "Both preserve reference object, deep jet-black shade and retained material aesthetic/form.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01193",
+      "scored_rewrites": [
+        "Please recolor the object in the reference image to a deep jet-black shade, maintaining the material aesthetic and form.",
+        "Please recolor the object in the reference image to a deep jet-black shade, keeping the material aesthetic and form intact."
+      ],
+      "source_model_rewrites": [
+        "Please recolor the object in the reference image to a deep jet-black shade, maintaining the material aesthetic and form.",
+        "Please recolor the object in the reference image to a deep jet-black shade, keeping the material aesthetic and form intact."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Design an office inspired by this object",
+      "notes": "Both retain office inspiration from this generic object without adding colors/materials from context.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01902",
+      "scored_rewrites": [
+        "Create an office space that draws inspiration from this object.",
+        "Design an office that incorporates elements inspired by this object."
+      ],
+      "source_model_rewrites": [
+        "Create an office space that draws inspiration from this object.",
+        "Design an office that incorporates elements inspired by this object."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "the aesthetic of the image office",
+          "before": "aesthetic of the office image",
+          "reason": "Conservatively preserve native ambiguous image-office phrase rather than rearranging it into office-image aesthetic.",
+          "view_index": 1
+        },
+        {
+          "after": "aesthetic of the image office.",
+          "before": "office image's aesthetic",
+          "reason": "Retain native ambiguous wording without resolving image/office attachment.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "aesthetic of the image office",
+      "notes": "Native wording is grammatically ambiguous; preserve image office wording without choosing an interpretation.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01903",
+      "scored_rewrites": [
+        "the aesthetic of the image office",
+        "aesthetic of the image office."
+      ],
+      "source_model_rewrites": [
+        "aesthetic of the office image",
+        "office image's aesthetic"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Design an office that matches this piece.",
+          "before": "Design an office that complements this piece.",
+          "reason": "Retain matching rather than weaker complementing.",
+          "view_index": 1
+        },
+        {
+          "after": "Create an office to match this piece.",
+          "before": "Create an office that aligns with the style of this piece.",
+          "reason": "Retain the generic match relationship without narrowing to an inferred style.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Design an office to match this piece",
+      "notes": "Preserve an office matching this piece, rather than weaker complementing or narrowing the match to an unstated style.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01904",
+      "scored_rewrites": [
+        "Design an office that matches this piece.",
+        "Create an office to match this piece."
+      ],
+      "source_model_rewrites": [
+        "Design an office that complements this piece.",
+        "Create an office that aligns with the style of this piece."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "How could an office space look if inspired by this briefcase?",
+          "before": "How could an office space be designed to reflect the style of this briefcase?",
+          "reason": "Preserve broad inspiration rather than requiring style reflection.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "How would an office look inspired by this briefcase?",
+      "notes": "Keep an office inspired by this briefcase, without strengthening inspiration to a required style copy.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01905",
+      "scored_rewrites": [
+        "What would be the office design if it were inspired by this briefcase?",
+        "How could an office space look if inspired by this briefcase?"
+      ],
+      "source_model_rewrites": [
+        "What would be the office design if it were inspired by this briefcase?",
+        "How could an office space be designed to reflect the style of this briefcase?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "An office interior reflecting the briefcase's colors and material aesthetic.",
+          "before": "An office interior reflecting the briefcase's color scheme and material texture.",
+          "reason": "Retain material aesthetic rather than narrowing to texture.",
+          "view_index": 1
+        },
+        {
+          "after": "The office interior should echo the briefcase's colors and material aesthetic.",
+          "before": "The office interior should match the briefcase's color palette and material finish.",
+          "reason": "Retain broad echo and ambiguous material aesthetic rather than match and physical finish.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "An office interior echoing the briefcase's colors and material aesthetic",
+      "notes": "Keep office interior broadly echoing briefcase colors and ambiguous material aesthetic rather than texture/finish.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01906",
+      "scored_rewrites": [
+        "An office interior reflecting the briefcase's colors and material aesthetic.",
+        "The office interior should echo the briefcase's colors and material aesthetic."
+      ],
+      "source_model_rewrites": [
+        "An office interior reflecting the briefcase's color scheme and material texture.",
+        "The office interior should match the briefcase's color palette and material finish."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I want an office design translating the silhouette, material aesthetic, and colors of this reference into the space.",
+          "before": "I want an office design that captures the silhouette, material aesthetic, and colors of the reference.",
+          "reason": "Restore this-reference binding and translation into the space.",
+          "view_index": 1
+        },
+        {
+          "after": "My goal is an office design that interprets this reference's silhouette, material aesthetic, and colors in the space.",
+          "before": "My goal is to create an office design that reflects the silhouette, material aesthetic, and colors of the reference.",
+          "reason": "Restore this-reference binding and the office-space relationship.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I'm seeking an office design that translates the silhouette, material aesthetic, and colors of this reference into the space",
+      "notes": "Retain this reference silhouette/material aesthetic/colors translated into the office space.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01907",
+      "scored_rewrites": [
+        "I want an office design translating the silhouette, material aesthetic, and colors of this reference into the space.",
+        "My goal is an office design that interprets this reference's silhouette, material aesthetic, and colors in the space."
+      ],
+      "source_model_rewrites": [
+        "I want an office design that captures the silhouette, material aesthetic, and colors of the reference.",
+        "My goal is to create an office design that reflects the silhouette, material aesthetic, and colors of the reference."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Give this space cozy furnishing.",
+          "before": "Create a warm and inviting atmosphere in this area.",
+          "reason": "Preserve the furnishing operation rather than atmosphere alone.",
+          "view_index": 1
+        },
+        {
+          "after": "Furnish this space to make it feel cozy.",
+          "before": "Enhance the comfort and homeliness of this space.",
+          "reason": "Retain furnishing rather than generic comfort enhancement.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Furnish this space cozily",
+      "notes": "Retain furnishing this space cozily, rather than a generic comfort or atmosphere change.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02692",
+      "scored_rewrites": [
+        "Give this space cozy furnishing.",
+        "Furnish this space to make it feel cozy."
+      ],
+      "source_model_rewrites": [
+        "Create a warm and inviting atmosphere in this area.",
+        "Enhance the comfort and homeliness of this space."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Furnishing this space cozily",
+          "before": "a cozy furnishing for this space",
+          "reason": "Remove added singular a-furnishing count.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "cozy furnishing for this space",
+      "notes": "Keep cozy furnishing for this space without adding a single-furniture count.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02693",
+      "scored_rewrites": [
+        "cozy furnishings for this area",
+        "Furnishing this space cozily"
+      ],
+      "source_model_rewrites": [
+        "cozy furnishings for this area",
+        "a cozy furnishing for this space"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this cave into a warm and inviting living area.",
+          "before": "Transform the cave into a warm and inviting living area.",
+          "reason": "Restore this-cave binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Redesign this cave to create a comfortable and homely living space.",
+          "before": "Redesign the cave to create a comfortable and homely living space.",
+          "reason": "Restore this-cave binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Style this cave as a cozy living space",
+      "notes": "Retain this cave and styling as a cozy living space; warm/inviting and comfortable/homely preserve ordinary cozy meaning.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02694",
+      "scored_rewrites": [
+        "Transform this cave into a warm and inviting living area.",
+        "Redesign this cave to create a comfortable and homely living space."
+      ],
+      "source_model_rewrites": [
+        "Transform the cave into a warm and inviting living area.",
+        "Redesign the cave to create a comfortable and homely living space."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "How would you furnish the setting of the image to feel warm and cozy?",
+      "notes": "Both preserve furnishing the image setting to feel warm and cozy.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02695",
+      "scored_rewrites": [
+        "What furnishings can be used to make the setting of the image feel warm and cozy?",
+        "How could the setting of the image be furnished to create a warm and cozy atmosphere?"
+      ],
+      "source_model_rewrites": [
+        "What furnishings can be used to make the setting of the image feel warm and cozy?",
+        "How could the setting of the image be furnished to create a warm and cozy atmosphere?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this space into a cozy, lived-in interior with comfortable furniture.",
+          "before": "Transform this area into a warm, inviting living space filled with comfortable furniture.",
+          "reason": "Retain lived-in rather than living and avoid extra filled-with coverage.",
+          "view_index": 1
+        },
+        {
+          "after": "Make this space a cozy, lived-in interior furnished comfortably.",
+          "before": "Make this room feel like a homey retreat by adding cozy furnishings.",
+          "reason": "Remove unsupported room subtype and restore lived-in interior.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Turn this space into a cozy, lived-in interior with comfortable furnishings",
+      "notes": "Keep this generic space, lived-in interior and comfortable furnishing; do not infer a room or replace lived-in with living.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02696",
+      "scored_rewrites": [
+        "Transform this space into a cozy, lived-in interior with comfortable furniture.",
+        "Make this space a cozy, lived-in interior furnished comfortably."
+      ],
+      "source_model_rewrites": [
+        "Transform this area into a warm, inviting living space filled with comfortable furniture.",
+        "Make this room feel like a homey retreat by adding cozy furnishings."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I want examples that turn the setting in the reference image into a cozy, inviting, well-furnished living area while maintaining its material aesthetic.",
+          "before": "I want suggestions that convert the environment depicted in the reference image into a warm, welcoming, and elegantly furnished living space, maintaining its material appearance.",
+          "reason": "Remove added elegant style and retain examples plus material-aesthetic phrase.",
+          "view_index": 1
+        },
+        {
+          "after": "Could you show examples of the reference-image setting transformed into a cozy, inviting, well-furnished living area while retaining its material aesthetic?",
+          "before": "Could you provide ideas on how to adapt the scene shown in the reference image into a comfortable, hospitable, and tastefully decorated living room, keeping its material character intact?",
+          "reason": "Remove living-room narrowing and tastefully-decorated addition; retain the original target and aesthetic.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I'm seeking examples that transform the setting from the reference image into a cozy, inviting, well-furnished living area while preserving its material aesthetic.",
+      "notes": "Retain examples, reference-image setting, cozy inviting well-furnished living area and material aesthetic; do not add elegance or narrow to living room.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02697",
+      "scored_rewrites": [
+        "I want examples that turn the setting in the reference image into a cozy, inviting, well-furnished living area while maintaining its material aesthetic.",
+        "Could you show examples of the reference-image setting transformed into a cozy, inviting, well-furnished living area while retaining its material aesthetic?"
+      ],
+      "source_model_rewrites": [
+        "I want suggestions that convert the environment depicted in the reference image into a warm, welcoming, and elegantly furnished living space, maintaining its material appearance.",
+        "Could you provide ideas on how to adapt the scene shown in the reference image into a comfortable, hospitable, and tastefully decorated living room, keeping its material character intact?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Alter this scene to feature cool colors.",
+          "before": "Alter the scene to feature cool tones.",
+          "reason": "Restore this-scene binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Transform this scene to use a cool color palette.",
+          "before": "Transform the scene by incorporating cool color palettes.",
+          "reason": "Restore this-scene binding and requested cool-palette shift.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Change this scene to cool colors",
+      "notes": "Preserve this-scene binding and a change to cool colors.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03040",
+      "scored_rewrites": [
+        "Alter this scene to feature cool colors.",
+        "Transform this scene to use a cool color palette."
+      ],
+      "source_model_rewrites": [
+        "Alter the scene to feature cool tones.",
+        "Transform the scene by incorporating cool color palettes."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A cool-toned color scheme for this scene.",
+          "before": "A refreshing color scheme for this scene.",
+          "reason": "Preserve color temperature rather than refreshing mood.",
+          "view_index": 1
+        },
+        {
+          "after": "This scene with a cool color palette.",
+          "before": "A vibrant color palette for this scene.",
+          "reason": "Preserve cool rather than unrelated vibrant palette.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A cool color palette for this scene",
+      "notes": "Retain a cool color palette, not the different evaluative meanings refreshing or vibrant.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03041",
+      "scored_rewrites": [
+        "A cool-toned color scheme for this scene.",
+        "This scene with a cool color palette."
+      ],
+      "source_model_rewrites": [
+        "A refreshing color scheme for this scene.",
+        "A vibrant color palette for this scene."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this scene's color scheme to cool tones.",
+          "before": "Transform the scene's color scheme to cool tones.",
+          "reason": "Restore this-scene reference binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this scene look cool-toned",
+      "notes": "Keep this scene and cool-toned appearance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03042",
+      "scored_rewrites": [
+        "Adjust the color palette to cool tones in this scene.",
+        "Transform this scene's color scheme to cool tones."
+      ],
+      "source_model_rewrites": [
+        "Adjust the color palette to cool tones in this scene.",
+        "Transform the scene's color scheme to cool tones."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you adjust this scene to feature a cool color palette?",
+          "before": "Could you adjust the scene to feature a cool color palette?",
+          "reason": "Restore this-scene binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Would it be possible to shift this scene to a cool color palette?",
+          "before": "Would it be possible to transform the scene into a cool color palette?",
+          "reason": "Restore this-scene binding and avoid a scene-becoming-palette category change.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Could you shift this scene to a cool color palette?",
+      "notes": "Retain this scene shifting to cool palette rather than transforming the scene into a palette.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03043",
+      "scored_rewrites": [
+        "Could you adjust this scene to feature a cool color palette?",
+        "Would it be possible to shift this scene to a cool color palette?"
+      ],
+      "source_model_rewrites": [
+        "Could you adjust the scene to feature a cool color palette?",
+        "Would it be possible to transform the scene into a cool color palette?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "This view recolored with different colors.",
+          "before": "This view in a different color.",
+          "reason": "Retain the native plural colors rather than narrowing to a single different hue.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A version of this view recolored to a different colors",
+      "notes": "Preserve this view and different colors without narrowing the awkward native plural to one hue.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03044",
+      "scored_rewrites": [
+        "A different colored version of this view.",
+        "This view recolored with different colors."
+      ],
+      "source_model_rewrites": [
+        "A different colored version of this view.",
+        "This view in a different color."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please convert this scene’s color grading to a cool palette while keeping everything else unchanged",
+      "notes": "Both preserve this scene color grading shifted to cool palette with everything else unchanged.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03045",
+      "scored_rewrites": [
+        "Please adjust the color grading of this scene to a cool palette, maintaining all other elements as they are.",
+        "Please modify the color grading of this scene to a cool palette, ensuring no other aspects are altered."
+      ],
+      "source_model_rewrites": [
+        "Please adjust the color grading of this scene to a cool palette, maintaining all other elements as they are.",
+        "Please modify the color grading of this scene to a cool palette, ensuring no other aspects are altered."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this sofa into a Victorian style and also change its color to pink.",
+          "before": "Transform the sofa into a Victorian style and also change its color to pink.",
+          "reason": "Restore this-sofa binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Alter this sofa to have a Victorian style and switch its color to pink as well.",
+          "before": "Alter the sofa to have a Victorian style and switch its color to pink as well.",
+          "reason": "Restore this-sofa binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Turn this sofa into Victorian style change color to pink too",
+      "notes": "Preserve this sofa, Victorian styling and change to pink.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03424",
+      "scored_rewrites": [
+        "Transform this sofa into a Victorian style and also change its color to pink.",
+        "Alter this sofa to have a Victorian style and switch its color to pink as well."
+      ],
+      "source_model_rewrites": [
+        "Transform the sofa into a Victorian style and also change its color to pink.",
+        "Alter the sofa to have a Victorian style and switch its color to pink as well."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "pink Victorian-style sofa",
+      "notes": "Both retain a pink Victorian-style sofa without adding material or reference constraints.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03425",
+      "scored_rewrites": [
+        "A pink sofa with Victorian-style features.",
+        "The sofa has a pink color and a Victorian-style design."
+      ],
+      "source_model_rewrites": [
+        "A pink sofa with Victorian-style features.",
+        "The sofa has a pink color and a Victorian-style design."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this sofa into a Victorian-style piece in pink.",
+          "before": "Transform the sofa into a Victorian-style piece with a pink color scheme.",
+          "reason": "Restore this-sofa binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Alter this sofa to have a Victorian design and change its color to pink.",
+          "before": "Alter the sofa to have a Victorian design and paint it pink.",
+          "reason": "Restore this-sofa binding and remove unsupported painting method.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this sofa Victorian and pink",
+      "notes": "Keep this sofa, Victorian styling and pink color; do not infer painting as the required operation.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03426",
+      "scored_rewrites": [
+        "Transform this sofa into a Victorian-style piece in pink.",
+        "Alter this sofa to have a Victorian design and change its color to pink."
+      ],
+      "source_model_rewrites": [
+        "Transform the sofa into a Victorian-style piece with a pink color scheme.",
+        "Alter the sofa to have a Victorian design and paint it pink."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "How can I convert this sofa to a Victorian style in pink?",
+      "notes": "Both retain this sofa and a how-to request for Victorian styling in pink.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03427",
+      "scored_rewrites": [
+        "What steps should I follow to transform this sofa into a Victorian-style piece in pink?",
+        "Can you guide me on how to update this sofa to fit a Victorian aesthetic in pink?"
+      ],
+      "source_model_rewrites": [
+        "What steps should I follow to transform this sofa into a Victorian-style piece in pink?",
+        "Can you guide me on how to update this sofa to fit a Victorian aesthetic in pink?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Modify this sofa to have a Victorian-style design and alter its color to pink.",
+          "before": "Modify the sofa to have a Victorian-style design and alter its color to pink.",
+          "reason": "Restore this-sofa binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Update this sofa to reflect a Victorian aesthetic and switch its color to pink.",
+          "before": "Update the sofa to reflect a Victorian aesthetic and switch its color to pink.",
+          "reason": "Restore this-sofa binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Transform this sofa into a Victorian-style piece and change the color to pink",
+      "notes": "Restore this-sofa binding while retaining Victorian style and pink color change.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03428",
+      "scored_rewrites": [
+        "Modify this sofa to have a Victorian-style design and alter its color to pink.",
+        "Update this sofa to reflect a Victorian aesthetic and switch its color to pink."
+      ],
+      "source_model_rewrites": [
+        "Modify the sofa to have a Victorian-style design and alter its color to pink.",
+        "Update the sofa to reflect a Victorian aesthetic and switch its color to pink."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please redesign the pictured sofa as a Victorian-style sofa and also change its color to pink",
+      "notes": "Both retain pictured sofa, Victorian redesign and pink recoloring.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03429",
+      "scored_rewrites": [
+        "Please transform the pictured sofa into a Victorian-style sofa and alter its color to pink.",
+        "Please redesign the pictured sofa to have a Victorian-style and change its color to pink."
+      ],
+      "source_model_rewrites": [
+        "Please transform the pictured sofa into a Victorian-style sofa and alter its color to pink.",
+        "Please redesign the pictured sofa to have a Victorian-style and change its color to pink."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Modify this chair to be white with a casual style.",
+          "before": "Modify the chair to a white color and a casual style.",
+          "reason": "Restore this-chair binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Update this chair to a white color and casual aesthetic.",
+          "before": "Update the chair to a white finish and a casual aesthetic.",
+          "reason": "Restore this-chair binding and retain color without inferring a finish treatment.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Transform this chair to white and casual style",
+      "notes": "Retain this chair, white color and casual styling without inferring a finish treatment.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03466",
+      "scored_rewrites": [
+        "Modify this chair to be white with a casual style.",
+        "Update this chair to a white color and casual aesthetic."
+      ],
+      "source_model_rewrites": [
+        "Modify the chair to a white color and a casual style.",
+        "Update the chair to a white finish and a casual aesthetic."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Give this chair a white, casual style.",
+          "before": "Transform the chair into a white, casual style.",
+          "reason": "Restore this-chair binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Alter this chair to have a white, casual appearance.",
+          "before": "Alter the chair to have a white, casual appearance.",
+          "reason": "Restore this-chair binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this chair white casual",
+      "notes": "Restore this-chair binding and retain white/casual appearance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03467",
+      "scored_rewrites": [
+        "Give this chair a white, casual style.",
+        "Alter this chair to have a white, casual appearance."
+      ],
+      "source_model_rewrites": [
+        "Transform the chair into a white, casual style.",
+        "Alter the chair to have a white, casual appearance."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Make this chair white with a casual look.",
+          "before": "Paint this chair white to give it a casual look.",
+          "reason": "Remove unsupported painting method while retaining white/casual target.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Turn this chair white with a casual vibe",
+      "notes": "Keep this chair becoming white and casual; do not require painting instead of a generic color change.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03468",
+      "scored_rewrites": [
+        "Make this chair white with a casual look.",
+        "Transform this chair into a white piece with a relaxed feel."
+      ],
+      "source_model_rewrites": [
+        "Paint this chair white to give it a casual look.",
+        "Transform this chair into a white piece with a relaxed feel."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Could you restyle this chair to white with a casual look?",
+      "notes": "Both retain this chair, white and casual restyling.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03469",
+      "scored_rewrites": [
+        "Could you give this chair a casual white style?",
+        "Would it be possible to update this chair to a casual white design?"
+      ],
+      "source_model_rewrites": [
+        "Could you give this chair a casual white style?",
+        "Would it be possible to update this chair to a casual white design?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A chair retaining the image's silhouette, redone in white upholstery with relaxed, casual styling.",
+          "before": "The chair's silhouette should be reimagined with white upholstery, styled to feel relaxed and casual.",
+          "reason": "Restore image silhouette and avoid reimagining the silhouette itself.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A chair with the silhouette of the image redone in white upholstery, styled to feel relaxed and casual.",
+      "notes": "Keep the image silhouette and white upholstery with relaxed casual styling; do not reinterpret the silhouette itself.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03470",
+      "scored_rewrites": [
+        "A chair with the silhouette of the image updated to white upholstery, styled to feel relaxed and casual.",
+        "A chair retaining the image's silhouette, redone in white upholstery with relaxed, casual styling."
+      ],
+      "source_model_rewrites": [
+        "A chair with the silhouette of the image updated to white upholstery, styled to feel relaxed and casual.",
+        "The chair's silhouette should be reimagined with white upholstery, styled to feel relaxed and casual."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I'd prefer this chair updated to a white version with casual, relaxed styling suitable for everyday living.",
+          "before": "I'd prefer the chair updated to a white model with a casual, relaxed design suitable for daily use.",
+          "reason": "Restore this-chair binding and retain everyday-living suitability.",
+          "view_index": 1
+        },
+        {
+          "after": "Could you modify this chair to be white with a casual, laid-back style fitting for everyday living?",
+          "before": "Could you modify the chair to be white with a casual, laid-back style fitting for regular living?",
+          "reason": "Restore this-chair binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I’d like this chair transformed into a white version with casual, relaxed styling appropriate for everyday living.",
+      "notes": "Retain this-chair binding, white version, casual relaxed styling and everyday-living suitability.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03471",
+      "scored_rewrites": [
+        "I'd prefer this chair updated to a white version with casual, relaxed styling suitable for everyday living.",
+        "Could you modify this chair to be white with a casual, laid-back style fitting for everyday living?"
+      ],
+      "source_model_rewrites": [
+        "I'd prefer the chair updated to a white model with a casual, relaxed design suitable for daily use.",
+        "Could you modify the chair to be white with a casual, laid-back style fitting for regular living?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Style this look for business casual setting with darker themes",
+      "notes": "Both preserve this look, business-casual setting and darker theme without adding specific garments.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03526",
+      "scored_rewrites": [
+        "Style this look for a business casual setting with a darker theme.",
+        "Style this look for a business casual environment with a darker theme."
+      ],
+      "source_model_rewrites": [
+        "Style this look for a business casual setting with a darker theme.",
+        "Style this look for a business casual environment with a darker theme."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A dark, business-casual version of this.",
+          "before": "A dark version suitable for business-casual attire.",
+          "reason": "Restore the generic this-reference relationship.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Dark business-casual version of this.",
+      "notes": "Keep a dark business-casual version of generic this without losing the current reference.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03527",
+      "scored_rewrites": [
+        "A dark, business-casual version of this.",
+        "This should be styled in a dark, business-casual manner."
+      ],
+      "source_model_rewrites": [
+        "A dark version suitable for business-casual attire.",
+        "This should be styled in a dark, business-casual manner."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Alter this outfit to a business casual style using darker hues.",
+          "before": "Alter the outfit to a business casual style using darker hues.",
+          "reason": "Restore this-outfit binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Transform this outfit into a business casual ensemble with darker tones.",
+          "before": "Transform the attire into a business casual ensemble with darker tones.",
+          "reason": "Restore this-outfit binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this outfit business casual in darker colors.",
+      "notes": "Restore this-outfit identity and preserve business casual plus darker colors.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03528",
+      "scored_rewrites": [
+        "Alter this outfit to a business casual style using darker hues.",
+        "Transform this outfit into a business casual ensemble with darker tones."
+      ],
+      "source_model_rewrites": [
+        "Alter the outfit to a business casual style using darker hues.",
+        "Transform the attire into a business casual ensemble with darker tones."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "How can you restyle this into business casual with a dark palette?",
+      "notes": "Both retain restyling generic this into business casual with a dark palette.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03529",
+      "scored_rewrites": [
+        "What changes would you suggest to transform this into a business casual look with a dark color scheme?",
+        "Can you suggest ways to update this to fit a business casual style using a dark color palette?"
+      ],
+      "source_model_rewrites": [
+        "What changes would you suggest to transform this into a business casual look with a dark color scheme?",
+        "Can you suggest ways to update this to fit a business casual style using a dark color palette?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A reworked version of this look for business casual with darker tones.",
+          "before": "A modern interpretation of this style for professional attire, incorporating richer hues.",
+          "reason": "Remove added modern style, restore business casual rather than generic professional, and darker rather than richer hues.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "A reworked take on this look for business casual, using darker tones.",
+      "notes": "Keep this reworked look, business casual and darker tones; remove added modern/professional style and richer-color substitution.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03530",
+      "scored_rewrites": [
+        "A reworked version of this look for business casual with darker tones.",
+        "An updated version of this aesthetic for business casual, featuring deeper shades."
+      ],
+      "source_model_rewrites": [
+        "A modern interpretation of this style for professional attire, incorporating richer hues.",
+        "An updated version of this aesthetic for business casual, featuring deeper shades."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please transform the referenced look into a business-casual ensemble emphasizing a darker color scheme appropriate for the workplace.",
+      "notes": "Both preserve referenced look, business-casual ensemble, darker scheme and workplace appropriateness.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03531",
+      "scored_rewrites": [
+        "Please adjust the referenced look to reflect a business-casual ensemble with a darker color palette suitable for professional settings.",
+        "Transform the referenced look into a business-casual outfit featuring a darker color scheme that aligns with workplace attire."
+      ],
+      "source_model_rewrites": [
+        "Please adjust the referenced look to reflect a business-casual ensemble with a darker color palette suitable for professional settings.",
+        "Transform the referenced look into a business-casual outfit featuring a darker color scheme that aligns with workplace attire."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Give this a minimalist style with brown straps.",
+          "before": "Apply a minimalist style with brown straps.",
+          "reason": "Restore generic this binding without inferring a watch.",
+          "view_index": 1
+        },
+        {
+          "after": "Ensure this has a minimalist design featuring brown straps.",
+          "before": "Ensure the item has a minimalist design featuring brown straps.",
+          "reason": "Restore generic this binding without adding an object category.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this minimalist styled with brown straps",
+      "notes": "Preserve generic this, minimalist styling and brown straps; no watch or leather is inferred.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03544",
+      "scored_rewrites": [
+        "Give this a minimalist style with brown straps.",
+        "Ensure this has a minimalist design featuring brown straps."
+      ],
+      "source_model_rewrites": [
+        "Apply a minimalist style with brown straps.",
+        "Ensure the item has a minimalist design featuring brown straps."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "minimalist watch, brown straps",
+      "notes": "Both retain minimalist watch and brown straps without importing leather from another wording.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03545",
+      "scored_rewrites": [
+        "minimalist watch with brown straps",
+        "a minimalist watch featuring brown straps"
+      ],
+      "source_model_rewrites": [
+        "minimalist watch with brown straps",
+        "a minimalist watch featuring brown straps"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Give this watch a simpler design with brown leather straps.",
+          "before": "Simplify the watch by using brown leather straps.",
+          "reason": "Restore this-watch binding and avoid asserting straps are the sole means of simplification.",
+          "view_index": 1
+        },
+        {
+          "after": "Reduce the complexity of this watch with brown leather straps.",
+          "before": "Reduce the complexity of the watch with brown leather straps.",
+          "reason": "Restore this-watch binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Simplify this watch with brown leather straps",
+      "notes": "Keep this watch, simplification and brown leather straps without converting with into an asserted causal method.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03546",
+      "scored_rewrites": [
+        "Give this watch a simpler design with brown leather straps.",
+        "Reduce the complexity of this watch with brown leather straps."
+      ],
+      "source_model_rewrites": [
+        "Simplify the watch by using brown leather straps.",
+        "Reduce the complexity of the watch with brown leather straps."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you give it a minimalist design and change the straps to brown?",
+          "before": "Could you simplify it and change the straps to brown?",
+          "reason": "Retain explicit minimalist rather than merely simplified design.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you make it minimalist and swap to brown straps?",
+      "notes": "Retain minimalist design and switching to brown straps; mere simplification may be weaker than minimalist.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03547",
+      "scored_rewrites": [
+        "Can you make it minimalist and switch to brown straps?",
+        "Could you give it a minimalist design and change the straps to brown?"
+      ],
+      "source_model_rewrites": [
+        "Can you make it minimalist and switch to brown straps?",
+        "Could you simplify it and change the straps to brown?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "A clean, minimal version of this watch with the dial colors of the image on brown leather",
+      "notes": "Both retain a clean minimal version of this watch, image dial colors and brown leather; native on-leather relationship remains.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03548",
+      "scored_rewrites": [
+        "A simple, uncluttered version of this watch with the dial colors from the image on brown leather.",
+        "A streamlined, understated version of this watch featuring the dial colors of the image on brown leather."
+      ],
+      "source_model_rewrites": [
+        "A simple, uncluttered version of this watch with the dial colors from the image on brown leather.",
+        "A streamlined, understated version of this watch featuring the dial colors of the image on brown leather."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please redesign the watch in the image into a minimalist style, maintaining its aesthetic and fitting it with brown leather straps.",
+          "before": "Please redesign the watch in the image into a minimalist style, maintaining the current aesthetic and replacing the existing straps with brown leather ones.",
+          "reason": "Avoid an unsupported assumption that existing straps must be replaced.",
+          "view_index": 1
+        },
+        {
+          "after": "Please update the watch in the image to a minimalist design, preserving the aesthetic but fitted with brown leather straps.",
+          "before": "Please update the watch in the image to a minimalist design, preserving the overall look and replacing the current straps with brown leather.",
+          "reason": "Retain fitted-with instruction without assuming an existing strap replacement.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please transform the watch in the image into a minimalist design, keeping the aesthetic but fitted with brown leather straps",
+      "notes": "Keep image watch, minimalist design, retained aesthetic and fitting brown leather straps without assuming existing straps must be replaced.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03549",
+      "scored_rewrites": [
+        "Please redesign the watch in the image into a minimalist style, maintaining its aesthetic and fitting it with brown leather straps.",
+        "Please update the watch in the image to a minimalist design, preserving the aesthetic but fitted with brown leather straps."
+      ],
+      "source_model_rewrites": [
+        "Please redesign the watch in the image into a minimalist style, maintaining the current aesthetic and replacing the existing straps with brown leather ones.",
+        "Please update the watch in the image to a minimalist design, preserving the overall look and replacing the current straps with brown leather."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Make the bikini a solid teal color.",
+      "notes": "Both preserve the bikini becoming solid/uniform teal; uniform color supports the stated color-wide scope.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06917",
+      "scored_rewrites": [
+        "Transform the bikini into a uniform teal shade.",
+        "Ensure the bikini is entirely a solid teal color."
+      ],
+      "source_model_rewrites": [
+        "Transform the bikini into a uniform teal shade.",
+        "Ensure the bikini is entirely a solid teal color."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "a solid teal bikini from the photo",
+          "before": "solid teal bikini as seen in the photo",
+          "reason": "Keep source fragment ambiguity rather than asserting teal is already visible.",
+          "view_index": 1
+        },
+        {
+          "after": "bikini from the photo in solid teal",
+          "before": "the solid teal bikini depicted in the photo",
+          "reason": "Preserve the photo-bound target without deciding existing versus requested color.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "solid teal bikini from the photo",
+      "notes": "Preserve the photo-bound solid teal bikini fragment without deciding whether teal is existing or requested.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06918",
+      "scored_rewrites": [
+        "a solid teal bikini from the photo",
+        "bikini from the photo in solid teal"
+      ],
+      "source_model_rewrites": [
+        "solid teal bikini as seen in the photo",
+        "the solid teal bikini depicted in the photo"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "change the bikini in the picture to a solid teal color",
+      "notes": "Both retain the picture bikini and a change to solid/uniform teal.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06919",
+      "scored_rewrites": [
+        "alter the bikini in the image to a uniform teal shade.",
+        "update the bikini in the photo to a solid teal color."
+      ],
+      "source_model_rewrites": [
+        "alter the bikini in the image to a uniform teal shade.",
+        "update the bikini in the photo to a solid teal color."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you change the bikini in the image to be a solid teal color throughout?",
+          "before": "Could you change the bikini in the image to be a solid teal color?",
+          "reason": "Retain explicit throughout scope.",
+          "view_index": 1
+        },
+        {
+          "after": "Please ensure the bikini in the picture is solid teal throughout.",
+          "before": "Please ensure the bikini in the picture is entirely teal.",
+          "reason": "Retain solid uniform color as well as throughout scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Could you make the bikini from the image a solid teal throughout?",
+      "notes": "Keep image bikini and explicit solid teal throughout, including the absence of a new pattern.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06920",
+      "scored_rewrites": [
+        "Could you change the bikini in the image to be a solid teal color throughout?",
+        "Please ensure the bikini in the picture is solid teal throughout."
+      ],
+      "source_model_rewrites": [
+        "Could you change the bikini in the image to be a solid teal color?",
+        "Please ensure the bikini in the picture is entirely teal."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Turn the striped bikini in the photo into a plain teal set",
+      "notes": "Both retain striped bikini from photo changed to plain/solid teal set.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06921",
+      "scored_rewrites": [
+        "Transform the striped bikini in the photo into a solid teal set.",
+        "Modify the striped bikini in the photo to a plain teal set."
+      ],
+      "source_model_rewrites": [
+        "Transform the striped bikini in the photo into a solid teal set.",
+        "Modify the striped bikini in the photo to a plain teal set."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please transform the exact bikini style shown in the image into a uniform solid teal color for both the top and bottom.",
+          "before": "Please transform the bikini in the image into a uniform solid teal color for both the top and bottom.",
+          "reason": "Restore exact shown-style retention.",
+          "view_index": 1
+        },
+        {
+          "after": "Please change the exact bikini style depicted in the image to uniform solid teal for both top and bottom.",
+          "before": "Please change the bikini style depicted in the image to a uniform solid teal color for both the top and bottom.",
+          "reason": "Restore exact bikini-style retention and both-piece color scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please convert the exact bikini style shown in the image to a uniform solid teal color for both the top and bottom",
+      "notes": "Retain exact shown bikini style while recoloring both top and bottom uniformly solid teal.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06922",
+      "scored_rewrites": [
+        "Please transform the exact bikini style shown in the image into a uniform solid teal color for both the top and bottom.",
+        "Please change the exact bikini style depicted in the image to uniform solid teal for both top and bottom."
+      ],
+      "source_model_rewrites": [
+        "Please transform the bikini in the image into a uniform solid teal color for both the top and bottom.",
+        "Please change the bikini style depicted in the image to a uniform solid teal color for both the top and bottom."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Take out the black film camera border.",
+          "before": "Take out the black border around the film camera.",
+          "reason": "Remove unsupported attachment of the border around the camera object.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Remove the black film camera border.",
+      "notes": "Keep removal of the black film-camera border; do not resolve it as a border around the camera object.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06953",
+      "scored_rewrites": [
+        "Eliminate the black film camera frame.",
+        "Take out the black film camera border."
+      ],
+      "source_model_rewrites": [
+        "Eliminate the black film camera frame.",
+        "Take out the black border around the film camera."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "remove black film border",
+      "notes": "Both preserve removal of black film border without adding image-content assumptions.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06954",
+      "scored_rewrites": [
+        "eliminate the black film border",
+        "take out the black film border"
+      ],
+      "source_model_rewrites": [
+        "eliminate the black film border",
+        "take out the black film border"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Crop away the black Kodak film frame surrounding the image.",
+          "before": "remove the black Kodak film frame surrounding the image.",
+          "reason": "Retain the explicit cropping operation rather than generic removal.",
+          "view_index": 1
+        },
+        {
+          "after": "Crop off the black Kodak film frame around the image.",
+          "before": "eliminate the black Kodak film frame encircling the image.",
+          "reason": "Retain explicit cropping and image-frame relationship.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "crop out the black Kodak film frame around the image",
+      "notes": "Retain explicit cropping of the black Kodak film frame surrounding the image.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06955",
+      "scored_rewrites": [
+        "Crop away the black Kodak film frame surrounding the image.",
+        "Crop off the black Kodak film frame around the image."
+      ],
+      "source_model_rewrites": [
+        "remove the black Kodak film frame surrounding the image.",
+        "eliminate the black Kodak film frame encircling the image."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Could you remove the vintage black camera border surrounding the picture?",
+      "notes": "Both retain vintage/old-fashioned black camera border around the picture.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06956",
+      "scored_rewrites": [
+        "Could you eliminate the vintage black camera frame around the image?",
+        "Please take out the old-fashioned black camera border encircling the photograph."
+      ],
+      "source_model_rewrites": [
+        "Could you eliminate the vintage black camera frame around the image?",
+        "Please take out the old-fashioned black camera border encircling the photograph."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Return the same pool photo but without the black film edge and any reel markings",
+      "notes": "Both preserve same pool photo and remove black film edge plus any reel markings.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06957",
+      "scored_rewrites": [
+        "Return the same pool photo but remove the black film edge and eliminate any reel markings.",
+        "Return the same pool photo but eliminate the black film edge and remove any reel markings."
+      ],
+      "source_model_rewrites": [
+        "Return the same pool photo but remove the black film edge and eliminate any reel markings.",
+        "Return the same pool photo but eliminate the black film edge and remove any reel markings."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Please provide the identical image content while eliminating the thick black film frame and all Kodak style border text or sprocket indicators",
+      "notes": "Both retain identical image content while removing thick black film frame and all/any Kodak-style border text or sprocket indicators.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06958",
+      "scored_rewrites": [
+        "Please provide the same image content but remove the thick black film frame and any Kodak style border text or sprocket indicators.",
+        "Ensure the image retains all elements except for the thick black film frame and any Kodak style border text or sprocket indicators."
+      ],
+      "source_model_rewrites": [
+        "Please provide the same image content but remove the thick black film frame and any Kodak style border text or sprocket indicators.",
+        "Ensure the image retains all elements except for the thick black film frame and any Kodak style border text or sprocket indicators."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Eliminate the black patches, leaving the horse solid white.",
+          "before": "Eliminate the black spots, leaving the horse entirely white.",
+          "reason": "Retain patches rather than potentially smaller spots.",
+          "view_index": 1
+        },
+        {
+          "after": "Take out the black patches so the horse is solid white.",
+          "before": "Take out the black areas, ensuring the horse appears completely white.",
+          "reason": "Retain patch-removal scope rather than all black areas.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Remove the black patches, making the horse solid white.",
+      "notes": "Retain black-patch removal and a solid-white horse without narrowing patches to spots or broadening to every black area.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07793",
+      "scored_rewrites": [
+        "Eliminate the black patches, leaving the horse solid white.",
+        "Take out the black patches so the horse is solid white."
+      ],
+      "source_model_rewrites": [
+        "Eliminate the black spots, leaving the horse entirely white.",
+        "Take out the black areas, ensuring the horse appears completely white."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "make the pictured horse pure white",
+      "notes": "Both retain pictured horse and pure/completely white target; no pose or coat texture is added.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07794",
+      "scored_rewrites": [
+        "render the horse in the picture as a pristine white.",
+        "transform the horse in the image into a completely white one."
+      ],
+      "source_model_rewrites": [
+        "render the horse in the picture as a pristine white.",
+        "transform the horse in the image into a completely white one."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "change the horse in the image to solid white, with no patches.",
+          "before": "change the horse in the image to be entirely white, with no spots.",
+          "reason": "Retain all-patch absence rather than narrower spot absence.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "turn the horse from the photo solid white, no patches",
+      "notes": "Keep photo horse solid white with no patches rather than a narrower no-spots condition.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07795",
+      "scored_rewrites": [
+        "transform the horse in the picture into a completely white one, without any patches.",
+        "change the horse in the image to solid white, with no patches."
+      ],
+      "source_model_rewrites": [
+        "transform the horse in the picture into a completely white one, without any patches.",
+        "change the horse in the image to be entirely white, with no spots."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Can you eliminate all black spots to make the horse in the image entirely white?",
+          "before": "Can you eliminate all black spots to make the horse entirely white?",
+          "reason": "Restore horse-in-image binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Please remove all black spots so the horse in the image becomes fully white.",
+          "before": "Please remove all black spots to ensure the horse appears fully white.",
+          "reason": "Restore horse-in-image binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you remove all black spots so the horse in the image becomes completely white?",
+      "notes": "Retain horse-in-image binding, all black-spot removal and completely white outcome.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07796",
+      "scored_rewrites": [
+        "Can you eliminate all black spots to make the horse in the image entirely white?",
+        "Please remove all black spots so the horse in the image becomes fully white."
+      ],
+      "source_model_rewrites": [
+        "Can you eliminate all black spots to make the horse entirely white?",
+        "Please remove all black spots to ensure the horse appears fully white."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Alter the shown horse's coat by removing black markings to make it uniformly white.",
+          "before": "alter the horse's coat by removing black markings to make it entirely white.",
+          "reason": "Restore shown-horse binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Modify the coat of the horse shown so the black markings are erased and its color becomes uniformly white.",
+          "before": "modify the horse's coat so that all black markings are erased, resulting in a completely white coat.",
+          "reason": "Restore shown-horse binding and uniform-white coat outcome.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "edit the coat of the horse shown, erasing black markings to achieve a uniform white color",
+      "notes": "Retain the shown horse, coat editing, erased black markings and uniform white color.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07797",
+      "scored_rewrites": [
+        "Alter the shown horse's coat by removing black markings to make it uniformly white.",
+        "Modify the coat of the horse shown so the black markings are erased and its color becomes uniformly white."
+      ],
+      "source_model_rewrites": [
+        "alter the horse's coat by removing black markings to make it entirely white.",
+        "modify the horse's coat so that all black markings are erased, resulting in a completely white coat."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Eliminate every dark patch on the horse in the image and change its entire coat to a continuous white tone.",
+          "before": "Eliminate every dark spot on the horse in the image and change its coat entirely to a solid white color.",
+          "reason": "Retain every patch rather than narrower dark spots.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please transform the horse in the provided picture by eliminating every dark patch and converting its entire coat to a continuous white tone",
+      "notes": "Keep picture horse, every dark patch removed and entire coat a continuous white tone.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07798",
+      "scored_rewrites": [
+        "Please remove all dark patches from the horse in the picture and make its entire coat uniformly white.",
+        "Eliminate every dark patch on the horse in the image and change its entire coat to a continuous white tone."
+      ],
+      "source_model_rewrites": [
+        "Please remove all dark patches from the horse in the picture and make its entire coat uniformly white.",
+        "Eliminate every dark spot on the horse in the image and change its coat entirely to a solid white color."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Enhance the fur's fluffiness while making it look even softer.",
+          "before": "Enhance the softness of the fur, making it appear even fluffier.",
+          "reason": "Preserve fluffiness emphasis and softer-looking appearance rather than reversing their roles.",
+          "view_index": 1
+        },
+        {
+          "after": "Highlight the fur's fluffiness, giving it an even softer appearance.",
+          "before": "Accentuate the plush texture of the fur, giving it a softer appearance.",
+          "reason": "Retain fluffiness and comparative softer appearance without a narrower plush texture.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Emphasize the fluffiness of the fur, make it even softer looking.",
+      "notes": "Retain emphasized fluffiness and even softer-looking fur rather than swapping physical softness for fluffy appearance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07823",
+      "scored_rewrites": [
+        "Enhance the fur's fluffiness while making it look even softer.",
+        "Highlight the fur's fluffiness, giving it an even softer appearance."
+      ],
+      "source_model_rewrites": [
+        "Enhance the softness of the fur, making it appear even fluffier.",
+        "Accentuate the plush texture of the fur, giving it a softer appearance."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Boost fur fluffiness and softness",
+      "notes": "Both preserve increased fur fluffiness and softness, without adding a species or appearance-only restriction.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07824",
+      "scored_rewrites": [
+        "Enhance the fur's fluffiness and softness.",
+        "Increase the fur's fluffiness and softness."
+      ],
+      "source_model_rewrites": [
+        "Enhance the fur's fluffiness and softness.",
+        "Increase the fur's fluffiness and softness."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Enhance the kitten in the photo to make it look extra soft and fluffy.",
+          "before": "Enhance the kitten's appearance to make it look exceptionally soft and fluffy.",
+          "reason": "Restore photo binding and the extra degree.",
+          "view_index": 1
+        },
+        {
+          "after": "Give the kitten in the photo an extra soft and fluffy look.",
+          "before": "Give the kitten a softer and fluffier look in the photo.",
+          "reason": "Retain the extra-soft/fluffy appearance rather than generic comparative change.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make the kitten in the photo look extra soft and fluffy",
+      "notes": "Keep photo kitten and extra soft/fluffy appearance rather than losing photo binding or the extra degree.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07825",
+      "scored_rewrites": [
+        "Enhance the kitten in the photo to make it look extra soft and fluffy.",
+        "Give the kitten in the photo an extra soft and fluffy look."
+      ],
+      "source_model_rewrites": [
+        "Enhance the kitten's appearance to make it look exceptionally soft and fluffy.",
+        "Give the kitten a softer and fluffier look in the photo."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you make the cat's fur look even fluffier and softer throughout?",
+          "before": "Could you make the cat's fur look even more fluffy and soft?",
+          "reason": "Restore throughout-fur scope.",
+          "view_index": 1
+        },
+        {
+          "after": "Please enhance the cat's fur so it appears fluffier and softer throughout.",
+          "before": "Please give the cat's fur a boost to appear fluffier and softer.",
+          "reason": "Restore throughout-fur scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you enhance the cats fur so it appears even fluffier and softer throughout?",
+      "notes": "Retain cat fur appearing even fluffier and softer throughout.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07826",
+      "scored_rewrites": [
+        "Could you make the cat's fur look even fluffier and softer throughout?",
+        "Please enhance the cat's fur so it appears fluffier and softer throughout."
+      ],
+      "source_model_rewrites": [
+        "Could you make the cat's fur look even more fluffy and soft?",
+        "Please give the cat's fur a boost to appear fluffier and softer."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Enhance the volume and airy texture of the kittens pale fur to highlight a super soft, fluffy look.",
+          "before": "Enhance the volume and airy texture of the kittens' pale fur to highlight a super soft, fluffy appearance.",
+          "reason": "Preserve native unpunctuated kittens ambiguity rather than inferring plural possession.",
+          "view_index": 1
+        },
+        {
+          "after": "Boost the volume and airy texture of the kittens pale fur to accentuate a super soft, fluffy appearance.",
+          "before": "Boost the volume and airy texture of the kittens' pale fur to accentuate a super soft, fluffy look.",
+          "reason": "Retain native ambiguity about kitten number/possession.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Increase the volume and airy texture of the kittens pale fur to emphasize a super soft fluffy look",
+      "notes": "Preserve volume, airy texture, pale fur and super-soft fluffy look; unpunctuated kittens remains unresolved for number/possession.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07827",
+      "scored_rewrites": [
+        "Enhance the volume and airy texture of the kittens pale fur to highlight a super soft, fluffy look.",
+        "Boost the volume and airy texture of the kittens pale fur to accentuate a super soft, fluffy appearance."
+      ],
+      "source_model_rewrites": [
+        "Enhance the volume and airy texture of the kittens' pale fur to highlight a super soft, fluffy appearance.",
+        "Boost the volume and airy texture of the kittens' pale fur to accentuate a super soft, fluffy look."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please produce versions of the provided kitten where the same coloring and features remain but the fur is noticeably softer fuller and fluffier",
+      "notes": "Both preserve provided kitten versions, same coloring/features and noticeably softer fuller fluffier fur.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07828",
+      "scored_rewrites": [
+        "Please create versions of the provided kitten with the same coloring and features, but with noticeably softer, fuller, and fluffier fur.",
+        "Please generate versions of the given kitten maintaining the same coloring and features, yet with visibly softer, fuller, and fluffier fur."
+      ],
+      "source_model_rewrites": [
+        "Please create versions of the provided kitten with the same coloring and features, but with noticeably softer, fuller, and fluffier fur.",
+        "Please generate versions of the given kitten maintaining the same coloring and features, yet with visibly softer, fuller, and fluffier fur."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Eliminate all background jellyfish, leaving just one subject.",
+          "before": "Eliminate all the background jellyfish, keeping only one jellyfish as the main focus.",
+          "reason": "Retain generic single subject without inferring it is a jellyfish.",
+          "view_index": 1
+        },
+        {
+          "after": "Take out every background jellyfish so only a single subject remains.",
+          "before": "Take out all the background jellyfish, ensuring there's only one jellyfish remaining.",
+          "reason": "Remove unsupported remaining-subject category inference.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Remove all the background jellyfish, leaving just a single subject.",
+      "notes": "Remove all background jellyfish and leave a single generic subject; do not infer that remaining subject is a jellyfish.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07859",
+      "scored_rewrites": [
+        "Eliminate all background jellyfish, leaving just one subject.",
+        "Take out every background jellyfish so only a single subject remains."
+      ],
+      "source_model_rewrites": [
+        "Eliminate all the background jellyfish, keeping only one jellyfish as the main focus.",
+        "Take out all the background jellyfish, ensuring there's only one jellyfish remaining."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Keep only the foreground jellyfish",
+      "notes": "Both preserve keeping only the foreground jellyfish.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07860",
+      "scored_rewrites": [
+        "Retain solely the foreground jellyfish.",
+        "Only the foreground jellyfish should be kept."
+      ],
+      "source_model_rewrites": [
+        "Retain solely the foreground jellyfish.",
+        "Only the foreground jellyfish should be kept."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Delete the extra jellyfish and leave just the main one",
+      "notes": "Both preserve removal of extra jellyfish and just the main one remaining.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07861",
+      "scored_rewrites": [
+        "Remove any additional jellyfish and retain only the primary one.",
+        "Eliminate extra jellyfish and keep only the main one."
+      ],
+      "source_model_rewrites": [
+        "Remove any additional jellyfish and retain only the primary one.",
+        "Eliminate extra jellyfish and keep only the main one."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please eliminate all background jellyfish so only the primary subject remains.",
+          "before": "Please eliminate all background jellyfish to focus on the primary subject.",
+          "reason": "Retain only-primary-subject condition rather than mere focus.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you erase all background jellyfish so only the primary subject remains?",
+      "notes": "Keep erasure of all background jellyfish so only the primary subject remains, rather than merely focusing on it.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07862",
+      "scored_rewrites": [
+        "Can you remove all background jellyfish to leave only the main subject?",
+        "Please eliminate all background jellyfish so only the primary subject remains."
+      ],
+      "source_model_rewrites": [
+        "Can you remove all background jellyfish to leave only the main subject?",
+        "Please eliminate all background jellyfish to focus on the primary subject."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Eliminate every secondary jellyfish in the scene and isolate the single foreground subject.",
+          "before": "Eliminate all secondary jellyfish and focus on the sole foreground jellyfish.",
+          "reason": "Retain generic foreground subject and actual isolation.",
+          "view_index": 1
+        },
+        {
+          "after": "Remove all secondary jellyfish from the scene, leaving the single foreground subject isolated.",
+          "before": "Remove any additional jellyfish and concentrate solely on the primary foreground jellyfish.",
+          "reason": "Remove unsupported foreground-jellyfish assumption and preserve isolation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Remove every secondary jellyfish in the scene and isolate the single foreground subject",
+      "notes": "Retain every secondary jellyfish removed and isolation of the single generic foreground subject without inferring its category.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07863",
+      "scored_rewrites": [
+        "Eliminate every secondary jellyfish in the scene and isolate the single foreground subject.",
+        "Remove all secondary jellyfish from the scene, leaving the single foreground subject isolated."
+      ],
+      "source_model_rewrites": [
+        "Eliminate all secondary jellyfish and focus on the sole foreground jellyfish.",
+        "Remove any additional jellyfish and concentrate solely on the primary foreground jellyfish."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please remove all distant jellyfish from the image and keep one prominent jellyfish as the only subject.",
+          "before": "Please remove all distant jellyfish and focus on keeping just one prominent jellyfish as the main subject.",
+          "reason": "Retain sole subject rather than merely main subject/focus.",
+          "view_index": 1
+        },
+        {
+          "after": "Clean the image by eliminating all distant jellyfish, retaining a single prominent jellyfish as the sole subject.",
+          "before": "Clean up the image by removing all distant jellyfish and ensure there is only one prominent jellyfish remaining as the focal point.",
+          "reason": "Retain sole-subject scope rather than only-one-jellyfish focal point.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please clean the image by eliminating all distant jellyfish and keep a single prominent jellyfish as the sole subject",
+      "notes": "Keep image cleaning, all distant jellyfish removed and a single prominent jellyfish as sole subject, not merely main focus.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07864",
+      "scored_rewrites": [
+        "Please remove all distant jellyfish from the image and keep one prominent jellyfish as the only subject.",
+        "Clean the image by eliminating all distant jellyfish, retaining a single prominent jellyfish as the sole subject."
+      ],
+      "source_model_rewrites": [
+        "Please remove all distant jellyfish and focus on keeping just one prominent jellyfish as the main subject.",
+        "Clean up the image by removing all distant jellyfish and ensure there is only one prominent jellyfish remaining as the focal point."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Remove the tabby stripes, leaving only the white and grey patches.",
+      "notes": "Both preserve tabby-stripe removal and only white/grey patches retained.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07865",
+      "scored_rewrites": [
+        "Eliminate the tabby stripes, keeping just the white and grey patches.",
+        "Take out the tabby stripes, preserving only the white and grey patches."
+      ],
+      "source_model_rewrites": [
+        "Eliminate the tabby stripes, keeping just the white and grey patches.",
+        "Take out the tabby stripes, preserving only the white and grey patches."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Remove tabby stripes, keep white and grey",
+      "notes": "Both preserve tabby-stripe removal and white/grey retention; no extra only condition is borrowed.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07866",
+      "scored_rewrites": [
+        "Eliminate tabby stripes but retain white and grey.",
+        "Take out tabby stripes, preserving white and grey."
+      ],
+      "source_model_rewrites": [
+        "Eliminate tabby stripes but retain white and grey.",
+        "Take out tabby stripes, preserving white and grey."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Make the cat coat just white and grey without stripes",
+      "notes": "Both retain cat coat exclusively white/grey without stripes.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07867",
+      "scored_rewrites": [
+        "Transform the cat coat to be solely white and grey, free of stripes.",
+        "Ensure the cat coat is exclusively white and grey, without any stripes."
+      ],
+      "source_model_rewrites": [
+        "Transform the cat coat to be solely white and grey, free of stripes.",
+        "Ensure the cat coat is exclusively white and grey, without any stripes."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you edit the fur so the stripes are gone, leaving only white and grey?",
+      "notes": "Both preserve stripe removal from fur and only white/grey remaining.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07868",
+      "scored_rewrites": [
+        "Can you remove the stripes from the fur, leaving only white and grey?",
+        "Could you eliminate the stripes on the fur, keeping only white and grey?"
+      ],
+      "source_model_rewrites": [
+        "Can you remove the stripes from the fur, leaving only white and grey?",
+        "Could you eliminate the stripes on the fur, keeping only white and grey?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Transform the tabby cat in the photo into a bicolor white and grey coat with no striping",
+      "notes": "Both retain photo tabby cat, bicolor white/grey coat and no striping.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07869",
+      "scored_rewrites": [
+        "Modify the tabby cat in the photo to have a bicolor white and grey coat without any striping.",
+        "Alter the tabby cat in the photo so it has a bicolor white and grey coat with no striping."
+      ],
+      "source_model_rewrites": [
+        "Modify the tabby cat in the photo to have a bicolor white and grey coat without any striping.",
+        "Alter the tabby cat in the photo so it has a bicolor white and grey coat with no striping."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Please retouch the cat from the image by removing all tabby patterning while preserving the bicolor distribution of white fur and solid grey patches",
+      "notes": "Both retain image cat, removal of all tabby patterning and white-fur/solid-grey-patch bicolor distribution.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07870",
+      "scored_rewrites": [
+        "Please remove all tabby patterns from the cat in the image but maintain the bicolor distribution of white fur and solid grey patches.",
+        "Please eliminate the tabby markings on the cat in the image while keeping the bicolor arrangement of white fur and solid grey patches."
+      ],
+      "source_model_rewrites": [
+        "Please remove all tabby patterns from the cat in the image but maintain the bicolor distribution of white fur and solid grey patches.",
+        "Please eliminate the tabby markings on the cat in the image while keeping the bicolor arrangement of white fur and solid grey patches."
+      ],
+      "status": "pass"
+    }
+  ],
+  "rewrites_edited": 102,
+  "rewrites_reviewed": 192,
+  "scope": "Controlled AI-reviewed held-out paraphrase-allocation evaluation under the frozen protocol; not fully automatic end-to-end CIR",
+  "scored_rewrite_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/reviewed_rewrites.jsonl",
+  "semantic_equivalence_note": "Explicit review decisions and lexical checks do not prove semantic equivalence",
+  "shard_plan": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shards.json",
+    "sha256": "70cd762837d81a6efde938ec4ca703d5cd50a2d00dc406c610442f2fd9a86914"
+  },
+  "source_generation_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_4/generated_rewrites.jsonl",
+  "source_generation_sha256": "854b555703ccc4f6ad7bf7255b37fbcac9a3d29eadca55baaf81313dc33f17e9",
+  "source_sha256": "e887e1737ed7acae3185e26c60145f5ff784d3e4f850dc2e40a91eeeee326903",
+  "split": "heldout"
+}

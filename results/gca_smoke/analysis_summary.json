@@ -1,0 +1,167 @@
+{
+  "study": "ACTUAL_FROZEN_GCA_DEVELOPMENT_EXECUTION_SMOKE",
+  "execution_integrity_passed": true,
+  "population_accuracy_success_declared": false,
+  "query_count": 12,
+  "families": 2,
+  "group_count": 36,
+  "actual_new_setwise_prompts": 72,
+  "actual_new_image_presentations": 720,
+  "cached_real_pointwise_scores_reused": 240,
+  "logical_ranking_prompts_whole_panel": 312,
+  "logical_image_presentations_whole_panel": 1200,
+  "per_query_ranking_prompts": 26,
+  "per_query_image_presentations": 100,
+  "distinct_candidate_images_per_query": 44,
+  "summaries": {
+    "original20": {
+      "mean_ap10": 0.19687830687830687,
+      "worst_wording_ap10": 0.05,
+      "explicit_negative_rate10": 0.13333333333333333,
+      "unjudged_rate10": 0.6416666666666666
+    },
+    "original44": {
+      "mean_ap10": 0.16916666666666666,
+      "worst_wording_ap10": 0.06999999999999999,
+      "explicit_negative_rate10": 0.11666666666666667,
+      "unjudged_rate10": 0.6833333333333333
+    },
+    "original50": {
+      "mean_ap10": 0.1829563492063492,
+      "worst_wording_ap10": 0.06999999999999999,
+      "explicit_negative_rate10": 0.11666666666666667,
+      "unjudged_rate10": 0.6666666666666667
+    },
+    "same_slot_pointwise44": {
+      "mean_ap10": 0.19854497354497352,
+      "worst_wording_ap10": 0.05,
+      "explicit_negative_rate10": 0.13333333333333333,
+      "unjudged_rate10": 0.6416666666666666
+    },
+    "gca": {
+      "mean_ap10": 0.22437830687830687,
+      "worst_wording_ap10": 0.06,
+      "explicit_negative_rate10": 0.15833333333333333,
+      "unjudged_rate10": 0.5916666666666667
+    }
+  },
+  "accepted_replacements": 17,
+  "admission_reason_counts": {
+    "incumbent_choice": 18,
+    "unique_pooled_challenger": 17,
+    "abstain_choice": 1
+  },
+  "known_ap_inputs_helped": 4,
+  "known_ap_inputs_harmed": 1,
+  "known_ap_inputs_unchanged": 7,
+  "accepted_isolated_known_ap_helpful": 4,
+  "accepted_isolated_known_ap_harmful": 1,
+  "accepted_isolated_known_ap_neutral": 12,
+  "order_canonical_argmax_set_agreement": {
+    "consistent": 19,
+    "total": 36
+  },
+  "accepted_despite_order_argmax_disagreement": 8,
+  "raw_unique_canonical_winner_or_tie_counts": {
+    "ae188de0a5e94ead3982450d32dfafdd": 4,
+    "6e354110930065383602b86c273a9b1a": 8,
+    "<tie>": 3,
+    "f1bb776bae08b168f252efe2247652ba": 1,
+    "6089c1a021690201fbd9a812e439ea44": 2,
+    "2470fbbf7eba354297c766ae98a31a3c": 1,
+    "52a96bc844c9b8cf3418c65f562acb54": 1,
+    "13c12f9e859e684c73f5dbb80f0d22a4": 1,
+    "c1bd818a07167f19abc86729391f6465": 2,
+    "028c3f5d7014f89d9ae607041d4c3509": 1,
+    "6698e74df69e6814b7f95d605b4633a1": 1,
+    "f3a6ae86b6b153ee4cbecf232351a0ad": 2,
+    "024210d61182c702dd51e8d4e9a73d42": 1,
+    "d3cc28ef371b5c51862a0adac825ba72": 1,
+    "37b3cd1bd37dab5608d9e09c12b6e233": 3,
+    "90727112d8bc651558716089a1cf51b4": 1,
+    "e30221560a5127b662d66d1caf651f3a": 1,
+    "e75bd01ab92f567889c5c8ba8d0127aa": 1,
+    "2ec6313f9395c6829f278ec5d6479a75": 2,
+    "d3bc4c1123e8dc72a6a53cd292397580": 11,
+    "5790b4d8730768e8fc51017676268163": 1,
+    "f005d0fa17c165ae9431915273003946": 2,
+    "d8c8392286dbb5ffc46adc4bd2124754": 6,
+    "587e499ca3235534ba158958983763f8": 2,
+    "0d8db2f0aab0a8efc415c7d7c1bbea7b": 1,
+    "1cf19f441d2a41e69d477f00e378e0e6": 1,
+    "1b52f0fbdf6eb6a34f11072c42a70fcf": 1,
+    "379f4d73c3e02b9ff4107909bb886338": 1,
+    "a912eae09583dc222fb6e5f9ce185908": 2,
+    "c9e38ea75954446c316d20ef1fe85b8b": 2,
+    "ceeecb7bc532ffd98ad309d1e2159574": 1,
+    "a70915937753d369614e381fd6c38fcf": 1,
+    "<abstain>": 1,
+    "b722be9659504c27d08ddfc0875f7821": 1,
+    "5e8a41576dd37da7484d8f9afece1614": 1
+  },
+  "raw_argmax_label_counts": {
+    "I": 8,
+    "F": 9,
+    "B": 8,
+    "A": 5,
+    "E": 12,
+    "H": 12,
+    "C": 6,
+    "G": 6,
+    "D": 5,
+    "U": 1
+  },
+  "answer_label_mass": {
+    "min": 0.9945382525527424,
+    "mean": 0.9983848755572156,
+    "max": 0.9998608967853798,
+    "format_guard_failures": 0,
+    "outside_global_greedy_tokens": 0
+  },
+  "actual_label_token_ids": {
+    "A": 32,
+    "B": 33,
+    "C": 34,
+    "D": 35,
+    "E": 36,
+    "F": 37,
+    "G": 38,
+    "H": 39,
+    "I": 40,
+    "U": 52
+  },
+  "actual_setwise_runtime": {
+    "gpu_forward_seconds": 93.30096704885364,
+    "preprocessing_seconds": 22.69045889750123,
+    "recorded_input_tokens": 336006,
+    "recorded_visual_tokens": 315756,
+    "max_input_tokens": 4994,
+    "peak_memory_allocated_bytes": 17605106688,
+    "final_process_wall_seconds": 272.4968356192112,
+    "scope": "Setwise collection only; excludes cached pointwise stage and initial contract validation; no end-to-end or FLOP equivalence claimed"
+  },
+  "control_costs": {
+    "original20": {
+      "pointwise_prompts": 20,
+      "image_presentations": 40
+    },
+    "original44": {
+      "pointwise_prompts": 44,
+      "image_presentations": 88
+    },
+    "original50": {
+      "pointwise_prompts": 50,
+      "image_presentations": 100
+    },
+    "same_slot_pointwise44": {
+      "pointwise_prompts": 44,
+      "image_presentations": 88
+    }
+  },
+  "protocol_sha256": "aca378f73f2c37359e76cd787cbdb2c5c062bac9281a820bebf3774f65540228",
+  "setwise_cache_sha256": "f35e8b9bbd1a437547681a415b53d7f8f62b1e219991f5cab44f2bc387fca25e",
+  "setwise_journal_sha256": "f35e8b9bbd1a437547681a415b53d7f8f62b1e219991f5cab44f2bc387fca25e",
+  "analysis_script_sha256": "5e950384c80b3d702b2d9cb448a13c58d4e4caae0cff1de84dff9381d101fe52",
+  "slurm_job_id": "65167415",
+  "scope": "Tiny hash-selected development runtime/behavior probe only. No population CI, unseen-query confirmation, calibrated risk or accuracy-success declaration. Public labels are incomplete; unjudged is not negative. Isolated known-AP changes are retrospective and nonadditive. Reversal leaves the central candidate fixed. Structural swaps do not guarantee AP or semantic correctness."
+}

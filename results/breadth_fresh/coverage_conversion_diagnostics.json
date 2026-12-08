@@ -1,0 +1,14 @@
+{
+  "role": "POSTHOC descriptive mechanism diagnostic; no role in the prospective primary decision or previously fixed method",
+  "analysis_summary_sha256": "0751da8c3096e1319cb341241171445e3b76c2ecac2c5f54b1a8d7c7f4c61754",
+  "zero_positive_top20_recovered_in_top50": 9,
+  "recovered_inputs_with_positive_AP_gain": 6,
+  "recovered_inputs_with_no_AP_gain": 3,
+  "zero_positive_even_at50": 14,
+  "sum_AP_gain_from_recovered_inputs": 0.6047619047619047,
+  "sum_AP_gain_from_already_covered_inputs": -1.1183141219450745,
+  "original20_covered_inputs_helped": 23,
+  "original20_covered_inputs_harmed": 35,
+  "label_oracle_best_of20_or50_mean_AP10": 0.3116349806705088,
+  "label_oracle_note": "Retrospective upper-bound diagnostic uses relevance labels unavailable at deployment; not an implementable policy result"
+}

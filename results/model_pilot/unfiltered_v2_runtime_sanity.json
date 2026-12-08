@@ -1,0 +1,74 @@
+{
+  "evidence_label": "unfiltered_generated_rewrite_quality_ablation",
+  "cache_sha256": "0f2f7ec466de4c2bbeef666f451907eed5bba80c9d5477a6fa4020e31e12ed11",
+  "run_fingerprint": "fc277cd4a4a2ab961367ad949bf91e2b141ffb0c17ce27dd9903e79653b77082",
+  "input_count": 12,
+  "intent_count": 2,
+  "reference_groups": 2,
+  "expected_judgments": 720,
+  "successful_unique_judgments": 720,
+  "finite_scores_and_exact_logit_normalization": true,
+  "full_cache_journal_alignment": true,
+  "answer_label_token_ids": {
+    "True": 2514,
+    "False": 4049
+  },
+  "binary_answer_label_mass": {
+    "min": 0.997558779961227,
+    "mean": 0.9992544491445905,
+    "median": 0.9994091867377244,
+    "p95": 0.9999674222404803,
+    "max": 0.9999797970570109
+  },
+  "relevance_scores": {
+    "min": 0.00012339457598623172,
+    "mean": 0.352322675586888,
+    "median": 0.24508501313237172,
+    "p95": 0.9402475158447012,
+    "max": 0.9859363729567544
+  },
+  "input_tokens": {
+    "min": 842,
+    "mean": 1024.9986111111111,
+    "median": 1058.0,
+    "p95": 1075.0,
+    "max": 1082
+  },
+  "visual_tokens_per_image_merge_size_2": {
+    "min": 266.0,
+    "mean": 464.73541666666665,
+    "median": 484.0,
+    "p95": 494.0,
+    "max": 500.0
+  },
+  "batch_count": 360,
+  "timed_judgments": 720,
+  "all_judgments_have_batch_timings": true,
+  "gpu_forward_seconds": 137.19360853452235,
+  "preprocessing_seconds": 46.56648142077029,
+  "judgments_per_gpu_forward_second": 5.24805789198864,
+  "judgments_per_preprocessing_plus_gpu_second": 3.918152196024557,
+  "driver_wall_seconds": 229.64764684811234,
+  "judgments_per_driver_wall_second": 3.135237873681344,
+  "batch_gpu_seconds": {
+    "min": 0.2913917116820812,
+    "mean": 0.38109335704033986,
+    "median": 0.35864998307079077,
+    "p95": 0.3689771222881973,
+    "max": 10.346990440040827
+  },
+  "peak_allocated_bytes": 17017352192,
+  "peak_allocated_gib": 15.848644256591797,
+  "peak_reserved_bytes": 17630756864,
+  "peak_reserved_gib": 16.419921875,
+  "model_runtime": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.3",
+    "cuda": "12.1",
+    "cudnn": 90100,
+    "gpu_name": "NVIDIA A100-SXM-64GB",
+    "gpu_total_memory_bytes": 68099571712,
+    "model_load_seconds": 8.431596310809255
+  },
+  "interpretation": "Inference mechanics and measured costs; rewrite meaning requires a separate audit. Accuracy and robustness require complete policy replay."
+}

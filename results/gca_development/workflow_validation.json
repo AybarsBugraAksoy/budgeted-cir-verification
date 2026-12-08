@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "document_date": "2026-11-23",
+  "protocol_sha256": "cc2d334577a4082d6a321f92bf7914cc60ee7485b65de5a47ff2777f60ec2916",
+  "bound_source_count": 52,
+  "pre_inference_tests_passed": 170,
+  "pre_inference_test_log_sha256": "1c1732d1473f81382271576881e86efc0f5bbb7370332f753a86f71ca5c75f78",
+  "analysis_summary_sha256": "cbc05f2f06fc31b1f339b392d73dd666740ebb140c407d661dcce29b2327628b",
+  "independent_audit_sha256": "fe42f58886757567750e92ac028e541bf891015760948dbdef79c955cc074ded",
+  "actual_total_contexts": 1296,
+  "actual_new_contexts": 1224,
+  "actual_reused_contexts": 72,
+  "cohorts": {
+    "all216": {
+      "queries": 216,
+      "components": 36,
+      "families": 36,
+      "wordings_per_family": 6
+    },
+    "exclude_pilot204": {
+      "queries": 204,
+      "components": 34,
+      "families": 34,
+      "wordings_per_family": 6
+    }
+  },
+  "development_advancement_gate_passed": false,
+  "generalization_success_claimed": false,
+  "historical_artifacts_preserved": true,
+  "verified_local_links": 13,
+  "exports": {
+    "output/pdf/group_12_gca_development_results.pdf": {
+      "pages": 10,
+      "sha256": "a4b427aeac27ee13e341a0e933550f92c7d4b3be292eaf64ca8198be6ae32f9a"
+    },
+    "results/gca_development/gca_development_summary.pdf": {
+      "pages": 1,
+      "sha256": "ce0e6ab38a120d1d871be33d7f11fc1729c23e802b19f5311fe18d15668ccac1"
+    }
+  },
+  "active_project_jobs": [],
+  "scope": "Completed fixed-setting full-development study and exports, not external confirmation"
+}

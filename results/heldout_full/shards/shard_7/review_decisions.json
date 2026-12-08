@@ -1,0 +1,1396 @@
+{
+  "source_generation_sha256": "b44ba9dc56e7b2b89a4324f7bf7c5b4f40ac6c091f062f904ece93b7a7cb0d97",
+  "reviewer": "Root AI source-only reviewer with project context; no human certification",
+  "decisions": [
+    {
+      "query_id": "00902",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Men’s attire, casual/relaxed target and this court/venue relation checked without resolving court type."
+    },
+    {
+      "query_id": "00903",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "men's casual attire for the image",
+          "after": "men’s casual attire for the setting shown in the image",
+          "reason": "Retain the setting relation rather than attire for the image itself."
+        },
+        {
+          "view_index": 2,
+          "before": "casual wear for men in the image",
+          "after": "casual wear for men suited to the image’s setting",
+          "reason": "Do not assume men already pictured; target attire suited to the setting."
+        }
+      ],
+      "notes": "Source-only AI review: Men’s attire, casual/relaxed target and this court/venue relation checked without resolving court type."
+    },
+    {
+      "query_id": "00904",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you assist me in styling a casual men's outfit suitable for the court?",
+          "after": "Could you assist me in styling a casual men’s outfit suitable for this court?",
+          "reason": "Restore explicit this-court reference."
+        },
+        {
+          "view_index": 2,
+          "before": "Please help me style a casual men's outfit appropriate for the court.",
+          "after": "Please help me style a casual men’s outfit appropriate for this court.",
+          "reason": "Restore this-court binding without resolving court type."
+        }
+      ],
+      "notes": "Source-only AI review: Men’s attire, casual/relaxed target and this court/venue relation checked without resolving court type."
+    },
+    {
+      "query_id": "00905",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What changes could be made to create a casual men's outfit for this court?",
+          "after": "What casual men’s outfit would you design for this court?",
+          "reason": "Do not introduce modifications to an unspecified existing outfit."
+        }
+      ],
+      "notes": "Source-only AI review: Men’s attire, casual/relaxed target and this court/venue relation checked without resolving court type."
+    },
+    {
+      "query_id": "00906",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Create a casual men's outfit suitable for the court.",
+          "after": "Create a relaxed men’s look suitable for this court.",
+          "reason": "Preserve relaxed look and this-court reference."
+        },
+        {
+          "view_index": 2,
+          "before": "Design a comfortable men's ensemble fitting for the court.",
+          "after": "Design a relaxed men’s ensemble appropriate for this court.",
+          "reason": "Retain relaxed style rather than physical comfort and restore this-court binding."
+        }
+      ],
+      "notes": "Source-only AI review: Men’s attire, casual/relaxed target and this court/venue relation checked without resolving court type."
+    },
+    {
+      "query_id": "00907",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Could you recommend men's casual clothing suitable for this venue's ambiance, along with examples of how it would look in the scene?",
+          "after": "Could you recommend men’s casual attire suited to this venue style, with styling examples that fit the scene?",
+          "reason": "Preserve venue style and fitting styling examples, not a new requirement to place outfits in the scene."
+        }
+      ],
+      "notes": "Source-only AI review: Men’s attire, casual/relaxed target and this court/venue relation checked without resolving court type."
+    },
+    {
+      "query_id": "01284",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Paint the car a rich, deep blue.",
+          "after": "Give this car a deep blue color.",
+          "reason": "Restore this-car reference and avoid imposing a painting method."
+        },
+        {
+          "view_index": 2,
+          "before": "Transform the car's color to a deep, rich blue.",
+          "after": "Change this car’s color to deep blue.",
+          "reason": "Restore this-car binding and source color target."
+        }
+      ],
+      "notes": "Source-only AI review: Car reference, deep-blue target, body/exterior scope and any retained parts checked."
+    },
+    {
+      "query_id": "01285",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Paint the car a rich, deep blue.",
+          "after": "Repaint this car in a deep blue color.",
+          "reason": "Restore this-car reference and explicit repaint operation."
+        },
+        {
+          "view_index": 2,
+          "before": "Transform the car's color to a deep, rich blue.",
+          "after": "Give this car a deep blue repaint.",
+          "reason": "Retain repaint operation and this-car reference."
+        }
+      ],
+      "notes": "Source-only AI review: Car reference, deep-blue target, body/exterior scope and any retained parts checked."
+    },
+    {
+      "query_id": "01286",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Paint the car a rich navy blue.",
+          "after": "Change the car to a deep navy blue.",
+          "reason": "Retain deep navy blue target without adding a painting method."
+        },
+        {
+          "view_index": 2,
+          "before": "Dye the car a deep navy blue.",
+          "after": "Give the car a deep navy blue color.",
+          "reason": "Avoid introducing a dyeing procedure not required by the source."
+        }
+      ],
+      "notes": "Source-only AI review: Car reference, deep-blue target, body/exterior scope and any retained parts checked."
+    },
+    {
+      "query_id": "01287",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Car reference, deep-blue target, body/exterior scope and any retained parts checked."
+    },
+    {
+      "query_id": "01288",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "The same convertible has been repainted in a deep blue color.",
+          "after": "The same convertible, with its body repainted deep blue.",
+          "reason": "Restore the explicit body scope."
+        },
+        {
+          "view_index": 2,
+          "before": "The convertible's body has been changed to a deep blue shade.",
+          "after": "The same convertible’s body has been repainted a deep blue shade.",
+          "reason": "Restore same-convertible identity and repaint operation."
+        }
+      ],
+      "notes": "Source-only AI review: Car reference, deep-blue target, body/exterior scope and any retained parts checked."
+    },
+    {
+      "query_id": "01289",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I would prefer the vehicle's exterior to be recolored to a deep, glossy blue, keeping the chrome, tires, and overall shape intact.",
+          "after": "I would prefer only the vehicle’s exterior to be recolored a deep, glossy blue, keeping chrome, tires, and shape unchanged.",
+          "reason": "Restore only-exterior scope while preserving the unchanged parts."
+        },
+        {
+          "view_index": 2,
+          "before": "The vehicle's exterior should be painted a deep, glossy blue, with the chrome, tires, and body shape remaining unaltered.",
+          "after": "Only the vehicle’s exterior should be recolored a deep, glossy blue, with chrome, tires, and shape remaining unaltered.",
+          "reason": "Restore only scope and avoid requiring a particular recoloring method."
+        }
+      ],
+      "notes": "Source-only AI review: Car reference, deep-blue target, body/exterior scope and any retained parts checked."
+    },
+    {
+      "query_id": "01694",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Create a room without any furnishings and apply the lighting method depicted.",
+          "after": "Create an empty room using the lighting approach depicted.",
+          "reason": "Keep empty room and broad lighting approach, not only furniture absence or a method."
+        },
+        {
+          "view_index": 2,
+          "before": "Design a vacant space and incorporate the lighting technique illustrated.",
+          "after": "Design an empty room with the lighting approach shown.",
+          "reason": "Restore room target and preserve lighting approach ambiguity."
+        }
+      ],
+      "notes": "Source-only AI review: Room/interior target and the broad lighting approach plus stated palette/mood/intensity checked."
+    },
+    {
+      "query_id": "01695",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Room with no furniture and this lighting",
+          "after": "An empty room with this lighting.",
+          "reason": "Do not reduce empty to furniture absence alone."
+        },
+        {
+          "view_index": 2,
+          "before": "Empty space featuring this lighting",
+          "after": "An empty room featuring this lighting.",
+          "reason": "Keep room target rather than any empty space."
+        }
+      ],
+      "notes": "Source-only AI review: Room/interior target and the broad lighting approach plus stated palette/mood/intensity checked."
+    },
+    {
+      "query_id": "01696",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Adopt this lighting method to create a bare room.",
+          "after": "Adopt this lighting approach to create a bare room.",
+          "reason": "Preserve broad lighting approach instead of a method."
+        },
+        {
+          "view_index": 2,
+          "before": "Utilize this lighting technique to establish a bare room.",
+          "after": "Use this lighting approach to design a bare room.",
+          "reason": "Preserve lighting approach without resolving it to a technique."
+        }
+      ],
+      "notes": "Source-only AI review: Room/interior target and the broad lighting approach plus stated palette/mood/intensity checked."
+    },
+    {
+      "query_id": "01697",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Can you design an empty room using the lighting setup from this photo?",
+          "after": "Can you design an empty room using this photo’s lighting approach?",
+          "reason": "Do not resolve lighting approach into a physical setup."
+        },
+        {
+          "view_index": 2,
+          "before": "Could you replicate the lighting arrangement from this photo in an empty room?",
+          "after": "Could you create an empty room with the lighting approach from this photo?",
+          "reason": "Retain broad approach rather than exact replication of an arrangement."
+        }
+      ],
+      "notes": "Source-only AI review: Room/interior target and the broad lighting approach plus stated palette/mood/intensity checked."
+    },
+    {
+      "query_id": "01698",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Create a space with no furniture that mirrors the lighting style and color scheme seen in the picture.",
+          "after": "Create a vacant interior that mirrors the lighting aesthetic and color palette seen in the image.",
+          "reason": "Keep vacant interior, lighting aesthetic and palette rather than no-furniture space alone."
+        },
+        {
+          "view_index": 2,
+          "before": "Design an empty room that imitates the lighting and color tones observed in the image.",
+          "after": "Design a vacant interior replicating the image’s lighting aesthetic and color palette.",
+          "reason": "Retain full lighting aesthetic and palette rather than light/color tones alone."
+        }
+      ],
+      "notes": "Source-only AI review: Room/interior target and the broad lighting approach plus stated palette/mood/intensity checked."
+    },
+    {
+      "query_id": "01699",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I require a minimalist space devoid of furniture, with the exact color palette and lighting setup as depicted, maintaining the same ambiance and brightness.",
+          "after": "I require a minimal, furniture-free room illuminated with the identical colors and lighting approach shown here, maintaining the same mood and intensity.",
+          "reason": "Restore room and broad approach; preserve identical colors, mood and intensity."
+        },
+        {
+          "view_index": 2,
+          "before": "I want a minimalistic room without any furniture, featuring the same color scheme and lighting technique as seen here, preserving the identical atmosphere and luminosity.",
+          "after": "I want a minimal room without furniture, lit using the identical colors and lighting approach seen here while preserving the same mood and intensity.",
+          "reason": "Keep lighting approach, identical colors and source intensity rather than a specific technique."
+        }
+      ],
+      "notes": "Source-only AI review: Room/interior target and the broad lighting approach plus stated palette/mood/intensity checked."
+    },
+    {
+      "query_id": "02274",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Design a cozy reading corner.",
+          "after": "Design an inviting reading nook.",
+          "reason": "Preserve inviting and nook rather than narrowing to a cozy corner."
+        },
+        {
+          "view_index": 2,
+          "before": "Establish a welcoming reading space.",
+          "after": "Establish a welcoming reading nook.",
+          "reason": "Keep nook target rather than any reading space."
+        }
+      ],
+      "notes": "Source-only AI review: Reading-nook target, palette and material/textile/aesthetic scope checked."
+    },
+    {
+      "query_id": "02275",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "This color palette for the reading nook.",
+          "after": "A reading nook using this color palette.",
+          "reason": "Keep reading nook as target with this-palette reference."
+        },
+        {
+          "view_index": 2,
+          "before": "The reading nook's color palette.",
+          "after": "Reading nook in this color palette.",
+          "reason": "Restore this-palette binding and nook target."
+        }
+      ],
+      "notes": "Source-only AI review: Reading-nook target, palette and material/textile/aesthetic scope checked."
+    },
+    {
+      "query_id": "02276",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Create a warm reading nook that aligns with the image's ambiance.",
+          "after": "Create a cozy reading corner matching the image’s aesthetic.",
+          "reason": "Retain cozy target and image aesthetic, not merely ambiance."
+        },
+        {
+          "view_index": 2,
+          "before": "Design a comfortable reading area that reflects the image's style.",
+          "after": "Design a cozy reading nook that matches the aesthetic of the image.",
+          "reason": "Preserve cozy nook/corner and aesthetic relation."
+        }
+      ],
+      "notes": "Source-only AI review: Reading-nook target, palette and material/textile/aesthetic scope checked."
+    },
+    {
+      "query_id": "02277",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you create a cozy reading corner inspired by the image?",
+          "after": "Could you create a warm reading nook in the image’s aesthetic?",
+          "reason": "Preserve warm target and specific aesthetic relation rather than generic image inspiration."
+        },
+        {
+          "view_index": 2,
+          "before": "Please design a welcoming reading nook based on the image.",
+          "after": "Please design a warm reading nook with the aesthetic of the image.",
+          "reason": "Retain warm and image aesthetic rather than broad based-on relation."
+        }
+      ],
+      "notes": "Source-only AI review: Reading-nook target, palette and material/textile/aesthetic scope checked."
+    },
+    {
+      "query_id": "02278",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "A cozy reading corner that mirrors the color scheme and material vibe of the image.",
+          "after": "A welcoming reading nook reflecting the colors and material aesthetic of the image.",
+          "reason": "Preserve inviting quality and material aesthetic without resolving it to vibe."
+        },
+        {
+          "view_index": 2,
+          "before": "An appealing reading nook that captures the color and texture essence of the image.",
+          "after": "An inviting reading nook that captures the image’s colors and material aesthetic.",
+          "reason": "Retain material aesthetic rather than narrowing it to texture."
+        }
+      ],
+      "notes": "Source-only AI review: Reading-nook target, palette and material/textile/aesthetic scope checked."
+    },
+    {
+      "query_id": "02279",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please display an interior reading nook that reflects the color scheme, fabric style, pattern motif, and overall feel of the image.",
+          "after": "Please display an interior reading nook evoking the image’s color palette, textile approach, pattern language, and aesthetic.",
+          "reason": "Restore textile approach and pattern language, not just fabric style and motif."
+        },
+        {
+          "view_index": 2,
+          "before": "Please present an interior reading nook that captures the color palette, textile design, pattern vocabulary, and aesthetic essence of the image.",
+          "after": "Please present an interior reading nook that evokes the color palette, textile approach, pattern language, and aesthetic shown in the image.",
+          "reason": "Preserve broad textile approach and pattern language."
+        }
+      ],
+      "notes": "Source-only AI review: Reading-nook target, palette and material/textile/aesthetic scope checked."
+    },
+    {
+      "query_id": "02328",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Loungewear category, relaxed styling and source palette/aesthetic relation checked."
+    },
+    {
+      "query_id": "02329",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "lounge attire in this style",
+          "after": "lounge attire with this vibe",
+          "reason": "Keep broad vibe rather than resolving it to style."
+        },
+        {
+          "view_index": 2,
+          "before": "casual wear in this mood",
+          "after": "loungewear with this vibe",
+          "reason": "Restore loungewear category rather than generic casual wear."
+        }
+      ],
+      "notes": "Source-only AI review: Loungewear category, relaxed styling and source palette/aesthetic relation checked."
+    },
+    {
+      "query_id": "02330",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Loungewear category, relaxed styling and source palette/aesthetic relation checked."
+    },
+    {
+      "query_id": "02331",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Loungewear category, relaxed styling and source palette/aesthetic relation checked."
+    },
+    {
+      "query_id": "02332",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Loungewear designed to match the colors and style of the image.",
+          "after": "Loungewear styled to reflect the colors and aesthetic of the image.",
+          "reason": "Keep styled-to-echo relation rather than potentially stricter designed-to-match."
+        }
+      ],
+      "notes": "Source-only AI review: Loungewear category, relaxed styling and source palette/aesthetic relation checked."
+    },
+    {
+      "query_id": "02333",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please showcase casual wear that matches the color scheme and overall vibe of the image.",
+          "after": "Please showcase relaxed loungewear that matches the image’s color palette and aesthetic.",
+          "reason": "Restore relaxed loungewear category, not generic casual wear."
+        },
+        {
+          "view_index": 2,
+          "before": "Please display comfortable clothing that reflects the same color scheme and style as the image.",
+          "after": "Please display relaxed loungewear aligned with the same color palette and aesthetic conveyed by the image.",
+          "reason": "Keep relaxed loungewear, palette and aesthetic constraints."
+        }
+      ],
+      "notes": "Source-only AI review: Loungewear category, relaxed styling and source palette/aesthetic relation checked."
+    },
+    {
+      "query_id": "02824",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: High-end fashion and source-scene suitability checked."
+    },
+    {
+      "query_id": "02825",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "exclusive fashion for this context",
+          "after": "high-end fashion suitable for this scene",
+          "reason": "Preserve high-end quality rather than adding exclusivity."
+        }
+      ],
+      "notes": "Source-only AI review: High-end fashion and source-scene suitability checked."
+    },
+    {
+      "query_id": "02826",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Display opulent items for this environment.",
+          "after": "Display luxe pieces for this setting.",
+          "reason": "Retain luxe without requiring opulence and preserve generic pieces."
+        },
+        {
+          "view_index": 2,
+          "before": "Present luxurious elements for this space.",
+          "after": "Present luxurious pieces for this setting.",
+          "reason": "Keep source pieces/setting rather than resolving them to spatial elements."
+        }
+      ],
+      "notes": "Source-only AI review: Luxury-fashion/pieces target and setting/material-aesthetic relations checked without inventing object types."
+    },
+    {
+      "query_id": "02827",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Luxury-fashion/pieces target and setting/material-aesthetic relations checked without inventing object types."
+    },
+    {
+      "query_id": "02828",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Seeking high-end fashion that complements the setting's style.",
+          "after": "Seeking high-end fashion that matches this setting’s aesthetic.",
+          "reason": "Restore explicit this-setting relation."
+        },
+        {
+          "view_index": 2,
+          "before": "Wishing to find top-tier fashion that aligns with the setting's ambiance.",
+          "after": "Looking for premium fashion aligned with the aesthetic of this setting.",
+          "reason": "Preserve aesthetic rather than only ambiance and restore this-setting binding."
+        }
+      ],
+      "notes": "Source-only AI review: Luxury-fashion/pieces target and setting/material-aesthetic relations checked without inventing object types."
+    },
+    {
+      "query_id": "02829",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please locate high-end fashion suitable for the style of the venue depicted in the image, ensuring it complements the color scheme and material vibe.",
+          "after": "Please locate luxury fashion suitable for the venue style of the image, with pieces that complement the image’s color palette and material aesthetic.",
+          "reason": "Keep material aesthetic and its image reference rather than resolving it to vibe."
+        },
+        {
+          "view_index": 2,
+          "before": "Locate luxurious fashion that matches the style of the venue shown in the image, ensuring it aligns with the color palette and material aesthetic.",
+          "after": "Locate luxurious fashion appropriate for the venue style in the image, with pieces that align with the image’s color palette and material aesthetic.",
+          "reason": "Preserve pieces appropriate for venue style and explicit image palette/material-aesthetic relation."
+        }
+      ],
+      "notes": "Source-only AI review: Luxury-fashion/pieces target and setting/material-aesthetic relations checked without inventing object types."
+    },
+    {
+      "query_id": "02944",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Modify the facade to resemble wood.",
+          "after": "Transform this facade into wood.",
+          "reason": "Restore this-reference and wood conversion rather than wood resemblance."
+        },
+        {
+          "view_index": 2,
+          "before": "Alter the facade to give it a wooden appearance.",
+          "after": "Convert this facade to wood.",
+          "reason": "Retain wood target instead of appearance-only wording."
+        }
+      ],
+      "notes": "Source-only AI review: Wood conversion, facade/exterior reference and all stated retained properties checked."
+    },
+    {
+      "query_id": "02945",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "change the facade to a wooden texture.",
+          "after": "change the facade to wood",
+          "reason": "Preserve conversion to wood rather than wooden texture alone."
+        }
+      ],
+      "notes": "Source-only AI review: Wood conversion, facade/exterior reference and all stated retained properties checked."
+    },
+    {
+      "query_id": "02946",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "convert the exterior to wood cladding",
+          "after": "convert this exterior to wood cladding",
+          "reason": "Restore explicit this-exterior reference."
+        },
+        {
+          "view_index": 2,
+          "before": "change the exterior to wood cladding",
+          "after": "change this exterior to wood cladding",
+          "reason": "Restore this-exterior reference while retaining cladding target."
+        }
+      ],
+      "notes": "Source-only AI review: Wood conversion, facade/exterior reference and all stated retained properties checked."
+    },
+    {
+      "query_id": "02947",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Wood conversion, facade/exterior reference and all stated retained properties checked."
+    },
+    {
+      "query_id": "02948",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Maintain the current form, glazing strategy, and lighting method; switch the current facade material to wood.",
+          "after": "Maintain the same form, glazing strategy, and lighting approach; switch the existing facade material to wood.",
+          "reason": "Preserve retained lighting approach without narrowing it to a method."
+        },
+        {
+          "view_index": 2,
+          "before": "Retain the identical form, glazing technique, and lighting plan; replace the current facade material with wood.",
+          "after": "Retain the same form, glazing strategy, and lighting approach while replacing the existing facade material with wood.",
+          "reason": "Preserve strategy/approach rather than substituting technique/plan."
+        }
+      ],
+      "notes": "Source-only AI review: Wood conversion, facade/exterior reference and all stated retained properties checked."
+    },
+    {
+      "query_id": "02949",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please maintain the building's silhouette, glazing method, and lighting atmosphere as in the reference, then change the whole exterior to wood.",
+          "after": "Please render the building with the same silhouette, glazing approach, and lighting mood as the reference, changing its entire exterior from the current material to wood.",
+          "reason": "Retain broad glazing approach and explicit whole-exterior conversion in the rendered building."
+        },
+        {
+          "view_index": 2,
+          "before": "Ensure the building retains its silhouette, glazing technique, and lighting ambiance from the reference, and convert the complete exterior to wood.",
+          "after": "Ensure the rendered building keeps the reference’s silhouette, glazing approach, and lighting mood while converting the entire exterior from its existing material to wood.",
+          "reason": "Keep glazing approach and retained reference properties without resolving them to a technique."
+        }
+      ],
+      "notes": "Source-only AI review: Wood conversion, facade/exterior reference and all stated retained properties checked."
+    },
+    {
+      "query_id": "03088",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Create a gym with a neutral color scheme.",
+          "after": "Create a neutral version for the gym.",
+          "reason": "Keep generic version as target, not a newly designed gym; retain neutral ambiguity."
+        },
+        {
+          "view_index": 2,
+          "before": "Design a gym with a subdued palette.",
+          "after": "Make a neutral version suitable for the gym.",
+          "reason": "Do not invent gym as object or resolve neutral to a palette."
+        }
+      ],
+      "notes": "Source-only AI review: Generic look/lashes, gym suitability, neutral/natural scope and sweat resistance checked."
+    },
+    {
+      "query_id": "03089",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Neutral-toned, gym-appropriate lashes",
+          "after": "Neutral lashes suitable for the gym",
+          "reason": "Retain bare neutral rather than restricting it to color."
+        },
+        {
+          "view_index": 2,
+          "before": "Gym-ready, neutral-colored lashes",
+          "after": "Gym-appropriate lashes that are neutral",
+          "reason": "Preserve neutral scope without adding a color interpretation."
+        }
+      ],
+      "notes": "Source-only AI review: Generic look/lashes, gym suitability, neutral/natural scope and sweat resistance checked."
+    },
+    {
+      "query_id": "03090",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Modify the style to be less intense for the gym.",
+          "after": "Make this look less intense for the gym.",
+          "reason": "Restore this-look reference and toning-down operation."
+        },
+        {
+          "view_index": 2,
+          "before": "Adjust the appearance to be more casual for the gym.",
+          "after": "Adjust this look to tone it down for the gym.",
+          "reason": "Preserve toning down rather than substituting generic casual styling."
+        }
+      ],
+      "notes": "Source-only AI review: Generic look/lashes, gym suitability, neutral/natural scope and sweat resistance checked."
+    },
+    {
+      "query_id": "03091",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "How can we make this look suitable for gyms and feel natural?",
+          "after": "How can we make this look gym-appropriate and natural?",
+          "reason": "Keep natural as a property of the look rather than only a feeling."
+        }
+      ],
+      "notes": "Source-only AI review: Generic look/lashes, gym suitability, neutral/natural scope and sweat resistance checked."
+    },
+    {
+      "query_id": "03092",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "A soft, makeup-free take on the lash look displayed, perfect for gym workouts.",
+          "after": "A subtle, no-makeup take on the lash aesthetic shown, suitable for gym workouts.",
+          "reason": "Preserve no-makeup wording and subtlety without resolving it to actual makeup absence."
+        },
+        {
+          "view_index": 2,
+          "before": "A gentle, natural version of the lash style featured, ideal for gym activities.",
+          "after": "A subtle, no-makeup version of the displayed lash aesthetic, appropriate for workouts at the gym.",
+          "reason": "Restore no-makeup qualifier and subtle target rather than merely natural lashes."
+        }
+      ],
+      "notes": "Source-only AI review: Generic look/lashes, gym suitability, neutral/natural scope and sweat resistance checked."
+    },
+    {
+      "query_id": "03093",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please adjust the eye makeup in the image to a minimalist, sweat-proof style suitable for workouts at the gym.",
+          "after": "Please adjust the eye look in the image to a minimal, sweat-resistant style that feels natural and appropriate for gym exercise.",
+          "reason": "Restore natural quality and sweat-resistant rather than stronger sweat-proof; preserve eye-look scope."
+        },
+        {
+          "view_index": 2,
+          "before": "Please modify the eye appearance in the image to a simple, sweat-resistant style that suits exercise at the gym.",
+          "after": "Please modify the eye look of the image into a minimal, sweat-resistant style that feels natural and suits exercising at the gym.",
+          "reason": "Restore feels-natural constraint and minimal eye-look scope."
+        }
+      ],
+      "notes": "Source-only AI review: Generic look/lashes, gym suitability, neutral/natural scope and sweat resistance checked."
+    },
+    {
+      "query_id": "03244",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Source ceramic/plate/piece, Talavera specificity, motif number and hand-painted ornamentation checked."
+    },
+    {
+      "query_id": "03245",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform this plate into Talavera style.",
+          "after": "Turn this plate into Talavera.",
+          "reason": "Retain bare Talavera target without resolving it to appearance-only style."
+        },
+        {
+          "view_index": 2,
+          "before": "Apply Talavera design to this plate.",
+          "after": "Make a Talavera version of this plate.",
+          "reason": "Preserve Talavera target and this-plate binding without limiting it to design."
+        }
+      ],
+      "notes": "Source-only AI review: Source ceramic/plate/piece, Talavera specificity, motif number and hand-painted ornamentation checked."
+    },
+    {
+      "query_id": "03246",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Source ceramic/plate/piece, Talavera specificity, motif number and hand-painted ornamentation checked."
+    },
+    {
+      "query_id": "03247",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Source ceramic/plate/piece, Talavera specificity, motif number and hand-painted ornamentation checked."
+    },
+    {
+      "query_id": "03248",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "I prefer this plate to have a traditional Talavera motif.",
+          "after": "I prefer this plate with traditional Talavera motifs.",
+          "reason": "Retain plural motifs rather than changing them to one motif."
+        }
+      ],
+      "notes": "Source-only AI review: Source ceramic/plate/piece, Talavera specificity, motif number and hand-painted ornamentation checked."
+    },
+    {
+      "query_id": "03249",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please transform the pictured item into a classic Talavera pottery style featuring intricate hand-painted designs.",
+          "after": "Please transform the pictured item into the classic Talavera pottery aesthetic with ornate hand-painted patterns.",
+          "reason": "Preserve ornate hand-painted patterning and the pottery aesthetic."
+        },
+        {
+          "view_index": 2,
+          "before": "Please adjust the pictured piece to reflect the classic Talavera pottery look with detailed hand-painted patterns.",
+          "after": "Please adjust the pictured piece to reflect the classic Talavera pottery aesthetic with ornate hand-painted patterning.",
+          "reason": "Retain ornate rather than merely detailed patterns."
+        }
+      ],
+      "notes": "Source-only AI review: Source ceramic/plate/piece, Talavera specificity, motif number and hand-painted ornamentation checked."
+    },
+    {
+      "query_id": "03568",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "create a casual outfit similar to this",
+          "after": "Create a non-workwear version of this.",
+          "reason": "Preserve broad non-workwear target without inferring an outfit or casual category."
+        },
+        {
+          "view_index": 2,
+          "before": "design a leisure wear alternative to this",
+          "after": "Make a version of this that is not workwear.",
+          "reason": "Do not restrict non-workwear to leisure wear."
+        }
+      ],
+      "notes": "Source-only AI review: Non-workwear target and source referents/palette/silhouette checked without borrowing adjacent wording."
+    },
+    {
+      "query_id": "03569",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Non-workwear target and source referents/palette/silhouette checked without borrowing adjacent wording."
+    },
+    {
+      "query_id": "03570",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Alter the item in the image to resemble a casual shoe.",
+          "after": "Convert the item in the image into a casual shoe.",
+          "reason": "Preserve conversion into a casual shoe rather than mere resemblance."
+        }
+      ],
+      "notes": "Source-only AI review: Non-workwear target and source referents/palette/silhouette checked without borrowing adjacent wording."
+    },
+    {
+      "query_id": "03571",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What kind of casual boot could be worn instead of workwear with the same color scheme?",
+          "after": "What is a casual, non-workwear version of this boot using its color palette?",
+          "reason": "Restore this-boot relation, non-workwear category and its palette."
+        },
+        {
+          "view_index": 2,
+          "before": "Can you suggest a casual boot that matches the color palette but isn't meant for work?",
+          "after": "Can you suggest a casual, non-workwear take on this boot that keeps its color palette?",
+          "reason": "Preserve explicit reference boot and palette rather than unbound color matching."
+        }
+      ],
+      "notes": "Source-only AI review: Non-workwear target and source referents/palette/silhouette checked without borrowing adjacent wording."
+    },
+    {
+      "query_id": "03572",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "The individual in the image is sporting a casual take on the boot, utilizing the color scheme from the picture.",
+          "after": "Someone wearing a casual take on the boot from the image, using the image’s color palette.",
+          "reason": "Do not assume an individual already exists in the reference image."
+        }
+      ],
+      "notes": "Source-only AI review: Non-workwear target and source referents/palette/silhouette checked without borrowing adjacent wording."
+    },
+    {
+      "query_id": "03573",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I want a casual, non-work outfit inspired by this style, maintaining the same color scheme and overall shape.",
+          "after": "I want an everyday, non-workwear reinterpretation of this style, maintaining the same color palette and general silhouette.",
+          "reason": "Avoid inferring an outfit from generic style; retain everyday, non-workwear and silhouette."
+        },
+        {
+          "view_index": 2,
+          "before": "I'm looking for a daily wear version of this look, preserving the same color scheme and basic form.",
+          "after": "I am looking for a non-workwear, everyday take on this style that preserves its color palette and general silhouette.",
+          "reason": "Restore non-workwear constraint and preserve broad general silhouette."
+        }
+      ],
+      "notes": "Source-only AI review: Non-workwear target and source referents/palette/silhouette checked without borrowing adjacent wording."
+    },
+    {
+      "query_id": "03592",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Source car/generic reference and futuristic/luxury target checked."
+    },
+    {
+      "query_id": "03593",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "futuristic luxury redesign this vehicle",
+          "after": "redesign this car in a futuristic luxury style",
+          "reason": "Preserve explicit car category rather than generic vehicle."
+        }
+      ],
+      "notes": "Source-only AI review: Source car/generic reference and futuristic/luxury target checked."
+    },
+    {
+      "query_id": "03594",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Enhance the car's design to give it a futuristic and luxurious appearance.",
+          "after": "Give this car a futuristic, high-end appearance.",
+          "reason": "Restore this-car reference and source high-end target."
+        },
+        {
+          "view_index": 2,
+          "before": "Transform the car's aesthetic to reflect a cutting-edge and premium look.",
+          "after": "Transform this car’s aesthetic into a futuristic and premium look.",
+          "reason": "Restore this-car binding and futuristic target rather than current cutting-edge quality."
+        }
+      ],
+      "notes": "Source-only AI review: Source car/generic reference and futuristic/luxury target checked."
+    },
+    {
+      "query_id": "03595",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Source car/generic reference and futuristic/luxury target checked."
+    },
+    {
+      "query_id": "03596",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform this vehicle into a modern, high-tech, and opulent design.",
+          "after": "Transform this car into a sleek, futuristic, and luxurious design.",
+          "reason": "Restore sleek and futuristic targets instead of generic modern/high-tech/opulent styling."
+        },
+        {
+          "view_index": 2,
+          "before": "Redesign this automobile with a contemporary, cutting-edge, and lavish style.",
+          "after": "Redesign this automobile with a sleek, futuristic, and luxurious aesthetic.",
+          "reason": "Keep sleek and futuristic rather than contemporary/cutting-edge."
+        }
+      ],
+      "notes": "Source-only AI review: Source automobile, redesign scope and sleek/futuristic/luxury properties checked."
+    },
+    {
+      "query_id": "03597",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please create a futuristic and opulent redesign for this automobile.",
+          "after": "Please create a comprehensive redesign of this automobile that feels distinctly futuristic and opulently luxurious.",
+          "reason": "Restore comprehensive scope, distinctly futuristic and explicit luxurious quality."
+        },
+        {
+          "view_index": 2,
+          "before": "Redesign this automobile to feel distinctly futuristic and luxuriously opulent.",
+          "after": "Comprehensively redesign this automobile so it feels distinctly futuristic and opulently luxurious.",
+          "reason": "Restore comprehensive redesign scope."
+        }
+      ],
+      "notes": "Source-only AI review: Source automobile, redesign scope and sleek/futuristic/luxury properties checked."
+    },
+    {
+      "query_id": "04435",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Boot identity/silhouette and exact sleek/smooth/glossy/jet-black attributes checked against this source only."
+    },
+    {
+      "query_id": "04436",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Boot identity/silhouette and exact sleek/smooth/glossy/jet-black attributes checked against this source only."
+    },
+    {
+      "query_id": "04437",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "These boots should be coated with a glossy black finish.",
+          "after": "Give these boots a glossy black appearance instead.",
+          "reason": "Preserve appearance target without requiring a coating procedure."
+        }
+      ],
+      "notes": "Source-only AI review: Boot identity/silhouette and exact sleek/smooth/glossy/jet-black attributes checked against this source only."
+    },
+    {
+      "query_id": "04438",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Boot identity/silhouette and exact sleek/smooth/glossy/jet-black attributes checked against this source only."
+    },
+    {
+      "query_id": "04439",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Render the boots in a sleek, glossy black finish.",
+          "after": "Render the same boots in a smooth, jet-black finish.",
+          "reason": "Restore same boots, smooth rather than glossy finish and jet-black shade."
+        },
+        {
+          "view_index": 2,
+          "before": "Display the boots with a polished, jet-black surface.",
+          "after": "Display the same boots with a smooth, jet-black surface.",
+          "reason": "Restore same-identity and smooth finish without adding polished reflectivity."
+        }
+      ],
+      "notes": "Source-only AI review: Boot identity/silhouette and exact sleek/smooth/glossy/jet-black attributes checked against this source only."
+    },
+    {
+      "query_id": "04440",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Boot identity/silhouette and exact sleek/smooth/glossy/jet-black attributes checked against this source only."
+    },
+    {
+      "query_id": "06197",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Enhance the lip color to a more intense burgundy shade.",
+          "after": "Make the lip color a deeper and richer burgundy shade.",
+          "reason": "Preserve both deeper and richer instead of undifferentiated intensity."
+        },
+        {
+          "view_index": 2,
+          "before": "Transform the lip color into a deeper, more luxurious burgundy.",
+          "after": "Change the lip color to a deeper, richer burgundy.",
+          "reason": "Retain color richness rather than luxury."
+        }
+      ],
+      "notes": "Source-only AI review: Lip reference, red-to-burgundy transition, deeper/richer color and any retained gloss checked."
+    },
+    {
+      "query_id": "06198",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "enhance the lip color to a deep burgundy shade.",
+          "after": "deepen the lip color to a rich burgundy shade.",
+          "reason": "Restore rich burgundy target."
+        },
+        {
+          "view_index": 2,
+          "before": "intensify the lip color to a rich burgundy hue.",
+          "after": "make the lip color deeper, reaching a rich burgundy hue.",
+          "reason": "Preserve deepening rather than only color intensification."
+        }
+      ],
+      "notes": "Source-only AI review: Lip reference, red-to-burgundy transition, deeper/richer color and any retained gloss checked."
+    },
+    {
+      "query_id": "06199",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "alter the lips in the photo to a richer burgundy shade.",
+          "after": "change the lips in the photo to a deeper burgundy shade.",
+          "reason": "Keep deeper target rather than substituting richer color."
+        }
+      ],
+      "notes": "Source-only AI review: Lip reference, red-to-burgundy transition, deeper/richer color and any retained gloss checked."
+    },
+    {
+      "query_id": "06200",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you adjust the lip color in the picture to a deeper burgundy shade?",
+          "after": "Could you adjust the lip color in the picture to a richer burgundy shade?",
+          "reason": "Preserve richer tone rather than substituting deeper."
+        },
+        {
+          "view_index": 2,
+          "before": "Please modify the lip color in the image to a more intense burgundy hue.",
+          "after": "Please modify the lip color in the image to a richer burgundy tone.",
+          "reason": "Keep color richness rather than unspecified intensity."
+        }
+      ],
+      "notes": "Source-only AI review: Lip reference, red-to-burgundy transition, deeper/richer color and any retained gloss checked."
+    },
+    {
+      "query_id": "06201",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "alter the model's lip color to a more intense burgundy shade.",
+          "after": "alter the model’s lip color from red to a deeper, richer burgundy shade.",
+          "reason": "Restore from-red transition and both deeper/richer target properties."
+        },
+        {
+          "view_index": 2,
+          "before": "modify the model's lip color to a deeper, more luxurious burgundy.",
+          "after": "modify the model’s lip color from red into a deeper and richer burgundy hue.",
+          "reason": "Preserve from-red direction and color richness rather than luxury."
+        }
+      ],
+      "notes": "Source-only AI review: Lip reference, red-to-burgundy transition, deeper/richer color and any retained gloss checked."
+    },
+    {
+      "query_id": "06202",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please adjust the lip makeup in the image to make it appear as a significantly darker, more opulent burgundy with the same glossy texture.",
+          "after": "Please adjust the lip makeup in the provided image to look noticeably deeper and richer burgundy while keeping the same glossy finish.",
+          "reason": "Keep source image, deeper/richer color and unchanged glossy finish instead of opulent wording."
+        }
+      ],
+      "notes": "Source-only AI review: Lip reference, red-to-burgundy transition, deeper/richer color and any retained gloss checked."
+    },
+    {
+      "query_id": "06377",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Eliminate the geometric design on the black goalkeeper jersey, leaving it entirely black.",
+          "after": "Eliminate the geometric design on the black goalkeeper jersey, leaving it solid black.",
+          "reason": "Preserve explicitly solid black target."
+        },
+        {
+          "view_index": 2,
+          "before": "Take away the geometric pattern from the black goalkeeper jersey, rendering it completely black.",
+          "after": "Take away the geometric pattern from the black goalkeeper jersey, rendering it solid black.",
+          "reason": "Retain solid-black target rather than merely entirely black."
+        }
+      ],
+      "notes": "Source-only AI review: Goalkeeper jersey/kit reference, solid-black conversion, pattern removal and any logo-retention scope checked."
+    },
+    {
+      "query_id": "06378",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "a solid black goalkeeper jersey as seen in the photo",
+          "after": "a solid black version of the goalkeeper jersey from the photo",
+          "reason": "Preserve reference jersey as target without asserting it is already solid black in the photo."
+        },
+        {
+          "view_index": 2,
+          "before": "the goalkeeper jersey in the photo is solid black",
+          "after": "the goalkeeper jersey from the photo rendered solid black",
+          "reason": "Avoid asserting the original pictured shirt already has the requested solid-black state."
+        }
+      ],
+      "notes": "Source-only AI review: Goalkeeper jersey/kit reference, solid-black conversion, pattern removal and any logo-retention scope checked."
+    },
+    {
+      "query_id": "06379",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "keep the goalkeeper shirt in the image as a solid black color.",
+          "after": "change the goalkeeper shirt in the image to plain black.",
+          "reason": "Preserve change operation instead of assuming plain black should be kept."
+        },
+        {
+          "view_index": 2,
+          "before": "ensure the goalkeeper shirt in the image appears entirely black.",
+          "after": "make the goalkeeper shirt shown in the image a plain black color.",
+          "reason": "Retain plain-black target rather than merely black coverage."
+        }
+      ],
+      "notes": "Source-only AI review: Goalkeeper jersey/kit reference, solid-black conversion, pattern removal and any logo-retention scope checked."
+    },
+    {
+      "query_id": "06380",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Goalkeeper jersey/kit reference, solid-black conversion, pattern removal and any logo-retention scope checked."
+    },
+    {
+      "query_id": "06381",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "display the identical black goalkeeper kit as shown in the image, completely unadorned with any geometric patterns.",
+          "after": "Display the same black goalkeeper kit from the picture without any geometric print, fully plain black.",
+          "reason": "Restore fully plain-black target as well as removing geometry."
+        },
+        {
+          "view_index": 2,
+          "before": "present the exact same black goalkeeper kit as depicted, entirely free of any geometric designs.",
+          "after": "Present the exact same black goalkeeper kit from the picture, free of geometric print and fully plain black.",
+          "reason": "Retain same reference and fully plain black rather than only removing geometric designs."
+        }
+      ],
+      "notes": "Source-only AI review: Goalkeeper jersey/kit reference, solid-black conversion, pattern removal and any logo-retention scope checked."
+    },
+    {
+      "query_id": "06382",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I would like the black goalkeeper uniform in the image to retain the logos while eliminating the geometric pattern for a plain black appearance.",
+          "after": "I would like versions of the black goalkeeper uniform in the image that retain the logos but eliminate the geometric pattern for a solid black appearance.",
+          "reason": "Retain versions and explicit logo preservation."
+        },
+        {
+          "view_index": 2,
+          "before": "Please modify the black goalkeeper uniform in the image to keep the logos but eliminate the geometric pattern for a solid black look.",
+          "after": "Please provide versions of the black goalkeeper uniform in the image that keep the logos while removing the geometric pattern for a solid black look.",
+          "reason": "Restore requested versions rather than a single modification."
+        }
+      ],
+      "notes": "Source-only AI review: Goalkeeper jersey/kit reference, solid-black conversion, pattern removal and any logo-retention scope checked."
+    },
+    {
+      "query_id": "07055",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Ensure the robe is made entirely of solid white terrycloth, avoiding any waffle-knit pattern.",
+          "after": "Ensure the robe is solid white terrycloth, without the waffle-knit texture.",
+          "reason": "Avoid added entirely/all-parts scope and preserve texture removal."
+        }
+      ],
+      "notes": "Source-only AI review: Reference robe, white terrycloth, excluded waffle/grid surface and any retained style checked."
+    },
+    {
+      "query_id": "07056",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "a robe made entirely of solid white terrycloth",
+          "after": "the robe in a solid white terrycloth version",
+          "reason": "Preserve reference robe and avoid adding entirely-material scope."
+        },
+        {
+          "view_index": 2,
+          "before": "the robe should be made of pure white terrycloth",
+          "after": "Make a solid white terrycloth version of the robe.",
+          "reason": "Retain solid-white version of the reference robe rather than pure white interpretation."
+        }
+      ],
+      "notes": "Source-only AI review: Reference robe, white terrycloth, excluded waffle/grid surface and any retained style checked."
+    },
+    {
+      "query_id": "07057",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Reference robe, white terrycloth, excluded waffle/grid surface and any retained style checked."
+    },
+    {
+      "query_id": "07058",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Reference robe, white terrycloth, excluded waffle/grid surface and any retained style checked."
+    },
+    {
+      "query_id": "07059",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Reference robe, white terrycloth, excluded waffle/grid surface and any retained style checked."
+    },
+    {
+      "query_id": "07060",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "The robe should be made entirely of a consistent white terrycloth fabric, with no grid or waffle pattern on its surface.",
+          "after": "The robe from the image should be rendered in uniform white terrycloth fabric, with no grid or waffle pattern on its surface.",
+          "reason": "Restore image reference and rendered surface target without adding entire-material scope."
+        },
+        {
+          "view_index": 2,
+          "before": "The robe needs to be crafted using a single, plain white terrycloth fabric, free of any grid or waffle texture.",
+          "after": "Render the robe from the image in uniform white terrycloth fabric, removing any grid or waffle pattern from the surface.",
+          "reason": "Preserve source image, uniform white and removal of surface pattern without requiring a single material."
+        }
+      ],
+      "notes": "Source-only AI review: Reference robe, white terrycloth, excluded waffle/grid surface and any retained style checked."
+    },
+    {
+      "query_id": "07085",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Pictured pizza identity, plain-cheese target and tomato-topping removal checked without adding sauce constraints."
+    },
+    {
+      "query_id": "07086",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Pictured pizza identity, plain-cheese target and tomato-topping removal checked without adding sauce constraints."
+    },
+    {
+      "query_id": "07087",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Pictured pizza identity, plain-cheese target and tomato-topping removal checked without adding sauce constraints."
+    },
+    {
+      "query_id": "07088",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Can you transform the pizza in the picture into a simple cheese topping, without any tomato toppings?",
+          "after": "Can you transform the pizza in the picture into a plain cheese pizza without tomato toppings?",
+          "reason": "Keep pizza as target object rather than turning it into a topping."
+        }
+      ],
+      "notes": "Source-only AI review: Pictured pizza identity, plain-cheese target and tomato-topping removal checked without adding sauce constraints."
+    },
+    {
+      "query_id": "07089",
+      "status": "pass",
+      "edits": [],
+      "notes": "Source-only AI review: Pictured pizza identity, plain-cheese target and tomato-topping removal checked without adding sauce constraints."
+    },
+    {
+      "query_id": "07090",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Please adjust the pizza depicted in the photo so that it consists solely of cheese toppings, removing any tomato toppings.",
+          "after": "Please adjust the pizza depicted in the photo into a plain cheese pizza, with every tomato topping removed.",
+          "reason": "Keep pizza object rather than implying it consists solely of toppings."
+        }
+      ],
+      "notes": "Source-only AI review: Pictured pizza identity, plain-cheese target and tomato-topping removal checked without adding sauce constraints."
+    }
+  ]
+}

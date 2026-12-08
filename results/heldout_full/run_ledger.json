@@ -1,0 +1,40 @@
+{
+  "scope": "Frozen held-out controlled AI-reviewed allocation evaluation",
+  "protocol_sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46",
+  "started_utc": "2026-11-21T19:32:55.212354+00:00",
+  "jobs": {
+    "retrieval": "65057192",
+    "generation": "65057517",
+    "scoring": "65063204"
+  },
+  "expected_inputs": 774,
+  "expected_judgments": 46440,
+  "score_submission_requires_all_eight_reviews": true,
+  "analysis_plan_sha256": "53b2c6bc1eb53f30ab9597751654c9cea75530da43679094408ae8b335429d16",
+  "review_closure_sha256": "c83ee62d917424bcbf5327c38ea77b5f05a00f734a68e5ad59a7b2372253350a",
+  "review_closure_closed_utc": "2026-11-21T20:53:24.413783+00:00",
+  "reviewed_strings_edited": 880,
+  "all_reviews_closed_before_score_submission": true,
+  "operational_changes": [
+    {
+      "utc": "2026-11-21T20:55:24.791118+00:00",
+      "job_id": "65063204",
+      "change": "Pending allocation changed from 60-minute lprod to 30-minute debug; missing-judgment journal resume remains available if needed.",
+      "reason": "No start estimate on low-priority production allocation; fixed per-shard measured throughput supports short allocation.",
+      "experimental_settings_changed": false
+    }
+  ],
+  "scoring_state": "COMPLETED",
+  "scoring_exit_code": "0:0",
+  "scoring_elapsed_seconds": 1888,
+  "scheduler_over_time_limit_minutes": 3,
+  "resume_required": false,
+  "actual_judgments": 46440,
+  "merged_inputs": 774,
+  "merged_cache_sha256": "4039b3ec24766fb891ce4aacf41933e3843ba7f9f8dd21bdcb55664ffac15a71",
+  "merge_and_replay_complete_utc": "2026-11-21T21:28:45.261562+00:00",
+  "analysis_complete": true,
+  "primary_criterion_met": false,
+  "analysis_summary_sha256": "e9b6a849af81ca4f22d72f2ef639c81026b48588d35a5ca181dc4e82ca09873c",
+  "artifact_validation": "results/project_artifact_validation.json"
+}

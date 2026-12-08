@@ -1,0 +1,2308 @@
+{
+  "closure_required_before_scoring": true,
+  "decisions_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/review_decisions.json",
+  "decisions_sha256": "e56eb02c82951f6fb4d9d766891f343a1d829b859b86bf801851f519013b4ed3",
+  "development_inputs_used": false,
+  "heldout_inputs_used": true,
+  "inputs_corrected": 56,
+  "inputs_reviewed": 102,
+  "original_generations_preserved": true,
+  "passed_for_diagnostic_scoring": true,
+  "protocol": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/protocol.json",
+    "sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46"
+  },
+  "readonly_candidate_contract": {
+    "benchmark_wordings_substituted": false,
+    "candidate_order_changed": false,
+    "full_gallery_scope_changed": false,
+    "original_instructions_changed": false,
+    "public_labels_changed": false,
+    "reference_grouping_changed": false
+  },
+  "review_rubric": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/research/heldout_review_rubric.md",
+    "sha256": "e241456c970e92db10891b6733f7b022374fae70e61663226531c808a3cf6d36"
+  },
+  "reviewer": "AI source-only reviewer /root/heldout_data with project context; no independent human certification",
+  "reviewer_scope": "AI-assisted project-context review; not independent human certification",
+  "reviews": [
+    {
+      "edits": [
+        {
+          "after": "Display a chair inspired by this look.",
+          "before": "Create a chair that embodies this style.",
+          "reason": "Retain show/inspiration rather than replacing it with creation and embodiment.",
+          "view_index": 1
+        },
+        {
+          "after": "Show a chair drawing inspiration from this look.",
+          "before": "Design a chair reflecting this aesthetic.",
+          "reason": "Preserve the display request and broad inspiration relationship.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Show a chair inspired by this look",
+      "notes": "Preserve the request to show a chair and the broad inspiration from this look; do not strengthen inspiration into embodiment.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00620",
+      "scored_rewrites": [
+        "Display a chair inspired by this look.",
+        "Show a chair drawing inspiration from this look."
+      ],
+      "source_model_rewrites": [
+        "Create a chair that embodies this style.",
+        "Design a chair reflecting this aesthetic."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A chair inspired by the reference image's colors, material aesthetic, and silhouette.",
+          "before": "Create a chair that mirrors the color palette, material texture, and overall shape of the reference image.",
+          "reason": "Preserve inspiration and the ambiguous material aesthetic rather than mirror/texture.",
+          "view_index": 1
+        },
+        {
+          "after": "A chair taking inspiration from the reference image's colors, material aesthetic, and silhouette.",
+          "before": "Design a chair that reflects the color scheme, material feel, and silhouette of the reference image.",
+          "reason": "Retain material aesthetic and broad inspiration rather than resolving to material feel.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "chair inspired by the colors, material aesthetic, and silhouette of the reference image",
+      "notes": "Preserve inspiration, colors, material aesthetic and silhouette of the reference; material aesthetic remains intentionally ambiguous.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00621",
+      "scored_rewrites": [
+        "A chair inspired by the reference image's colors, material aesthetic, and silhouette.",
+        "A chair taking inspiration from the reference image's colors, material aesthetic, and silhouette."
+      ],
+      "source_model_rewrites": [
+        "Create a chair that mirrors the color palette, material texture, and overall shape of the reference image.",
+        "Design a chair that reflects the color scheme, material feel, and silhouette of the reference image."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Show a chair that matches the aesthetic of this image",
+      "notes": "Both variants retain a chair matched to this image aesthetic; find/select are ordinary retrieval-request paraphrases.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00622",
+      "scored_rewrites": [
+        "Find a chair that aligns with the style of this image.",
+        "Select a chair that embodies the aesthetic of this picture."
+      ],
+      "source_model_rewrites": [
+        "Find a chair that aligns with the style of this image.",
+        "Select a chair that embodies the aesthetic of this picture."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "What chair design reflects this blouse's aesthetic?",
+          "before": "What chair design mirrors the blouse's style?",
+          "reason": "Restore this-blouse binding and broad aesthetic echo.",
+          "view_index": 1
+        },
+        {
+          "after": "Which chair design echoes the aesthetic of this blouse?",
+          "before": "Which chair design aligns with the blouse's look?",
+          "reason": "Restore this-blouse binding and retain the aesthetic relationship.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Which chair design echoes this blouse’s aesthetic?",
+      "notes": "Preserve the particular blouse reference and its broad aesthetic echoed by a chair design.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00623",
+      "scored_rewrites": [
+        "What chair design reflects this blouse's aesthetic?",
+        "Which chair design echoes the aesthetic of this blouse?"
+      ],
+      "source_model_rewrites": [
+        "What chair design mirrors the blouse's style?",
+        "Which chair design aligns with the blouse's look?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A luxurious chair translating the look's colors and silhouette.",
+          "before": "A luxurious chair embodying the color palette and silhouette.",
+          "reason": "Restore the look as the source of colors and silhouette.",
+          "view_index": 1
+        },
+        {
+          "after": "A luxe chair that translates the colors and silhouette of the look.",
+          "before": "A chair that captures the essence of the look's colors and form.",
+          "reason": "Restore luxe and preserve colors and silhouette.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A luxe chair translating the look’s colors and silhouette",
+      "notes": "Preserve a luxe chair, the look as source, and both colors and silhouette.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00624",
+      "scored_rewrites": [
+        "A luxurious chair translating the look's colors and silhouette.",
+        "A luxe chair that translates the colors and silhouette of the look."
+      ],
+      "source_model_rewrites": [
+        "A luxurious chair embodying the color palette and silhouette.",
+        "A chair that captures the essence of the look's colors and form."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I need a chair that interprets this outfit's colors and material aesthetic while keeping the same overall aesthetic.",
+          "before": "I need a chair that captures the color scheme and material vibe of this outfit, keeping the same overall aesthetic.",
+          "reason": "Preserve the ambiguous material aesthetic phrase instead of substituting material vibe.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I'm seeking a chair that interprets this outfit’s colors and material aesthetic while preserving the same overall aesthetic",
+      "notes": "Retain this outfit colors/material aesthetic and the same overall aesthetic; do not replace the ambiguous material-aesthetic phrase.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00625",
+      "scored_rewrites": [
+        "I want a chair that reflects the colors and material aesthetic of this outfit while maintaining the same overall look.",
+        "I need a chair that interprets this outfit's colors and material aesthetic while keeping the same overall aesthetic."
+      ],
+      "source_model_rewrites": [
+        "I want a chair that reflects the colors and material aesthetic of this outfit while maintaining the same overall look.",
+        "I need a chair that captures the color scheme and material vibe of this outfit, keeping the same overall aesthetic."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Craft a cushion having this style",
+      "notes": "Both variants preserve the cushion target and this style; craft/create/design are ordinary request paraphrases.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00632",
+      "scored_rewrites": [
+        "Create a cushion with this style.",
+        "Design a cushion featuring this style."
+      ],
+      "source_model_rewrites": [
+        "Create a cushion with this style.",
+        "Design a cushion featuring this style."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "cushion featuring the colors and textile approach of the reference image",
+          "before": "cushion featuring the color palette and fabric style seen in the reference image",
+          "reason": "Retain textile approach rather than resolving it as fabric style.",
+          "view_index": 1
+        },
+        {
+          "after": "cushion adopting the color palette and textile approach of the reference image",
+          "before": "cushion adopting the color scheme and textile design from the reference image",
+          "reason": "Retain textile approach rather than resolving it as textile design.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "cushion with the colors and textile approach of the reference image",
+      "notes": "Keep colors and the ambiguous textile approach of the reference image; do not resolve approach as fabric style or design.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00633",
+      "scored_rewrites": [
+        "cushion featuring the colors and textile approach of the reference image",
+        "cushion adopting the color palette and textile approach of the reference image"
+      ],
+      "source_model_rewrites": [
+        "cushion featuring the color palette and fabric style seen in the reference image",
+        "cushion adopting the color scheme and textile design from the reference image"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Create a pillow with the textile approach and color scheme of this sweater.",
+          "before": "Create a pillow using the textile method and color scheme from this sweater.",
+          "reason": "Preserve the ambiguous textile approach rather than a textile method.",
+          "view_index": 1
+        },
+        {
+          "after": "Design a pillow with the textile approach and color palette of this sweater.",
+          "before": "Design a pillow with the fabric technique and color palette inspired by this sweater.",
+          "reason": "Preserve of this sweater and textile approach rather than weakened inspiration and technique.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make a pillow with the textile approach and color palette of this sweater",
+      "notes": "Keep pillow, this sweater binding, color palette and textile approach; do not weaken of this sweater into loosely inspired fabric technique.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00634",
+      "scored_rewrites": [
+        "Create a pillow with the textile approach and color scheme of this sweater.",
+        "Design a pillow with the textile approach and color palette of this sweater."
+      ],
+      "source_model_rewrites": [
+        "Create a pillow using the textile method and color scheme from this sweater.",
+        "Design a pillow with the fabric technique and color palette inspired by this sweater."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you create a cushion using the image's color palette and textile approach in this sweater's style?",
+          "before": "Can you design a cushion using the color scheme and fabric technique seen on the sweater?",
+          "reason": "Retain image binding, textile approach and this-sweater style without resolving native ambiguity.",
+          "view_index": 1
+        },
+        {
+          "after": "Can you make a cushion in this sweater's style with the color palette and textile approach of the image?",
+          "before": "Could you make a cushion with the color palette and textile method as depicted in the sweater?",
+          "reason": "Retain both image and this-sweater relationships and ambiguous textile approach.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you create a cushion with the color palette and textile approach of the image in this sweater’s style?",
+      "notes": "Preserve the original image palette/textile approach and this sweater style without resolving the awkward source relationship.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00635",
+      "scored_rewrites": [
+        "Could you create a cushion using the image's color palette and textile approach in this sweater's style?",
+        "Can you make a cushion in this sweater's style with the color palette and textile approach of the image?"
+      ],
+      "source_model_rewrites": [
+        "Can you design a cushion using the color scheme and fabric technique seen on the sweater?",
+        "Could you make a cushion with the color palette and textile method as depicted in the sweater?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A throw pillow featuring the same textile approach and colors as this sweater.",
+          "before": "A cushion with the identical fabric and color scheme as the sweater.",
+          "reason": "Remove strengthened identical-fabric claim and restore throw pillow and this sweater.",
+          "view_index": 1
+        },
+        {
+          "after": "A throw pillow with this sweater's same textile approach and colors.",
+          "before": "A pillow featuring the same textile and color palette as the sweater.",
+          "reason": "Retain throw pillow, this reference and textile approach rather than actual textile identity.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A throw pillow with the same textile approach and colors as this sweater",
+      "notes": "Retain throw pillow, this sweater reference and same textile approach/colors; identical fabric adds an unstated material identity.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00636",
+      "scored_rewrites": [
+        "A throw pillow featuring the same textile approach and colors as this sweater.",
+        "A throw pillow with this sweater's same textile approach and colors."
+      ],
+      "source_model_rewrites": [
+        "A cushion with the identical fabric and color scheme as the sweater.",
+        "A pillow featuring the same textile and color palette as the sweater."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please create cushion options that replicate the color palette and textile approach of the image.",
+          "before": "Please create cushion options that match the color scheme and fabric style seen in the image.",
+          "reason": "Retain plural options and textile approach rather than fabric style.",
+          "view_index": 1
+        },
+        {
+          "after": "Generate cushion options that replicate the image color palette and textile approach.",
+          "before": "Generate cushion designs that mirror the color palette and textile technique depicted in the image.",
+          "reason": "Retain options and ambiguous textile approach rather than technique.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please produce cushion options that replicate the color palette and textile approach of the image",
+      "notes": "Retain plural cushion options, replication of image palette and textile approach, without narrowing approach to technique or style.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00637",
+      "scored_rewrites": [
+        "Please create cushion options that replicate the color palette and textile approach of the image.",
+        "Generate cushion options that replicate the image color palette and textile approach."
+      ],
+      "source_model_rewrites": [
+        "Please create cushion options that match the color scheme and fabric style seen in the image.",
+        "Generate cushion designs that mirror the color palette and textile technique depicted in the image."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Give these pants a plaid pattern",
+      "notes": "Both views preserve these pants and addition of a plaid pattern.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01170",
+      "scored_rewrites": [
+        "Apply a plaid pattern to these pants.",
+        "These pants should have a plaid pattern."
+      ],
+      "source_model_rewrites": [
+        "Apply a plaid pattern to these pants.",
+        "These pants should have a plaid pattern."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Add plaid to these pants",
+      "notes": "Both preserve these pants and added plaid; plaid pattern/design are ordinary names for plaid.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01171",
+      "scored_rewrites": [
+        "Apply a plaid pattern to these pants.",
+        "Introduce a plaid design onto these pants."
+      ],
+      "source_model_rewrites": [
+        "Apply a plaid pattern to these pants.",
+        "Introduce a plaid design onto these pants."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Apply a plaid print to these trousers.",
+          "before": "Apply a plaid pattern to these trousers.",
+          "reason": "Retain the explicit print attribute.",
+          "view_index": 1
+        },
+        {
+          "after": "These trousers should feature a plaid print.",
+          "before": "These trousers should have a plaid design.",
+          "reason": "Retain print rather than broad design.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Give these trousers a plaid print",
+      "notes": "Retain these trousers and explicit plaid print rather than the broader plaid design.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01172",
+      "scored_rewrites": [
+        "Apply a plaid print to these trousers.",
+        "These trousers should feature a plaid print."
+      ],
+      "source_model_rewrites": [
+        "Apply a plaid pattern to these trousers.",
+        "These trousers should have a plaid design."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Could you make these pants into a plaid style?",
+      "notes": "Both preserve these pants and a plaid style/look, without adding retained material or color constraints.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01173",
+      "scored_rewrites": [
+        "Could you transform these pants into a plaid design?",
+        "Would it be possible to alter these pants into a plaid look?"
+      ],
+      "source_model_rewrites": [
+        "Could you transform these pants into a plaid design?",
+        "Would it be possible to alter these pants into a plaid look?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "These pants should have a plaid pattern while everything else remains unchanged.",
+          "before": "The pants should have a plaid pattern, but the rest of the outfit should remain unchanged.",
+          "reason": "Preserve broad unchanged scope and these-pants binding instead of narrowing to outfit.",
+          "view_index": 1
+        },
+        {
+          "after": "Add a plaid pattern to these pants, keeping everything else the same.",
+          "before": "The plaid pattern should be added to the pants, keeping all other elements of the outfit the same.",
+          "reason": "Remove unsupported outfit restriction on unchanged content.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "These pants should feature a plaid pattern while everything else stays the same",
+      "notes": "Preserve these pants and the broad everything-else unchanged condition; do not limit unchanged content to an outfit.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01174",
+      "scored_rewrites": [
+        "These pants should have a plaid pattern while everything else remains unchanged.",
+        "Add a plaid pattern to these pants, keeping everything else the same."
+      ],
+      "source_model_rewrites": [
+        "The pants should have a plaid pattern, but the rest of the outfit should remain unchanged.",
+        "The plaid pattern should be added to the pants, keeping all other elements of the outfit the same."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please apply a plaid pattern to the trousers in the photo while preserving the original color palette, textile approach, and silhouette",
+      "notes": "Both preserve pictured trousers, plaid pattern and original color palette, textile approach and silhouette.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01175",
+      "scored_rewrites": [
+        "Please apply a plaid pattern to the trousers in the photo, maintaining the original color palette, textile approach, and silhouette.",
+        "Apply a plaid pattern to the trousers in the photo, ensuring the original color palette, textile approach, and silhouette remain intact."
+      ],
+      "source_model_rewrites": [
+        "Please apply a plaid pattern to the trousers in the photo, maintaining the original color palette, textile approach, and silhouette.",
+        "Apply a plaid pattern to the trousers in the photo, ensuring the original color palette, textile approach, and silhouette remain intact."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Turn these into smooth leather.",
+          "before": "Smoothen these leather surfaces.",
+          "reason": "Preserve change to smooth leather without assuming these are already leather surfaces.",
+          "view_index": 1
+        },
+        {
+          "after": "Change these to smooth leather.",
+          "before": "Ensure these leather pieces have a smooth finish.",
+          "reason": "Preserve the material change rather than only smoothing existing leather pieces.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make these smooth leather",
+      "notes": "Preserve generic these and change to smooth leather; do not assume the existing objects are leather and only smooth their surfaces.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01254",
+      "scored_rewrites": [
+        "Turn these into smooth leather.",
+        "Change these to smooth leather."
+      ],
+      "source_model_rewrites": [
+        "Smoothen these leather surfaces.",
+        "Ensure these leather pieces have a smooth finish."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "give these boots a smooth material aesthetic",
+          "before": "ensure the boots have a smooth material look",
+          "reason": "Restore these-boots binding and retain the ambiguous material-aesthetic wording.",
+          "view_index": 1
+        },
+        {
+          "after": "ensure these boots have a smooth material aesthetic",
+          "before": "give the boots a smooth material appearance",
+          "reason": "Restore these-boots binding without interpreting the material aesthetic.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "make these boots have a smooth material aesthetic",
+      "notes": "Retain these boots and the ambiguous smooth material aesthetic rather than resolving physical material.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01255",
+      "scored_rewrites": [
+        "give these boots a smooth material aesthetic",
+        "ensure these boots have a smooth material aesthetic"
+      ],
+      "source_model_rewrites": [
+        "ensure the boots have a smooth material look",
+        "give the boots a smooth material appearance"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Turn these desert boots into smooth leather",
+      "notes": "Both preserve these desert boots and change to smooth leather.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01256",
+      "scored_rewrites": [
+        "Transform these desert boots into smooth leather.",
+        "Make these desert boots smooth leather."
+      ],
+      "source_model_rewrites": [
+        "Transform these desert boots into smooth leather.",
+        "Make these desert boots smooth leather."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you change the boots from the image to a smooth leather finish?",
+          "before": "Could you change the boots' finish to a smooth leather texture?",
+          "reason": "Restore image binding and retain finish rather than texture.",
+          "view_index": 1
+        },
+        {
+          "after": "Can you update the boots from the image to have a smooth leather finish?",
+          "before": "Would it be possible to update the boots to have a smooth leather finish?",
+          "reason": "Restore the explicit image-reference binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you switch the boots from the image to a smooth leather finish?",
+      "notes": "Keep boots from the image and a smooth leather finish; do not replace finish with texture or drop the image binding.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01257",
+      "scored_rewrites": [
+        "Could you change the boots from the image to a smooth leather finish?",
+        "Can you update the boots from the image to have a smooth leather finish?"
+      ],
+      "source_model_rewrites": [
+        "Could you change the boots' finish to a smooth leather texture?",
+        "Would it be possible to update the boots to have a smooth leather finish?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Keep the same silhouette; change the material to smooth leather instead of the material in the reference.",
+      "notes": "Both preserve the same silhouette/shape and replacement of the reference material with smooth leather.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01258",
+      "scored_rewrites": [
+        "Maintain the same outline; switch the material to smooth leather rather than the material in the reference.",
+        "Retain the identical shape; alter the material to smooth leather instead of the material in the reference."
+      ],
+      "source_model_rewrites": [
+        "Maintain the same outline; switch the material to smooth leather rather than the material in the reference.",
+        "Retain the identical shape; alter the material to smooth leather instead of the material in the reference."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Please convert the material of the pictured boots to smooth leather while retaining their color and silhouette.",
+      "notes": "Both preserve pictured boots, change to smooth leather and retained color and silhouette.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01259",
+      "scored_rewrites": [
+        "Please change the material of the pictured boots to smooth leather, keeping their color and silhouette intact.",
+        "Please update the material of the pictured boots to smooth leather, preserving their color and silhouette."
+      ],
+      "source_model_rewrites": [
+        "Please change the material of the pictured boots to smooth leather, keeping their color and silhouette intact.",
+        "Please update the material of the pictured boots to smooth leather, preserving their color and silhouette."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Design a tablescape using the color palette from the reference image.",
+      "notes": "Both preserve a designed tablescape/table setting with the reference image color palette.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01688",
+      "scored_rewrites": [
+        "Create a table setting with the color scheme depicted in the reference image.",
+        "Develop a table arrangement incorporating the color palette shown in the reference image."
+      ],
+      "source_model_rewrites": [
+        "Create a table setting with the color scheme depicted in the reference image.",
+        "Develop a table arrangement incorporating the color palette shown in the reference image."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Table setting in these colors.",
+          "before": "Color scheme for the table setting.",
+          "reason": "Restore these colors as the palette source.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Tablescape in these colors",
+      "notes": "Preserve tablescape/table arrangement and these colors; one generation omitted the specified source colors.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01689",
+      "scored_rewrites": [
+        "Table setting in these colors.",
+        "Table arrangement with these hues."
+      ],
+      "source_model_rewrites": [
+        "Color scheme for the table setting.",
+        "Table arrangement with these hues."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Show a table setting with this color palette",
+      "notes": "Both preserve a displayed table setting and this color palette.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01690",
+      "scored_rewrites": [
+        "Display a table setting using this color palette.",
+        "Present a table setting with this color palette."
+      ],
+      "source_model_rewrites": [
+        "Display a table setting using this color palette.",
+        "Present a table setting with this color palette."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "How can I style a tablescape using the colors from this image?",
+      "notes": "Both preserve styling a tablescape with colors of this image; styling suggestions retain the source how-to request.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01691",
+      "scored_rewrites": [
+        "What styling ideas can you suggest for a tablescape using the colors shown in this image?",
+        "Can you recommend ways to style a tablescape with the color palette featured in this image?"
+      ],
+      "source_model_rewrites": [
+        "What styling ideas can you suggest for a tablescape using the colors shown in this image?",
+        "Can you recommend ways to style a tablescape with the color palette featured in this image?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A styled dining table matching the color palette of the reference photo.",
+          "before": "A dining table styled to complement the color scheme of the reference photo.",
+          "reason": "Retain palette matching rather than weaker complementing.",
+          "view_index": 1
+        },
+        {
+          "after": "The dining table should be styled to match the palette of the reference photo.",
+          "before": "The dining table should be styled to harmonize with the color palette seen in the reference photo.",
+          "reason": "Retain matching rather than weaker harmonizing.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A styled dining table that matches the palette of the reference photo",
+      "notes": "Preserve a styled dining table matching the reference photo palette, rather than merely complementing or harmonizing.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01692",
+      "scored_rewrites": [
+        "A styled dining table matching the color palette of the reference photo.",
+        "The dining table should be styled to match the palette of the reference photo."
+      ],
+      "source_model_rewrites": [
+        "A dining table styled to complement the color scheme of the reference photo.",
+        "The dining table should be styled to harmonize with the color palette seen in the reference photo."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please generate a cohesive tablescape concept that applies the color palette of the image while preserving its overall mood.",
+      "notes": "Both preserve a cohesive tablescape concept, image color palette and overall mood/atmosphere.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01693",
+      "scored_rewrites": [
+        "Please create a harmonious table setting that reflects the color scheme of the image and maintains its atmosphere.",
+        "Generate a unified table arrangement that incorporates the color palette of the image and preserves its ambiance."
+      ],
+      "source_model_rewrites": [
+        "Please create a harmonious table setting that reflects the color scheme of the image and maintains its atmosphere.",
+        "Generate a unified table arrangement that incorporates the color palette of the image and preserves its ambiance."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this display into a monochromatic pink palette.",
+          "before": "Transform the display into a monochromatic pink theme.",
+          "reason": "Restore this-display binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Give this display a monochromatic pink color palette.",
+          "before": "Ensure the display is entirely in a monochromatic pink color.",
+          "reason": "Restore this-display binding and preserve the monochromatic target.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this display monochromatic pink",
+      "notes": "Preserve this display and requested monochromatic pink; no object or tier identity is inferred.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01825",
+      "scored_rewrites": [
+        "Transform this display into a monochromatic pink palette.",
+        "Give this display a monochromatic pink color palette."
+      ],
+      "source_model_rewrites": [
+        "Transform the display into a monochromatic pink theme.",
+        "Ensure the display is entirely in a monochromatic pink color."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Monochrome pink tower with the silhouette of the reference image",
+      "notes": "Both retain a monochrome pink tower and the reference-image silhouette; native silhouette phrasing remains ambiguous.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01826",
+      "scored_rewrites": [
+        "Monochrome pink tower featuring the silhouette of the reference image.",
+        "The monochrome pink tower includes the silhouette of the reference image."
+      ],
+      "source_model_rewrites": [
+        "Monochrome pink tower featuring the silhouette of the reference image.",
+        "The monochrome pink tower includes the silhouette of the reference image."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this tiered macaron display into a monochrome look by selecting a single hue from its existing color palette.",
+          "before": "Transform the tiered macaron display into a monochrome look by selecting a single hue from its current color scheme.",
+          "reason": "Restore this-display binding and retain one existing hue.",
+          "view_index": 1
+        },
+        {
+          "after": "Apply a monochromatic theme to this tiered macaron display by choosing one hue from its existing palette.",
+          "before": "Apply a monochromatic theme to the tiered macaron display by choosing one color from the existing palette.",
+          "reason": "Restore this-display binding and retain a single existing hue.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this tiered macaron display monochrome using a single hue from its existing color palette.",
+      "notes": "Preserve this tiered macaron display, monochrome conversion and a single hue selected from its existing palette.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01827",
+      "scored_rewrites": [
+        "Transform this tiered macaron display into a monochrome look by selecting a single hue from its existing color palette.",
+        "Apply a monochromatic theme to this tiered macaron display by choosing one hue from its existing palette."
+      ],
+      "source_model_rewrites": [
+        "Transform the tiered macaron display into a monochrome look by selecting a single hue from its current color scheme.",
+        "Apply a monochromatic theme to the tiered macaron display by choosing one color from the existing palette."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Can you recolor this macaron tower exclusively to shades of pink?",
+          "before": "Can you recolor the macaron tower exclusively to shades of pink?",
+          "reason": "Restore this-tower binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Would it be possible to recolor this macaron tower entirely to shades of pink?",
+          "before": "Would it be possible to recolor the macaron tower entirely to shades of pink?",
+          "reason": "Restore this-tower binding; pink-only scope is already explicit.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you recolor this macaron tower to shades of pink only?",
+      "notes": "Preserve this macaron tower and pink-only shades; the absence of other colors supports exclusively/entirely wording.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01828",
+      "scored_rewrites": [
+        "Can you recolor this macaron tower exclusively to shades of pink?",
+        "Would it be possible to recolor this macaron tower entirely to shades of pink?"
+      ],
+      "source_model_rewrites": [
+        "Can you recolor the macaron tower exclusively to shades of pink?",
+        "Would it be possible to recolor the macaron tower entirely to shades of pink?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Keep the same silhouette from the reference image, but all the macarons are pink",
+      "notes": "Both retain the reference silhouette and all macarons being pink.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01829",
+      "scored_rewrites": [
+        "Maintain the same silhouette as the reference image, ensuring all the macarons are pink.",
+        "Preserve the identical silhouette from the reference image, with all the macarons colored pink."
+      ],
+      "source_model_rewrites": [
+        "Maintain the same silhouette as the reference image, ensuring all the macarons are pink.",
+        "Preserve the identical silhouette from the reference image, with all the macarons colored pink."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please modify this macaron display to showcase a monochromatic palette with only pink tones throughout all tiers.",
+          "before": "Please modify this macaron display to showcase a monochromatic palette with pink tones throughout all tiers.",
+          "reason": "Retain explicit only-pink scope across all tiers.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please transform this macaron display into a monochromatic palette featuring only pink tones across all tiers",
+      "notes": "Keep this display, all tiers, monochromatic palette and explicit only pink tones.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01830",
+      "scored_rewrites": [
+        "Please convert this macaron display into a monochromatic palette exclusively using pink hues on all tiers.",
+        "Please modify this macaron display to showcase a monochromatic palette with only pink tones throughout all tiers."
+      ],
+      "source_model_rewrites": [
+        "Please convert this macaron display into a monochromatic palette exclusively using pink hues on all tiers.",
+        "Please modify this macaron display to showcase a monochromatic palette with pink tones throughout all tiers."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Design a minimalist kitchen for this mood",
+      "notes": "Both preserve a minimalist kitchen and this mood; no new scene or retained property is inferred.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02286",
+      "scored_rewrites": [
+        "Create a minimalist kitchen with this mood.",
+        "Design a minimalist kitchen reflecting this mood."
+      ],
+      "source_model_rewrites": [
+        "Create a minimalist kitchen with this mood.",
+        "Design a minimalist kitchen reflecting this mood."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Minimalist kitchen for this vibe",
+      "notes": "Both retain minimalist kitchen and this vibe; fragment-to-request wording adds no material constraint.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02287",
+      "scored_rewrites": [
+        "Create a minimalist kitchen with this vibe.",
+        "Design a minimalist kitchen for this vibe."
+      ],
+      "source_model_rewrites": [
+        "Create a minimalist kitchen with this vibe.",
+        "Design a minimalist kitchen for this vibe."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "I want a kitchen that matches this vibe",
+      "notes": "Both preserve a kitchen matching this vibe/atmosphere/feeling without adding minimalist or other family constraints.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02288",
+      "scored_rewrites": [
+        "I would like a kitchen that aligns with this atmosphere.",
+        "I prefer a kitchen that embodies this feeling."
+      ],
+      "source_model_rewrites": [
+        "I would like a kitchen that aligns with this atmosphere.",
+        "I prefer a kitchen that embodies this feeling."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you design a minimalist kitchen inspired by the atmosphere here?",
+          "before": "Could you design a minimalist kitchen reflecting the atmosphere here?",
+          "reason": "Preserve the broad inspiration relationship.",
+          "view_index": 1
+        },
+        {
+          "after": "Could you develop a minimalist kitchen inspired by the ambiance here?",
+          "before": "Could you develop a minimalist kitchen that captures the ambiance here?",
+          "reason": "Preserve inspiration rather than requiring capture of the ambiance.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Could you create a minimalist kitchen inspired by the mood here?",
+      "notes": "Preserve a minimalist kitchen broadly inspired by the mood here, rather than requiring capture of that ambiance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02289",
+      "scored_rewrites": [
+        "Could you design a minimalist kitchen inspired by the atmosphere here?",
+        "Could you develop a minimalist kitchen inspired by the ambiance here?"
+      ],
+      "source_model_rewrites": [
+        "Could you design a minimalist kitchen reflecting the atmosphere here?",
+        "Could you develop a minimalist kitchen that captures the ambiance here?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A sleek, uncluttered minimalist kitchen reflecting the image's aesthetic.",
+          "before": "A modern, untangled minimalist kitchen embodying the image's style.",
+          "reason": "Remove added modern style and retain uncluttered rather than untangled.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A sleek, uncluttered minimalist kitchen reflecting the aesthetic of the image",
+      "notes": "Keep sleek, uncluttered, minimalist and image aesthetic; remove added modern style and unrelated untangled wording.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02290",
+      "scored_rewrites": [
+        "A streamlined, clutter-free minimalist kitchen mirroring the image's aesthetic.",
+        "A sleek, uncluttered minimalist kitchen reflecting the image's aesthetic."
+      ],
+      "source_model_rewrites": [
+        "A streamlined, clutter-free minimalist kitchen mirroring the image's aesthetic.",
+        "A modern, untangled minimalist kitchen embodying the image's style."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please generate kitchen design concepts in a minimalist style that align with the aesthetic and mood of this image",
+      "notes": "Both preserve plural kitchen design concepts, minimalist style, and this image aesthetic and mood.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02291",
+      "scored_rewrites": [
+        "Please create kitchen design ideas in a minimalist style that match the aesthetic and mood of this image.",
+        "Generate kitchen design concepts in a minimalist style that resonate with the aesthetic and mood of this image."
+      ],
+      "source_model_rewrites": [
+        "Please create kitchen design ideas in a minimalist style that match the aesthetic and mood of this image.",
+        "Generate kitchen design concepts in a minimalist style that resonate with the aesthetic and mood of this image."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Add horizontal stripes on this",
+      "notes": "Both retain horizontal stripes on generic this; no garment type is inferred.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02554",
+      "scored_rewrites": [
+        "Apply horizontal stripes to this.",
+        "Include horizontal stripes on this."
+      ],
+      "source_model_rewrites": [
+        "Apply horizontal stripes to this.",
+        "Include horizontal stripes on this."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Horizontal stripes on this t-shirt.",
+          "before": "Horizontal lines on this t-shirt.",
+          "reason": "Retain stripes rather than potentially narrower lines.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Horizontal stripes on this tee",
+      "notes": "Retain this tee and horizontal stripes; do not narrow stripes to thin lines.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02555",
+      "scored_rewrites": [
+        "Horizontal stripes on this t-shirt.",
+        "Horizontal bands on this tee."
+      ],
+      "source_model_rewrites": [
+        "Horizontal lines on this t-shirt.",
+        "Horizontal bands on this tee."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Give this tee horizontal stripes",
+      "notes": "Both retain this tee and added horizontal stripes.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02556",
+      "scored_rewrites": [
+        "Apply horizontal stripes to this tee.",
+        "This tee should have horizontal stripes."
+      ],
+      "source_model_rewrites": [
+        "Apply horizontal stripes to this tee.",
+        "This tee should have horizontal stripes."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you make this T-shirt have horizontal stripes?",
+      "notes": "Both preserve the same referenced T-shirt and horizontal stripe request.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02557",
+      "scored_rewrites": [
+        "Could we add horizontal stripes to this T-shirt?",
+        "Would it be possible to incorporate horizontal stripes on this T-shirt?"
+      ],
+      "source_model_rewrites": [
+        "Could we add horizontal stripes to this T-shirt?",
+        "Would it be possible to incorporate horizontal stripes on this T-shirt?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "The same top, updated with horizontal striping.",
+          "before": "The top has been updated with new horizontal striping.",
+          "reason": "Restore explicit same-top identity.",
+          "view_index": 1
+        },
+        {
+          "after": "Horizontal striping added to the same top.",
+          "before": "Horizontal striping has been added to the top.",
+          "reason": "Restore explicit same-top identity.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "The same top, now featuring added horizontal striping",
+      "notes": "Retain explicit same-top identity and addition of horizontal striping.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02558",
+      "scored_rewrites": [
+        "The same top, updated with horizontal striping.",
+        "Horizontal striping added to the same top."
+      ],
+      "source_model_rewrites": [
+        "The top has been updated with new horizontal striping.",
+        "Horizontal striping has been added to the top."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please overlay evenly spaced horizontal stripes across the garment in the image.",
+          "before": "Please apply evenly spaced horizontal stripes over the garment in the image.",
+          "reason": "Retain across-garment overlay scope.",
+          "view_index": 1
+        },
+        {
+          "after": "Overlay evenly spaced horizontal stripes across the garment in the image.",
+          "before": "Overlay evenly spaced horizontal stripes across the garment as shown in the image.",
+          "reason": "Bind the image to the garment rather than implying the new stripes are already shown.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please modify the garment in the image by overlaying evenly spaced horizontal stripes across the garment",
+      "notes": "Keep image garment, evenly spaced horizontal stripes and across-garment overlay; do not imply stripes are already shown.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02559",
+      "scored_rewrites": [
+        "Please overlay evenly spaced horizontal stripes across the garment in the image.",
+        "Overlay evenly spaced horizontal stripes across the garment in the image."
+      ],
+      "source_model_rewrites": [
+        "Please apply evenly spaced horizontal stripes over the garment in the image.",
+        "Overlay evenly spaced horizontal stripes across the garment as shown in the image."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Modify this object into a table.",
+          "before": "Modify this object to resemble a table.",
+          "reason": "Preserve conversion into the target rather than mere resemblance.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Transform this object into a table",
+      "notes": "Retain this generic object and conversion into a table, not merely resemblance to one.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02644",
+      "scored_rewrites": [
+        "Convert this item into a table.",
+        "Modify this object into a table."
+      ],
+      "source_model_rewrites": [
+        "Convert this item into a table.",
+        "Modify this object to resemble a table."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "this object into a table",
+      "notes": "Both preserve generic this object/item and transformation into a table.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02645",
+      "scored_rewrites": [
+        "transform this item into a table",
+        "convert this object into a table"
+      ],
+      "source_model_rewrites": [
+        "transform this item into a table",
+        "convert this object into a table"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Convert this into a table.",
+          "before": "Transform this into a tabular format.",
+          "reason": "Keep table ambiguous instead of resolving it into tabular data.",
+          "view_index": 1
+        },
+        {
+          "after": "Change this into a table.",
+          "before": "Convert this into a structured table.",
+          "reason": "Remove added structured formatting and retain the ambiguous table target.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Turn this into a table",
+      "notes": "Preserve the native ambiguous table target; do not resolve it into tabular data or add structured formatting.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02646",
+      "scored_rewrites": [
+        "Convert this into a table.",
+        "Change this into a table."
+      ],
+      "source_model_rewrites": [
+        "Transform this into a tabular format.",
+        "Convert this into a structured table."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you convert this object into a table?",
+      "notes": "Both retain this object/item and conversion into a table.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02647",
+      "scored_rewrites": [
+        "Could we transform this item into a table?",
+        "Is it possible to change this object into a table?"
+      ],
+      "source_model_rewrites": [
+        "Could we transform this item into a table?",
+        "Is it possible to change this object into a table?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Create a table version of this while keeping the same look and graphics.",
+          "before": "Transform this into a table format, maintaining the identical visual style and graphics.",
+          "reason": "Preserve table-version ambiguity rather than table format.",
+          "view_index": 1
+        },
+        {
+          "after": "Make a table version of this, preserving its look and graphics.",
+          "before": "Convert this into a tabular layout, keeping the same appearance and graphical elements.",
+          "reason": "Remove tabular-layout interpretation and retain the original look and graphics.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Create a table version of this, preserving the same look and graphics.",
+      "notes": "Retain an ambiguous table version of this with same look/graphics; do not resolve table as tabular layout.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02648",
+      "scored_rewrites": [
+        "Create a table version of this while keeping the same look and graphics.",
+        "Make a table version of this, preserving its look and graphics."
+      ],
+      "source_model_rewrites": [
+        "Transform this into a table format, maintaining the identical visual style and graphics.",
+        "Convert this into a tabular layout, keeping the same appearance and graphical elements."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please transform the pictured item into a functional table, preserving the visual language and aesthetic of the reference.",
+          "before": "Please transform the pictured item into a functional table, preserving its visual language and aesthetic.",
+          "reason": "Keep the explicit reference as the source of retained visual language and aesthetic.",
+          "view_index": 1
+        },
+        {
+          "after": "Please reconfigure the pictured item as a functional table, keeping the reference's visual language and aesthetic intact.",
+          "before": "Please reconfigure the pictured item as a functional table, keeping its visual language and aesthetic intact.",
+          "reason": "Retain the explicit reference relationship.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please reinterpret the pictured item as a functional table, maintaining the visual language and aesthetic of the reference.",
+      "notes": "Keep pictured item, functional table and the visual language/aesthetic of the reference explicitly.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02649",
+      "scored_rewrites": [
+        "Please transform the pictured item into a functional table, preserving the visual language and aesthetic of the reference.",
+        "Please reconfigure the pictured item as a functional table, keeping the reference's visual language and aesthetic intact."
+      ],
+      "source_model_rewrites": [
+        "Please transform the pictured item into a functional table, preserving its visual language and aesthetic.",
+        "Please reconfigure the pictured item as a functional table, keeping its visual language and aesthetic intact."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this fabric to have a delicate openwork material aesthetic.",
+          "before": "Transform this fabric into a light, intricate openwork material aesthetic.",
+          "reason": "Remove added light and intricate attributes while retaining ambiguous material aesthetic.",
+          "view_index": 1
+        },
+        {
+          "after": "Alter this fabric to achieve a delicate openwork material aesthetic.",
+          "before": "Alter this fabric to achieve a refined, airy openwork material aesthetic.",
+          "reason": "Remove added airy modifier and preserve delicate material-aesthetic wording.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this fabric a delicate openwork material aesthetic",
+      "notes": "Retain this fabric and ambiguous delicate openwork material aesthetic; remove added light/intricate/airy modifiers.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03190",
+      "scored_rewrites": [
+        "Transform this fabric to have a delicate openwork material aesthetic.",
+        "Alter this fabric to achieve a delicate openwork material aesthetic."
+      ],
+      "source_model_rewrites": [
+        "Transform this fabric into a light, intricate openwork material aesthetic.",
+        "Alter this fabric to achieve a refined, airy openwork material aesthetic."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Turn the fabric into delicate lace.",
+          "before": "create a fabric with a delicate lace texture.",
+          "reason": "Retain actual lace conversion rather than a lace texture.",
+          "view_index": 1
+        },
+        {
+          "after": "Make the fabric into delicate lace.",
+          "before": "design a fabric featuring a fine lace pattern.",
+          "reason": "Retain material conversion rather than a lace pattern.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "make fabric delicate lace",
+      "notes": "Keep fabric becoming delicate lace; do not weaken material conversion into a lace pattern or surface texture.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03191",
+      "scored_rewrites": [
+        "Turn the fabric into delicate lace.",
+        "Make the fabric into delicate lace."
+      ],
+      "source_model_rewrites": [
+        "create a fabric with a delicate lace texture.",
+        "design a fabric featuring a fine lace pattern."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Change this sweater's textile approach to delicate lace.",
+          "before": "change the sweater's fabric to a delicate lace",
+          "reason": "Restore this-sweater binding and preserve ambiguous textile approach.",
+          "view_index": 1
+        },
+        {
+          "after": "Replace this sweater's textile approach with delicate lace.",
+          "before": "alter the sweater's material to use delicate lace",
+          "reason": "Restore reference binding and retain textile approach rather than literal material.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "swap this sweater's textile approach for delicate lace",
+      "notes": "Preserve this sweater binding and native textile approach rather than interpreting approach as literal fabric/material.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03192",
+      "scored_rewrites": [
+        "Change this sweater's textile approach to delicate lace.",
+        "Replace this sweater's textile approach with delicate lace."
+      ],
+      "source_model_rewrites": [
+        "change the sweater's fabric to a delicate lace",
+        "alter the sweater's material to use delicate lace"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you transform this sweater's fabric into delicate lace?",
+          "before": "Could you transform the sweater's material into fine lace?",
+          "reason": "Restore this-sweater reference.",
+          "view_index": 1
+        },
+        {
+          "after": "Would it be possible to convert this sweater's fabric into delicate lace?",
+          "before": "Would it be possible to convert the sweater's texture into delicate lace?",
+          "reason": "Restore reference binding and fabric conversion rather than texture.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you turn this sweater's fabric into delicate lace?",
+      "notes": "Retain this sweater fabric conversion to delicate lace, not a texture-only change.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03193",
+      "scored_rewrites": [
+        "Could you transform this sweater's fabric into delicate lace?",
+        "Would it be possible to convert this sweater's fabric into delicate lace?"
+      ],
+      "source_model_rewrites": [
+        "Could you transform the sweater's material into fine lace?",
+        "Would it be possible to convert the sweater's texture into delicate lace?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Keep this sweater, but replace its fabric with delicate lace.",
+      "notes": "Both retain this sweater and replacement of its fabric with delicate/fine lace; no extra appearance requirement is added.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03194",
+      "scored_rewrites": [
+        "Maintain this sweater, but substitute its fabric with fine lace.",
+        "Preserve this sweater, yet switch its material to delicate lace."
+      ],
+      "source_model_rewrites": [
+        "Maintain this sweater, but substitute its fabric with fine lace.",
+        "Preserve this sweater, yet switch its material to delicate lace."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please switch this sweater's fabric to a delicate lace material suitable for a light, airy look.",
+          "before": "Please switch the sweater's fabric to a fine lace material for a light, airy appearance.",
+          "reason": "Restore this-sweater binding and suitability scope.",
+          "view_index": 1
+        },
+        {
+          "after": "Please replace this sweater's fabric with delicate lace material appropriate for a light, airy appearance.",
+          "before": "Consider replacing the sweater's fabric with a delicate lace material to achieve a light, airy look.",
+          "reason": "Retain direct requested conversion, this binding and suitability rather than mere consideration.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please convert this sweater's fabric to a delicate lace material suitable for a light, airy look.",
+      "notes": "Keep this sweater fabric, delicate lace material and suitability for a light airy look; retain the requested action.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03195",
+      "scored_rewrites": [
+        "Please switch this sweater's fabric to a delicate lace material suitable for a light, airy look.",
+        "Please replace this sweater's fabric with delicate lace material appropriate for a light, airy appearance."
+      ],
+      "source_model_rewrites": [
+        "Please switch the sweater's fabric to a fine lace material for a light, airy appearance.",
+        "Consider replacing the sweater's fabric with a delicate lace material to achieve a light, airy look."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Make these bohemian style",
+      "notes": "Both preserve generic these and a bohemian style without inferring an object category.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03675",
+      "scored_rewrites": [
+        "Transform these into a bohemian style.",
+        "Give these a bohemian style."
+      ],
+      "source_model_rewrites": [
+        "Transform these into a bohemian style.",
+        "Give these a bohemian style."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "these pants, boho style",
+      "notes": "Both retain these pants and boho/bohemian style.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03676",
+      "scored_rewrites": [
+        "these pants, in a bohemian style",
+        "these pants, styled boho"
+      ],
+      "source_model_rewrites": [
+        "these pants, in a bohemian style",
+        "these pants, styled boho"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Make these trousers look boho",
+      "notes": "Both preserve these trousers and a boho appearance/aesthetic.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03677",
+      "scored_rewrites": [
+        "Enhance the appearance of these trousers to have a bohemian vibe.",
+        "Adjust the style of these trousers to reflect a boho aesthetic."
+      ],
+      "source_model_rewrites": [
+        "Enhance the appearance of these trousers to have a bohemian vibe.",
+        "Adjust the style of these trousers to reflect a boho aesthetic."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Could you restyle these pants into a bohemian look?",
+      "notes": "Both preserve these pants and restyling to a bohemian look/style.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03678",
+      "scored_rewrites": [
+        "Could you give these pants a bohemian style?",
+        "Would it be possible to transform these pants into a bohemian aesthetic?"
+      ],
+      "source_model_rewrites": [
+        "Could you give these pants a bohemian style?",
+        "Would it be possible to transform these pants into a bohemian aesthetic?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Modify these pants to have a bohemian-inspired look while keeping everything else unchanged.",
+          "before": "Modify these pants to have a bohemian-inspired look while maintaining all other aspects.",
+          "reason": "Preserve broad unchanged scope.",
+          "view_index": 1
+        },
+        {
+          "after": "Alter these pants into a bohemian-inspired pair, leaving everything else unchanged.",
+          "before": "Alter these pants to reflect a bohemian style, leaving all other elements untouched.",
+          "reason": "Retain inspired styling and the original broad unchanged scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Transform these pants into a bohemian-inspired pair while keeping everything else unchanged",
+      "notes": "Keep these pants as a bohemian-inspired pair and broad everything-else unchanged scope.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03679",
+      "scored_rewrites": [
+        "Modify these pants to have a bohemian-inspired look while keeping everything else unchanged.",
+        "Alter these pants into a bohemian-inspired pair, leaving everything else unchanged."
+      ],
+      "source_model_rewrites": [
+        "Modify these pants to have a bohemian-inspired look while maintaining all other aspects.",
+        "Alter these pants to reflect a bohemian style, leaving all other elements untouched."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please convert these trousers into a bohemian aesthetic while keeping their overall appearance consistent with the original",
+      "notes": "Both preserve these trousers, bohemian aesthetic and overall appearance consistent with original; native retention tension remains.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03680",
+      "scored_rewrites": [
+        "Please transform these trousers into a bohemian aesthetic, maintaining their overall appearance as in the original.",
+        "Please adjust these trousers to achieve a bohemian aesthetic, ensuring their overall look remains similar to the original."
+      ],
+      "source_model_rewrites": [
+        "Please transform these trousers into a bohemian aesthetic, maintaining their overall appearance as in the original.",
+        "Please adjust these trousers to achieve a bohemian aesthetic, ensuring their overall look remains similar to the original."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "for everyday use",
+          "before": "for regular occasions",
+          "reason": "Retain everyday scope rather than broader regular occasions.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "for everyday",
+      "notes": "Preserve everyday/daily scope without replacing it by the potentially broader regular occasions.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03765",
+      "scored_rewrites": [
+        "for daily use",
+        "for everyday use"
+      ],
+      "source_model_rewrites": [
+        "for daily use",
+        "for regular occasions"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "everyday earring style",
+      "notes": "Both preserve everyday earring style, without adding a reference or material.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03766",
+      "scored_rewrites": [
+        "everyday style for earrings",
+        "style for everyday earrings"
+      ],
+      "source_model_rewrites": [
+        "everyday style for earrings",
+        "style for everyday earrings"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Make these earrings work for everyday wear",
+      "notes": "Both retain these earrings and suitability for daily/regular wear.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03767",
+      "scored_rewrites": [
+        "Ensure these earrings are suitable for daily use.",
+        "Make sure these earrings can be worn on a regular basis."
+      ],
+      "source_model_rewrites": [
+        "Ensure these earrings are suitable for daily use.",
+        "Make sure these earrings can be worn on a regular basis."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "What is an everyday-wear version of these earrings?",
+          "before": "Can you suggest a more casual version of these earrings?",
+          "reason": "Remove unsupported more-casual comparative and retain these-earrings version.",
+          "view_index": 1
+        },
+        {
+          "after": "Can you suggest a version of these earrings for daily wear?",
+          "before": "What kind of everyday earrings do you recommend?",
+          "reason": "Restore the version-of-these-earrings relationship.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "What's a daily-wear version of these earrings?",
+      "notes": "Preserve a daily-wear version of these earrings; do not add more-casual styling or lose reference identity.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03768",
+      "scored_rewrites": [
+        "What is an everyday-wear version of these earrings?",
+        "Can you suggest a version of these earrings for daily wear?"
+      ],
+      "source_model_rewrites": [
+        "Can you suggest a more casual version of these earrings?",
+        "What kind of everyday earrings do you recommend?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A simple, casual style of these earrings for everyday wear.",
+          "before": "A minimalist, everyday style for these earrings.",
+          "reason": "Remove added minimalist style and restore explicit casual qualifier.",
+          "view_index": 1
+        },
+        {
+          "after": "These earrings in a simple, casual version for daily use.",
+          "before": "These earrings in a relaxed, casual design for daily use.",
+          "reason": "Restore explicit simple qualifier.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A simple, casual version of these earrings for daily wear",
+      "notes": "Keep simple and casual, these earrings and daily wear; minimalist is an added style restriction.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03769",
+      "scored_rewrites": [
+        "A simple, casual style of these earrings for everyday wear.",
+        "These earrings in a simple, casual version for daily use."
+      ],
+      "source_model_rewrites": [
+        "A minimalist, everyday style for these earrings.",
+        "These earrings in a relaxed, casual design for daily use."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I need understated, everyday-appropriate alternatives preserving the same jewelry aesthetic, color palette, and refined feel of the reference.",
+          "before": "I need understated pieces that preserve the jewelry's look, color choice, and sophisticated touch from the reference.",
+          "reason": "Restore everyday suitability, alternatives, sameness and the full reference palette.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I'm seeking understated, everyday-appropriate alternatives that keep the same jewelry aesthetic, color palette, and refined feel from the reference.",
+      "notes": "Retain understated everyday-appropriate alternatives and same reference jewelry aesthetic, palette and refined feel.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03770",
+      "scored_rewrites": [
+        "I want subtle, daily-wear options that maintain the same jewelry style, color scheme, and elegant vibe as the reference.",
+        "I need understated, everyday-appropriate alternatives preserving the same jewelry aesthetic, color palette, and refined feel of the reference."
+      ],
+      "source_model_rewrites": [
+        "I want subtle, daily-wear options that maintain the same jewelry style, color scheme, and elegant vibe as the reference.",
+        "I need understated pieces that preserve the jewelry's look, color choice, and sophisticated touch from the reference."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Take off the denim jacket so just the sweater and jeans are shown.",
+          "before": "Take off the denim jacket so you can see the sweater and jeans.",
+          "reason": "Restore explicit just-only visibility scope.",
+          "view_index": 1
+        },
+        {
+          "after": "Eliminate the denim jacket, leaving just the sweater and jeans visible.",
+          "before": "Unbutton the denim jacket to reveal the sweater and jeans.",
+          "reason": "Require removal rather than unbuttoning and retain only the requested remaining garments.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Remove the denim jacket to show just the sweater and jeans.",
+      "notes": "Retain removal of the denim jacket and just the sweater/jeans visible; unbuttoning does not remove a jacket.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06473",
+      "scored_rewrites": [
+        "Take off the denim jacket so just the sweater and jeans are shown.",
+        "Eliminate the denim jacket, leaving just the sweater and jeans visible."
+      ],
+      "source_model_rewrites": [
+        "Take off the denim jacket so you can see the sweater and jeans.",
+        "Unbutton the denim jacket to reveal the sweater and jeans."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "remove denim jacket show sweater and jeans",
+      "notes": "Both retain denim-jacket removal and showing sweater plus jeans; no only condition is borrowed from another wording.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06474",
+      "scored_rewrites": [
+        "remove the denim jacket, show the sweater and jeans.",
+        "take out the denim jacket, display the sweater and jeans."
+      ],
+      "source_model_rewrites": [
+        "remove the denim jacket, show the sweater and jeans.",
+        "take out the denim jacket, display the sweater and jeans."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Take away the denim jacket to show just the sweater and jeans.",
+          "before": "Unfasten the denim jacket to expose the sweater and jeans.",
+          "reason": "Require actual jacket removal instead of mere unfastening; retain just scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Take off the denim jacket to display just sweater and jeans",
+      "notes": "Keep jacket removal and just sweater/jeans; unfastening alone is insufficient.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06475",
+      "scored_rewrites": [
+        "Remove the denim jacket to reveal only the sweater and jeans.",
+        "Take away the denim jacket to show just the sweater and jeans."
+      ],
+      "source_model_rewrites": [
+        "Remove the denim jacket to reveal only the sweater and jeans.",
+        "Unfasten the denim jacket to expose the sweater and jeans."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Could you take off the jean jacket so only the mint sweater and light jeans show",
+      "notes": "Both preserve jean-jacket removal and only mint sweater plus light jeans showing.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06476",
+      "scored_rewrites": [
+        "Could you remove the jean jacket to reveal just the mint sweater and light jeans?",
+        "Please take off the jean jacket to expose only the mint sweater and light jeans."
+      ],
+      "source_model_rewrites": [
+        "Could you remove the jean jacket to reveal just the mint sweater and light jeans?",
+        "Please take off the jean jacket to expose only the mint sweater and light jeans."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Remove the blue denim layer from the outfit and keep the mint knit sweater with light wash jeans",
+      "notes": "Both retain removal of the blue denim layer and preservation of mint knit sweater and light-wash jeans.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06477",
+      "scored_rewrites": [
+        "Take out the blue denim layer from the outfit but retain the mint knit sweater along with the light wash jeans.",
+        "Eliminate the blue denim layer from the outfit and preserve the mint knit sweater paired with light wash jeans."
+      ],
+      "source_model_rewrites": [
+        "Take out the blue denim layer from the outfit but retain the mint knit sweater along with the light wash jeans.",
+        "Eliminate the blue denim layer from the outfit and preserve the mint knit sweater paired with light wash jeans."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please remove the denim jacket from the provided image while keeping a clear view of the mint sweater paired with light wash jeans.",
+          "before": "Please remove the denim jacket from the image but ensure the mint sweater and light wash jeans remain visible.",
+          "reason": "Preserve a clear view and the pairing rather than only residual visibility.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Please edit the provided image by eliminating the denim jacket while retaining a clear view of the mint sweater paired with light wash jeans",
+      "notes": "Retain provided-image editing, jacket elimination and clear view of mint sweater paired with light-wash jeans.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06478",
+      "scored_rewrites": [
+        "Please remove the denim jacket from the provided image while keeping a clear view of the mint sweater paired with light wash jeans.",
+        "The denim jacket should be removed from the image, yet the mint sweater and light wash jeans should still be clearly seen."
+      ],
+      "source_model_rewrites": [
+        "Please remove the denim jacket from the image but ensure the mint sweater and light wash jeans remain visible.",
+        "The denim jacket should be removed from the image, yet the mint sweater and light wash jeans should still be clearly seen."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Increase the intensity of the marble veining in the sink for a bolder, more dramatic effect.",
+          "before": "Increase the intensity of the marble veining in the sink for a bolder effect.",
+          "reason": "Retain the explicit more-dramatic requirement as well as boldness.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make the marble veining in the sink bolder and more dramatic.",
+      "notes": "Keep the sink marble veining becoming both bolder and more dramatic.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06719",
+      "scored_rewrites": [
+        "Enhance the marble veining in the sink to be more pronounced and striking.",
+        "Increase the intensity of the marble veining in the sink for a bolder, more dramatic effect."
+      ],
+      "source_model_rewrites": [
+        "Enhance the marble veining in the sink to be more pronounced and striking.",
+        "Increase the intensity of the marble veining in the sink for a bolder effect."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "bolder veining on the marble sink",
+      "notes": "Both retain comparative bolder/pronounced/starker veining on a marble sink.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06720",
+      "scored_rewrites": [
+        "more pronounced veining on the marble sink",
+        "starker veining on the marble sink"
+      ],
+      "source_model_rewrites": [
+        "more pronounced veining on the marble sink",
+        "starker veining on the marble sink"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Give the marble in the sink a more dramatic appearance with heavier veining.",
+          "before": "enhance the marble in the sink by adding denser veining.",
+          "reason": "Restore dramatic outcome and preserve ambiguous heavier rather than denser.",
+          "view_index": 1
+        },
+        {
+          "after": "Make the sink's marble more striking with heavier veining.",
+          "before": "give the marble in the sink a more striking appearance through thicker veining.",
+          "reason": "Preserve heavier-veining ambiguity rather than resolving it as thicker lines.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "make the marble in the sink look more dramatic with heavier veining",
+      "notes": "Retain more dramatic marble and ambiguous heavier veining rather than resolving heavier as denser or thicker.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06721",
+      "scored_rewrites": [
+        "Give the marble in the sink a more dramatic appearance with heavier veining.",
+        "Make the sink's marble more striking with heavier veining."
+      ],
+      "source_model_rewrites": [
+        "enhance the marble in the sink by adding denser veining.",
+        "give the marble in the sink a more striking appearance through thicker veining."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you intensify the marble veining on the sink from the image to create stronger contrast?",
+      "notes": "Both retain image-bound sink, intensified marble veining and stronger contrast.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06722",
+      "scored_rewrites": [
+        "Could you enhance the marble veining on the sink in the image to increase the contrast?",
+        "Please make the marble veining on the sink in the image more pronounced to boost the contrast."
+      ],
+      "source_model_rewrites": [
+        "Could you enhance the marble veining on the sink in the image to increase the contrast?",
+        "Please make the marble veining on the sink in the image more pronounced to boost the contrast."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Enhance the sink in the picture by deepening the marble veins and heightening contrast for a more striking look.",
+          "before": "enhance the sink's visual impact by intensifying the marble's veining and heightening the contrast.",
+          "reason": "Restore picture binding and explicit deepening rather than generic intensification.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "enhance the sink in the picture by deepening the marble veins and increasing contrast for a more striking look",
+      "notes": "Retain pictured sink, deepened marble veins and greater contrast for a striking look.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06723",
+      "scored_rewrites": [
+        "deepen the marble veins and boost the contrast on the sink in the picture for a bolder appearance.",
+        "Enhance the sink in the picture by deepening the marble veins and heightening contrast for a more striking look."
+      ],
+      "source_model_rewrites": [
+        "deepen the marble veins and boost the contrast on the sink in the picture for a bolder appearance.",
+        "enhance the sink's visual impact by intensifying the marble's veining and heightening the contrast."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I want the same sink style shown with amplified marble veining, darker lines, and greater contrast throughout for a richer, more dramatic appearance.",
+          "before": "I desire a sink with enhanced marble veining, deeper lines, and increased contrast to create a more opulent and striking look.",
+          "reason": "Restore same shown style, darker rather than deeper lines, and throughout scope.",
+          "view_index": 1
+        },
+        {
+          "after": "Keep the shown sink style the same, but intensify the marble veining, darken its lines, and raise contrast throughout for a richer, more dramatic look.",
+          "before": "I would like a sink featuring intensified marble veining, darker streaks, and greater contrast to produce a richer and more dramatic effect.",
+          "reason": "Restore same-style retention and throughout contrast scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I want the same sink style shown but with amplified marble veining, darker lines, and higher contrast throughout to achieve a richer, more dramatic appearance",
+      "notes": "Keep the same shown sink style, amplified marble veins, darker lines and higher contrast throughout for a rich dramatic appearance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06724",
+      "scored_rewrites": [
+        "I want the same sink style shown with amplified marble veining, darker lines, and greater contrast throughout for a richer, more dramatic appearance.",
+        "Keep the shown sink style the same, but intensify the marble veining, darken its lines, and raise contrast throughout for a richer, more dramatic look."
+      ],
+      "source_model_rewrites": [
+        "I desire a sink with enhanced marble veining, deeper lines, and increased contrast to create a more opulent and striking look.",
+        "I would like a sink featuring intensified marble veining, darker streaks, and greater contrast to produce a richer and more dramatic effect."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Make the rose gold metallic finish on the sneakers more prominent and shinier.",
+      "notes": "Both preserve rose-gold metallic finish on sneakers becoming more prominent and shinier.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07307",
+      "scored_rewrites": [
+        "Enhance the prominence and shine of the rose gold metallic finish on the sneakers.",
+        "Increase the visibility and luster of the rose gold metallic finish on the sneakers."
+      ],
+      "source_model_rewrites": [
+        "Enhance the prominence and shine of the rose gold metallic finish on the sneakers.",
+        "Increase the visibility and luster of the rose gold metallic finish on the sneakers."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "rose gold metallic sneakers with extra shine",
+          "before": "shiny rose gold metallic sneakers",
+          "reason": "Restore the comparative increase in shine.",
+          "view_index": 1
+        },
+        {
+          "after": "rose gold metallic sneakers with a shinier finish",
+          "before": "metallic rose gold sneakers with a shiny finish",
+          "reason": "Restore comparative shinier rather than merely shiny.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "shinier rose gold metallic sneakers",
+      "notes": "Retain comparative shinier rather than merely requiring a shiny finish.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07308",
+      "scored_rewrites": [
+        "rose gold metallic sneakers with extra shine",
+        "rose gold metallic sneakers with a shinier finish"
+      ],
+      "source_model_rewrites": [
+        "shiny rose gold metallic sneakers",
+        "metallic rose gold sneakers with a shiny finish"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Enhance the rose gold finish on the sneakers so it stands out with extra shine.",
+          "before": "Enhance the rose gold finish on the sneakers to make it sparkle.",
+          "reason": "Preserve prominent extra shine without introducing a sparkle effect.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Make the sneakers rose gold finish pop with extra shine",
+      "notes": "Keep rose-gold sneaker finish standing out with extra shine; avoid adding a sparkle/glitter effect.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07309",
+      "scored_rewrites": [
+        "Enhance the rose gold finish on the sneakers so it stands out with extra shine.",
+        "Bring out the extra shine in the rose gold finish of the sneakers."
+      ],
+      "source_model_rewrites": [
+        "Enhance the rose gold finish on the sneakers to make it sparkle.",
+        "Bring out the extra shine in the rose gold finish of the sneakers."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Would it be possible to make the rose gold sneakers look glossier by enhancing their metallic appearance?",
+          "before": "Would it be possible to give the rose gold sneakers a more polished look through a metallic enhancement?",
+          "reason": "Preserve glossier appearance rather than broader polished styling.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you enhance the metallic look so the rose gold sneakers appear glossier",
+      "notes": "Retain enhanced metallic appearance and glossier rose-gold sneakers rather than broader polished styling.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07310",
+      "scored_rewrites": [
+        "Could you make the rose gold sneakers look more glossy by enhancing their metallic appearance?",
+        "Would it be possible to make the rose gold sneakers look glossier by enhancing their metallic appearance?"
+      ],
+      "source_model_rewrites": [
+        "Could you make the rose gold sneakers look more glossy by enhancing their metallic appearance?",
+        "Would it be possible to give the rose gold sneakers a more polished look through a metallic enhancement?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Enhance the sneakers by intensifying their rose gold metallic finish and boosting reflectivity for a brighter, glossy look.",
+          "before": "Enhance the sneakers by intensifying their rose gold metallic finish and boosting reflectivity for a more luminous appearance.",
+          "reason": "Restore the explicit glossy as well as brighter outcome.",
+          "view_index": 1
+        },
+        {
+          "after": "Improve the sneakers by amplifying the rose gold metallic finish and increasing reflectivity for a brighter, glossy appearance.",
+          "before": "Improve the sneakers by amplifying the rose gold metallic finish and enhancing reflectivity to achieve a shinier, more glossy effect.",
+          "reason": "Retain both brighter and glossy instead of shine alone.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Enhance the sneakers by intensifying the rose gold metallic finish and increasing reflectivity for a brighter glossy look",
+      "notes": "Keep intensified rose-gold metallic finish, increased reflectivity and both brighter and glossy outcome.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07311",
+      "scored_rewrites": [
+        "Enhance the sneakers by intensifying their rose gold metallic finish and boosting reflectivity for a brighter, glossy look.",
+        "Improve the sneakers by amplifying the rose gold metallic finish and increasing reflectivity for a brighter, glossy appearance."
+      ],
+      "source_model_rewrites": [
+        "Enhance the sneakers by intensifying their rose gold metallic finish and boosting reflectivity for a more luminous appearance.",
+        "Improve the sneakers by amplifying the rose gold metallic finish and enhancing reflectivity to achieve a shinier, more glossy effect."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please enhance the reflectivity and luster of the sneakers' existing rose gold metallic coating, producing a stronger mirrorlike shine across the surface.",
+          "before": "Please enhance the reflective quality of the rose gold metallic coating on the sneakers, making it appear even more lustrous and mirror-like.",
+          "reason": "Restore existing-coating retention and across-surface scope.",
+          "view_index": 1
+        },
+        {
+          "after": "Adjust the sneakers to make the existing rose gold metallic coating more reflective and lustrous, with a stronger mirror-like shine across the surface.",
+          "before": "Adjust the sneakers to increase the reflectivity of the existing rose gold metallic coating, ensuring a stronger mirror-like shine across the surface.",
+          "reason": "Retain increased luster as well as reflectivity and surface-wide mirrorlike shine.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please adjust the sneakers so the existing rose gold metallic coating becomes more reflective and lustrous, showing a stronger mirrorlike shine across the surface",
+      "notes": "Retain existing rose-gold metallic coating, increased reflectivity/luster and stronger mirrorlike shine across the surface.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07312",
+      "scored_rewrites": [
+        "Please enhance the reflectivity and luster of the sneakers' existing rose gold metallic coating, producing a stronger mirrorlike shine across the surface.",
+        "Adjust the sneakers to make the existing rose gold metallic coating more reflective and lustrous, with a stronger mirror-like shine across the surface."
+      ],
+      "source_model_rewrites": [
+        "Please enhance the reflective quality of the rose gold metallic coating on the sneakers, making it appear even more lustrous and mirror-like.",
+        "Adjust the sneakers to increase the reflectivity of the existing rose gold metallic coating, ensuring a stronger mirror-like shine across the surface."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Make the lip color a simple nude matte.",
+      "notes": "Both preserve simple/basic nude matte lip color; finish/shade wording does not add a new color or feature.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07661",
+      "scored_rewrites": [
+        "Transform the lip color into a basic nude matte shade.",
+        "Alter the lip color to a straightforward nude matte finish."
+      ],
+      "source_model_rewrites": [
+        "Transform the lip color into a basic nude matte shade.",
+        "Alter the lip color to a straightforward nude matte finish."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "switch lips to nude matte",
+      "notes": "Both retain changing lips to nude matte; no reference or extra shade is inferred.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07662",
+      "scored_rewrites": [
+        "change the lips to a nude matte finish",
+        "update the lips to have a nude matte texture"
+      ],
+      "source_model_rewrites": [
+        "change the lips to a nude matte finish",
+        "update the lips to have a nude matte texture"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Make the lips in the photo a simple nude matte",
+      "notes": "Both preserve photo lips and simple/plain nude matte appearance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07663",
+      "scored_rewrites": [
+        "Modify the lips in the photo to a plain nude matte finish.",
+        "Alter the lips in the photo to a straightforward nude matte appearance."
+      ],
+      "source_model_rewrites": [
+        "Modify the lips in the photo to a plain nude matte finish.",
+        "Alter the lips in the photo to a straightforward nude matte appearance."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you change the lip color in the image to a basic nude matte?",
+      "notes": "Both retain image-bound lip color and a basic nude matte shade/finish.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07664",
+      "scored_rewrites": [
+        "Could you modify the lip color in the image to a standard nude matte shade?",
+        "Please adjust the lip color in the image to a basic nude matte finish."
+      ],
+      "source_model_rewrites": [
+        "Could you modify the lip color in the image to a standard nude matte shade?",
+        "Please adjust the lip color in the image to a basic nude matte finish."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Update the lips from the provided image to a natural nude shade with a flat matte finish",
+      "notes": "Both preserve image lips, natural nude shade and flat matte finish; matte already denotes a non-shiny finish.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07665",
+      "scored_rewrites": [
+        "Modify the lips in the image to a natural nude shade with a flat matte texture.",
+        "Alter the lips in the image to a natural nude color with a matte finish."
+      ],
+      "source_model_rewrites": [
+        "Modify the lips in the image to a natural nude shade with a flat matte texture.",
+        "Alter the lips in the image to a natural nude color with a matte finish."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please modify the lips in the reference photo to have a neutral nude tone with a fully matte, non-glossy texture.",
+          "before": "Please modify the lips in the reference photo to have a neutral nude tone and a non-glossy texture.",
+          "reason": "Retain fully matte rather than only nonglossy.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please render the lips in the reference photo with a neutral nude tone and a fully matte non glossy texture",
+      "notes": "Retain reference photo, neutral nude tone and fully matte nonglossy texture, rather than nonglossy alone.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07666",
+      "scored_rewrites": [
+        "Please adjust the lips in the reference photo to a neutral nude tone with a completely matte finish.",
+        "Please modify the lips in the reference photo to have a neutral nude tone with a fully matte, non-glossy texture."
+      ],
+      "source_model_rewrites": [
+        "Please adjust the lips in the reference photo to a neutral nude tone with a completely matte finish.",
+        "Please modify the lips in the reference photo to have a neutral nude tone and a non-glossy texture."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Display the panda with its eyes open.",
+          "before": "Display the panda with its eyes wide open.",
+          "reason": "Remove added wide-open degree.",
+          "view_index": 1
+        },
+        {
+          "after": "Ensure the panda is shown with its eyes open.",
+          "before": "Ensure the panda has its eyes fully open.",
+          "reason": "Remove added fully-open degree while preserving showing the panda.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Show the panda with its eyes open.",
+      "notes": "Keep eyes open without adding wide/fully-open degree.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07871",
+      "scored_rewrites": [
+        "Display the panda with its eyes open.",
+        "Ensure the panda is shown with its eyes open."
+      ],
+      "source_model_rewrites": [
+        "Display the panda with its eyes wide open.",
+        "Ensure the panda has its eyes fully open."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "panda with eyes open",
+      "notes": "Both preserve panda and open eyes; no added gaze direction or opening degree.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07872",
+      "scored_rewrites": [
+        "panda with its eyes open",
+        "the panda has eyes open"
+      ],
+      "source_model_rewrites": [
+        "panda with its eyes open",
+        "the panda has eyes open"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "please adjust the panda in the photo so its eyes are open.",
+          "before": "please adjust the panda in the photo so it appears to be looking directly at you.",
+          "reason": "Remove unsupported direct gaze and restore the actual open-eyes requirement.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "please make the panda from the picture have open eyes",
+      "notes": "Keep panda from picture and open eyes; direct gaze is an unsupported new requirement.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07873",
+      "scored_rewrites": [
+        "please ensure the panda in the image has its eyes open.",
+        "please adjust the panda in the photo so its eyes are open."
+      ],
+      "source_model_rewrites": [
+        "please ensure the panda in the image has its eyes open.",
+        "please adjust the panda in the photo so it appears to be looking directly at you."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "can you show the panda in the image but with its eyes open",
+      "notes": "Both retain image panda and open eyes without changing pose or setting requirements.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07874",
+      "scored_rewrites": [
+        "can you display the panda in the image with its eyes open?",
+        "please present the panda in the image with its eyes open."
+      ],
+      "source_model_rewrites": [
+        "can you display the panda in the image with its eyes open?",
+        "please present the panda in the image with its eyes open."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Open the shown panda's eyes while maintaining the same pose and setting.",
+          "before": "open the panda's eyes while maintaining the same pose and setting.",
+          "reason": "Restore shown-panda reference binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Keep the panda shown in the same pose and setting, but open its eyes.",
+          "before": "keep the panda in the same pose and setting, then open its eyes.",
+          "reason": "Restore shown-panda binding while preserving pose/setting and eye opening.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "open the eyes of the panda shown, keeping the same pose and setting",
+      "notes": "Retain the shown panda binding plus eyes opened with same pose and setting.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07875",
+      "scored_rewrites": [
+        "Open the shown panda's eyes while maintaining the same pose and setting.",
+        "Keep the panda shown in the same pose and setting, but open its eyes."
+      ],
+      "source_model_rewrites": [
+        "open the panda's eyes while maintaining the same pose and setting.",
+        "keep the panda in the same pose and setting, then open its eyes."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "I want a version of the provided panda photo where the same panda is depicted with eyes open while preserving overall look and composition",
+      "notes": "Both preserve the provided photo, same panda, open eyes, and retained overall look/composition.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07876",
+      "scored_rewrites": [
+        "I would like the same panda in the provided photo with its eyes open, maintaining the same overall look and composition.",
+        "Please modify the provided panda photo so that the same panda appears with its eyes open, keeping the same overall look and composition."
+      ],
+      "source_model_rewrites": [
+        "I would like the same panda in the provided photo with its eyes open, maintaining the same overall look and composition.",
+        "Please modify the provided panda photo so that the same panda appears with its eyes open, keeping the same overall look and composition."
+      ],
+      "status": "pass"
+    }
+  ],
+  "rewrites_edited": 96,
+  "rewrites_reviewed": 204,
+  "scope": "Controlled AI-reviewed held-out paraphrase-allocation evaluation under the frozen protocol; not fully automatic end-to-end CIR",
+  "scored_rewrite_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/reviewed_rewrites.jsonl",
+  "semantic_equivalence_note": "Explicit review decisions and lexical checks do not prove semantic equivalence",
+  "shard_plan": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shards.json",
+    "sha256": "70cd762837d81a6efde938ec4ca703d5cd50a2d00dc406c610442f2fd9a86914"
+  },
+  "source_generation_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/generated_rewrites.jsonl",
+  "source_generation_sha256": "aa3dbc12224f39a9ab47030fc7b38a94e63780a77148825759969ee79557d6b2",
+  "source_sha256": "a8f80b968f678a4dbe04927b796e9555a8798058e192984fc1ff84714e604699",
+  "split": "heldout"
+}

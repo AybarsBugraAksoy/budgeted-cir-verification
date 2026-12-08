@@ -1,0 +1,56 @@
+{
+  "encoding_key": "871ef351ad82314216c1f69cd72eaced83745b7ee52344e15495bb47f3712fcb",
+  "gallery_key": "9ae4ad92acd2ef0b58631ba49cc0c5a4394a159b37c768b0455417562ed3e655",
+  "n_images": 109598,
+  "embedding_dimension": 768,
+  "embedding_dtype": "float32",
+  "chunk_size": 4096,
+  "image_workers": 8,
+  "batch_size": 64,
+  "prefetch_batches": 2,
+  "bounded_prefetch_tensor_bytes": 115605504,
+  "matrix_bytes": 336685056,
+  "image_hash_validation": "actual file bytes checked during initial encoding",
+  "chunk_reuse": "pinned source hash sequence and saved chunk hash; source bytes need not be re-read",
+  "gallery_manifest_sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234",
+  "encoding_profile": {
+    "clip": {
+      "repo": "openai/clip-vit-large-patch14",
+      "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41"
+    },
+    "clip_sha256": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "processor": {
+      "_processor_class": null,
+      "do_resize": true,
+      "size": {
+        "shortest_edge": 224
+      },
+      "resample": 3,
+      "do_center_crop": true,
+      "crop_size": {
+        "height": 224,
+        "width": 224
+      },
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_normalize": true,
+      "image_mean": [
+        0.48145466,
+        0.4578275,
+        0.40821073
+      ],
+      "image_std": [
+        0.26862954,
+        0.26130258,
+        0.27577711
+      ],
+      "do_convert_rgb": true,
+      "image_processor_type": "CLIPImageProcessor"
+    },
+    "dtype": "float16",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.3",
+    "normalized_output": "float32_l2",
+    "tf32": false
+  }
+}

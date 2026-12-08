@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "document_date": "2026-11-23",
+  "reviewer": "root AI agent, distinct from original program author",
+  "scope": "Source-only review procedure using all36 original instructions/programs and all6referenceimages; inherited broad project aggregate context, not globally outcome-blind or human-certified",
+  "reference_images_visually_inspected": 6,
+  "programs_reviewed": 36,
+  "ready_retained": 29,
+  "fallbacks_retained": 7,
+  "program_edits_made": 0,
+  "limits": [
+    "Broad luxury/Scandinavian style remains subjective",
+    "Ingredient/regional-recipe and high-resolution fallbacks retain baseline",
+    "No exact physical material, incidental background or invisible recipe constraints invented",
+    "Manual programs do not establish an automated planning pipeline or measured planning cost"
+  ],
+  "source_artifacts": [
+    {
+      "path": "results/precision_probe/query_projection.jsonl",
+      "sha256": "fa6ab84d6368cf1d9f0f606ebd2595b234286b36c7f33389bd6994740e5d2561"
+    },
+    {
+      "path": "results/change_keep_pilot/programs_raw.jsonl",
+      "sha256": "839931c346174c7161c11389517f00052e4936c512ede2c39ed15b49a0c11f90"
+    },
+    {
+      "path": "results/change_keep_pilot/programs_reviewed.jsonl",
+      "sha256": "5ccb564a998cbb9d060e793b730915c44d177d8ef58feb7612d068dcc7bde187"
+    },
+    {
+      "path": "results/change_keep_pilot/program_preparation_summary.json",
+      "sha256": "d9969a083289b4c002e4b83c4001695ac9b3958ae0decfdd26dc99d367358d51"
+    }
+  ]
+}

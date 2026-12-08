@@ -1,0 +1,120 @@
+{
+  "study": "Cached frozen LinCIR candidate-breadth coverage, DEVELOPMENT ONLY",
+  "n_inputs": 216,
+  "n_families": 36,
+  "n_components": 36,
+  "gallery_images": 109598,
+  "heldout_inputs_used": false,
+  "model_inference_performed": false,
+  "top20_exact_identity_order_matches": 216,
+  "top20_reference_exclusions": 216,
+  "maximum_top20_cpu_vs_original_gpu_cosine_difference": 8.940696716308594e-08,
+  "top20_original_metrics_reproduced": true,
+  "units": "Fractions on 0-1 scale except explicit _pp fields; all 36 families equally weighted",
+  "by_k": {
+    "20": {
+      "positive_hit": 0.7592592592592591,
+      "known_positive_recall": 0.32362594290591373,
+      "mean_ap10_ceiling": 0.3686599794238683,
+      "worst_wording_ap10_ceiling": 0.1838955026455026,
+      "zero_positive_inputs": 52,
+      "families_with_at_least_one_zero_positive_input": 16
+    },
+    "50": {
+      "positive_hit": 0.8981481481481483,
+      "known_positive_recall": 0.5155206135103795,
+      "mean_ap10_ceiling": 0.567445620223398,
+      "worst_wording_ap10_ceiling": 0.36999559082892414,
+      "zero_positive_inputs": 22,
+      "families_with_at_least_one_zero_positive_input": 7
+    },
+    "100": {
+      "positive_hit": 0.9351851851851853,
+      "known_positive_recall": 0.6526315147111931,
+      "mean_ap10_ceiling": 0.6987525720164609,
+      "worst_wording_ap10_ceiling": 0.5166225749559082,
+      "zero_positive_inputs": 14,
+      "families_with_at_least_one_zero_positive_input": 5
+    }
+  },
+  "transitions": {
+    "20_to_50": {
+      "inputs_with_additional_known_positives": 139,
+      "newly_nonzero_positive_inputs": 30,
+      "families_with_mean_ap_ceiling_gain": 34,
+      "families_with_worst_wording_ap_ceiling_gain": 23,
+      "mean_ap10_ceiling_gain_pp": 19.878564079952966,
+      "worst_wording_ap10_ceiling_gain_pp": 18.610008818342152
+    },
+    "50_to_100": {
+      "inputs_with_additional_known_positives": 115,
+      "newly_nonzero_positive_inputs": 8,
+      "families_with_mean_ap_ceiling_gain": 30,
+      "families_with_worst_wording_ap_ceiling_gain": 19,
+      "mean_ap10_ceiling_gain_pp": 13.130695179306295,
+      "worst_wording_ap10_ceiling_gain_pp": 14.662698412698411
+    },
+    "20_to_100": {
+      "inputs_with_additional_known_positives": 172,
+      "newly_nonzero_positive_inputs": 38,
+      "families_with_mean_ap_ceiling_gain": 34,
+      "families_with_worst_wording_ap_ceiling_gain": 27,
+      "mean_ap10_ceiling_gain_pp": 33.00925925925926,
+      "worst_wording_ap10_ceiling_gain_pp": 33.27270723104056
+    }
+  },
+  "inputs": {
+    "script": {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/audit_candidate_breadth.py",
+      "sha256": "fd9208797eecae7d64694286d04133dcb7d15d53e5fd2207a8e9613f65cb7cb1"
+    },
+    "original_manifest": {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/lincir/retrieval_manifest.jsonl",
+      "sha256": "0095b3994bba957a3a1a32a8d3e8c705f2e5799a4f77bc28963e9b11f852ff7a"
+    },
+    "original_rankings": {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/lincir/retrieval.json",
+      "sha256": "bff45b76c39a76df20d7debcebda843d0267269d3dc9c6c15278c721ce1a3536"
+    },
+    "original_retrieval_run": {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/lincir/retrieval_run.json",
+      "sha256": "a5b1e86d9dd0c51363945a336edd6b95612c4a1ffc33b249190dfb0c62b163f1"
+    },
+    "queries": {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/queries.jsonl",
+      "sha256": "98a19bd35fd91ffbe60f9cf893a14929c16f55b26165bd956de4d550729e91e7"
+    },
+    "query_embeddings": {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/lincir/query_embeddings.npz",
+      "sha256": "326d14f28e86a5cdec190f0808c846808caa2efa1aeaadb6119619cad48e3f60"
+    },
+    "gallery_manifest": {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/full_gallery/full_gallery_manifest.jsonl",
+      "sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234"
+    },
+    "gallery_embeddings": {
+      "path": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/lincir/gallery_embeddings.npy",
+      "sha256": "073cc0e4e189141ca6047ca3dde4da6c49b34e44781484e7a64ae71da5024df7"
+    },
+    "gallery_signatures": {
+      "path": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/lincir/gallery_signatures.txt",
+      "sha256": "f647fde84f0f39f62d23925d8ec389eb7762d948d1e956e2909129dd9070b820"
+    }
+  },
+  "outputs": {
+    "top100_manifest": {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/coverage/top100_manifest.jsonl",
+      "sha256": "7c48a3f548b8c5c6a23b6e813034b27e2ee9a2b723fc7b6e337fdd5ed36dd908"
+    }
+  },
+  "arithmetic": "NumPy float32 CPU GEMV, lexical signature tie-break, original reference excluded; serial BLAS thread",
+  "python": "3.11.7",
+  "numpy": "2.4.6",
+  "elapsed_seconds": 10.936172541929409,
+  "limitations": [
+    "Exploratory development metadata cohort and public incomplete labels; no new held-out inference.",
+    "A larger pool mechanically preserves or raises its ideal ceiling; actual verifier AP can decrease.",
+    "Exact top20 orders reproduce; new ranks21:100 use CPU arithmetic and are not bitwise GPU score reproductions.",
+    "No images or labels were independently human certified."
+  ]
+}

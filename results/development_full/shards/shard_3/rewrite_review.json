@@ -1,0 +1,1357 @@
+{
+  "decisions_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/review_decisions.json",
+  "decisions_sha256": "65f955fe8cc0ec9be211a9393b2a8a67f7f397650bf4fdd4092d663595c87e3f",
+  "inputs_corrected": 39,
+  "inputs_reviewed": 54,
+  "original_generations_preserved": true,
+  "passed_for_diagnostic_scoring": true,
+  "readonly_candidate_contract": {
+    "benchmark_wordings_substituted": false,
+    "candidate_order_changed": false,
+    "full_gallery_scope_changed": false,
+    "original_instructions_changed": false,
+    "public_labels_changed": false,
+    "reference_grouping_changed": false
+  },
+  "reviewer": "Root AI source-text reviewer with broader project context; not independent human validation; current full-gallery verifier outcomes unavailable",
+  "reviewer_scope": "AI-assisted project-context review; not independent human certification",
+  "reviews": [
+    {
+      "edits": [],
+      "instruction": "Style ceiling fabric to match this",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00764",
+      "scored_rewrites": [
+        "Style the ceiling fabric to align with this.",
+        "Adjust the ceiling fabric's style to correspond with this."
+      ],
+      "source_model_rewrites": [
+        "Style the ceiling fabric to align with this.",
+        "Adjust the ceiling fabric's style to correspond with this."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Ceiling drapes using the image's color scheme and textile approach.",
+          "before": "ceiling drapes featuring the color scheme and fabric technique seen in the image",
+          "reason": "Conservatively preserve the ambiguous textile-approach phrase instead of choosing a technique or method interpretation.",
+          "view_index": 1
+        },
+        {
+          "after": "Ceiling drapes adopting the color palette and textile approach shown in the image.",
+          "before": "ceiling drapes adopting the color palette and textile method depicted in the image",
+          "reason": "Conservatively preserve the ambiguous textile-approach phrase instead of choosing a technique or method interpretation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "ceiling drapes with the color palette and textile approach of the image",
+      "notes": "Conservatively preserve the ambiguous textile-approach phrase instead of choosing a technique or method interpretation.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00765",
+      "scored_rewrites": [
+        "Ceiling drapes using the image's color scheme and textile approach.",
+        "Ceiling drapes adopting the color palette and textile approach shown in the image."
+      ],
+      "source_model_rewrites": [
+        "ceiling drapes featuring the color scheme and fabric technique seen in the image",
+        "ceiling drapes adopting the color palette and textile method depicted in the image"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Ceiling draping resembling this top in colors, material aesthetic, and textile approach.",
+          "before": "Ceiling draping with similar colors, material aesthetic, and textile approach.",
+          "reason": "Restore this-top binding and preserve material aesthetic and textile approach without changing them to material feel or technique.",
+          "view_index": 1
+        },
+        {
+          "after": "The ceiling draping should match this top's colors, material aesthetic, and textile approach.",
+          "before": "The ceiling draping should match the top in terms of color scheme, material feel, and textile technique.",
+          "reason": "Restore this-top binding and preserve material aesthetic and textile approach without changing them to material feel or technique.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Ceiling draping like this top—the colors, material aesthetic, and textile approach.",
+      "notes": "Restore this-top binding and preserve material aesthetic and textile approach without changing them to material feel or technique.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00766",
+      "scored_rewrites": [
+        "Ceiling draping resembling this top in colors, material aesthetic, and textile approach.",
+        "The ceiling draping should match this top's colors, material aesthetic, and textile approach."
+      ],
+      "source_model_rewrites": [
+        "Ceiling draping with similar colors, material aesthetic, and textile approach.",
+        "The ceiling draping should match the top in terms of color scheme, material feel, and textile technique."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Can you display ceiling fabric matching this image's color scheme and textile approach?",
+          "before": "Can you display ceiling fabric that aligns with the color scheme and textile style seen in the image?",
+          "reason": "Preserve textile approach without resolving it to style/method; retain image reference and color match.",
+          "view_index": 1
+        },
+        {
+          "after": "Could you show ceiling fabric that matches the color palette and textile approach in this image?",
+          "before": "Could you present ceiling fabric that mirrors the color palette and textile method depicted in the picture?",
+          "reason": "Preserve textile approach without resolving it to style/method; retain image reference and color match.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you show ceiling fabric that matches this—the color palette and textile approach of the image?",
+      "notes": "Preserve textile approach without resolving it to style/method; retain image reference and color match.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00767",
+      "scored_rewrites": [
+        "Can you display ceiling fabric matching this image's color scheme and textile approach?",
+        "Could you show ceiling fabric that matches the color palette and textile approach in this image?"
+      ],
+      "source_model_rewrites": [
+        "Can you display ceiling fabric that aligns with the color scheme and textile style seen in the image?",
+        "Could you present ceiling fabric that mirrors the color palette and textile method depicted in the picture?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Event ceiling drapes matching the image's colors and textile approach.",
+          "before": "Event ceiling drapes should match the colors and textile style seen in the image.",
+          "reason": "Preserve event context, colors and textile approach without adding a specific fabric-type requirement.",
+          "view_index": 1
+        },
+        {
+          "after": "Event ceiling drapes using the colors and textile approach shown in the image.",
+          "before": "The event ceiling drapes need to be in the same color scheme and fabric type as depicted in the image.",
+          "reason": "Preserve event context, colors and textile approach without adding a specific fabric-type requirement.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Event ceiling drapes in the colors and textile approach of the image.",
+      "notes": "Preserve event context, colors and textile approach without adding a specific fabric-type requirement.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00768",
+      "scored_rewrites": [
+        "Event ceiling drapes matching the image's colors and textile approach.",
+        "Event ceiling drapes using the colors and textile approach shown in the image."
+      ],
+      "source_model_rewrites": [
+        "Event ceiling drapes should match the colors and textile style seen in the image.",
+        "The event ceiling drapes need to be in the same color scheme and fabric type as depicted in the image."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I want venue ceiling drapery that mirrors the aesthetic, colors, and textile approach of this piece.",
+          "before": "I want to find a venue ceiling drapery that mirrors the aesthetic, colors, and textile style of this piece.",
+          "reason": "Conservative retention of the original aesthetic, colors and textile-approach scope.",
+          "view_index": 1
+        },
+        {
+          "after": "I need venue ceiling drapery that reproduces this piece's look, aesthetic, colors, and textile approach.",
+          "before": "I need a venue ceiling drapery that imitates the look, colors, and fabric technique of this item.",
+          "reason": "Conservative retention of the original aesthetic, colors and textile-approach scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I'm seeking venue ceiling drapery that replicates this piece's look: its aesthetic, colors, and textile approach.",
+      "notes": "Conservative retention of the original aesthetic, colors and textile-approach scope.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00769",
+      "scored_rewrites": [
+        "I want venue ceiling drapery that mirrors the aesthetic, colors, and textile approach of this piece.",
+        "I need venue ceiling drapery that reproduces this piece's look, aesthetic, colors, and textile approach."
+      ],
+      "source_model_rewrites": [
+        "I want to find a venue ceiling drapery that mirrors the aesthetic, colors, and textile style of this piece.",
+        "I need a venue ceiling drapery that imitates the look, colors, and fabric technique of this item."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Design an elegant tablescape using this",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01896",
+      "scored_rewrites": [
+        "Create an elegant tablescape with this.",
+        "Design a sophisticated tablescape featuring this."
+      ],
+      "source_model_rewrites": [
+        "Create an elegant tablescape with this.",
+        "Design a sophisticated tablescape featuring this."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "An elegant tablescape that includes these plates.",
+          "before": "These plates enhance the elegant tablescape",
+          "reason": "Keep an inclusion request rather than assert that the plates enhance the scene.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Elegant tablescape with these plates",
+      "notes": "Keep an inclusion request rather than assert that the plates enhance the scene.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01897",
+      "scored_rewrites": [
+        "Elegant table setting featuring these plates",
+        "An elegant tablescape that includes these plates."
+      ],
+      "source_model_rewrites": [
+        "Elegant table setting featuring these plates",
+        "These plates enhance the elegant tablescape"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Create a classy table setting around this china.",
+          "before": "Style this table with a classic design around the china.",
+          "reason": "Restore this-china reference and classy quality; remove classic-style and classification-task changes.",
+          "view_index": 1
+        },
+        {
+          "after": "Arrange a classy table around this china.",
+          "before": "Classify the table's style as elegant to complement the china.",
+          "reason": "Restore this-china reference and classy quality; remove classic-style and classification-task changes.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Style a classy table around this china",
+      "notes": "Restore this-china reference and classy quality; remove classic-style and classification-task changes.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01898",
+      "scored_rewrites": [
+        "Create a classy table setting around this china.",
+        "Arrange a classy table around this china."
+      ],
+      "source_model_rewrites": [
+        "Style this table with a classic design around the china.",
+        "Classify the table's style as elegant to complement the china."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "How would you arrange an elegant table using the plates in the image?",
+          "before": "What steps should I follow to arrange the plates elegantly on the table?",
+          "reason": "Retain image-specific plates and the elegant whole-table setting.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "How would you set an elegant table using the plates from the image?",
+      "notes": "Retain image-specific plates and the elegant whole-table setting.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01899",
+      "scored_rewrites": [
+        "How would you arrange an elegant table using the plates in the image?",
+        "Can you guide me on how to create an elegant table setting with the plates shown?"
+      ],
+      "source_model_rewrites": [
+        "What steps should I follow to arrange the plates elegantly on the table?",
+        "Can you guide me on how to create an elegant table setting with the plates shown?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Design a refined dinner setting that includes these plates.",
+          "before": "Enhance the dinner setting by incorporating these plates.",
+          "reason": "Preserve creation of a refined dinner setting, not merely enhancement of an existing arrangement.",
+          "view_index": 1
+        },
+        {
+          "after": "Prepare a refined dinner setting featuring these plates.",
+          "before": "Refine the dinner table arrangement with these plates.",
+          "reason": "Preserve creation of a refined dinner setting, not merely enhancement of an existing arrangement.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Create a refined dinner setting that incorporates these plates",
+      "notes": "Preserve creation of a refined dinner setting, not merely enhancement of an existing arrangement.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01900",
+      "scored_rewrites": [
+        "Design a refined dinner setting that includes these plates.",
+        "Prepare a refined dinner setting featuring these plates."
+      ],
+      "source_model_rewrites": [
+        "Enhance the dinner setting by incorporating these plates.",
+        "Refine the dinner table arrangement with these plates."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "I'm seeking inspiration for an elegant, cohesive tablescape featuring these plates as the central element",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01901",
+      "scored_rewrites": [
+        "I am looking for ideas to create a refined and harmonious tablescape centered around these plates.",
+        "Could you suggest ways to design a sophisticated and unified tablescape with these plates as the focal point?"
+      ],
+      "source_model_rewrites": [
+        "I am looking for ideas to create a refined and harmonious tablescape centered around these plates.",
+        "Could you suggest ways to design a sophisticated and unified tablescape with these plates as the focal point?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Apply these tones to a kitchen scene",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01914",
+      "scored_rewrites": [
+        "Apply these tones to the kitchen scene.",
+        "These tones should be applied to the kitchen scene."
+      ],
+      "source_model_rewrites": [
+        "Apply these tones to the kitchen scene.",
+        "These tones should be applied to the kitchen scene."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Kitchen in this palette",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01915",
+      "scored_rewrites": [
+        "Kitchen with this color scheme",
+        "Kitchen using this color palette"
+      ],
+      "source_model_rewrites": [
+        "Kitchen with this color scheme",
+        "Kitchen using this color palette"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Make a kitchen using the color palette from the reference image",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01916",
+      "scored_rewrites": [
+        "Create a kitchen with the color scheme depicted in the reference image.",
+        "Design a kitchen incorporating the color palette shown in the reference image."
+      ],
+      "source_model_rewrites": [
+        "Create a kitchen with the color scheme depicted in the reference image.",
+        "Design a kitchen incorporating the color palette shown in the reference image."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you show a kitchen styled with this color palette?",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01917",
+      "scored_rewrites": [
+        "Could you display a kitchen designed using this color scheme?",
+        "Please present a kitchen with this color palette."
+      ],
+      "source_model_rewrites": [
+        "Could you display a kitchen designed using this color scheme?",
+        "Please present a kitchen with this color palette."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A kitchen interior colored to match the reference image's color palette.",
+          "before": "A kitchen interior should be painted to harmonize with the color scheme of the reference image.",
+          "reason": "Retain matching rather than complementary colors and avoid narrowing coloring to paint.",
+          "view_index": 1
+        },
+        {
+          "after": "A kitchen interior whose colors match the color palette in the reference image.",
+          "before": "The kitchen's interior should be designed to complement the color palette seen in the reference image.",
+          "reason": "Retain matching rather than complementary colors and avoid narrowing coloring to paint.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A kitchen interior colored to match the color palette of the reference image",
+      "notes": "Retain matching rather than complementary colors and avoid narrowing coloring to paint.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01918",
+      "scored_rewrites": [
+        "A kitchen interior colored to match the reference image's color palette.",
+        "A kitchen interior whose colors match the color palette in the reference image."
+      ],
+      "source_model_rewrites": [
+        "A kitchen interior should be painted to harmonize with the color scheme of the reference image.",
+        "The kitchen's interior should be designed to complement the color palette seen in the reference image."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Create a kitchen scene by applying the exact color palette from this image to the cabinetry, backsplash, and decor.",
+          "before": "Please translate the exact color palette from this image onto the cabinetry, backsplash, and decor.",
+          "reason": "Restore the kitchen-scene target while retaining exact palette and all three named parts.",
+          "view_index": 1
+        },
+        {
+          "after": "Please make a kitchen scene whose cabinetry, backsplash, and decor use the exact color palette from this image.",
+          "before": "Please apply the exact color palette from this image to the cabinetry, backsplash, and decor.",
+          "reason": "Restore the kitchen-scene target while retaining exact palette and all three named parts.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please create a kitchen scene that translates the exact color palette from this image onto cabinetry, backsplash, and decor",
+      "notes": "Restore the kitchen-scene target while retaining exact palette and all three named parts.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01919",
+      "scored_rewrites": [
+        "Create a kitchen scene by applying the exact color palette from this image to the cabinetry, backsplash, and decor.",
+        "Please make a kitchen scene whose cabinetry, backsplash, and decor use the exact color palette from this image."
+      ],
+      "source_model_rewrites": [
+        "Please translate the exact color palette from this image onto the cabinetry, backsplash, and decor.",
+        "Please apply the exact color palette from this image to the cabinetry, backsplash, and decor."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Turn this chair into a more luxurious version.",
+          "before": "Enhance the elegance of this chair.",
+          "reason": "Preserve the comparative luxurious request rather than substitute elegance or stronger opulence.",
+          "view_index": 1
+        },
+        {
+          "after": "Please make this chair more luxurious.",
+          "before": "Upgrade the opulence of this chair.",
+          "reason": "Preserve the comparative luxurious request rather than substitute elegance or stronger opulence.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this chair more luxurious",
+      "notes": "Preserve the comparative luxurious request rather than substitute elegance or stronger opulence.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02202",
+      "scored_rewrites": [
+        "Turn this chair into a more luxurious version.",
+        "Please make this chair more luxurious."
+      ],
+      "source_model_rewrites": [
+        "Enhance the elegance of this chair.",
+        "Upgrade the opulence of this chair."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A luxury variant of this chair.",
+          "before": "an upscale version of this chair",
+          "reason": "Conservatively retain luxury and the reference chair rather than weaken to generic premium quality.",
+          "view_index": 1
+        },
+        {
+          "after": "This chair in a luxury version.",
+          "before": "a premium variant of this chair",
+          "reason": "Conservatively retain luxury and the reference chair rather than weaken to generic premium quality.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "luxury version of this chair",
+      "notes": "Conservatively retain luxury and the reference chair rather than weaken to generic premium quality.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02203",
+      "scored_rewrites": [
+        "A luxury variant of this chair.",
+        "This chair in a luxury version."
+      ],
+      "source_model_rewrites": [
+        "an upscale version of this chair",
+        "a premium variant of this chair"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I want to give this chair a more high-end look.",
+          "before": "I would like to enhance the elegance of this chair.",
+          "reason": "Preserve the high-end appearance comparison and this-chair reference.",
+          "view_index": 1
+        },
+        {
+          "after": "Could you make this chair look more high-end?",
+          "before": "Could you make this chair appear more luxurious?",
+          "reason": "Preserve the high-end appearance comparison and this-chair reference.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I want this chair to look more high-end",
+      "notes": "Preserve the high-end appearance comparison and this-chair reference.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02204",
+      "scored_rewrites": [
+        "I want to give this chair a more high-end look.",
+        "Could you make this chair look more high-end?"
+      ],
+      "source_model_rewrites": [
+        "I would like to enhance the elegance of this chair.",
+        "Could you make this chair appear more luxurious?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "What changes could make this chair more luxurious?",
+          "before": "What modifications could enhance the chair's luxurious appearance?",
+          "reason": "Preserve the referenced chair and more-luxurious comparison without resolving luxury solely to appearance/elegance.",
+          "view_index": 1
+        },
+        {
+          "after": "How might this chair be made more luxurious?",
+          "before": "How might we elevate the chair's elegance?",
+          "reason": "Preserve the referenced chair and more-luxurious comparison without resolving luxury solely to appearance/elegance.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "How can this chair be made more luxurious?",
+      "notes": "Preserve the referenced chair and more-luxurious comparison without resolving luxury solely to appearance/elegance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02205",
+      "scored_rewrites": [
+        "What changes could make this chair more luxurious?",
+        "How might this chair be made more luxurious?"
+      ],
+      "source_model_rewrites": [
+        "What modifications could enhance the chair's luxurious appearance?",
+        "How might we elevate the chair's elegance?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Show an interpretation of this same chair design that is more refined and upscale.",
+          "before": "Create a more elegant version of this identical chair design.",
+          "reason": "Retain more-refined/upscale qualities and the same chair design.",
+          "view_index": 1
+        },
+        {
+          "after": "Present a more refined, upscale version of this same chair design.",
+          "before": "Present a more sophisticated rendition of this same chair.",
+          "reason": "Retain more-refined/upscale qualities and the same chair design.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Show a more refined, upscale interpretation of this same chair design",
+      "notes": "Retain more-refined/upscale qualities and the same chair design.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02206",
+      "scored_rewrites": [
+        "Show an interpretation of this same chair design that is more refined and upscale.",
+        "Present a more refined, upscale version of this same chair design."
+      ],
+      "source_model_rewrites": [
+        "Create a more elegant version of this identical chair design.",
+        "Present a more sophisticated rendition of this same chair."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please turn the referenced chair into a premium luxury version with higher-end materials and finishes.",
+          "before": "Please convert the mentioned chair into a high-end, luxurious version by utilizing superior materials and finishes.",
+          "reason": "Retain the reference, premium/luxury scope and higher-end comparison; avoid strengthening to top-tier.",
+          "view_index": 1
+        },
+        {
+          "after": "Please remake the referenced chair as a premium, luxury variant using higher-end finishes and materials.",
+          "before": "Please update the referenced chair to a premium, luxury model through the use of top-tier materials and finishes.",
+          "reason": "Retain the reference, premium/luxury scope and higher-end comparison; avoid strengthening to top-tier.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please transform the referenced chair into a premium, luxury variant using higher-end materials and finishes",
+      "notes": "Retain the reference, premium/luxury scope and higher-end comparison; avoid strengthening to top-tier.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02207",
+      "scored_rewrites": [
+        "Please turn the referenced chair into a premium luxury version with higher-end materials and finishes.",
+        "Please remake the referenced chair as a premium, luxury variant using higher-end finishes and materials."
+      ],
+      "source_model_rewrites": [
+        "Please convert the mentioned chair into a high-end, luxurious version by utilizing superior materials and finishes.",
+        "Please update the referenced chair to a premium, luxury model through the use of top-tier materials and finishes."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Create a dress that looks like this.",
+          "before": "Create a dress resembling this one.",
+          "reason": "Do not infer that the reference itself is a dress; preserve the source-deictic this.",
+          "view_index": 1
+        },
+        {
+          "after": "Design a dress that resembles this.",
+          "before": "Design a dress similar to the one shown.",
+          "reason": "Do not infer that the reference itself is a dress; preserve the source-deictic this.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make a dress looking like this",
+      "notes": "Do not infer that the reference itself is a dress; preserve the source-deictic this.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02400",
+      "scored_rewrites": [
+        "Create a dress that looks like this.",
+        "Design a dress that resembles this."
+      ],
+      "source_model_rewrites": [
+        "Create a dress resembling this one.",
+        "Design a dress similar to the one shown."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "dress design inspired by the aesthetic of the reference image",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02401",
+      "scored_rewrites": [
+        "The dress design draws inspiration from the aesthetic of the reference image.",
+        "Inspired by the aesthetic of the reference image, the dress design is created."
+      ],
+      "source_model_rewrites": [
+        "The dress design draws inspiration from the aesthetic of the reference image.",
+        "Inspired by the aesthetic of the reference image, the dress design is created."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Turn this cake into a dress.",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02402",
+      "scored_rewrites": [
+        "Transform this cake into a dress.",
+        "Convert this cake into a dress."
+      ],
+      "source_model_rewrites": [
+        "Transform this cake into a dress.",
+        "Convert this cake into a dress."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you make a dress that looks like this cake?",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02403",
+      "scored_rewrites": [
+        "Can you create a dress that resembles this cake?",
+        "Could you design a dress that mimics the appearance of this cake?"
+      ],
+      "source_model_rewrites": [
+        "Can you create a dress that resembles this cake?",
+        "Could you design a dress that mimics the appearance of this cake?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A dress whose colors and botanical aesthetic mirror this cake.",
+          "before": "This dress should match the colors and botanical theme of the cake.",
+          "reason": "Restore this-cake binding rather than introduce a this-dress reference.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A dress mirroring this cake’s colors and botanical aesthetic.",
+      "notes": "Restore this-cake binding rather than introduce a this-dress reference.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02404",
+      "scored_rewrites": [
+        "A dress reflecting the colors and botanical style of this cake.",
+        "A dress whose colors and botanical aesthetic mirror this cake."
+      ],
+      "source_model_rewrites": [
+        "A dress reflecting the colors and botanical style of this cake.",
+        "This dress should match the colors and botanical theme of the cake."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please design a gown whose palette and floral details closely match the image's colors and floral motif.",
+          "before": "Please design a gown that features a color palette and floral embellishments that closely resemble those in the image.",
+          "reason": "Preserve floral details/motif and close match without choosing a specific embellishment/pattern interpretation.",
+          "view_index": 1
+        },
+        {
+          "after": "Create a gown with a palette and floral details that closely match the colors and floral motif in the image.",
+          "before": "Create a gown with a color scheme and floral patterns that are very similar to what is shown in the image.",
+          "reason": "Preserve floral details/motif and close match without choosing a specific embellishment/pattern interpretation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please create a gown whose palette and floral details closely match the colors and floral motif of the image.",
+      "notes": "Preserve floral details/motif and close match without choosing a specific embellishment/pattern interpretation.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02405",
+      "scored_rewrites": [
+        "Please design a gown whose palette and floral details closely match the image's colors and floral motif.",
+        "Create a gown with a palette and floral details that closely match the colors and floral motif in the image."
+      ],
+      "source_model_rewrites": [
+        "Please design a gown that features a color palette and floral embellishments that closely resemble those in the image.",
+        "Create a gown with a color scheme and floral patterns that are very similar to what is shown in the image."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Give me a product shot of this",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02560",
+      "scored_rewrites": [
+        "Provide a product shot of this.",
+        "Offer a product shot of this."
+      ],
+      "source_model_rewrites": [
+        "Provide a product shot of this.",
+        "Offer a product shot of this."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "This photograph of the product.",
+          "before": "the image of the product",
+          "reason": "Preserve the product-photograph fragment and this binding rather than a generic product image.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "this product shot",
+      "notes": "Preserve the product-photograph fragment and this binding rather than a generic product image.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02561",
+      "scored_rewrites": [
+        "this product photograph",
+        "This photograph of the product."
+      ],
+      "source_model_rewrites": [
+        "this product photograph",
+        "the image of the product"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Display a product photograph of this tote.",
+          "before": "Display a product image of this tote.",
+          "reason": "Retain product-photograph context rather than a generic tote picture.",
+          "view_index": 1
+        },
+        {
+          "after": "Show this tote in a product photo.",
+          "before": "Provide a picture of this tote.",
+          "reason": "Retain product-photograph context rather than a generic tote picture.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Show me a product photo of this tote.",
+      "notes": "Retain product-photograph context rather than a generic tote picture.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02562",
+      "scored_rewrites": [
+        "Display a product photograph of this tote.",
+        "Show this tote in a product photo."
+      ],
+      "source_model_rewrites": [
+        "Display a product image of this tote.",
+        "Provide a picture of this tote."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you display a product image of this bag?",
+          "before": "Could you display an image of this bag?",
+          "reason": "Restore the explicit product-image context for this bag.",
+          "view_index": 1
+        },
+        {
+          "after": "Please show a product image featuring this bag.",
+          "before": "Please present an image of this bag.",
+          "reason": "Restore the explicit product-image context for this bag.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you show a product image of this bag?",
+      "notes": "Restore the explicit product-image context for this bag.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02563",
+      "scored_rewrites": [
+        "Could you display a product image of this bag?",
+        "Please show a product image featuring this bag."
+      ],
+      "source_model_rewrites": [
+        "Could you display an image of this bag?",
+        "Please present an image of this bag."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A catalog-style studio image showing this same tote.",
+          "before": "A studio image of this tote in a catalog style.",
+          "reason": "Retain this same tote and the catalog-style studio-image constraints.",
+          "view_index": 1
+        },
+        {
+          "after": "This same tote pictured in a catalog-style studio image.",
+          "before": "This tote is shown in a catalog-style studio image.",
+          "reason": "Retain this same tote and the catalog-style studio-image constraints.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A catalog-style studio image of this same tote",
+      "notes": "Retain this same tote and the catalog-style studio-image constraints.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02564",
+      "scored_rewrites": [
+        "A catalog-style studio image showing this same tote.",
+        "This same tote pictured in a catalog-style studio image."
+      ],
+      "source_model_rewrites": [
+        "A studio image of this tote in a catalog style.",
+        "This tote is shown in a catalog-style studio image."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please provide a high-resolution e-commerce product photograph of this specific item from the image",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02565",
+      "scored_rewrites": [
+        "Please capture a high-resolution e-commerce photo of this exact item shown in the image.",
+        "Could you take a high-resolution e-commerce picture of this particular item depicted in the image?"
+      ],
+      "source_model_rewrites": [
+        "Please capture a high-resolution e-commerce photo of this exact item shown in the image.",
+        "Could you take a high-resolution e-commerce picture of this particular item depicted in the image?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this pattern into an asymmetrical design.",
+          "before": "Transform the pattern into an asymmetrical design.",
+          "reason": "Restore the reference binding to this pattern.",
+          "view_index": 1
+        },
+        {
+          "after": "Alter this pattern so it no longer has symmetry.",
+          "before": "Alter the pattern so it no longer has symmetry.",
+          "reason": "Restore the reference binding to this pattern.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this pattern asymmetrical",
+      "notes": "Restore the reference binding to this pattern.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03034",
+      "scored_rewrites": [
+        "Transform this pattern into an asymmetrical design.",
+        "Alter this pattern so it no longer has symmetry."
+      ],
+      "source_model_rewrites": [
+        "Transform the pattern into an asymmetrical design.",
+        "Alter the pattern so it no longer has symmetry."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "asymmetrical version of this pattern",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03035",
+      "scored_rewrites": [
+        "an alternative version of this pattern with asymmetry",
+        "a variant of this pattern featuring asymmetry"
+      ],
+      "source_model_rewrites": [
+        "an alternative version of this pattern with asymmetry",
+        "a variant of this pattern featuring asymmetry"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you change this design to an asymmetrical composition instead of its current one?",
+          "before": "Could you alter the design to be asymmetrical rather than symmetrical?",
+          "reason": "Preserve this design and its current composition without asserting that the current composition is symmetrical.",
+          "view_index": 1
+        },
+        {
+          "after": "Could you make this design asymmetrical rather than keep its current composition?",
+          "before": "Would it be possible to modify the design so that it is no longer symmetrical?",
+          "reason": "Preserve this design and its current composition without asserting that the current composition is symmetrical.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Could you make this design asymmetrical instead of its current composition?",
+      "notes": "Preserve this design and its current composition without asserting that the current composition is symmetrical.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03036",
+      "scored_rewrites": [
+        "Could you change this design to an asymmetrical composition instead of its current one?",
+        "Could you make this design asymmetrical rather than keep its current composition?"
+      ],
+      "source_model_rewrites": [
+        "Could you alter the design to be asymmetrical rather than symmetrical?",
+        "Would it be possible to modify the design so that it is no longer symmetrical?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "What changes can break the symmetry and make this design asymmetrical?",
+          "before": "What steps can we take to disrupt the symmetry and create an asymmetrical design?",
+          "reason": "Retain this design while breaking its symmetry; do not request any new asymmetrical design.",
+          "view_index": 1
+        },
+        {
+          "after": "How can we alter the symmetry of this design to make it asymmetrical?",
+          "before": "How might we alter the current symmetry to achieve an asymmetrical design?",
+          "reason": "Retain this design while breaking its symmetry; do not request any new asymmetrical design.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "How can we break the symmetry and make this design asymmetrical?",
+      "notes": "Retain this design while breaking its symmetry; do not request any new asymmetrical design.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03037",
+      "scored_rewrites": [
+        "What changes can break the symmetry and make this design asymmetrical?",
+        "How can we alter the symmetry of this design to make it asymmetrical?"
+      ],
+      "source_model_rewrites": [
+        "What steps can we take to disrupt the symmetry and create an asymmetrical design?",
+        "How might we alter the current symmetry to achieve an asymmetrical design?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Alter this pattern into an asymmetrical layout while keeping its style.",
+          "before": "Alter the pattern to create an asymmetrical arrangement while maintaining the current style.",
+          "reason": "Retain this pattern, asymmetrical layout, and existing style.",
+          "view_index": 1
+        },
+        {
+          "after": "Modify this pattern to form an asymmetrical layout while preserving the style.",
+          "before": "Modify the pattern into an asymmetrical design while preserving the existing style.",
+          "reason": "Retain this pattern, asymmetrical layout, and existing style.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Transform this pattern into an asymmetrical layout while keeping the style.",
+      "notes": "Retain this pattern, asymmetrical layout, and existing style.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03038",
+      "scored_rewrites": [
+        "Alter this pattern into an asymmetrical layout while keeping its style.",
+        "Modify this pattern to form an asymmetrical layout while preserving the style."
+      ],
+      "source_model_rewrites": [
+        "Alter the pattern to create an asymmetrical arrangement while maintaining the current style.",
+        "Modify the pattern into an asymmetrical design while preserving the existing style."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please modify the provided pattern into a composition without bilateral or radial symmetry while preserving its original style.",
+          "before": "Please modify the existing pattern so it no longer features bilateral or radial symmetry, yet preserves the original style.",
+          "reason": "Preserve provided pattern/style and the lack of bilateral or radial symmetry without an added current-state presupposition.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please convert the provided pattern into a composition that lacks bilateral or radial symmetry while retaining the original style.",
+      "notes": "Preserve provided pattern/style and the lack of bilateral or radial symmetry without an added current-state presupposition.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03039",
+      "scored_rewrites": [
+        "Please transform the given pattern into a design that does not exhibit bilateral or radial symmetry but maintains the original style.",
+        "Please modify the provided pattern into a composition without bilateral or radial symmetry while preserving its original style."
+      ],
+      "source_model_rewrites": [
+        "Please transform the given pattern into a design that does not exhibit bilateral or radial symmetry but maintains the original style.",
+        "Please modify the existing pattern so it no longer features bilateral or radial symmetry, yet preserves the original style."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this object into a bamboo design.",
+          "before": "Transform this item into a bamboo-inspired design.",
+          "reason": "Preserve the ambiguous bamboo-design phrase and this-object binding without an appearance-only or inspired reading.",
+          "view_index": 1
+        },
+        {
+          "after": "Modify this object into a bamboo design.",
+          "before": "Modify this object to have a bamboo-like appearance.",
+          "reason": "Preserve the ambiguous bamboo-design phrase and this-object binding without an appearance-only or inspired reading.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Turn this object into a bamboo design",
+      "notes": "Preserve the ambiguous bamboo-design phrase and this-object binding without an appearance-only or inspired reading.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03166",
+      "scored_rewrites": [
+        "Transform this object into a bamboo design.",
+        "Modify this object into a bamboo design."
+      ],
+      "source_model_rewrites": [
+        "Transform this item into a bamboo-inspired design.",
+        "Modify this object to have a bamboo-like appearance."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Create this chime using bamboo.",
+          "before": "create a chime using bamboo",
+          "reason": "Restore this-chime reference binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Construct this chime out of bamboo.",
+          "before": "construct a chime out of bamboo",
+          "reason": "Restore this-chime reference binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "make this chime from bamboo",
+      "notes": "Restore this-chime reference binding.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03167",
+      "scored_rewrites": [
+        "Create this chime using bamboo.",
+        "Construct this chime out of bamboo."
+      ],
+      "source_model_rewrites": [
+        "create a chime using bamboo",
+        "construct a chime out of bamboo"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform these chimes into a bamboo design.",
+          "before": "Transform these chimes into a bamboo-inspired design.",
+          "reason": "Preserve these-chimes binding and ambiguous bamboo design without an inspired/resemblance interpretation.",
+          "view_index": 1
+        },
+        {
+          "after": "Give these chimes a bamboo design.",
+          "before": "Modify these chimes to resemble a bamboo design.",
+          "reason": "Preserve these-chimes binding and ambiguous bamboo design without an inspired/resemblance interpretation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Turn these chimes into a bamboo design",
+      "notes": "Preserve these-chimes binding and ambiguous bamboo design without an inspired/resemblance interpretation.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03168",
+      "scored_rewrites": [
+        "Transform these chimes into a bamboo design.",
+        "Give these chimes a bamboo design."
+      ],
+      "source_model_rewrites": [
+        "Transform these chimes into a bamboo-inspired design.",
+        "Modify these chimes to resemble a bamboo design."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you transform this item into a bamboo style?",
+          "before": "Could we transform this item into a bamboo-inspired style?",
+          "reason": "Conservatively preserve bamboo style without inspired/aesthetic qualifiers.",
+          "view_index": 1
+        },
+        {
+          "after": "Would you change this item to a bamboo style?",
+          "before": "Is it possible to give this item a bamboo aesthetic?",
+          "reason": "Conservatively preserve bamboo style without inspired/aesthetic qualifiers.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you convert this item to a bamboo style?",
+      "notes": "Conservatively preserve bamboo style without inspired/aesthetic qualifiers.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03169",
+      "scored_rewrites": [
+        "Could you transform this item into a bamboo style?",
+        "Would you change this item to a bamboo style?"
+      ],
+      "source_model_rewrites": [
+        "Could we transform this item into a bamboo-inspired style?",
+        "Is it possible to give this item a bamboo aesthetic?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Render the same wind chime using bamboo materials.",
+          "before": "Render the wind chime using bamboo materials.",
+          "reason": "Restore the explicit same-wind-chime constraint.",
+          "view_index": 1
+        },
+        {
+          "after": "Create a version of the same wind chime with bamboo materials.",
+          "before": "Create a wind chime with bamboo materials.",
+          "reason": "Restore the explicit same-wind-chime constraint.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Show the same wind chime rendered with bamboo materials",
+      "notes": "Restore the explicit same-wind-chime constraint.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03170",
+      "scored_rewrites": [
+        "Render the same wind chime using bamboo materials.",
+        "Create a version of the same wind chime with bamboo materials."
+      ],
+      "source_model_rewrites": [
+        "Render the wind chime using bamboo materials.",
+        "Create a wind chime with bamboo materials."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please modify the depicted wind chime so its components are made of bamboo.",
+          "before": "Please modify the wind chime so that each component is made of bamboo.",
+          "reason": "Retain depicted wind chime and components scope without introducing each/all-parts quantifiers.",
+          "view_index": 1
+        },
+        {
+          "after": "Please adjust the depicted wind chime so its components are crafted using bamboo.",
+          "before": "Please adjust the wind chime by ensuring all its parts are crafted from bamboo.",
+          "reason": "Retain depicted wind chime and components scope without introducing each/all-parts quantifiers.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please transform the depicted wind chime so its components are crafted from bamboo",
+      "notes": "Retain depicted wind chime and components scope without introducing each/all-parts quantifiers.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03171",
+      "scored_rewrites": [
+        "Please modify the depicted wind chime so its components are made of bamboo.",
+        "Please adjust the depicted wind chime so its components are crafted using bamboo."
+      ],
+      "source_model_rewrites": [
+        "Please modify the wind chime so that each component is made of bamboo.",
+        "Please adjust the wind chime by ensuring all its parts are crafted from bamboo."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Simplify the hairstyle so the hair is straight and smooth.",
+          "before": "Straighten and smooth the hair.",
+          "reason": "Conservatively retain simplification plus straight and smooth rather than replacing smooth with sleek.",
+          "view_index": 1
+        },
+        {
+          "after": "Make the hair straight and smooth for a simpler look.",
+          "before": "Make the hair straight and sleek.",
+          "reason": "Conservatively retain simplification plus straight and smooth rather than replacing smooth with sleek.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Simplify the hair to be straight and smooth.",
+      "notes": "Conservatively retain simplification plus straight and smooth rather than replacing smooth with sleek.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06437",
+      "scored_rewrites": [
+        "Simplify the hairstyle so the hair is straight and smooth.",
+        "Make the hair straight and smooth for a simpler look."
+      ],
+      "source_model_rewrites": [
+        "Straighten and smooth the hair.",
+        "Make the hair straight and sleek."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "straight sleek hair on the model",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06438",
+      "scored_rewrites": [
+        "the model has straight and sleek hair",
+        "the model's hair is straight and sleek"
+      ],
+      "source_model_rewrites": [
+        "the model has straight and sleek hair",
+        "the model's hair is straight and sleek"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Make the hair in the photo straight and sleek.",
+          "before": "Straighten and smooth the hair in the photo.",
+          "reason": "Conservatively preserve sleek and straight rather than substitute smooth.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Make the hair on the photo sleek and straight",
+      "notes": "Conservatively preserve sleek and straight rather than substitute smooth.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06439",
+      "scored_rewrites": [
+        "Make the hair in the photo straight and sleek.",
+        "Ensure the hair in the photo appears sleek and straight."
+      ],
+      "source_model_rewrites": [
+        "Straighten and smooth the hair in the photo.",
+        "Ensure the hair in the photo appears sleek and straight."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you change the hairstyle in the picture to straight and smooth",
+      "notes": "Source-only review: object/reference, requested attributes, negation, quantities and scope retained; no clear drift identified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06440",
+      "scored_rewrites": [
+        "Could you modify the hairstyle in the image to be straight and smooth?",
+        "Please adjust the hairstyle in the photo to be straight and smooth."
+      ],
+      "source_model_rewrites": [
+        "Could you modify the hairstyle in the image to be straight and smooth?",
+        "Please adjust the hairstyle in the photo to be straight and smooth."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform the voluminous curls in the image into a sleek, smooth, pin-straight hairstyle.",
+          "before": "Transform the abundant curls in the image into a sleek, straight pin-up hairstyle.",
+          "reason": "Correct the clear pin-up versus pin-straight error; retain voluminous curls and smooth/sleek constraints.",
+          "view_index": 1
+        },
+        {
+          "after": "Change the voluminous curls shown in the image to a pin-straight hairstyle that is sleek and smooth.",
+          "before": "Alter the abundant curls in the image into a sleek, smooth, pin-straight hairstyle.",
+          "reason": "Correct the clear pin-up versus pin-straight error; retain voluminous curls and smooth/sleek constraints.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Convert the voluminous curls in the image into a sleek smooth pin straight hairstyle",
+      "notes": "Correct the clear pin-up versus pin-straight error; retain voluminous curls and smooth/sleek constraints.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06441",
+      "scored_rewrites": [
+        "Transform the voluminous curls in the image into a sleek, smooth, pin-straight hairstyle.",
+        "Change the voluminous curls shown in the image to a pin-straight hairstyle that is sleek and smooth."
+      ],
+      "source_model_rewrites": [
+        "Transform the abundant curls in the image into a sleek, straight pin-up hairstyle.",
+        "Alter the abundant curls in the image into a sleek, smooth, pin-straight hairstyle."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I want the model's hair restyled from loose curls into a simpler look with smooth, sleek, straight strands and minimal volume.",
+          "before": "I want the model's hair to be restyled from loose curls to a streamlined appearance with smooth, sleek straight strands and reduced volume.",
+          "reason": "Retain minimal volume rather than weaker reduced volume and preserve loose-curl transformation.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "I need the model hair restyled from loose curls to a simplified look featuring smooth sleek straight strands with minimal volume",
+      "notes": "Retain minimal volume rather than weaker reduced volume and preserve loose-curl transformation.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06442",
+      "scored_rewrites": [
+        "I want the model's hair restyled from loose curls into a simpler look with smooth, sleek, straight strands and minimal volume.",
+        "Could you modify the model's hairstyle by transforming the loose curls into a minimalist style with smooth, sleek straight strands and minimal volume?"
+      ],
+      "source_model_rewrites": [
+        "I want the model's hair to be restyled from loose curls to a streamlined appearance with smooth, sleek straight strands and reduced volume.",
+        "Could you modify the model's hairstyle by transforming the loose curls into a minimalist style with smooth, sleek straight strands and minimal volume?"
+      ],
+      "status": "corrected"
+    }
+  ],
+  "rewrites_edited": 71,
+  "rewrites_reviewed": 108,
+  "scope": "Controlled AI-reviewed paraphrase-allocation diagnostic; not fully automatic end-to-end CIR",
+  "scored_rewrite_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/reviewed_rewrites.jsonl",
+  "semantic_equivalence_note": "Explicit review decisions and lexical checks do not prove semantic equivalence",
+  "source_generation_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/generated_rewrites.jsonl",
+  "source_generation_sha256": "800bf7ea923adccfbbe39a787e7d037cebbe82f93bd4b2e721763ecce0be21b7",
+  "source_sha256": "92f2a4089e8c655829552be22024d9a2d965cab6f6c64a8a7e7fec7cd1670283"
+}

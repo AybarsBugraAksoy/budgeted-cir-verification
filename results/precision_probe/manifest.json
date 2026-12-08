@@ -1,0 +1,169 @@
+{
+  "candidate_count": 50,
+  "component_count": 6,
+  "expected_judgments": 1800,
+  "inputs_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/inputs.jsonl",
+  "native_wordings_per_component": 6,
+  "new_neural_forwards_expected": 1800,
+  "queries_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/queries.jsonl",
+  "query_count": 36,
+  "query_ids": [
+    "00656",
+    "00657",
+    "00658",
+    "00659",
+    "00660",
+    "00661",
+    "02202",
+    "02203",
+    "02204",
+    "02205",
+    "02206",
+    "02207",
+    "02560",
+    "02561",
+    "02562",
+    "02563",
+    "02564",
+    "02565",
+    "03352",
+    "03353",
+    "03354",
+    "03355",
+    "03356",
+    "03357",
+    "03364",
+    "03365",
+    "03366",
+    "03367",
+    "03368",
+    "03369",
+    "03484",
+    "03485",
+    "03486",
+    "03487",
+    "03488",
+    "03489"
+  ],
+  "readout_names": [
+    "full_bf16",
+    "two_row_bf16",
+    "two_row_fp32"
+  ],
+  "schema_version": 1,
+  "scope": "Small observed-development instrumentation probe. No untouched quality confirmation or measured efficiency claim.",
+  "selected_component_ids": [
+    "refc_0bf8e8bef9284ed7",
+    "refc_b235badc2ca10424",
+    "refc_6dc61a02d283addc",
+    "refc_bde8facd029ceb3c",
+    "refc_c6acb7f5c519866d",
+    "refc_b6c0548e1173ad27"
+  ],
+  "selection_rule": "first6 whole components by SHA256(salt+':'+component_id)",
+  "selection_salt": "precision-probe-components-v1",
+  "shard_salt": "precision-probe-shards-v1",
+  "shards": [
+    {
+      "cache_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_0/precision_scores.jsonl",
+      "expected_judgments": 450,
+      "inputs_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_0/inputs.jsonl",
+      "manifest_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_0/manifest.json",
+      "query_count": 9,
+      "query_ids": [
+        "00656",
+        "02207",
+        "02561",
+        "02562",
+        "03352",
+        "03355",
+        "03357",
+        "03484",
+        "03487"
+      ],
+      "shard_id": 0
+    },
+    {
+      "cache_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_1/precision_scores.jsonl",
+      "expected_judgments": 450,
+      "inputs_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_1/inputs.jsonl",
+      "manifest_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_1/manifest.json",
+      "query_count": 9,
+      "query_ids": [
+        "00661",
+        "02205",
+        "02563",
+        "02565",
+        "03364",
+        "03367",
+        "03368",
+        "03369",
+        "03486"
+      ],
+      "shard_id": 1
+    },
+    {
+      "cache_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_2/precision_scores.jsonl",
+      "expected_judgments": 450,
+      "inputs_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_2/inputs.jsonl",
+      "manifest_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_2/manifest.json",
+      "query_count": 9,
+      "query_ids": [
+        "00657",
+        "00660",
+        "02202",
+        "02203",
+        "02206",
+        "03354",
+        "03356",
+        "03485",
+        "03489"
+      ],
+      "shard_id": 2
+    },
+    {
+      "cache_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_3/precision_scores.jsonl",
+      "expected_judgments": 450,
+      "inputs_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_3/inputs.jsonl",
+      "manifest_path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/precision_probe/shards/shard_3/manifest.json",
+      "query_count": 9,
+      "query_ids": [
+        "00658",
+        "00659",
+        "02204",
+        "02560",
+        "02564",
+        "03353",
+        "03365",
+        "03366",
+        "03488"
+      ],
+      "shard_id": 3
+    }
+  ],
+  "source_artifacts": [
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/adaptive_depth/development_inputs.jsonl",
+      "sha256": "0bebc9e18f0bf9e4ffa0bb08b366691eac98a4938fdc435ee83c91cca0911093"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/adaptive_depth/protocol.json",
+      "sha256": "6bad689ddd11e67d58a6f031e89d80d8f1d57de3437ad1949a6838a0afe5c7db"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/coverage/top100_manifest.jsonl",
+      "sha256": "7c48a3f548b8c5c6a23b6e813034b27e2ee9a2b723fc7b6e337fdd5ed36dd908"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/full_gallery/fullgallery_manifest.jsonl",
+      "sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/prepare_precision_probe.py",
+      "sha256": "9176cb010d58cde4924805561bccaa7e0305c05abee55e54ee2a8d88f2a3b7f7"
+    }
+  ],
+  "split": "development",
+  "study": "paired-readout-precision-probe-v1",
+  "unique_actual_images": 763
+}

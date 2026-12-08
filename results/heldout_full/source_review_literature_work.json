@@ -1,0 +1,2584 @@
+{
+  "reviewer": "AI source-only reviewer /root/heldout_literature with prior project context; no human certification",
+  "shards": {
+    "1": {
+      "source_generation_sha256": "5b532ddde15e007bd6469b768e44f608136c3fb4e8b9c24512244799a1ccec3f",
+      "decisions": {
+        "00944": {
+          "query_id": "00944",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Convert the facade into stone.",
+              "after": "Convert this facade to stone.",
+              "reason": "Restore explicit this-facade binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Transform the facade into a stone structure.",
+              "after": "Change this facade to stone.",
+              "reason": "Preserve this facade and avoid adding a stone-structure interpretation."
+            }
+          ],
+          "notes": "Checked this-facade binding and conversion to stone without adding a structure category."
+        },
+        "00945": {
+          "query_id": "00945",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "stone cladding for the facade",
+              "after": "Stone cladding intended for this facade.",
+              "reason": "Restore the explicit this-facade referent."
+            },
+            {
+              "view_index": 2,
+              "before": "preserve the stone cladding on this facade",
+              "after": "Clad this facade in stone.",
+              "reason": "Do not change the requested cladding into preservation of an assumed existing stone finish."
+            }
+          ],
+          "notes": "Checked the stone-cladding request and this-facade binding; no existing cladding is assumed."
+        },
+        "00946": {
+          "query_id": "00946",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve this building, its exterior, and the ambiguous stone material aesthetic; no physical-material interpretation was added."
+        },
+        "00947": {
+          "query_id": "00947",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Could we switch the facade treatment to a stone finish?",
+              "after": "Could you switch the facade treatment here to a stone finish?",
+              "reason": "Retain the explicit here binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Would it be possible to apply a stone finish to the facade?",
+              "after": "Would it be possible to replace the facade treatment here with a stone finish?",
+              "reason": "Retain replacement of the treatment and the here reference."
+            }
+          ],
+          "notes": "Checked replacement of the facade treatment here with a stone finish, rather than merely adding a finish."
+        },
+        "00948": {
+          "query_id": "00948",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Replace the cladding on this building with stone, maintaining its form and openings.",
+              "after": "Replace only the cladding on this building with stone, maintaining its form and openings.",
+              "reason": "Restore only so that other building elements are outside the edit."
+            },
+            {
+              "view_index": 2,
+              "before": "Keep the form and openings intact as you replace the cladding on this building with stone.",
+              "after": "Keep this building’s form and openings intact while replacing only its cladding with stone.",
+              "reason": "Preserve only-cladding edit scope and this-building binding."
+            }
+          ],
+          "notes": "Checked only-cladding scope and preservation of this building form and openings."
+        },
+        "00949": {
+          "query_id": "00949",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Render the structure with a stone facade by switching the exterior material to stone, maintaining the original geometry and lighting.",
+              "after": "Render the same structure with a stone facade by switching the exterior material to stone, maintaining the original geometry and lighting.",
+              "reason": "Restore explicit same-structure binding."
+            }
+          ],
+          "notes": "Checked same-structure binding, stone exterior material, and unchanged geometry and lighting."
+        },
+        "01735": {
+          "query_id": "01735",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Create a slender top inspired by this artwork.",
+              "after": "Create a slim top inspired by this painting.",
+              "reason": "Preserve the source slim description and painting category."
+            },
+            {
+              "view_index": 2,
+              "before": "Design a slim-fitting top based on the painting.",
+              "after": "Design a slim top drawing on this painting.",
+              "reason": "Avoid resolving slim to slim-fitting and restore this painting."
+            }
+          ],
+          "notes": "Preserved slim without deciding a narrower fit meaning; painting and this-reference binding remain explicit."
+        },
+        "01736": {
+          "query_id": "01736",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "a slender top depicted in this artwork",
+              "after": "A slim top from this painting.",
+              "reason": "Do not infer that the requested top is depicted in the painting; retain slim and this painting."
+            },
+            {
+              "view_index": 2,
+              "before": "the thin top shown in the painting",
+              "after": "From this painting, a slim top.",
+              "reason": "Preserve ambiguous from rather than claiming the top is shown in the painting."
+            }
+          ],
+          "notes": "Preserved the fragment and ambiguous from-this-painting relation without claiming a top is depicted."
+        },
+        "01737": {
+          "query_id": "01737",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve a fitted top inspired by this artwork; design/create are ordinary operation paraphrases."
+        },
+        "01738": {
+          "query_id": "01738",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Could you create a slim-fit top drawing inspired by the aesthetic of this image?",
+              "after": "Could you create a slim-fit top inspired by the aesthetic of this image?",
+              "reason": "Avoid misparsing drawing from as a request for a top drawing."
+            },
+            {
+              "view_index": 2,
+              "before": "Please design a slim-fit top drawing based on the style of this image.",
+              "after": "Please design a slim-fit top drawing on the aesthetic of this image.",
+              "reason": "Preserve a top design and aesthetic source, without introducing a separate drawing."
+            }
+          ],
+          "notes": "Checked slim-fit top design, this-image binding and aesthetic inspiration; no drawing object is added."
+        },
+        "01739": {
+          "query_id": "01739",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "A form-fitting top that embodies the image's aesthetic and color palette.",
+              "after": "A body-skimming top that translates the image's aesthetic and colors into wearable form.",
+              "reason": "Retain explicit body-skimming and wearable-form constraints."
+            },
+            {
+              "view_index": 2,
+              "before": "A close-fitting top that captures the image's style and color scheme.",
+              "after": "A body-skimming top expressing the image's aesthetic and color palette in wearable form.",
+              "reason": "Retain body-skimming and wearable translation rather than narrowing fit or dropping wearable form."
+            }
+          ],
+          "notes": "Checked body-skimming and wearable-form translation of image aesthetic and colors."
+        },
+        "01740": {
+          "query_id": "01740",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please suggest a streamlined, body-hugging top design that draws inspiration from the artwork's form language and color palette.",
+              "after": "Please suggest a sleek, form-fitting top design inspired by this artwork's form language and colors.",
+              "reason": "Retain this-artwork reference and the stated form-fitting design."
+            },
+            {
+              "view_index": 2,
+              "before": "Could you propose a sleek, tailored top design that mirrors the artwork's form language and color scheme?",
+              "after": "Could you propose a sleek, form-fitting top design drawing inspiration from this artwork’s form language and color palette?",
+              "reason": "Do not replace form-fitting by tailored or strengthen inspiration to mirroring."
+            }
+          ],
+          "notes": "Checked sleek/form-fitting design and inspiration from this artwork form language and colors."
+        },
+        "02130": {
+          "query_id": "02130",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve a stylish outfit and the generic this inspiration source; no target or scene content is inferred."
+        },
+        "02131": {
+          "query_id": "02131",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "inspiration for outfits inspired by the color scheme and fabric style of the reference image.",
+              "after": "Outfit inspiration drawn from the colors and textile approach of the reference image.",
+              "reason": "Do not narrow textile approach to fabric style."
+            },
+            {
+              "view_index": 2,
+              "before": "outfit ideas drawing from the color palette and textile technique seen in the reference image.",
+              "after": "Ideas for an outfit based on the reference image's colors and textile approach.",
+              "reason": "Do not resolve textile approach into textile technique."
+            }
+          ],
+          "notes": "Kept textile approach ambiguous, along with colors and reference-image inspiration."
+        },
+        "02132": {
+          "query_id": "02132",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Style the outfit to complement this sofa.",
+              "after": "Style an outfit that matches this sofa.",
+              "reason": "Preserve the explicit match relation."
+            },
+            {
+              "view_index": 2,
+              "before": "Adjust the outfit to harmonize with this sofa.",
+              "after": "Put together an outfit to match this sofa.",
+              "reason": "Preserve matching this sofa rather than only general harmony."
+            }
+          ],
+          "notes": "Checked an outfit styled to match this sofa; complement/harmonize do not replace the stated matching objective."
+        },
+        "02133": {
+          "query_id": "02133",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Could you present a fashionable ensemble that reflects the color scheme and fabric technique seen in the image?",
+              "after": "Could you present a fashionable ensemble inspired by the color palette and textile approach of the image?",
+              "reason": "Preserve textile approach without narrowing to a fabric technique."
+            },
+            {
+              "view_index": 2,
+              "before": "Please display a trendy outfit that captures the color palette and textile style depicted in the picture.",
+              "after": "Please show a stylish outfit inspired by the image's color palette and textile approach.",
+              "reason": "Preserve textile approach rather than resolving it to textile style."
+            }
+          ],
+          "notes": "Checked showing a stylish outfit inspired by image color palette and textile approach."
+        },
+        "02134": {
+          "query_id": "02134",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "A stylish outfit that mirrors the fabric style and color scheme of the image.",
+              "after": "A stylish ensemble echoing the textile approach and color palette of the image.",
+              "reason": "Retain textile approach and echoing rather than a narrowed fabric style."
+            },
+            {
+              "view_index": 2,
+              "before": "An elegant attire that reflects the textile method and color palette of the image.",
+              "after": "A chic outfit that reflects the image's textile approach and color palette.",
+              "reason": "Do not narrow textile approach to a textile method."
+            }
+          ],
+          "notes": "Checked a chic ensemble echoing the image palette and textile approach; broad approach remains unresolved."
+        },
+        "02135": {
+          "query_id": "02135",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please create a stylish outfit that reflects the color scheme and fabric style seen in the image.",
+              "after": "Please create a fashionable outfit translating the image's color palette and textile approach into clothing.",
+              "reason": "Retain the broad textile approach and explicit translation into clothing."
+            },
+            {
+              "view_index": 2,
+              "before": "Generate a fashionable ensemble that captures the color palette and textile technique depicted in the image.",
+              "after": "Generate a fashionable look that translates the color palette and textile approach of the image into clothing.",
+              "reason": "Avoid resolving textile approach into a specific technique and retain clothing translation."
+            }
+          ],
+          "notes": "Checked translating the image palette and textile approach into fashionable clothing."
+        },
+        "03076": {
+          "query_id": "03076",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Adjust the palette to evoke an autumnal atmosphere.",
+              "after": "Adjust this palette to evoke an autumnal atmosphere.",
+              "reason": "Restore this-palette binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Transform the palette to reflect the essence of autumn.",
+              "after": "Transform this palette to evoke an autumn mood.",
+              "reason": "Retain this-palette binding and the specified mood target."
+            }
+          ],
+          "notes": "Checked this-palette binding and autumn mood without inventing clothing or palette content."
+        },
+        "03077": {
+          "query_id": "03077",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "this autumn-themed color palette for an outfit",
+              "after": "An autumn outfit with this color palette.",
+              "reason": "Keep autumn attached to the outfit instead of asserting a changed autumn-themed palette."
+            },
+            {
+              "view_index": 2,
+              "before": "an outfit using this autumn color palette",
+              "after": "An outfit for autumn using this color palette.",
+              "reason": "Avoid declaring the source palette itself autumn-colored."
+            }
+          ],
+          "notes": "Checked the fragment as an autumn outfit using this palette; no assertion that the palette itself is autumnal."
+        },
+        "03078": {
+          "query_id": "03078",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Style the color palette for a fall-inspired outfit.",
+              "after": "Style this color palette for a fall-inspired outfit.",
+              "reason": "Restore explicit this-palette binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Enhance the color palette for a fall-themed outfit.",
+              "after": "Style this color palette for an outfit suited to fall.",
+              "reason": "Preserve styling this palette rather than enhancing an unspecified palette."
+            }
+          ],
+          "notes": "Checked this palette and styling for a fall outfit, without replacing styling by enhancement."
+        },
+        "03079": {
+          "query_id": "03079",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve this palette, autumn outfits in the plural, and a request for styling suggestions."
+        },
+        "03080": {
+          "query_id": "03080",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve this color palette as inspiration for an autumn-ready outfit; guide and inspiration retain the source relation."
+        },
+        "03081": {
+          "query_id": "03081",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please suggest outfit ideas that incorporate the color palette from the reference image to create a fall-inspired look.",
+              "after": "Please suggest styling examples that translate the colors from the reference image into autumnal outfits with an overall fall mood.",
+              "reason": "Retain explicit styling examples, plural outfits and overall fall mood."
+            },
+            {
+              "view_index": 2,
+              "before": "Could you offer fashion suggestions that use the colors from the reference image to evoke a fall atmosphere?",
+              "after": "Could you provide outfit styling examples that use the colors from the reference image to create autumnal outfits suited to an overall fall mood?",
+              "reason": "Retain outfit styling rather than an unrestricted fashion-suggestion request."
+            }
+          ],
+          "notes": "Checked styling examples, colors from the reference image, plural autumnal outfits, and overall fall mood."
+        },
+        "03106": {
+          "query_id": "03106",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve this regimen and reduction to a minimal/basic simple set; no product category or medical content is added."
+        },
+        "03107": {
+          "query_id": "03107",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Simplified version of this regimen",
+              "after": "A minimal version of this regimen.",
+              "reason": "Retain the explicit minimal-version target."
+            },
+            {
+              "view_index": 2,
+              "before": "Essential elements of this regimen",
+              "after": "This regimen in a minimal version.",
+              "reason": "Keep a version of the regimen rather than a list of its elements alone."
+            }
+          ],
+          "notes": "Checked a minimal version of this regimen, not merely extracting essential elements or an unspecified simplification."
+        },
+        "03108": {
+          "query_id": "03108",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain this skincare routine and reduction to core/essential steps; streamline and simplify preserve the operation."
+        },
+        "03109": {
+          "query_id": "03109",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Can you simplify this skincare routine to just the essential products?",
+              "after": "Can you simplify this skincare regimen to an essentials-only set?",
+              "reason": "Do not narrow the unspecified essential set to products."
+            }
+          ],
+          "notes": "Checked a simple essentials-only set for this skincare regimen without resolving essentials to products."
+        },
+        "03110": {
+          "query_id": "03110",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Simplify this skincare chart by focusing solely on the fundamental steps.",
+              "after": "Show a simplified version of this skincare chart containing only the basic essential steps.",
+              "reason": "Retain showing a chart version and the explicit only-basic-essential-steps target."
+            },
+            {
+              "view_index": 2,
+              "before": "Create a concise skincare chart that includes only the core essential steps.",
+              "after": "Display a streamlined version of this skincare chart with only its basic essential steps.",
+              "reason": "Restore this-chart binding rather than creating an unrelated chart."
+            }
+          ],
+          "notes": "Checked showing this skincare chart in streamlined form with only basic essential steps."
+        },
+        "03111": {
+          "query_id": "03111",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "I need a simplified version of this regimen, focusing on a basic, straightforward routine that covers only the essential steps.",
+              "after": "I need a consolidated interpretation of this regimen as a minimal, easy-to-follow routine covering only the core steps.",
+              "reason": "Retain consolidation and explicit minimal easy-to-follow routine."
+            },
+            {
+              "view_index": 2,
+              "before": "I want a streamlined interpretation of this regimen, offering a concise, user-friendly routine that retains only the fundamental steps.",
+              "after": "I want a consolidated interpretation of this regimen, offering a minimal, user-friendly routine that retains only the core steps.",
+              "reason": "Preserve consolidation and minimality, not only concision."
+            }
+          ],
+          "notes": "Checked a consolidated interpretation, minimal/easy-to-follow routine, and only-core-step scope."
+        },
+        "03256": {
+          "query_id": "03256",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Create a cozy and inviting atmosphere.",
+              "after": "Make this setting feel intimate and warm.",
+              "reason": "Restore this-setting binding and both stated qualities."
+            },
+            {
+              "view_index": 2,
+              "before": "Enhance the ambiance to be more intimate and welcoming.",
+              "after": "Give this setting a warm, intimate character.",
+              "reason": "Preserve warm instead of replacing it with welcoming or adding a comparative."
+            }
+          ],
+          "notes": "Checked intimate and warm for this setting without choosing a physical or social interpretation of warmth."
+        },
+        "03257": {
+          "query_id": "03257",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "the stage needs to feel warm and intimate.",
+              "after": "This stage needs to be warm and intimate.",
+              "reason": "Restore this-stage binding and preserve the broad qualities."
+            }
+          ],
+          "notes": "Checked this-stage binding and warm/intimate qualities; no scene or lighting content inferred."
+        },
+        "03258": {
+          "query_id": "03258",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Create a cozy atmosphere on this concert stage.",
+              "after": "Give this concert stage a warm and intimate atmosphere.",
+              "reason": "Retain both stated vibe qualities instead of replacing them only with cozy."
+            }
+          ],
+          "notes": "Checked this concert stage and both warm and intimate vibe requirements."
+        },
+        "03259": {
+          "query_id": "03259",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain this stage, warmth and intimacy, and a question about achieving that feel."
+        },
+        "03260": {
+          "query_id": "03260",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Adjust the lighting setup and ambiance to suit a small room.",
+              "after": "Show the same performance setup, with its lighting approach and ambiance adjusted for a small-room setting.",
+              "reason": "Restore same-setup binding and retain lighting approach rather than a narrower setup."
+            },
+            {
+              "view_index": 2,
+              "before": "Modify the lighting and atmosphere for a smaller space.",
+              "after": "Present the same performance setup but adapt the lighting approach and ambiance to a small-room setting.",
+              "reason": "Restore same performance setup and small-room target instead of an unspecified smaller space."
+            }
+          ],
+          "notes": "Checked same performance setup and adaptation of its lighting approach and ambiance for a small-room setting."
+        },
+        "03261": {
+          "query_id": "03261",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please convert this space into a compact, inviting area with soft, warm lighting and a close-knit atmosphere.",
+              "after": "Please transform this setting into a small, cozy environment with warm-toned lighting and an intimate atmosphere.",
+              "reason": "Do not add soft lighting or resolve intimacy into a close-knit social atmosphere."
+            },
+            {
+              "view_index": 2,
+              "before": "Please adjust this setting to create a snug, comfortable environment with gentle, warm illumination and a private mood.",
+              "after": "Please change this setting into a small, cozy environment featuring warm-toned lighting and intimate ambience.",
+              "reason": "Retain smallness and avoid adding gentle illumination or a private-mood interpretation."
+            }
+          ],
+          "notes": "Checked this setting, small/cozy target, warm-toned lighting and intimate ambience without extra lighting or privacy constraints."
+        },
+        "03520": {
+          "query_id": "03520",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Prepare this outfit for colder seasons.",
+              "after": "Prepare this outfit for winter.",
+              "reason": "Do not broaden winter to multiple colder seasons."
+            }
+          ],
+          "notes": "Checked this outfit made winter-ready; the requested season remains winter."
+        },
+        "03521": {
+          "query_id": "03521",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "winterize the style of this look",
+              "after": "Adapt this look for winter.",
+              "reason": "Preserve the broad winterizing operation rather than only winterizing its style."
+            }
+          ],
+          "notes": "Checked winterizing this look without narrowing the task to style alone."
+        },
+        "03522": {
+          "query_id": "03522",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain assistance, this top and preparation for winter; no sleeve/material attributes inferred."
+        },
+        "03523": {
+          "query_id": "03523",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "What modifications can be made to this top for colder weather?",
+              "after": "What modifications would adapt this top for winter wear?",
+              "reason": "Retain winter specifically instead of generic colder weather."
+            }
+          ],
+          "notes": "Checked adapting this top for winter wear and the question form."
+        },
+        "03524": {
+          "query_id": "03524",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "A cozier version of this top, featuring long sleeves suitable for winter.",
+              "after": "A warmer version of this top, featuring long sleeves for winter.",
+              "reason": "Preserve warmer rather than only cozier."
+            },
+            {
+              "view_index": 2,
+              "before": "This top gets a warmer update with long sleeves ideal for colder months.",
+              "after": "This top gets a warmer update with long sleeves for winter.",
+              "reason": "Retain winter rather than unspecified colder months."
+            }
+          ],
+          "notes": "Checked a warmer version of this top, long sleeves, and winter purpose."
+        },
+        "03525": {
+          "query_id": "03525",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please update the top in the image to reflect a winter-appropriate style by incorporating thicker knitwear and enhancing warmth.",
+              "after": "Please update the top in the image to a winter-appropriate look by incorporating heavier knitwear and added warmth.",
+              "reason": "Retain heavier knitwear rather than substituting thickness."
+            },
+            {
+              "view_index": 2,
+              "before": "Transform the top in the image into a winter-ready outfit by selecting heavier knitwear and adding extra warmth.",
+              "after": "Transform the top in the image into a winter-appropriate look using heavier knitwear and added warmth.",
+              "reason": "Do not broaden the top edit into a whole outfit."
+            }
+          ],
+          "notes": "Checked top-in-image binding, winter-appropriate look, heavier knitwear and added warmth."
+        },
+        "04860": {
+          "query_id": "04860",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Replace the sandal's sole with a bright neon green color.",
+              "after": "Add a bright neon green sole to the sandal.",
+              "reason": "Do not change adding a sole into replacing/recoloring an existing sole."
+            }
+          ],
+          "notes": "Checked adding a vibrant neon-green sole to the sandal; add and replace remain distinct operations."
+        },
+        "04861": {
+          "query_id": "04861",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain a sandal with a neon-green sole; no additional sandal properties are inferred."
+        },
+        "04862": {
+          "query_id": "04862",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Ensure the sole is a striking neon green.",
+              "after": "Ensure just the sole is a striking neon green.",
+              "reason": "Restore the exclusivity constraint just the sole."
+            }
+          ],
+          "notes": "Checked only/just the sole is made bright neon green."
+        },
+        "04863": {
+          "query_id": "04863",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve only the sandal sole and the vibrant neon-green target; just and only are equivalent here."
+        },
+        "04864": {
+          "query_id": "04864",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve the slide unchanged apart from its vibrant neon-green sole."
+        },
+        "04865": {
+          "query_id": "04865",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please change the color of the sandal's sole to a bright neon green, keeping the white strap intact and maintaining the overall look.",
+              "after": "Please recolor the sandal's sole, including the footbed and outsole, to a vivid neon green while preserving the white strap and overall appearance.",
+              "reason": "Retain explicit footbed-and-outsole scope."
+            },
+            {
+              "view_index": 2,
+              "before": "The sandal's sole should be recolored to a striking neon green, ensuring the white strap remains unchanged and the general appearance stays the same.",
+              "after": "Recolor the sandal's sole (footbed and outsole) to bright neon green, keeping the white strap unchanged and preserving the overall look.",
+              "reason": "Retain both named sole components and all preservation constraints."
+            }
+          ],
+          "notes": "Checked footbed and outsole scope, vivid neon green, white strap, and retained overall appearance."
+        },
+        "06215": {
+          "query_id": "06215",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain denser overgrown grass and near-engulfing appearance around the subject; the nearly condition is preserved."
+        },
+        "06216": {
+          "query_id": "06216",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Increase the thickness of the grass to completely surround the subject.",
+              "after": "Thicken the grass so it engulfs the subject.",
+              "reason": "Preserve engulfing instead of only complete surrounding."
+            },
+            {
+              "view_index": 2,
+              "before": "Enhance the grass by thickening it to cover the subject entirely.",
+              "after": "Make the grass thicker to engulf the subject.",
+              "reason": "Do not strengthen the source with an explicit entirely-covered condition."
+            }
+          ],
+          "notes": "Checked thickening grass to engulf the subject without adding an explicit complete-coverage quantifier."
+        },
+        "06217": {
+          "query_id": "06217",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "enhance the density of the grass near the subject.",
+              "after": "Make the grass look extremely dense around the subject.",
+              "reason": "Retain super-dense degree and around rather than merely near."
+            },
+            {
+              "view_index": 2,
+              "before": "increase the grass's density around the subject.",
+              "after": "Give the grass around the subject a very dense appearance.",
+              "reason": "Retain the source high-density degree rather than an unspecified increase."
+            }
+          ],
+          "notes": "Checked extremely dense appearance and around-subject spatial scope."
+        },
+        "06218": {
+          "query_id": "06218",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Could you enhance the overgrowth so it almost completely covers the person in the photo?",
+              "after": "Could you increase the overgrowth so the grass almost swallows the person in the photo?",
+              "reason": "Retain grass specifically instead of an ambiguous overgrowth pronoun."
+            },
+            {
+              "view_index": 2,
+              "before": "Could you boost the overgrowth significantly, making it appear as if the person is almost entirely engulfed by the grass?",
+              "after": "Could you boost the overgrowth so the grass nearly engulfs the person in the photo?",
+              "reason": "Restore photo binding and avoid adding a significantly-increased magnitude condition."
+            }
+          ],
+          "notes": "Checked increasing grass overgrowth, nearly engulfing the person, and photo binding."
+        },
+        "06219": {
+          "query_id": "06219",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Enhance the grass density and height to nearly conceal the subject.",
+              "after": "Increase vegetation density and height so lush grass surrounds the subject and almost hides them from view.",
+              "reason": "Restore lush grass and the explicit surrounding relationship."
+            },
+            {
+              "view_index": 2,
+              "before": "Boost the grass's density and height to almost completely obscure the subject.",
+              "after": "Boost vegetation density and height until the lush grass surrounds and nearly buries the subject from view.",
+              "reason": "Retain lush surrounding grass as well as near concealment."
+            }
+          ],
+          "notes": "Checked vegetation density and height, lush grass surrounding the subject, and almost-buried-from-view scope."
+        },
+        "06220": {
+          "query_id": "06220",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Enhance the scene by significantly thickening and overgrowing the surrounding grass, completely enveloping the subject so they seem nearly submerged in foliage.",
+              "after": "Enhance the scene by significantly thickening and overgrowing the surrounding grass, enveloping the subject so they seem nearly submerged in foliage.",
+              "reason": "Remove the unsupported completely-enveloping strengthening."
+            },
+            {
+              "view_index": 2,
+              "before": "Alter the scene by dramatically increasing the thickness and overgrowth of the surrounding grass, completely encasing the subject as if they were nearly submerged in foliage.",
+              "after": "Alter the scene by markedly increasing the thickness and overgrowth of the surrounding grass, enveloping the subject as if they were nearly submerged in foliage.",
+              "reason": "Preserve markedly and enveloping without adding complete encasement."
+            }
+          ],
+          "notes": "Checked markedly thicker overgrown surrounding grass and near-submerged appearance; no total-encasement condition added."
+        },
+        "06389": {
+          "query_id": "06389",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain the skirt, solid/plain white A-line target, and removal of pleats."
+        },
+        "06390": {
+          "query_id": "06390",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain a solid-white A-line skirt with no pleats; no additional garment properties inferred."
+        },
+        "06391": {
+          "query_id": "06391",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Modify the skirt in the photo to a sleek white A-line.",
+              "after": "Modify the skirt in the photo to a smooth white A-line.",
+              "reason": "Preserve smooth rather than substituting the broader stylistic adjective sleek."
+            }
+          ],
+          "notes": "Checked the photo skirt and its smooth white A-line target."
+        },
+        "06392": {
+          "query_id": "06392",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve image binding, plain/simple white A-line skirt, and the absence of pleats."
+        },
+        "06393": {
+          "query_id": "06393",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain the pictured pleated-white-mini source and replacement by a clean solid-white A-line silhouette; crisp/neat are ordinary design paraphrases."
+        },
+        "06394": {
+          "query_id": "06394",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve the remainder of the outfit and swap the pleated tennis skirt for a smooth solid-white A-line mini."
+        },
+        "06449": {
+          "query_id": "06449",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Highlight the rough texture of the basketball.",
+              "after": "Highlight the pebbled texture of the basketball.",
+              "reason": "Do not generalize pebbled texture to arbitrary rough texture."
+            }
+          ],
+          "notes": "Checked emphasis of the basketball specifically pebbled texture."
+        },
+        "06450": {
+          "query_id": "06450",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "emphasize the textured surface of the basketball",
+              "after": "Emphasize the pebbled surface texture of the basketball.",
+              "reason": "Restore the specified pebbled pattern."
+            }
+          ],
+          "notes": "Checked highlighting the pebbled basketball texture, not an arbitrary textured surface."
+        },
+        "06451": {
+          "query_id": "06451",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "enlarge the view of the textured surface of the ball.",
+              "after": "Enlarge the view of the pebbled surface of the ball.",
+              "reason": "Retain pebbled rather than generic textured surface."
+            },
+            {
+              "view_index": 2,
+              "before": "increase the magnification of the rough texture on the ball.",
+              "after": "Increase the magnification of the pebbled surface on the ball.",
+              "reason": "Retain pebbled rather than arbitrary rough texture."
+            }
+          ],
+          "notes": "Checked zoom/magnification of the ball pebbled surface."
+        },
+        "06452": {
+          "query_id": "06452",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Can you enhance the visibility of the pebbled texture on the basketballs?",
+              "after": "Can you enhance the basketballs pebbled surface so it is more pronounced and clear?",
+              "reason": "Do not resolve the source basketballs phrase into a plural on-the-basketballs relation."
+            },
+            {
+              "view_index": 2,
+              "before": "Could you sharpen the detail of the pebbled surface on the basketballs?",
+              "after": "Could you make the basketballs pebbled surface clearer and more pronounced?",
+              "reason": "Preserve the ambiguous source noun phrase and both clarity/pronounced requirements."
+            }
+          ],
+          "notes": "Retained the original ambiguous basketballs pebbled surface phrase without deciding singular possessive versus plural."
+        },
+        "06453": {
+          "query_id": "06453",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "increase the texture detail of the pebble grain on the basketball in the image.",
+              "after": "Enhance and enlarge the tactile pebble grain on the basketball from the photo.",
+              "reason": "Retain tactile character and explicit magnification, not detail enhancement alone."
+            },
+            {
+              "view_index": 2,
+              "before": "amplify the tactile texture of the pebble grain on the basketball from the picture.",
+              "after": "Magnify and enhance the tactile pebble-grain texture on the basketball from the picture.",
+              "reason": "Retain both magnification and enhancement operations."
+            }
+          ],
+          "notes": "Checked both enhancement and magnification of tactile pebble grain on the basketball from the photo."
+        },
+        "06454": {
+          "query_id": "06454",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain detail and contrast increases, close-up pebbled basketball texture, and image binding."
+        },
+        "06527": {
+          "query_id": "06527",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve conversion of the long-sleeved shirt to sleeveless; removing its sleeves expresses the same requested operation."
+        },
+        "06528": {
+          "query_id": "06528",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain the striped top and sleeveless version without altering stripe properties."
+        },
+        "06529": {
+          "query_id": "06529",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain the navy-and-white striped top and tank target; tank top is the ordinary garment reading of tank in this source."
+        },
+        "06530": {
+          "query_id": "06530",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Can you transform the striped long sleeve shirt into a sleeveless top?",
+              "after": "Can you transform the striped long sleeve shirt from the image into a sleeveless top?",
+              "reason": "Restore explicit source-image binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Could you convert the striped long sleeve shirt into a sleeveless top?",
+              "after": "Could you convert the striped long sleeve shirt shown in the image into a sleeveless top?",
+              "reason": "Restore explicit source-image binding."
+            }
+          ],
+          "notes": "Checked striped long-sleeve shirt from the image becoming sleeveless."
+        },
+        "06531": {
+          "query_id": "06531",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve sleeveless tank, same navy/white horizontal stripes and crewneck, and binding to the pictured shirt."
+        },
+        "06532": {
+          "query_id": "06532",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve the pictured crewneck Breton-style shirt, sleeveless change, navy/white stripes and casual fit."
+        },
+        "06923": {
+          "query_id": "06923",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve removal of the HBO documentary sticker; no color, shape or source location is inferred."
+        },
+        "06924": {
+          "query_id": "06924",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve removal of the HBO documentary sticker from the cover."
+        },
+        "06925": {
+          "query_id": "06925",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain the red HBO documentary badge and removal from the cover."
+        },
+        "06926": {
+          "query_id": "06926",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain the circular HBO documentary sticker on the book cover and leave every other element unchanged."
+        },
+        "06927": {
+          "query_id": "06927",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Eliminate the red circular HBO documentary label located at the bottom-left corner of the book jacket, but retain all other text.",
+              "after": "Eliminate the red circular HBO documentary label in the lower-left area of the book jacket, retaining all other text.",
+              "reason": "Do not narrow the lower-left area to an exact corner."
+            }
+          ],
+          "notes": "Checked red circular HBO documentary label, lower-left jacket location, and preservation of all other text."
+        },
+        "06928": {
+          "query_id": "06928",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "The red circular HBO documentary sticker on the book cover should be fully removed, ensuring the rest of the design remains unchanged.",
+              "after": "The red circular HBO documentary sticker on the book cover should be fully removed, ensuring the rest of the layout remains unchanged.",
+              "reason": "Retain layout instead of broadening the preserved scope to all design."
+            }
+          ],
+          "notes": "Checked complete red circular sticker removal and preservation of the remainder of the book-cover layout."
+        },
+        "07535": {
+          "query_id": "07535",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve removal of the gold necklace; no garment or image content inferred."
+        },
+        "07536": {
+          "query_id": "07536",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve removal of the gold necklace; no additional attributes inferred."
+        },
+        "07537": {
+          "query_id": "07537",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain photo/picture binding and remove the gold necklace from her so she is not wearing it."
+        },
+        "07538": {
+          "query_id": "07538",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain removal of the chunky gold necklace from the neckline in the photo."
+        },
+        "07539": {
+          "query_id": "07539",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Display the identical strapless light blue satin dress with a bare neckline, ensuring no gold necklace is present.",
+              "after": "Display the same strapless light blue satin dress look with a bare neckline and no gold necklace.",
+              "reason": "Preserve the same complete dress look rather than only an identical dress."
+            }
+          ],
+          "notes": "Checked the same strapless light-blue satin dress look, a bare neckline and no gold necklace."
+        },
+        "07540": {
+          "query_id": "07540",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Keep the model wearing the strapless blue satin dress but remove the gold necklace.",
+              "after": "In a version of the provided image, keep the model's strapless blue satin dress but remove the gold necklace.",
+              "reason": "Restore explicit provided-image binding."
+            },
+            {
+              "view_index": 2,
+              "before": "The model should wear the strapless blue satin dress without the gold necklace.",
+              "after": "Produce a version of the provided image with the model still wearing the strapless blue satin dress, without the gold necklace.",
+              "reason": "Restore provided-image version and retention of the stated dress."
+            }
+          ],
+          "notes": "Checked a version of the provided image, model retaining the strapless blue satin dress, and necklace removal."
+        },
+        "07601": {
+          "query_id": "07601",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve exaggeration of winged eyeliner by elongating and thickening it."
+        },
+        "07602": {
+          "query_id": "07602",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "the eyeliner in the photo should be longer and thicker",
+              "after": "The winged eyeliner in the photo should be longer and thicker.",
+              "reason": "Retain winged rather than broadening the edit to unspecified eyeliner."
+            }
+          ],
+          "notes": "Checked winged eyeliner in the photo made longer and thicker."
+        },
+        "07603": {
+          "query_id": "07603",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain picture/image binding, eyeliner wings, elongation and increased thickness."
+        },
+        "07604": {
+          "query_id": "07604",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain the model, exaggerated winged liner, extended wings and increased thickness; width/thickness is ordinary eyeliner usage."
+        },
+        "07605": {
+          "query_id": "07605",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Extend the winged eyeliner outward and increase its thickness to enhance the eye makeup.",
+              "after": "Enhance the eye makeup from the photo by extending the winged eyeliner outward and making it thicker.",
+              "reason": "Restore explicit photo binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Increase the thickness of the winged eyeliner and extend it outward to improve the eye makeup.",
+              "after": "Increase the thickness of the winged eyeliner and extend it outward to enhance the eye makeup from the photo.",
+              "reason": "Restore explicit photo binding while retaining both changes."
+            }
+          ],
+          "notes": "Checked eye makeup from the photo, outward wing extension and increased eyeliner thickness."
+        },
+        "07606": {
+          "query_id": "07606",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "I desire a bold cat eye inspired by the image, with the winged eyeliner extended significantly further and made visibly thicker.",
+              "after": "I desire a dramatic cat eye based on the image, with the winged eyeliner extended much farther outward and made noticeably thicker.",
+              "reason": "Retain the explicit outward direction and based-on image relation."
+            },
+            {
+              "view_index": 2,
+              "before": "I would like a striking cat eye resembling the image, featuring winged eyeliner pushed out considerably more and appearing notably thicker.",
+              "after": "I would like a striking cat eye based on the image, featuring winged eyeliner pushed out considerably farther and made notably thicker.",
+              "reason": "Do not strengthen based-on inspiration into resembling the image."
+            }
+          ],
+          "notes": "Checked dramatic cat eye based on the image, much farther outward wings and noticeably thicker liner."
+        },
+        "07853": {
+          "query_id": "07853",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve removing dark spots from the piglet; no new skin-color target inferred."
+        },
+        "07854": {
+          "query_id": "07854",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve a piglet without dark spots; no new color or texture target inferred."
+        },
+        "07855": {
+          "query_id": "07855",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "The piglet should be entirely pink with no spots visible.",
+              "after": "The piglet in the picture should be solid pink with no spots.",
+              "reason": "Restore picture binding and retain the stated solid-pink/no-spots target."
+            }
+          ],
+          "notes": "Checked pictured piglet, solid/uniform pink, and absence of spots."
+        },
+        "07856": {
+          "query_id": "07856",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Can you modify the piglet in the picture to eliminate its dark spots?",
+              "after": "Can you modify the piglet in the picture to eliminate its dark patches?",
+              "reason": "Retain patches instead of narrowing their shape to spots."
+            },
+            {
+              "view_index": 2,
+              "before": "Could you adjust the piglet in the image to take away its dark markings?",
+              "after": "Could you adjust the piglet in the image to take away its dark patches?",
+              "reason": "Retain the specified dark patches rather than broader markings."
+            }
+          ],
+          "notes": "Checked photo-bound piglet and removal specifically of dark patches."
+        },
+        "07857": {
+          "query_id": "07857",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Eliminate the black markings to give the piglet a smooth, consistent light pink coat.",
+              "after": "Eliminate the black markings so the piglet in the image has a clean, uniform light pink coat.",
+              "reason": "Restore image binding and avoid adding a smooth-texture requirement."
+            },
+            {
+              "view_index": 2,
+              "before": "Take out the black markings to ensure the piglet has a neat, even light pink coat.",
+              "after": "Take out the black markings so the piglet in the image has a clean, even light pink coat.",
+              "reason": "Restore explicit image binding and the clean uniform coat target."
+            }
+          ],
+          "notes": "Checked image-bound piglet, removal of black markings, and clean uniform light-pink coat."
+        },
+        "07858": {
+          "query_id": "07858",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please remove all dark patches from the piglet and ensure it has a smooth, consistent pale pink skin.",
+              "after": "Please remove all dark patches from the piglet shown, leaving a spot-free version with smooth, consistent pale pink skin.",
+              "reason": "Restore shown binding and explicit spot-free target."
+            },
+            {
+              "view_index": 2,
+              "before": "Eliminate all dark spots on the piglet and maintain a smooth, uniform pale pink skin.",
+              "after": "Transform the piglet shown into a spot-free version by eliminating all dark patches and leaving smooth, uniform pale pink skin.",
+              "reason": "Restore shown binding and spot-free target, retaining leaving rather than assuming an existing skin state."
+            }
+          ],
+          "notes": "Checked piglet-shown binding, spot-free version, elimination of all dark patches and smooth consistent pale-pink skin."
+        }
+      }
+    },
+    "5": {
+      "source_generation_sha256": "ca3c19aa1acdd6b0dae863165b8a9f9a5562378f4433b34dae9c07e678e2e6cb",
+      "decisions": {
+        "00734": {
+          "query_id": "00734",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Create a scene indoors with decorative elements.",
+              "after": "Create a decorated indoor scene for this vibe.",
+              "reason": "Restore this-vibe reference binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Establish an indoor setting with a decorative theme.",
+              "after": "Establish a decorated indoor setting suited to this vibe.",
+              "reason": "Restore the source vibe relation rather than a generic decorative theme."
+            }
+          ],
+          "notes": "Checked a decorated indoor scene tied to this vibe, without inferring the vibe content."
+        },
+        "00735": {
+          "query_id": "00735",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "indoor scene with the same aesthetic",
+              "after": "A decorated indoor scene with the same aesthetic.",
+              "reason": "Restore the decorated requirement."
+            },
+            {
+              "view_index": 2,
+              "before": "same indoor scene with the same aesthetic",
+              "after": "An indoor decorated scene sharing the same aesthetic.",
+              "reason": "Do not add same-scene identity; retain decorated and same aesthetic."
+            }
+          ],
+          "notes": "Checked decorated indoor scene and same-aesthetic relation, without adding same-scene identity."
+        },
+        "00736": {
+          "query_id": "00736",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Find indoor decor that aligns with the dress's atmosphere.",
+              "after": "Show me indoor decor that matches this dress's atmosphere.",
+              "reason": "Restore this-dress binding and the stated matching relation."
+            },
+            {
+              "view_index": 2,
+              "before": "Look for interior decoration that complements the dress's mood.",
+              "after": "Show me interior decoration matching the vibe of this dress.",
+              "reason": "Preserve matching this dress rather than general complementarity."
+            }
+          ],
+          "notes": "Checked showing indoor decor that matches this dress vibe, not only complementary decor."
+        },
+        "00737": {
+          "query_id": "00737",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "What type of interior decor would complement this atmosphere?",
+              "after": "What type of decorated indoor setting would suit this exact atmosphere?",
+              "reason": "Retain decorated indoor setting and this-exact-vibe relation."
+            },
+            {
+              "view_index": 2,
+              "before": "Could you suggest a suitable indoor environment to match this mood?",
+              "after": "Could you suggest a decorated indoor environment that suits this exact vibe?",
+              "reason": "Restore decorated and exact-vibe constraints."
+            }
+          ],
+          "notes": "Checked decorated indoor setting suited to this exact vibe."
+        },
+        "00738": {
+          "query_id": "00738",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "A scene indoors that aligns with the atmosphere of this image.",
+              "after": "A decorated indoor scene that matches the vibe of this image.",
+              "reason": "Restore decorated and explicit matching relation."
+            },
+            {
+              "view_index": 2,
+              "before": "An interior setting that captures the essence of the photo.",
+              "after": "An indoor decorated setting matching the mood of this photo.",
+              "reason": "Retain decorated and vibe matching rather than a generic essence."
+            }
+          ],
+          "notes": "Checked decorated indoor scene matching the vibe of this photo."
+        },
+        "00739": {
+          "query_id": "00739",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "I want an indoor setting that complements the image's atmosphere and color palette while maintaining its motif's aesthetic.",
+              "after": "I want an indoor decorative scene that complements the image's atmosphere and color palette while maintaining its motif aesthetic.",
+              "reason": "Retain the decorative-scene target and source motif-aesthetic phrasing."
+            },
+            {
+              "view_index": 2,
+              "before": "I need an indoor decor that aligns with the image's tone and color scheme while keeping its motif's style intact.",
+              "after": "I need an indoor decorative scene that harmonizes with the image's mood and colors while preserving its motif aesthetic.",
+              "reason": "Retain a complete decorative scene rather than unspecified decor."
+            }
+          ],
+          "notes": "Checked indoor decorative scene harmonizing with image mood/colors and preservation of its motif aesthetic."
+        },
+        "00974": {
+          "query_id": "00974",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Enhance the view with a moonlit ambiance.",
+              "after": "Make this view lit by moonlight.",
+              "reason": "Restore this-view binding and the moonlit target."
+            }
+          ],
+          "notes": "Checked this view made moonlit without merely invoking a general ambiance."
+        },
+        "00975": {
+          "query_id": "00975",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "View illuminated by moonlight",
+              "after": "This view illuminated by moonlight.",
+              "reason": "Restore this-view binding."
+            }
+          ],
+          "notes": "Checked a moonlit version of this specific view."
+        },
+        "00976": {
+          "query_id": "00976",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Transform this setting into a scene illuminated by moonlight.",
+              "after": "Transform this scene into a moonlit night.",
+              "reason": "Restore the explicit night target."
+            },
+            {
+              "view_index": 2,
+              "before": "Alter this environment to depict a night under the moon.",
+              "after": "Alter this scene to depict a night illuminated by moonlight.",
+              "reason": "Preserve moonlit rather than merely being under a moon."
+            }
+          ],
+          "notes": "Checked this scene changed to a moonlit night, retaining both night and moon illumination."
+        },
+        "00977": {
+          "query_id": "00977",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Can you transform this scene into a moonlit nighttime setting?",
+              "after": "Can you transform this same scene into a moonlit nighttime setting?",
+              "reason": "Restore explicit same-scene identity."
+            },
+            {
+              "view_index": 2,
+              "before": "Would it be possible to convert this scene into a moonlit nighttime environment?",
+              "after": "Would it be possible to convert this same scene into a moonlit nighttime environment?",
+              "reason": "Restore explicit same-scene identity."
+            }
+          ],
+          "notes": "Checked this same scene retained as a moonlit nighttime scene."
+        },
+        "00978": {
+          "query_id": "00978",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Display the exact arrangement, but under moonlight at night.",
+              "after": "Display the identical composition under moonlight at night.",
+              "reason": "Retain identical composition rather than only arrangement."
+            },
+            {
+              "view_index": 2,
+              "before": "Reproduce the same scene, but lit by the moon during nighttime.",
+              "after": "Show the same composition, illuminated by moonlight during nighttime.",
+              "reason": "Retain composition identity rather than only a same scene."
+            }
+          ],
+          "notes": "Checked identical composition at night illuminated by moonlight; composition is not reduced to arrangement or scene identity."
+        },
+        "00979": {
+          "query_id": "00979",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please transform this composition into a moonlit nocturne, maintaining the original arrangement and shapes but altering the lighting.",
+              "after": "Please render this exact composition as a moonlit nocturne, maintaining the original layout and forms and changing only the lighting.",
+              "reason": "Restore exact composition and only-lighting scope."
+            },
+            {
+              "view_index": 2,
+              "before": "Render this scene as a moonlit nocturne, keeping the same composition and forms but adjusting the lighting.",
+              "after": "Render this exact composition as a moonlit nocturne, keeping the original layout and forms while adjusting only the lighting.",
+              "reason": "Restore original layout, exact composition and lighting-only change."
+            }
+          ],
+          "notes": "Checked this exact composition, original layout/forms, moonlit nocturne and lighting-only edit."
+        },
+        "01098": {
+          "query_id": "01098",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Style it for a high-end presentation.",
+              "after": "Style this for a high-end presentation.",
+              "reason": "Retain the source this binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Enhance its style for an upscale look.",
+              "after": "Give this an upscale presentation.",
+              "reason": "Retain the broad this referent and presentation target."
+            }
+          ],
+          "notes": "Checked the generic this referent and upscale presentation, without inferring dish or object type."
+        },
+        "01099": {
+          "query_id": "01099",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "this dish in the image, refined presentation",
+              "after": "This dish from the image, with refined plating.",
+              "reason": "Retain plating rather than only a general refined presentation."
+            }
+          ],
+          "notes": "Checked image-bound dish and upscale plating specifically."
+        },
+        "01100": {
+          "query_id": "01100",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Enhance the presentation of this grilled salmon on the plate.",
+              "after": "Make the presentation of this grilled salmon look fancy on the plate.",
+              "reason": "Retain fancy as the target instead of any unspecified enhancement."
+            }
+          ],
+          "notes": "Checked this grilled salmon made fancy on the plate."
+        },
+        "01101": {
+          "query_id": "01101",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "What plating techniques can be used to achieve a fine-dining presentation in the image?",
+              "after": "How would you plate the dish shown in the image to achieve a fine-dining presentation?",
+              "reason": "Restore the dish as the plating target."
+            },
+            {
+              "view_index": 2,
+              "before": "Can you suggest a plating method that would enhance the visual appeal of the dish in the image?",
+              "after": "Can you suggest how to plate the dish in the image for a fine-dining look?",
+              "reason": "Retain fine-dining rather than unrestricted visual appeal."
+            }
+          ],
+          "notes": "Checked plating the image-bound dish for a fine-dining look."
+        },
+        "01102": {
+          "query_id": "01102",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Enhance the dish with a refined, restaurant-quality presentation and a delicate garnish.",
+              "after": "Replate the dish with a refined, restaurant-style presentation and a delicate garnish.",
+              "reason": "Preserve re-plating and restaurant style rather than a restaurant-quality judgment."
+            },
+            {
+              "view_index": 2,
+              "before": "Serve the dish with a refined, restaurant-style presentation and a subtle garnish.",
+              "after": "Give the dish new plating with refined, restaurant-style presentation and a subtle garnish.",
+              "reason": "Retain re-plating rather than only serving the dish."
+            }
+          ],
+          "notes": "Checked re-plating operation, refined restaurant-style presentation and subtle garnish."
+        },
+        "01103": {
+          "query_id": "01103",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please suggest refined presentation ideas for this dish, focusing on sophisticated arrangement, neat lines, and minimal garnishing.",
+              "after": "Please suggest refined presentation ideas for this dish, focusing on sophisticated arrangement, clean lines, and restrained garnishing.",
+              "reason": "Keep restrained garnishing rather than stronger minimum-garnish language."
+            },
+            {
+              "view_index": 2,
+              "before": "Could you offer high-end presentation suggestions for this dish, emphasizing graceful layout, tidy lines, and restrained decoration?",
+              "after": "Could you offer high-end presentation suggestions for this dish, emphasizing graceful arrangement, clean lines, and restrained garnishing?",
+              "reason": "Do not broaden garnishing to all decoration."
+            }
+          ],
+          "notes": "Checked this dish, upscale ideas, elegant arrangement, clean lines and restrained food garnishing."
+        },
+        "01134": {
+          "query_id": "01134",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Upgrade the chair to tan leather upholstery.",
+              "after": "Give this chair tan leather upholstery.",
+              "reason": "Restore this-chair binding."
+            },
+            {
+              "view_index": 2,
+              "before": "The chair should be covered in tan leather.",
+              "after": "Upholster this chair in tan leather.",
+              "reason": "Keep upholstery scope instead of covering the entire chair."
+            }
+          ],
+          "notes": "Checked this chair and tan-leather upholstery without requiring complete chair coverage."
+        },
+        "01135": {
+          "query_id": "01135",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "the chair made of tan leather",
+              "after": "This chair in tan leather.",
+              "reason": "Retain the source in-tan-leather relation rather than claiming the chair is made entirely of leather."
+            },
+            {
+              "view_index": 2,
+              "before": "the tan leather chair",
+              "after": "In tan leather, this chair.",
+              "reason": "Restore this-chair binding and preserve the ambiguous source relation."
+            }
+          ],
+          "notes": "Preserved ambiguous this chair in tan leather fragment without inferring material extent from neighboring inputs."
+        },
+        "01136": {
+          "query_id": "01136",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Replace the chair's upholstery with tan leather.",
+              "after": "Replace this chair's fabric with tan leather.",
+              "reason": "Restore this-chair binding and fabric replacement."
+            },
+            {
+              "view_index": 2,
+              "before": "Alter the chair's covering to tan leather.",
+              "after": "Change the fabric of this chair to tan leather.",
+              "reason": "Restore this-chair binding and the specific fabric operation."
+            }
+          ],
+          "notes": "Checked swapping this chair fabric to tan leather, without changing reference binding."
+        },
+        "01137": {
+          "query_id": "01137",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Could we consider reupholstering this chair with tan leather?",
+              "after": "Could you reupholster this chair with tan leather?",
+              "reason": "Preserve the requested reupholstering task rather than only considering it."
+            }
+          ],
+          "notes": "Checked reupholstering this chair in tan leather as a request rather than only considering the idea."
+        },
+        "01138": {
+          "query_id": "01138",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "The chair should be reupholstered in tan leather, keeping all other elements as they are.",
+              "after": "This same chair should be reupholstered in tan leather, keeping all other elements as they are.",
+              "reason": "Restore explicit this-same-chair binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Reupholster the chair in tan leather, ensuring no other aspects are altered.",
+              "after": "Reupholster this same chair in tan leather, ensuring no other aspects are altered.",
+              "reason": "Restore explicit this-same-chair binding."
+            }
+          ],
+          "notes": "Checked this same chair reupholstered in tan leather and all other elements unchanged."
+        },
+        "01139": {
+          "query_id": "01139",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain this chair, tan-leather upholstery change and all remaining parts unchanged, which preserves the only-upholstery scope without literal only."
+        },
+        "01164": {
+          "query_id": "01164",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve the generic this referent and changing its fabric to corduroy; item does not infer a subtype."
+        },
+        "01165": {
+          "query_id": "01165",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "the shirt has a corduroy texture",
+              "after": "This shirt, in corduroy.",
+              "reason": "Restore this-shirt binding and retain material wording rather than texture only."
+            }
+          ],
+          "notes": "Checked this shirt in corduroy, not a corduroy texture alone."
+        },
+        "01166": {
+          "query_id": "01166",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve this garment and conversion into corduroy; no subtype or additional properties inferred."
+        },
+        "01167": {
+          "query_id": "01167",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Could we switch the shirt's material to corduroy?",
+              "after": "Could we switch this shirt's material to corduroy?",
+              "reason": "Restore this-shirt binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Would it be possible to alter the shirt's fabric to corduroy?",
+              "after": "Would it be possible to alter this shirt's fabric to corduroy?",
+              "reason": "Restore this-shirt binding."
+            }
+          ],
+          "notes": "Checked this shirt fabric/material changed to corduroy."
+        },
+        "01168": {
+          "query_id": "01168",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Maintaining the same outline and color scheme as the image, made entirely of corduroy.",
+              "after": "Maintaining the same silhouette and color palette as the image, constructed in corduroy.",
+              "reason": "Remove entirely, which strengthens material extent beyond the source."
+            }
+          ],
+          "notes": "Checked same image silhouette and palette with corduroy construction, without an all-parts material condition."
+        },
+        "01169": {
+          "query_id": "01169",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please create a corduroy version of this shirt, maintaining the same color and shape as the original.",
+              "after": "Please create a corduroy version of this exact shirt, preserving the original color and overall silhouette.",
+              "reason": "Restore exact-shirt identity and overall silhouette."
+            },
+            {
+              "view_index": 2,
+              "before": "Render this shirt in corduroy fabric, ensuring it retains the identical color and silhouette.",
+              "after": "Render this exact shirt in corduroy fabric, ensuring it retains the original color and overall silhouette.",
+              "reason": "Restore exact-shirt identity and original overall silhouette."
+            }
+          ],
+          "notes": "Checked this exact shirt rendered in corduroy while original color and overall silhouette remain."
+        },
+        "01314": {
+          "query_id": "01314",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Modify it to be nude.",
+              "after": "Make this naked.",
+              "reason": "Retain the ambiguous source descriptor naked and this binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Transform it into a state of undress.",
+              "after": "Change this so it is naked.",
+              "reason": "Do not resolve the generic naked target into a state of undress."
+            }
+          ],
+          "notes": "Preserved the generic this and ambiguous naked target without inferring cake, person, nudity or undressing."
+        },
+        "01315": {
+          "query_id": "01315",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "the cake needs to be finished with a naked look",
+              "after": "This cake needs a naked finish.",
+              "reason": "Restore this-cake binding and finish terminology."
+            }
+          ],
+          "notes": "Checked this cake and the naked-finish description, without interpreting frosting extent."
+        },
+        "01316": {
+          "query_id": "01316",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain this cake and the literal naked-cake target; no frosting interpretation added."
+        },
+        "01317": {
+          "query_id": "01317",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "What would it appear like if it were a cake without any frosting?",
+              "after": "What would this look like as a naked cake?",
+              "reason": "Do not replace naked cake with an absence of any frosting."
+            },
+            {
+              "view_index": 2,
+              "before": "Can you describe how it would look if it were a bare cake?",
+              "after": "How would this appear as a naked cake?",
+              "reason": "Retain naked-cake terminology and this reference instead of a broader bare cake."
+            }
+          ],
+          "notes": "Preserved this referent and naked-cake category without deciding that naked means entirely unfrosted."
+        },
+        "01318": {
+          "query_id": "01318",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Display a cake featuring the outline of the image with minimal frosting.",
+              "after": "Display a cake with the silhouette of the image and a naked, barely frosted appearance.",
+              "reason": "Retain naked and barely-frosted appearance."
+            },
+            {
+              "view_index": 2,
+              "before": "Create a cake with the shape of the image, using just enough frosting to cover it.",
+              "after": "Show a cake matching the image's silhouette, with a naked look and barely any frosting.",
+              "reason": "Do not turn barely frosted into enough frosting to cover the cake."
+            }
+          ],
+          "notes": "Checked image silhouette and the expressly naked, barely-frosted cake look."
+        },
+        "01319": {
+          "query_id": "01319",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain the pictured cake, naked-cake design and preserved silhouette; outline/shape are ordinary silhouette paraphrases here."
+        },
+        "01338": {
+          "query_id": "01338",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Transform the dress into a burgundy shade.",
+              "after": "Transform this dress to a burgundy shade.",
+              "reason": "Restore this-dress binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Alter the dress to have a burgundy color.",
+              "after": "Alter this dress to have a burgundy color.",
+              "reason": "Restore this-dress binding."
+            }
+          ],
+          "notes": "Checked this dress changed to burgundy, without altering reference binding."
+        },
+        "01339": {
+          "query_id": "01339",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "The dress in burgundy color",
+              "after": "This dress in a burgundy color.",
+              "reason": "Restore this-dress binding."
+            }
+          ],
+          "notes": "Checked this dress and the burgundy color fragment."
+        },
+        "01340": {
+          "query_id": "01340",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Could you alter the dress so it becomes burgundy?",
+              "after": "Could you alter this dress so it becomes burgundy?",
+              "reason": "Restore this-dress binding."
+            }
+          ],
+          "notes": "Checked the request to make this dress burgundy."
+        },
+        "01341": {
+          "query_id": "01341",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Could you change the dress to burgundy?",
+              "after": "Could you change this dress to burgundy?",
+              "reason": "Restore this-dress binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Would it be possible to dye the dress burgundy?",
+              "after": "Would it be possible to make this dress burgundy?",
+              "reason": "Do not introduce a dyeing operation absent from the source."
+            }
+          ],
+          "notes": "Checked this dress becoming burgundy without specifying physical dyeing."
+        },
+        "01342": {
+          "query_id": "01342",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve the identical dress unchanged apart from its burgundy color."
+        },
+        "01343": {
+          "query_id": "01343",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain an identical/copy dress with burgundy color and preserved fit, fabric and details; the second explicitly retains color-only scope."
+        },
+        "01462": {
+          "query_id": "01462",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve this jacket and comparative darkening and increased formality."
+        },
+        "01463": {
+          "query_id": "01463",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "dark formal denim jacket with a sleek design",
+              "after": "A dark formal jacket in denim.",
+              "reason": "Remove the added sleek-design condition."
+            },
+            {
+              "view_index": 2,
+              "before": "a dark formal denim jacket that exudes sophistication",
+              "after": "A denim jacket that is dark and formal.",
+              "reason": "Do not add a sophistication quality beyond the stated formal description."
+            }
+          ],
+          "notes": "Checked dark formal denim jacket without introducing sleek design or a separate sophistication target."
+        },
+        "01464": {
+          "query_id": "01464",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Enhance the darkness and sophistication of this piece.",
+              "after": "Make this piece darker and more dressy.",
+              "reason": "Retain the explicit dressier target."
+            },
+            {
+              "view_index": 2,
+              "before": "Alter this item to be darker and more elegant.",
+              "after": "Alter this piece to be darker and dressier.",
+              "reason": "Retain dressier rather than only more elegant."
+            }
+          ],
+          "notes": "Checked this generic piece made darker and dressier without resolving dressiness to sophistication or elegance alone."
+        },
+        "01465": {
+          "query_id": "01465",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Could you darken and formalize the jacket?",
+              "after": "Could you darken and formalize this jacket?",
+              "reason": "Restore this-jacket binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Please adjust the jacket to be darker and more formal.",
+              "after": "Please adjust this jacket to be darker and more formal.",
+              "reason": "Restore this-jacket binding."
+            }
+          ],
+          "notes": "Checked this jacket, darker color and increased formality."
+        },
+        "01466": {
+          "query_id": "01466",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "A darker shade of this outerwear with a more formal appearance.",
+              "after": "A deeper-color version of this outerwear piece with a more dressy appearance.",
+              "reason": "Do not resolve deeper-color into darker shade."
+            },
+            {
+              "view_index": 2,
+              "before": "This outerwear in a richer hue with a more elegant vibe.",
+              "after": "This outerwear piece in a deeper-color version with a dressier feel.",
+              "reason": "Preserve the ambiguous deeper-color and dressier target rather than richer hue and elegance."
+            }
+          ],
+          "notes": "Preserved deeper-color wording without deciding darkness versus richness, and kept a dressier feel."
+        },
+        "01467": {
+          "query_id": "01467",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve pictured-jacket binding, dark-wash target, cleaner appearance and greater formality."
+        },
+        "01837": {
+          "query_id": "01837",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Adjust the color palette to include more cool tones.",
+              "after": "Shift the colors toward cooler shades.",
+              "reason": "Retain the cooler-shift target rather than only including additional cool tones."
+            },
+            {
+              "view_index": 2,
+              "before": "Modify the color scheme to incorporate cooler hues.",
+              "after": "Modify the colors to cooler hues.",
+              "reason": "Preserve conversion toward cooler colors rather than merely incorporating some cooler hues."
+            }
+          ],
+          "notes": "Checked shifting the colors cooler, rather than merely adding some cool tones."
+        },
+        "01838": {
+          "query_id": "01838",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "alter the color scheme of the image to include more cool hues.",
+              "after": "Alter the color palette of the image toward cooler tones.",
+              "reason": "Retain the palette shift rather than only including more cool hues."
+            }
+          ],
+          "notes": "Checked the image color palette shifted toward cooler tones."
+        },
+        "01839": {
+          "query_id": "01839",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "I would like to reduce the intensity of the colors in this painting.",
+              "after": "Cool down the colors in this painting.",
+              "reason": "Do not resolve cooled-down colors into reduced intensity."
+            },
+            {
+              "view_index": 2,
+              "before": "Could you make the colors in this painting appear more subdued?",
+              "after": "I want this painting's colors cooled down.",
+              "reason": "Do not replace cooling with a subdued-color target."
+            }
+          ],
+          "notes": "Preserved cooled-down wording without resolving color temperature versus intensity or saturation."
+        },
+        "01840": {
+          "query_id": "01840",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Could you adjust the artwork's color scheme to include more cool tones?",
+              "after": "Could you shift this artwork's palette to cooler shades?",
+              "reason": "Restore this-artwork binding and the palette shift."
+            },
+            {
+              "view_index": 2,
+              "before": "Would it be possible to modify the artwork's color palette to feature cooler hues?",
+              "after": "Would it be possible to modify this artwork's color palette to feature cooler hues?",
+              "reason": "Restore this-artwork binding."
+            }
+          ],
+          "notes": "Checked this artwork palette shifted to cooler shades."
+        },
+        "01841": {
+          "query_id": "01841",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve the scene and existing style while making the palette cooler."
+        },
+        "01842": {
+          "query_id": "01842",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Please modify the color scheme to cooler hues, preserving the image's layout and atmosphere.",
+              "after": "Please modify the color palette of the image to cooler hues, preserving its composition and mood.",
+              "reason": "Do not narrow composition into layout or change the explicit mood term."
+            }
+          ],
+          "notes": "Checked image palette made cooler while retaining composition and mood."
+        },
+        "02124": {
+          "query_id": "02124",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve designing an outfit/look inspired by the generic this referent; no source object is inferred."
+        },
+        "02125": {
+          "query_id": "02125",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Outfit inspired by sofa design",
+              "after": "An outfit inspired by a sofa.",
+              "reason": "Preserve broad sofa inspiration rather than only sofa design."
+            },
+            {
+              "view_index": 2,
+              "before": "Sofa-like outfit",
+              "after": "A sofa-inspired ensemble.",
+              "reason": "Do not strengthen inspiration into a sofa-like outfit."
+            }
+          ],
+          "notes": "Preserved broad sofa inspiration without requiring a sofa-like appearance or selecting a design dimension."
+        },
+        "02126": {
+          "query_id": "02126",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Style the sofa to achieve this look.",
+              "after": "Style a look drawing on this sofa.",
+              "reason": "Correct reversed source/target: style the look, not the sofa."
+            }
+          ],
+          "notes": "Checked a look based on this sofa, not a sofa styled to match a look."
+        },
+        "02127": {
+          "query_id": "02127",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "What clothing would complement the atmosphere of this sofa?",
+              "after": "What outfit would match the atmosphere of this sofa?",
+              "reason": "Retain an outfit and matching relation instead of unspecified complementary clothing."
+            },
+            {
+              "view_index": 2,
+              "before": "Which attire would suit the mood of this sofa?",
+              "after": "Which outfit would suit the mood of this sofa?",
+              "reason": "Retain the outfit target rather than unspecified attire."
+            }
+          ],
+          "notes": "Checked an outfit matching the vibe/mood of this sofa."
+        },
+        "02128": {
+          "query_id": "02128",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Create an outfit that mirrors the style of this sofa.",
+              "after": "Create a head-to-toe look echoing the aesthetic of this sofa.",
+              "reason": "Restore head-to-toe scope and avoid strengthening echoes into mirrors."
+            },
+            {
+              "view_index": 2,
+              "before": "Design a complete ensemble inspired by the aesthetic of this sofa.",
+              "after": "Design a head-to-toe ensemble that reflects this sofa's aesthetic.",
+              "reason": "Retain explicit head-to-toe scope."
+            }
+          ],
+          "notes": "Checked complete head-to-toe look echoing this sofa aesthetic, without requiring exact mirroring."
+        },
+        "02129": {
+          "query_id": "02129",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please suggest an ensemble that mirrors the color scheme and fabric choices seen in the reference image.",
+              "after": "Please suggest a coordinated outfit with a color palette and textures drawn directly from this reference image.",
+              "reason": "Do not infer fabric choices or replace direct inspiration with exact mirroring; retain coordination."
+            },
+            {
+              "view_index": 2,
+              "before": "Could you recommend an outfit that reflects the color palette and texture details from the reference image?",
+              "after": "Could you propose a coordinated ensemble whose color palette and textures are directly inspired by this reference image?",
+              "reason": "Restore coordinated, directly inspired and this-reference-image constraints."
+            }
+          ],
+          "notes": "Checked coordinated outfit, directly inspired color palette and textures, and this-reference-image binding."
+        },
+        "02566": {
+          "query_id": "02566",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve matte lip color/finish; matte texture is ordinary finish language here without an added tactile property."
+        },
+        "02567": {
+          "query_id": "02567",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Maintain the matte finish on the lips, using the identical shade.",
+              "after": "Lips with a matte finish, keeping the same color.",
+              "reason": "Do not assume the matte finish already exists and must merely be maintained."
+            }
+          ],
+          "notes": "Checked matte lips and retained same color, without assuming an existing matte finish."
+        },
+        "02568": {
+          "query_id": "02568",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain this lip shade, matte finish and absence of shine; completely expresses the same no-shine condition."
+        },
+        "02569": {
+          "query_id": "02569",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain the existing color while changing the lips to a matte finish."
+        },
+        "02570": {
+          "query_id": "02570",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Preserve the current hue of my lip color and modify the finish to matte.",
+              "after": "Keep my lip color identical while changing the finish to matte.",
+              "reason": "Retain identical full color rather than only the current hue."
+            }
+          ],
+          "notes": "Checked my lip color kept identical and finish switched to matte."
+        },
+        "02571": {
+          "query_id": "02571",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain true/fully matte finish and unchanged existing color; no extra cosmetic attributes inferred."
+        },
+        "02572": {
+          "query_id": "02572",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Return this to its original state.",
+              "after": "Make this look restored.",
+              "reason": "Preserve appearance-only target rather than an actual original-state requirement."
+            }
+          ],
+          "notes": "Checked only restored appearance of the generic this referent, without requiring a physical return to an original state."
+        },
+        "02573": {
+          "query_id": "02573",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "restore the car",
+              "after": "Restore this car.",
+              "reason": "Restore this-car binding."
+            },
+            {
+              "view_index": 2,
+              "before": "return the car to its original condition",
+              "after": "Restore this car's condition.",
+              "reason": "Retain this-car binding and a broad restoration target rather than an unspecified original condition."
+            }
+          ],
+          "notes": "Checked restoration of this car with explicit reference binding."
+        },
+        "02574": {
+          "query_id": "02574",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Enhance the vehicle's appearance to reflect a complete restoration.",
+              "after": "Enhance this vehicle's appearance to reflect a full restoration.",
+              "reason": "Restore this-vehicle binding."
+            },
+            {
+              "view_index": 2,
+              "before": "Bring the vehicle back to its pristine condition.",
+              "after": "Make this vehicle appear fully restored.",
+              "reason": "Preserve appearance rather than requiring a physical pristine state."
+            }
+          ],
+          "notes": "Checked this vehicle made to look fully restored, without requiring pristine physical condition."
+        },
+        "02575": {
+          "query_id": "02575",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Can you display the car in its fully restored condition?",
+              "after": "Can you display this same car in fully restored condition?",
+              "reason": "Restore this-same-car identity."
+            },
+            {
+              "view_index": 2,
+              "before": "Would it be possible to present the car after a complete restoration?",
+              "after": "Would it be possible to present this same car as fully restored?",
+              "reason": "Restore this-same-car identity and as-restored depiction."
+            }
+          ],
+          "notes": "Checked showing this same car as fully restored."
+        },
+        "02576": {
+          "query_id": "02576",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "The identical vehicle as shown, now in pristine showroom condition with freshly applied paint and gleaming chrome.",
+              "after": "The same vehicle from the image, in showroom condition with fresh paint and polished chrome.",
+              "reason": "Retain explicit image binding and polished chrome rather than only gleaming chrome."
+            },
+            {
+              "view_index": 2,
+              "before": "The exact vehicle depicted, now restored to showroom standards with new paint and polished chrome.",
+              "after": "The identical vehicle shown in the image, with fresh paint and polished chrome in showroom condition.",
+              "reason": "Do not add an actual restoration history absent from the source."
+            }
+          ],
+          "notes": "Checked same image vehicle, showroom condition, fresh paint and polished chrome without adding a restoration-history requirement."
+        },
+        "02577": {
+          "query_id": "02577",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please create a detailed representation of this exact vintage car following a complete restoration, showcasing a completely restored exterior and trim.",
+              "after": "Please create a faithful depiction of this specific vintage car following a full restoration, showing a fully refurbished exterior and trim.",
+              "reason": "Retain faithful depiction instead of adding a detailed-representation requirement."
+            },
+            {
+              "view_index": 2,
+              "before": "Please generate a precise rendering of this particular vintage car after undergoing a thorough restoration, emphasizing a fully restored exterior and trim.",
+              "after": "Please generate a faithful rendering of this particular vintage car after a full restoration, reflecting a fully refurbished exterior and trim.",
+              "reason": "Retain faithful depiction and fully refurbished exterior/trim terminology."
+            }
+          ],
+          "notes": "Checked faithful depiction of this specific vintage car after full restoration with fully refurbished exterior and trim."
+        },
+        "03064": {
+          "query_id": "03064",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Modify this product for use in the morning.",
+              "after": "Modify this product for morning.",
+              "reason": "Do not narrow the source adaptation into use-only suitability."
+            },
+            {
+              "view_index": 2,
+              "before": "Adjust this product to suit morning activities.",
+              "after": "Adjust this product for morning.",
+              "reason": "Do not introduce unspecified morning activities."
+            }
+          ],
+          "notes": "Preserved this product and broad for-morning adaptation without deciding function or particular activities."
+        },
+        "03065": {
+          "query_id": "03065",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "SPF moisturizing lotion",
+              "after": "A morning version: moisturizer with SPF.",
+              "reason": "Restore morning and retain moisturizer rather than a narrower lotion subtype."
+            }
+          ],
+          "notes": "Checked morning version and SPF moisturizer, without introducing a lotion subtype."
+        },
+        "03066": {
+          "query_id": "03066",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve the generic this referent and conversion to a daytime SPF moisturizer."
+        },
+        "03067": {
+          "query_id": "03067",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Could you suggest a morning-oriented variant of this product that includes SPF?",
+              "after": "Could you suggest a morning-friendly variant of this product, ideally with SPF?",
+              "reason": "Retain ideally/optional status of SPF."
+            }
+          ],
+          "notes": "Checked morning-friendly variant of this product, with SPF as an ideal/preference rather than a mandatory condition."
+        },
+        "03068": {
+          "query_id": "03068",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "A suitable morning product that offers broad-spectrum SPF protection.",
+              "after": "A morning-appropriate alternative to this product that offers broad-spectrum SPF protection.",
+              "reason": "Restore replacement relation and this-product binding."
+            },
+            {
+              "view_index": 2,
+              "before": "A morning product that provides broad-spectrum SPF protection.",
+              "after": "A replacement for this product, suitable for morning and providing broad-spectrum SPF protection.",
+              "reason": "Restore replacement relation and this-product binding."
+            }
+          ],
+          "notes": "Checked replacement for this product, morning appropriateness and broad-spectrum SPF protection."
+        },
+        "03069": {
+          "query_id": "03069",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Please offer a daytime alternative to this product—a moisturizer with broad-spectrum SPF suitable for morning application.",
+              "after": "Please offer a daytime alternative to this product—an anti-aging moisturizer with broad-spectrum SPF for morning use.",
+              "reason": "Restore the anti-aging constraint."
+            }
+          ],
+          "notes": "Checked daytime counterpart to this product, anti-aging moisturizer, broad-spectrum SPF and morning use."
+        },
+        "04351": {
+          "query_id": "04351",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve plural sandals and changing their color to brown."
+        },
+        "04352": {
+          "query_id": "04352",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve plural sandals and the brown target color."
+        },
+        "04353": {
+          "query_id": "04353",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve these-sandals binding and brown target color."
+        },
+        "04354": {
+          "query_id": "04354",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve changing the sandals color to brown, with no extra materials or style constraints."
+        },
+        "04355": {
+          "query_id": "04355",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "These sandals maintain their identical design, but the color has been changed to brown.",
+              "after": "These exact sandals keep their design unchanged, with only their color changed to brown.",
+              "reason": "Restore exact identity and explicit color-only scope."
+            },
+            {
+              "view_index": 2,
+              "before": "The sandals' design stays the same, yet the color has been altered to brown.",
+              "after": "Keep these exact sandals unchanged in design, changing only the color to brown.",
+              "reason": "Restore these-exact-sandals identity and color-only scope."
+            }
+          ],
+          "notes": "Checked these exact sandals, unchanged design, and color-only brown edit."
+        },
+        "04356": {
+          "query_id": "04356",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve brown recoloring with existing materials and details unchanged."
+        },
+        "06269": {
+          "query_id": "06269",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve emphasizing the texture of the pleated skirt; no unrequested close-up requirement inferred."
+        },
+        "06270": {
+          "query_id": "06270",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "a detailed view of the pleated skirt texture",
+              "after": "A close-up view of the pleated skirt texture.",
+              "reason": "Retain close-up framing."
+            }
+          ],
+          "notes": "Checked a close-up of the pleated-skirt texture, not merely a detailed view at unspecified distance."
+        },
+        "06271": {
+          "query_id": "06271",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Increase the focus on the pleated skirt to reveal its texture.",
+              "after": "Zoom closer to the pleated skirt to reveal its texture.",
+              "reason": "Retain magnification/zoom rather than an unspecified increase in focus."
+            }
+          ],
+          "notes": "Checked zooming in on the pleated skirt to show its texture."
+        },
+        "06272": {
+          "query_id": "06272",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Could you emphasize the texture of the pleated skirt in the picture?",
+              "after": "Could you emphasize the fabric texture of the pleated skirt in the picture?",
+              "reason": "Retain the explicit fabric-texture target."
+            },
+            {
+              "view_index": 2,
+              "before": "Please focus on showcasing the fabric texture of the pleated skirt depicted.",
+              "after": "Please focus on showcasing the fabric texture of the pleated skirt depicted in the image.",
+              "reason": "Retain explicit source-image binding."
+            }
+          ],
+          "notes": "Checked fabric texture specifically and the pleated skirt shown in the image."
+        },
+        "06273": {
+          "query_id": "06273",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 1,
+              "before": "Highlight the intricate pleat ridges and detailed texture of the white pleated skirt in the picture.",
+              "after": "Highlight the fine pleat ridges and material detail of the white pleated skirt in the picture.",
+              "reason": "Do not replace fine ridges by intricate ridges or narrow material detail to texture alone."
+            },
+            {
+              "view_index": 2,
+              "before": "Draw attention to the delicate pleat ridges and the material's fine details on the white pleated skirt shown.",
+              "after": "Draw attention to the fine pleat ridges and material details of the white pleated skirt from the photo.",
+              "reason": "Retain fine ridges and explicit photo binding without extra material-detail qualifiers."
+            }
+          ],
+          "notes": "Checked fine pleat ridges, broad material detail, white skirt and photo binding."
+        },
+        "06274": {
+          "query_id": "06274",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve a tight crop, attention to the pleated skirt, ridged fabric texture and depth of folds."
+        },
+        "06335": {
+          "query_id": "06335",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve the cardigan changed to solid/uniform tan and removal of animal print."
+        },
+        "06336": {
+          "query_id": "06336",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve cardigan and solid-tan target appearance; no extra pattern-removal target is inferred."
+        },
+        "06337": {
+          "query_id": "06337",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain photo/image cardigan binding and solid/uniform tan target."
+        },
+        "06338": {
+          "query_id": "06338",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views preserve animal-print removal and solid-tan cardigan target."
+        },
+        "06339": {
+          "query_id": "06339",
+          "status": "pass",
+          "edits": [],
+          "notes": "Both views retain the pictured patterned cardigan and plain/solid-tan target; plain and solid are equivalent pattern-free descriptions here."
+        },
+        "06340": {
+          "query_id": "06340",
+          "status": "corrected",
+          "edits": [
+            {
+              "view_index": 2,
+              "before": "Please offer alternatives of the same cardigan style depicted in the image, presented in a consistent tan color without any animal print.",
+              "after": "Please offer alternatives of the same cardigan style depicted in the image, presented in uniform solid tan without any animal print.",
+              "reason": "Retain solid-tan uniformity rather than only consistent tan color."
+            }
+          ],
+          "notes": "Checked options of the same image cardigan style in uniform solid tan and no animal pattern."
+        }
+      }
+    }
+  }
+}

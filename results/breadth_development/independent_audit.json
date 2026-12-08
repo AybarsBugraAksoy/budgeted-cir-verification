@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "auditor": "independent reconstruction without importing project analyzer or metric/core implementation",
+  "study": "development",
+  "input_count": 216,
+  "unique_successful_original_view_judgments": 6480,
+  "expected_journal_keys_exact": true,
+  "all_saved_rankings_reconstructed_exactly": true,
+  "public_positive_negative_sets_unchanged": true,
+  "absent_positives_retained_in_denominators": true,
+  "zero_positive_shortlists_retained": true,
+  "per_query_metric_max_absolute_error": 0,
+  "per_family_mean_and_min_validated": true,
+  "maximum_logit_to_binary_score_absolute_error": 0,
+  "baseline_and_new_inference_profiles_equal": true,
+  "batch_count_matches_physical_judgments": true,
+  "paired_bootstrap_intervals_reconstructed": true,
+  "independent_summaries": {
+    "retrieval20": {
+      "mean_ap10": 0.12939194993841158,
+      "worst_wording_ap10": 0.04369708994708995,
+      "ap10_range": 0.19862709435626102,
+      "explicit_negative_rate10": 0.16666666666666666,
+      "unjudged_rate10": 0.6814814814814815,
+      "shortlist_hit": 0.7592592592592591,
+      "shortlist_positive_recall": 0.3236259429059137,
+      "shortlist_ap10_ceiling": 0.36865997942386836
+    },
+    "original20": {
+      "mean_ap10": 0.2095353121529819,
+      "worst_wording_ap10": 0.0997661302175191,
+      "ap10_range": 0.23343088624338623,
+      "explicit_negative_rate10": 0.09953703703703706,
+      "unjudged_rate10": 0.6935185185185186,
+      "shortlist_hit": 0.7592592592592591,
+      "shortlist_positive_recall": 0.3236259429059137,
+      "shortlist_ap10_ceiling": 0.36865997942386836
+    },
+    "disagreement50": {
+      "mean_ap10": 0.21086548645521314,
+      "worst_wording_ap10": 0.10066054894179895,
+      "ap10_range": 0.23842188418577306,
+      "explicit_negative_rate10": 0.09768518518518521,
+      "unjudged_rate10": 0.6921296296296298,
+      "shortlist_hit": 0.7592592592592591,
+      "shortlist_positive_recall": 0.3236259429059137,
+      "shortlist_ap10_ceiling": 0.36865997942386836
+    },
+    "retrieval50": {
+      "mean_ap10": 0.12939194993841158,
+      "worst_wording_ap10": 0.04369708994708995,
+      "ap10_range": 0.19862709435626102,
+      "explicit_negative_rate10": 0.16666666666666666,
+      "unjudged_rate10": 0.6814814814814815,
+      "shortlist_hit": 0.898148148148148,
+      "shortlist_positive_recall": 0.5155206135103796,
+      "shortlist_ap10_ceiling": 0.5674456202233978
+    },
+    "original50": {
+      "mean_ap10": 0.24394279844139297,
+      "worst_wording_ap10": 0.12900946747011563,
+      "ap10_range": 0.2354834166176758,
+      "explicit_negative_rate10": 0.07314814814814814,
+      "unjudged_rate10": 0.6796296296296295,
+      "shortlist_hit": 0.898148148148148,
+      "shortlist_positive_recall": 0.5155206135103796,
+      "shortlist_ap10_ceiling": 0.5674456202233978
+    }
+  },
+  "independent_contrasts": {
+    "original20": {
+      "mean_ap10": {
+        "difference": 0.03440748628841111,
+        "ci95": [
+          0.008916286605305702,
+          0.06260165439418222
+        ]
+      },
+      "worst_wording_ap10": {
+        "difference": 0.029243337252596504,
+        "ci95": [
+          -0.002681285824514986,
+          0.06301537392220259
+        ]
+      }
+    },
+    "disagreement50": {
+      "mean_ap10": {
+        "difference": 0.03307731198617994,
+        "ci95": [
+          0.008459172683348037,
+          0.06003619167252809
+        ]
+      },
+      "worst_wording_ap10": {
+        "difference": 0.02834891852831667,
+        "ci95": [
+          -0.006932891803840883,
+          0.06242922361845971
+        ]
+      }
+    }
+  },
+  "independent_diagnostic_counts": {
+    "inputs_helped": 87,
+    "inputs_harmed": 58,
+    "inputs_unchanged": 71,
+    "zero_positive_top20_inputs": 52,
+    "zero_positive_top20_recovered_in_top50": 30
+  },
+  "independent_new_candidate_promotions": {
+    "new_candidates_in_final_top10": 899,
+    "new_known_positives_in_final_top10": 174,
+    "new_explicit_negatives_in_final_top10": 59,
+    "new_unjudged_in_final_top10": 666
+  },
+  "independent_decision_checks": {
+    "mean_point_gain_at_least_one_pp": true,
+    "worst_wording_point_not_lower": true,
+    "mean_nominal_ci_lower_strictly_positive": true
+  },
+  "independent_decision_met": true,
+  "analysis_summary_sha256": "5437cc84e678a43cf2ea14e88eb09968a748a72c0f844bd2ebfa2eb3be99f73e",
+  "new_score_cache_sha256": "93715b1407465b9ed2a3c174be46220c61ea2e2dc788763b648195cd23a4ae0a",
+  "journal_sha256": {
+    "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/shards/shard_0/model_scores.jsonl.judgments.jsonl": "568833a1d257a78be32b22e5e786ccfa0cc8c405ec266b8c50c69e19579e874d",
+    "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/shards/shard_1/model_scores.jsonl.judgments.jsonl": "6d11ba8fde6de96670f3f89d69f300799ada450032de20610f1dc2f1c10e9a2a",
+    "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/shards/shard_2/model_scores.jsonl.judgments.jsonl": "db6c9c4dcfdcb172d3b083306012752fb50ae2cb00bc6f0a085811d99122d966",
+    "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/shards/shard_3/model_scores.jsonl.judgments.jsonl": "77bd95d9aebed8154d7f8d353290a7e055e5a396b59360a5345916e30cbe4a3d"
+  },
+  "scope": "Arithmetic, identity, logit and realized-cache verification; not independent human semantic certification or a new model run."
+}

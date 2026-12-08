@@ -1,0 +1,11 @@
+{
+  "protocol_sha256": "cdfd14328954ccc67f3ea6f2062c5111ffbe3ffe3bb3d3f979efa411cabf7f45",
+  "checks": {
+    "mean_point_gain_at_least_one_pp": true,
+    "worst_wording_point_not_lower": true,
+    "mean_nominal_ci_lower_strictly_positive": true
+  },
+  "advancement_gate_met": true,
+  "fresh_validation_completed": false,
+  "role": "Choose whether to advance breadth to fresh validation; not confirmatory success"
+}

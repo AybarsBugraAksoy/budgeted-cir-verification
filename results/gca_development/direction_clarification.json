@@ -1,0 +1,19 @@
+{
+  "document_date": "2026-11-23",
+  "reason": "Clarify that selective admission and adaptive depth are related branches of the same verification-budget question; the latter is not a new achieved architecture or benefit.",
+  "previous_pdf_sha256": "ae57571f25a355f3dfd02d49fa3407c5122a5c0a01d1ba0be53bd2ae9081a408",
+  "current_pdf_sha256": "a4b427aeac27ee13e341a0e933550f92c7d4b3be292eaf64ca8198be6ae32f9a",
+  "previous_source_sha256": "e2f4402a5855571aafbbf9cbe0e1b6a63f517fd0ac29221d6286ddc672fdf3a8",
+  "current_source_sha256": "c98500ff8ae1e5a0e7158a2a0dca8f7c79ca915c626221b8c2a5aa457228503a",
+  "analysis_summary_sha256": "cbc05f2f06fc31b1f339b392d73dd666740ebb140c407d661dcce29b2327628b",
+  "independent_audit_sha256": "fe42f58886757567750e92ac028e541bf891015760948dbdef79c955cc074ded",
+  "protocol_sha256": "cc2d334577a4082d6a321f92bf7914cc60ee7485b65de5a47ff2777f60ec2916",
+  "model_outputs_metrics_gate_and_frozen_sources_changed": false,
+  "new_model_inference": false,
+  "status_distinction": {
+    "fixed_gca": "Implemented and tested; failed advancement rule",
+    "adaptive_depth_controller": "Not implemented or evaluated",
+    "general_admission_methods": "Not all ruled out"
+  },
+  "scope": "Terminology and explanation correction only; scientific negative result preserved."
+}

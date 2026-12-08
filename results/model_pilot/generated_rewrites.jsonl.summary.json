@@ -1,0 +1,18 @@
+{
+  "mode": "generate_rewrites",
+  "complete_inputs": 12,
+  "rewrite_count": 24,
+  "wall_seconds": 36.47902393620461,
+  "run_fingerprint": "8867126b108ae469f062619ea17ad589d26a21730cd0a38f8e0138f61b99af41",
+  "model_runtime": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.3",
+    "cuda": "12.1",
+    "cudnn": 90100,
+    "gpu_name": "NVIDIA A100-SXM-64GB",
+    "gpu_total_memory_bytes": 68099571712,
+    "model_load_seconds": 13.30980249773711
+  },
+  "output": "results/model_pilot/generated_rewrites.jsonl",
+  "semantic_equivalence": "requires_audit"
+}

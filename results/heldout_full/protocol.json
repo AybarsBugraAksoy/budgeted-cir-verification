@@ -1,0 +1,201 @@
+{
+  "bootstrap_replicates": 2000,
+  "bootstrap_unit": "linked reference component; retain all families and wordings; equally average intents",
+  "candidate_count": 20,
+  "collection_judgments": 46440,
+  "common_generation_profile": {
+    "attention_implementation": "sdpa",
+    "dtype": "bfloat16",
+    "enforce_anchor_gate": false,
+    "max_new_tokens": 160,
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "packages": {
+      "Pillow": "13.0.0",
+      "torch": "2.5.1+cu121",
+      "transformers": "4.57.3"
+    },
+    "rewrite_system_sha256": "9449df1bd04f75fac25a4bf87e7d895844f70b18f6233db78b75b14e72ef2e0c",
+    "script_sha256": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4",
+    "seed": 586,
+    "system_prompt": "Rewrite one image-modification instruction into two different sentences without changing its meaning. Work only from the supplied instruction. Do not infer image contents or add details.\n\nPreserve every requested change and every requirement to keep an attribute unchanged. Preserve objects, colors, materials, quantities, negations, comparisons, and relationships.\n\nKeep the original reference binding explicit. When the instruction refers to this item, these items, the same item, the pictured item, or the reference image, both rewrites must preserve that binding. Do not turn a request for the same object with an edit into a request for an arbitrary object.\n\nKeep ambiguous language ambiguous. If the source says style, design, look, or aesthetic without resolving its meaning, preserve that level of ambiguity. Do not replace an ambiguous design or style request with a more specific request for a surface pattern, a shape, or a physical material. Preserve the distinction between an object's material and its appearance.\n\nPreserve the scope of quantifiers and plural nouns. Do not introduce all, every, entire, or additional quantities unless they are explicit in the source. Do not broaden a request about components into a stronger statement about every part.\n\nChange wording or sentence structure while retaining these constraints. Each rewrite must differ from the original and from the other rewrite. Return exactly one JSON object with the single key rewrites, whose value is a list of the two rewritten strings. Do not provide explanations or additional keys.\n"
+  },
+  "common_runtime_profile": {
+    "cuda": "12.1",
+    "cudnn": 90100,
+    "gpu_name": "NVIDIA A100-SXM-64GB",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.3"
+  },
+  "common_score_profile": {
+    "attention_implementation": "sdpa",
+    "batch_size": 2,
+    "dtype": "bfloat16",
+    "max_pixels": 401408,
+    "min_pixels": 200704,
+    "model_files": {
+      "chat_template.json": {
+        "bytes": 1050
+      },
+      "config.json": {
+        "bytes": 1374
+      },
+      "generation_config.json": {
+        "bytes": 216
+      },
+      "merges.txt": {
+        "bytes": 1671839
+      },
+      "model-00001-of-00005.safetensors": {
+        "bytes": 3900233256
+      },
+      "model-00002-of-00005.safetensors": {
+        "bytes": 3864726320
+      },
+      "model-00003-of-00005.safetensors": {
+        "bytes": 3864726424
+      },
+      "model-00004-of-00005.safetensors": {
+        "bytes": 3864733680
+      },
+      "model-00005-of-00005.safetensors": {
+        "bytes": 1089994880
+      },
+      "model.safetensors.index.json": {
+        "bytes": 57619
+      },
+      "preprocessor_config.json": {
+        "bytes": 350
+      },
+      "source.json": {
+        "bytes": 1323
+      },
+      "tokenizer.json": {
+        "bytes": 7031645
+      },
+      "tokenizer_config.json": {
+        "bytes": 5702
+      },
+      "vocab.json": {
+        "bytes": 2776833
+      }
+    },
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "model_path": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/models/qwen2.5-vl-7b",
+    "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "packages": {
+      "Pillow": "13.0.0",
+      "torch": "2.5.1+cu121",
+      "transformers": "4.57.3"
+    },
+    "script_sha256": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4",
+    "seed": 586,
+    "system_prompt": "Judge whether a candidate image satisfies an image modification request. Compare the reference image with the candidate. Require the requested change and preserve attributes the request implies should stay the same. Answer with exactly one token: True or False."
+  },
+  "created_utc": "2026-11-21T19:28:20.212748+00:00",
+  "development_merge_provenance": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/model_scores.jsonl.provenance.json",
+    "sha256": "f722fe90d7ef5877f5eb6a52a57bc865bd289c8fb98078923ff0a51b8e1abc63"
+  },
+  "expected_inputs": 774,
+  "expected_intents": 129,
+  "expected_queries": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/queries.jsonl",
+  "expected_queries_sha256": "b0e48dbd6a9fc52aff3393571ff90548344adce91df77908380ab16cad83c3fb",
+  "expected_reference_components": 123,
+  "externally_preregistered": false,
+  "frozen_files": {
+    "external/lincir/encode_with_pseudo_tokens.py": "a65af380928ea00866b4cc3ef730936c6544f4f0d465dda92150df19a5ca3d6c",
+    "external/lincir/models.py": "eb1395e26ac886f7a7224f2a9b7dab734021f249ab6b4f1d4b15779465f0e6c0",
+    "prompts/rewrites_v2.txt": "9449df1bd04f75fac25a4bf87e7d895844f70b18f6233db78b75b14e72ef2e0c",
+    "research/heldout_review_rubric.md": "e241456c970e92db10891b6733f7b022374fae70e61663226531c808a3cf6d36",
+    "scripts/run_lincir_full_gallery.py": "edc13f06fecb85c16a5ed170975af9efbbf061ab1da3651f60c82df23e58f2fb",
+    "scripts/run_lincir_heldout.py": "02afe6d4fd202e38677d1abd7e8346c96a3e4a5d9a8ad9903d30c417092229ed",
+    "scripts/run_lincir_pilot.py": "59f54f3252171aa9713a2296bf50fd7ab8b67919f6f7526df253c71a467d4e54",
+    "scripts/run_local_verifier.py": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4",
+    "scripts/run_policy_replay.py": "732b179f8fe2e70a93eb3ac6ed1d9a581a17c968f338130040e6620aea3fc28b",
+    "src/budgeted_cir.py": "190be5ea810c333c31aa8d7cef14bc42273d3702610931f12e9737d3400e8b41"
+  },
+  "gallery": {
+    "attempted": 109600,
+    "decoded": 109598,
+    "label_sets_unchanged": true,
+    "manifest": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/full_gallery/full_gallery_manifest.jsonl",
+    "manifest_sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234",
+    "missing_negative_inputs": 6,
+    "missing_positive_inputs": 0,
+    "missing_reference_inputs": 0
+  },
+  "head_margin_scale": 0.1,
+  "interpretation_limits": [
+    "Protocol fixed after observing development outcomes; not external preregistration.",
+    "Source-only AI review is an experimental control, not independent human semantic certification.",
+    "Public metadata and released-baseline outcomes were audited globally; only new-method query outputs were withheld.",
+    "Metadata-screened family equivalence and public relevance labels remain uncertified.",
+    "No method or prompt tuning on held-out outcomes; further modifications require a separately labeled study."
+  ],
+  "interval_scope": "Nominal 95% paired percentile intervals conditional on fixed reviewed panel and public labels; intervals are not simultaneous. Joint all-conditions rule is primary; no isolated favorable comparison establishes overall success.",
+  "logical_50check_judgments": 38700,
+  "primary_hypothesis": {
+    "all_lower_bounds_strictly_positive": true,
+    "controls": [
+      "random",
+      "entropy",
+      "head_margin"
+    ],
+    "mean_noninferiority_control": "entropy",
+    "mean_noninferiority_margin": -0.01,
+    "mean_noninferiority_metric": "mean_ap10",
+    "method": "disagreement",
+    "metric": "worst_wording_ap10",
+    "success_rule": "All three paired worst-wording percentile interval lower bounds must exceed zero AND the mean AP disagreement-minus-entropy lower bound must exceed -0.01."
+  },
+  "primary_policies": [
+    "retrieval",
+    "original",
+    "two_view",
+    "random",
+    "entropy",
+    "disagreement",
+    "boundary",
+    "head_margin",
+    "rank_impact",
+    "uniform"
+  ],
+  "random_seeds": 10,
+  "rank_impact_radius": "D/6 heuristic, not a confidence interval",
+  "rank_ties": "initial retrieval order",
+  "reference_components_size_distribution": {
+    "6": 122,
+    "42": 1
+  },
+  "release_index": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/external/pinpoint-dataset/index_signatures.txt",
+  "release_index_sha256": "eb8a387ca71f70c85d84bb4f764b461bcca2a3500a773f80fbc33f18f533d095",
+  "review_rubric": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/research/heldout_review_rubric.md",
+    "sha256": "e241456c970e92db10891b6733f7b022374fae70e61663226531c808a3cf6d36"
+  },
+  "review_rules": {
+    "all_eight_ledgers_required": true,
+    "fully_automatic_claim": false,
+    "human_certification": false,
+    "outcome_based_revision_or_exclusion": false,
+    "raw_outputs_preserved": true,
+    "review_before_any_scoring": true,
+    "same_development_rubric": true,
+    "source_only_projection": true
+  },
+  "schema_version": 1,
+  "secondary_analyses": [
+    "all-ten-policy descriptive metrics",
+    "isolated nonadditive third-check utility",
+    "D50 minus original20 and two_view40 cost contrasts; excluded from primary decision"
+  ],
+  "seed": 586,
+  "shard_count": 8,
+  "split": "heldout",
+  "status": "FROZEN_BEFORE_HELDOUT_MODEL_INFERENCE",
+  "strict_manifest": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/data_audit/strict_manifest.jsonl",
+  "strict_manifest_sha256": "fd57e9eff51ee459862607693d9a05e88097e07f7b727796c19cb4e44d70d858",
+  "third_checks": 10,
+  "wordings_per_family": 6
+}

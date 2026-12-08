@@ -1,0 +1,17 @@
+{
+  "requested_gallery": 1500,
+  "decoded_gallery": 1500,
+  "failed_gallery": 0,
+  "decoded_required": 98,
+  "required_total": 98,
+  "missing_required_signatures": [],
+  "query_references_decoded": true,
+  "download_elapsed_seconds": 38.034985948121175,
+  "downloaded_or_reused_bytes": 97254158,
+  "transport_counts": {
+    "reused_local_cache": 7,
+    "https_download": 1493
+  },
+  "image_root": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images",
+  "ready_for_retrieval": true
+}

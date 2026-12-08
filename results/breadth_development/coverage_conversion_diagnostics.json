@@ -1,0 +1,12 @@
+{
+  "role": "Posthoc descriptive mechanism diagnostic; no role in frozen advancement decision",
+  "analysis_summary_sha256": "5437cc84e678a43cf2ea14e88eb09968a748a72c0f844bd2ebfa2eb3be99f73e",
+  "zero_positive_top20_recovered_in_top50": 30,
+  "recovered_inputs_with_positive_AP_gain": 17,
+  "recovered_inputs_with_no_AP_gain": 13,
+  "zero_positive_even_at50": 22,
+  "sum_AP_gain_from_recovered_inputs": 2.8357627865961197,
+  "sum_AP_gain_from_already_covered_inputs": 4.596254251700682,
+  "original20_covered_inputs_helped": 70,
+  "original20_covered_inputs_harmed": 58
+}

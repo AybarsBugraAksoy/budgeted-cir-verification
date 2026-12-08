@@ -1,0 +1,4138 @@
+{
+  "run_fingerprint": "4b40d2162cd3ef15b1c4e58e873c9173bd6aa4d2bf2c1c086da787e441fd6a46",
+  "configuration": {
+    "input_sha256": "e95434879ee61586b4e2fb0bae7b05d2f2f63760602076032a3f3ce8792e9eb5",
+    "script_sha256": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4",
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "model_path": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/models/qwen2.5-vl-7b",
+    "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "revision_verification": "declared_revision_with_local_artifacts",
+    "mode": "generate_rewrites",
+    "system_prompt": "Rewrite one image-modification instruction into two different sentences without changing its meaning. Work only from the supplied instruction. Do not infer image contents or add details.\n\nPreserve every requested change and every requirement to keep an attribute unchanged. Preserve objects, colors, materials, quantities, negations, comparisons, and relationships.\n\nKeep the original reference binding explicit. When the instruction refers to this item, these items, the same item, the pictured item, or the reference image, both rewrites must preserve that binding. Do not turn a request for the same object with an edit into a request for an arbitrary object.\n\nKeep ambiguous language ambiguous. If the source says style, design, look, or aesthetic without resolving its meaning, preserve that level of ambiguity. Do not replace an ambiguous design or style request with a more specific request for a surface pattern, a shape, or a physical material. Preserve the distinction between an object's material and its appearance.\n\nPreserve the scope of quantifiers and plural nouns. Do not introduce all, every, entire, or additional quantities unless they are explicit in the source. Do not broaden a request about components into a stronger statement about every part.\n\nChange wording or sentence structure while retaining these constraints. Each rewrite must differ from the original and from the other rewrite. Return exactly one JSON object with the single key rewrites, whose value is a list of the two rewritten strings. Do not provide explanations or additional keys.\n",
+    "rewrite_system_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/prompts/rewrites_v2.txt",
+    "rewrite_system_sha256": "9449df1bd04f75fac25a4bf87e7d895844f70b18f6233db78b75b14e72ef2e0c",
+    "enforce_anchor_gate": false,
+    "max_rewrite_attempts": 1,
+    "anchor_gate_note": "Lexical/reference checks do not prove semantic equivalence",
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "min_pixels": 200704,
+    "max_pixels": 401408,
+    "batch_size": 2,
+    "seed": 586,
+    "max_new_tokens": 160,
+    "model_files": {
+      "model-00001-of-00005.safetensors": {
+        "bytes": 3900233256
+      },
+      "config.json": {
+        "bytes": 1374
+      },
+      "model-00004-of-00005.safetensors": {
+        "bytes": 3864733680
+      },
+      "preprocessor_config.json": {
+        "bytes": 350
+      },
+      "source.json": {
+        "bytes": 1323
+      },
+      "merges.txt": {
+        "bytes": 1671839
+      },
+      "model-00005-of-00005.safetensors": {
+        "bytes": 1089994880
+      },
+      "chat_template.json": {
+        "bytes": 1050
+      },
+      "tokenizer.json": {
+        "bytes": 7031645
+      },
+      "model.safetensors.index.json": {
+        "bytes": 57619
+      },
+      "model-00003-of-00005.safetensors": {
+        "bytes": 3864726424
+      },
+      "vocab.json": {
+        "bytes": 2776833
+      },
+      "generation_config.json": {
+        "bytes": 216
+      },
+      "model-00002-of-00005.safetensors": {
+        "bytes": 3864726320
+      },
+      "tokenizer_config.json": {
+        "bytes": 5702
+      }
+    },
+    "images": {
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/005cbbf867034aaa8a38f8364dfb4cae.jpg": {
+        "sha256": "5d0d1fc60877e333437dff0a7711bb5facc32ffce5be32d15c0c599aabfe14c6",
+        "bytes": 129090,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/01fc8c2887396f02f3db508ce88d7f57.jpg": {
+        "sha256": "20db4e7d923a727da41a6e2aa25f6a443d960a564147a824be13699ea73ff911",
+        "bytes": 28932,
+        "dimensions": [
+          434,
+          639
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/022d570c7ed37a311194be3c252a3095.jpg": {
+        "sha256": "21e7f01fcfab64054a38a503fffd0296c4481c91621e3ba476c3e0d51c6f8e0a",
+        "bytes": 180517,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0234523adf56946b0cea58af66266236.jpg": {
+        "sha256": "1510ec5e0a30ca8c6becfa290ebfc22e2ae527d8f2df8b20dc4109c4b53e022c",
+        "bytes": 59276,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/024210d61182c702dd51e8d4e9a73d42.jpg": {
+        "sha256": "eee9651485f92a816b999989a3dc66533243e48d376d42a8c138954ca028580a",
+        "bytes": 116018,
+        "dimensions": [
+          564,
+          1128
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/028c3f5d7014f89d9ae607041d4c3509.jpg": {
+        "sha256": "d06f0e357aa15ad3a0e326369aeb5f9513ce313af9f6f771ca02a8a540f72da0",
+        "bytes": 88236,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0420b93b5f8d50ba78e5237085737fc5.jpg": {
+        "sha256": "6f3c9feb9f87f0894316b86801ad8dc3355816de4a69f179e9b43663ed66b884",
+        "bytes": 66135,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/045c6eed01d5102e5097e695a8d3ae7d.jpg": {
+        "sha256": "4d1d4f62d0f858cc852b733c1a0db5c187e66979282ab19355476a1a3de7f1fd",
+        "bytes": 66453,
+        "dimensions": [
+          735,
+          490
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/046e3205b1aabb14d49a072e12f68975.jpg": {
+        "sha256": "067587117aa9fe33d8707104d3f6000c15ad6e54e7e9b3562d69cfaf35caa784",
+        "bytes": 13295,
+        "dimensions": [
+          280,
+          213
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/048ea7a26940b94ebdec8875ab1919e5.jpg": {
+        "sha256": "9476c3e44cf5bdde2357ebff10b587c0279d39814489f5d350f4ac55898634ca",
+        "bytes": 163209,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/04f4ad74a6247a2f7e184f5ac4c15c99.jpg": {
+        "sha256": "b50814a61fe56172178331b8ae858c155f85ee83ecd2e0279ff27284fc27d158",
+        "bytes": 190938,
+        "dimensions": [
+          638,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0589262c2208b17751a5f5919aaca39e.jpg": {
+        "sha256": "b5cd727a4deeec621fd7c870418f5d5b1f8d46dd1723824a6fb7a6da77328bab",
+        "bytes": 156698,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/05c2ff31bb0180be9fe83ef01eb97bd8.jpg": {
+        "sha256": "f72fcf4ff925ed7926bc45ef0d8913721ca32a408b99dc163c26e1b834982118",
+        "bytes": 183894,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/05e2eb4f928290f7302823d1177a3d95.jpg": {
+        "sha256": "501f33ad276821d0976246f08d0a086668c536e762b067fcf416f6879964dd81",
+        "bytes": 41346,
+        "dimensions": [
+          433,
+          511
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/06b5612902b77dd30019fff1d0b412e6.jpg": {
+        "sha256": "c4ad0611c0cda94ccf508e70e65150754f3107ec44c39a5bb01e31dde3bb8874",
+        "bytes": 38950,
+        "dimensions": [
+          360,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0733bea5767643be87686c8a4fd84744.jpg": {
+        "sha256": "126a13b5f038e0521b0883b726f40e10dc1ebdd0117489ef6ed8c71b09204686",
+        "bytes": 59054,
+        "dimensions": [
+          397,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/07ed0ffc14a4a0e4a946fc04bdfc773a.jpg": {
+        "sha256": "944f0a637c7cf513f3064d5d1d556bcb1406c9a10be6ee6be4222c6cba9726b4",
+        "bytes": 64225,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/07f7bc8e68bff7f18f66fae9c43a9a26.jpg": {
+        "sha256": "896fcc48c890546484e482a781c809725e357bc42bd2c5a2b5518c7159eaf2fa",
+        "bytes": 74362,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0820ea3658b17d33e16bf58fdca77bce.jpg": {
+        "sha256": "059e78d44ec11b190e5dd403fb5531d3a2d505f23e110f634c6b51987b265154",
+        "bytes": 67502,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/090030c68eb68290054044075123530f.jpg": {
+        "sha256": "7567c40535b6b2dfd64856e0a1ea6b77670beb39c51fa352cfd2e0c097d7833a",
+        "bytes": 76616,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0945fae828c0a5f6a98d3349cc4f1466.jpg": {
+        "sha256": "300a6ec8f0d8ce5483c9b4f50d245e4507a55cd8f67f603c7c8ede37dbf42f98",
+        "bytes": 61879,
+        "dimensions": [
+          736,
+          1175
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0a4d4ce1c5a208c49838a6a0dd0d76ba.jpg": {
+        "sha256": "a7ca491d7164c9e1ccb99d4f16b4eb21551166a8e8923328564997143b8ab8af",
+        "bytes": 15031,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0b13dec3d4a417dd1e003d4f962582e7.jpg": {
+        "sha256": "31e94acb04539e080dee06b7bb07066a91c4bf9e0a04114f6ceb63505839614f",
+        "bytes": 77408,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0b7623fd039d5e6c96b2e2b35dd40a82.jpg": {
+        "sha256": "2c81125253d2f70c0d6737215fd1b08491feac7d2a2ddf8edc67903057fa38fb",
+        "bytes": 35293,
+        "dimensions": [
+          736,
+          931
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0c15c835bbfd5a7454409772a04b074c.jpg": {
+        "sha256": "6253f379d34fc97f110312e321bd9547b25e1ee05b512b3de20088cbdc2b6d72",
+        "bytes": 77931,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0c481366753bac81e581253cd6d0f82c.jpg": {
+        "sha256": "11420a364a464bb87c8b753acc253fdb1d36e6153328da08787040a02ad9021c",
+        "bytes": 73819,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0c6a86fff2af40bb55de85ae98b2e1bb.jpg": {
+        "sha256": "191593d5d950a22677d684c5ff67167ced9f2bb23b8ba93da76b5df109219670",
+        "bytes": 123518,
+        "dimensions": [
+          640,
+          620
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0c70d7fa542cf22338002131624ed6f0.jpg": {
+        "sha256": "9fdda775352faa66b6a81da0c8db0386ec19f8db4d86edc6d095397f597d8154",
+        "bytes": 58550,
+        "dimensions": [
+          640,
+          425
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0c9fe45eeb3b97312bbd886bd08432a1.jpg": {
+        "sha256": "68cd15673a05254a9c977834f37375f9dc61d0f662aeb67768bd8c66364493a7",
+        "bytes": 194727,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0cf4ce839dcbf0ce67402091cd06b132.jpg": {
+        "sha256": "a6c70a076f50f8c024a9ffad7f2fddcf8371d18551797774c1686a8b0c2949d2",
+        "bytes": 46581,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0d00fa4a4d19ca4ebbf0fc36891b0d35.jpg": {
+        "sha256": "8ac8daa72ed0d228fd97b1e4133e3be7cc884a4d1317cb5a7b42ffc9ce126baa",
+        "bytes": 24064,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0d0c8431bb3e751a65aaf15dbc4889e6.jpg": {
+        "sha256": "36c983f0a3f2603e0fbd19c45acf0fd3978a77cf2e6a70af9f988f572a08e5dc",
+        "bytes": 7127,
+        "dimensions": [
+          428,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0e7007f68be332f88dd6d3b437c47233.jpg": {
+        "sha256": "f249a0167c023a2d1dba02f425846059c08e289acf55e8033992dbe41e4df5dc",
+        "bytes": 52179,
+        "dimensions": [
+          700,
+          700
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0ec241e09ba3f5076b04ffce3e9af5b2.jpg": {
+        "sha256": "7208e984cd057678ca3c7e7334f997a1ee19e29fa4a5353379c4792e3ecd59f8",
+        "bytes": 32423,
+        "dimensions": [
+          700,
+          700
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0eeb47c64958432030b1000867b24507.jpg": {
+        "sha256": "e21f55fe1e8e6f885d2215fa17b5e82ced6789e38184f0dea3195ae89834304f",
+        "bytes": 86183,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0eff90812fec1d938875333f1689f4a5.jpg": {
+        "sha256": "5f35b5b3c2afc78ad7b45f39def547e8dbbab9517b82e531253920c12e68e63e",
+        "bytes": 20064,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/0f7d2450b1b8bd72930621f924fc963f.jpg": {
+        "sha256": "11f04f728dff77fe4798bb62ac8f313b9ee800b2d12829fbf29f53b7563045f7",
+        "bytes": 37355,
+        "dimensions": [
+          570,
+          539
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/10fec9e6fc3971279fa75f9dabc7c623.jpg": {
+        "sha256": "609cc047c72de8782171a31069c618480f6bda9f51bdb9d64deede62ddabc01e",
+        "bytes": 41013,
+        "dimensions": [
+          312,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/1107b7d333212e02fbc3d3cd694c5638.jpg": {
+        "sha256": "6140f2598db7ca41476952b8574730cf328bd55ace15d2f2b5da0a6cea012f2c",
+        "bytes": 46819,
+        "dimensions": [
+          600,
+          800
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/12517892d91aa26590350ea6968b84bc.jpg": {
+        "sha256": "c8ecab791c105bfe02897f498c26f9fa553fbfb8e4204934b8a9146ff795e761",
+        "bytes": 17430,
+        "dimensions": [
+          570,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/12535c346e2c4a28754390704de3f30e.jpg": {
+        "sha256": "8865aab7068e3f37c745bfafbe1514fda8282213ab86f27203d34ce55c7fc0fa",
+        "bytes": 67012,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/140b63ad0a1cc5afd5e6be29fbaa9f23.jpg": {
+        "sha256": "a7ff4e7925bc0159dc8a9685e33cb63d3d91cc74f741486d86177e14204c1b5f",
+        "bytes": 57529,
+        "dimensions": [
+          675,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/14e97b684ac833b1a90c00f31bbb3cc5.jpg": {
+        "sha256": "b8c4a84824638c83373d674f4609c313eeee9d5e6677a261f971a8de5b2d053b",
+        "bytes": 139064,
+        "dimensions": [
+          736,
+          1472
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/151120efd4425fddcc6525ef83189f40.jpg": {
+        "sha256": "0ee4147238a78fa88065e67533b0f480f8e1de7b6ae14fe561df5751af9874d0",
+        "bytes": 57576,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/155b5b529418ac1891901dcfab1661b3.jpg": {
+        "sha256": "cde05f006f941d488651afeaf9b1852761ca3e01972150fecde979f4edafdd9c",
+        "bytes": 37426,
+        "dimensions": [
+          640,
+          496
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/158f801caebf0382eeb7994bf1d6ec1c.jpg": {
+        "sha256": "9b06556688eced9cefbe94a330beb38b0db4eca5483c31ed9a043818a03598f6",
+        "bytes": 27805,
+        "dimensions": [
+          639,
+          329
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/15cd2891c5512f72224db7bce018ff6a.jpg": {
+        "sha256": "baf717500548c3797c70d0c1dd18f5460540fa2b99eaa45d504e4edd5d239bc0",
+        "bytes": 54365,
+        "dimensions": [
+          735,
+          903
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/161a166c0d3843ca0979132101c18835.jpg": {
+        "sha256": "a7c6502f084d819a4892d54df203154847337559be6753a0cb7c5d9c916eab54",
+        "bytes": 42126,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/16fd16fab7b9d9bd7263d0f4d6ae1624.jpg": {
+        "sha256": "fa68ede2f70c0a3781ed9d84e76ead71c4ba1031373c8986df10d5a220cc3da2",
+        "bytes": 71330,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/172545099f12714cb84b0acef7f82201.jpg": {
+        "sha256": "036366bb93c0cc968d45da6f79c28c65c15f9722ca19237726600c18d65743ff",
+        "bytes": 81952,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/1746b7c7575167ec62b210707b70946d.jpg": {
+        "sha256": "f5b49487d3d62c1fd79aee973cb08bfb0ed296f86ac0f3ffd879ca60dedd7321",
+        "bytes": 49608,
+        "dimensions": [
+          576,
+          1024
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/179c405d84acf32b404d701b01e1c648.jpg": {
+        "sha256": "520b9056a2c82900eb87480080e5da1f8872b17c2b88adf808833f709101dba7",
+        "bytes": 74159,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/17bf37f054dcd2c56d50cc3e89c0b9ba.jpg": {
+        "sha256": "b916b8ee5e22262a84d942ecd96244299a1f3f632f18976b1bbe132e0f96a35b",
+        "bytes": 86056,
+        "dimensions": [
+          736,
+          920
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/18081ccf8b5bf65bd48dbe2b7f80c594.jpg": {
+        "sha256": "3fc5be12ef8cfd6c26a0fdfd21263640250704f1e5304af02b68c3d862079172",
+        "bytes": 130326,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/196169836d9e634981e2fb80a4991efa.jpg": {
+        "sha256": "58620b88ab716e2def0163b2873fbbb63240f2b8647d1b5f43a3ba7bc3a22827",
+        "bytes": 81492,
+        "dimensions": [
+          724,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/197fc154617fe94943dbb02ed90d611f.jpg": {
+        "sha256": "2700de8aa821d9181aab23452b75a09dc16f87b945593c1a754c3b79739d3602",
+        "bytes": 78954,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/19f356fdee3271e6405807c03700742d.jpg": {
+        "sha256": "91cdbc182af4118b2971289159007e3ecffbeb35aef081e1509d9e60eadbf895",
+        "bytes": 22148,
+        "dimensions": [
+          640,
+          427
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/1a2ca1663c00c19608c3bc287007f473.jpg": {
+        "sha256": "b53d3adf6cebe28d66c70c074b61d2f82c0feaabd1cd5273f31682bf5c762094",
+        "bytes": 134004,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/1b456476fcd1bed2223bb819808b1105.jpg": {
+        "sha256": "45f9c0a81be10d62d09f29a3aab15fddfab46599380be7f220ad77a0b82dbb53",
+        "bytes": 30788,
+        "dimensions": [
+          425,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/1b6c9340519a6c4ec0f62551cc1e570a.jpg": {
+        "sha256": "bbc3feadb903fedc8bddf2e0901f74c395b2b0af05462f3971c4a669107c72cd",
+        "bytes": 55132,
+        "dimensions": [
+          640,
+          420
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/1c4b564e4b741e9d63dade4d8498d539.jpg": {
+        "sha256": "43897c04a362fe99485a5bf05cfee8ee68d47f79b0b0f4d5e386c08b4fa30900",
+        "bytes": 80356,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/1cabb4a660c84236b96306163f734c95.jpg": {
+        "sha256": "c9ac1a7d8ebcc4689e42149bd92d69917ffe5ab7722573e305cd2da654418b26",
+        "bytes": 63888,
+        "dimensions": [
+          640,
+          793
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/1ce1e51e70756061c92cbd17e6dc2788.jpg": {
+        "sha256": "e20e3f8fb48bba7601938a6766567d508a1ee3d18f02da6600e0b54de55aa25b",
+        "bytes": 38770,
+        "dimensions": [
+          640,
+          426
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/1edf33cbbee887a9c0c198e17d69e85a.jpg": {
+        "sha256": "9fdffac799fb9476f4b0e9900089f9ab5844eee61747e6a6420d30f42ff6b487",
+        "bytes": 47655,
+        "dimensions": [
+          640,
+          427
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/1f7db974fdb3b7fd917a859d1cd39abb.jpg": {
+        "sha256": "d5691c47e9faca664ac5f67c43d168b0338193499d7cbb1970cffaf11ca4e72d",
+        "bytes": 129187,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/1fcf2fef5f152cc046df4b2174e2493f.jpg": {
+        "sha256": "145075306cc77ce2ac4cab42bbfaf17c79000971c86b0fff11a9ef4a2a8ce844",
+        "bytes": 68764,
+        "dimensions": [
+          735,
+          734
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/200273174e32cc44218fb78af883215c.jpg": {
+        "sha256": "5b87c19d3ec68436ba4bdef467e1f58e0547edaf991c659ba9e18bc80bbaad30",
+        "bytes": 91222,
+        "dimensions": [
+          735,
+          919
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/200f103cb0033177874a7cc951397e88.jpg": {
+        "sha256": "2c63c0cea172b3c206eced6eac631e6a806a2b8c4cd3776dab8001a63a685271",
+        "bytes": 15291,
+        "dimensions": [
+          400,
+          300
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/20259e5516f198647c3733a69b45a7d5.jpg": {
+        "sha256": "5c9317eea39dd4f2087cf1ca9fa66c3fe9f37cbc83513086ba7a9b610071d930",
+        "bytes": 73275,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/20cd025a082e502b70cfd85dcc5782a4.jpg": {
+        "sha256": "872988cea3bc55995cc86bf257ad3d610043d4b1137fc7da6f224afee565623e",
+        "bytes": 125927,
+        "dimensions": [
+          640,
+          606
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/21bb7c5d1c19e803b3916619ba4c2bff.jpg": {
+        "sha256": "1c9f1386035b72650a974d48dc43c75f749a3564ea721eadbad7c309bd628fcb",
+        "bytes": 42035,
+        "dimensions": [
+          474,
+          711
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/22362ae53c4d3c1b978b926d6313a244.jpg": {
+        "sha256": "60076c73c74028709f4ce42a8871af6d400e8d3d08be8240927780f43862bc4e",
+        "bytes": 78302,
+        "dimensions": [
+          735,
+          593
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/23d968704a715e9f07bcdda155005d45.jpg": {
+        "sha256": "f2367f7aa3e1bbef2836526548d5196c396607f84ced674a49c2c3d2befc8a2f",
+        "bytes": 39149,
+        "dimensions": [
+          418,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/24182567b57272b746de183cbb07661c.jpg": {
+        "sha256": "22c54e445513f86984457bd88355d7b1628bc5b03df632719dffcf4f9de98408",
+        "bytes": 20006,
+        "dimensions": [
+          640,
+          360
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2455a36efea881d715fda89309d1ad42.jpg": {
+        "sha256": "717b7f1c054a58cb4cd7f052ec99df19a2ff1d57a81ffa18ad3d5297301f36b7",
+        "bytes": 22427,
+        "dimensions": [
+          422,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/247f8457c6c35a8a7349c824c0c41327.jpg": {
+        "sha256": "b728061c9d025835c3fa92c911f497dc3f0cfa055eb55dcc00cdd8e7efb34c5a",
+        "bytes": 37132,
+        "dimensions": [
+          640,
+          566
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/24bf97918a1abe5e8eb7e7699d0f53d3.jpg": {
+        "sha256": "65f71a43866ce1ed3ace1bb7e2b7cc459ec3429d09940cd2648ae5175a5bfdcd",
+        "bytes": 58947,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/24e17d0ce7b4f234b801b354c6ad2cda.jpg": {
+        "sha256": "c5a8b7285088f10d699bc759ad57e4d0f91e5ebb312e4639aff4705d5178d08c",
+        "bytes": 42396,
+        "dimensions": [
+          425,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2520bb52cbb984bd7c22d47662d57fea.jpg": {
+        "sha256": "120b2868fb0c32e1cc2965369f885400fcc08b2b1e6dec011bb3c3345f062d2c",
+        "bytes": 51252,
+        "dimensions": [
+          610,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2556cb20a66063e31c1ceba4fd16e186.jpg": {
+        "sha256": "e4c63ac1e1236e2b799a1187967e47a018ffd56507e840f4cb820ddce28596b8",
+        "bytes": 48919,
+        "dimensions": [
+          640,
+          427
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/263d0c4ae7f651df71fba1e28df168ee.jpg": {
+        "sha256": "a52ad71072560adcbd0d5598d21cfab9f8c6a9bfd5d1e9df4566464b1477e03f",
+        "bytes": 54811,
+        "dimensions": [
+          640,
+          484
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/267e79da0e5da0975094ff809c561685.jpg": {
+        "sha256": "87fa61f31d07c512282e26f5d216aa6d8111a6584e93d85ef7e0bf56cd59f836",
+        "bytes": 64940,
+        "dimensions": [
+          736,
+          492
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/270f72932f539f78704dce46921e0f25.jpg": {
+        "sha256": "a0be352d04a73d1e1247395b08b8109732785a71901a8e38a5a4cf3951fbf89c",
+        "bytes": 58846,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2886c9e4bd7f21dd0edf60d277880e53.jpg": {
+        "sha256": "5e528e55eaa87a20999b756b2403495d8e92bb5d8330002c1faa5d3a6e7f513c",
+        "bytes": 83632,
+        "dimensions": [
+          564,
+          846
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/28a05a4db687d643923fd9823a17df9f.jpg": {
+        "sha256": "d65a2aeaca1ccde9ebbabf982d830d609e85c82d825975b33e88e96aa3051a05",
+        "bytes": 50567,
+        "dimensions": [
+          736,
+          490
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/292fdd117795a242fef56dc8ec230e1b.jpg": {
+        "sha256": "a4a28ee92130742f94bfadbfbb55791a4cbd2888eef50f2a16b742a2f77781e4",
+        "bytes": 18161,
+        "dimensions": [
+          300,
+          450
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/294ab6e4d6ea09244e43c21f83caacac.jpg": {
+        "sha256": "b4235b45157fe97dbc4056a97cf96af1a89f1dce201a42f3b09f3b814c3e1fca",
+        "bytes": 47787,
+        "dimensions": [
+          736,
+          490
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2995cbfb4e5055a5df8e8ad49ab8e369.jpg": {
+        "sha256": "0f490fe893c737632dbeffad56adcd541995f31c569a3f23ae61804af251345f",
+        "bytes": 132297,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/29d9128b9eed04dfe7acf7e7f5987354.jpg": {
+        "sha256": "cf943f5e62a3dfb29f862996b4c34f241aa02319c9ca6816bbedcccfb91f9466",
+        "bytes": 106615,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2b8423451e25b88c25f050f5dc489753.jpg": {
+        "sha256": "5e1c8b13274e8f1a5750d0267d6e20baf02ab499f62d75ab5f48c54fccd68d90",
+        "bytes": 64210,
+        "dimensions": [
+          736,
+          552
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2b9860c84a03b974eb66c2224313d3c7.jpg": {
+        "sha256": "0064b332734f37b06989b4bdc912e1b3d0bb21ef81df833b3bd58b76df34f1b0",
+        "bytes": 132814,
+        "dimensions": [
+          735,
+          920
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2c28a90981e12a1d5f2e745afcd3e29b.jpg": {
+        "sha256": "1abe19fdcb9c6291cd477bde10be399275dce172dcf29d349d923ccb50213b3a",
+        "bytes": 87432,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2cd2b09fa9163e51fbf4977164fc6e7a.jpg": {
+        "sha256": "face5d8934d57e392247b4650e22a262a52bdfd95c8e6c769f353af9f9bd417a",
+        "bytes": 72034,
+        "dimensions": [
+          640,
+          433
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2cf3692351c172c57a83605aea3624f2.jpg": {
+        "sha256": "c00a91cebbb2d23930acd66553b2fef9be3d8d222c30248b46e9ca973eccf289",
+        "bytes": 105019,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2d34d741b64d00107408ec9124e3b792.jpg": {
+        "sha256": "2ad1e45848c9b846e4a76eb3c7beb5d0b1244266986dba96dc2fa2847e2ed2db",
+        "bytes": 70929,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2d4c36870d718e3d8fdb87f5440ee93f.jpg": {
+        "sha256": "38057a1fdb1b492b5bfdcbe04b43a4cd8cc25fe65224227708a82363265a419e",
+        "bytes": 54645,
+        "dimensions": [
+          400,
+          267
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2e317800b310a6e1371ca63c769744b3.jpg": {
+        "sha256": "0515c622c92e9d6ed8814b9038133159cc476c3b038b3991dac0e332093d4c45",
+        "bytes": 205581,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2e34edfb4d20b6915d4e070c07dbc9be.jpg": {
+        "sha256": "3db847ceb1f2fea7ab4741193692695146c8269fb117c1c39a9ea69c67709afb",
+        "bytes": 47056,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2e535938539599c8417f92ddbd041359.jpg": {
+        "sha256": "eda8367818170ddc55836b889d2dec12de494fa8641d3813fb8c377c354e819f",
+        "bytes": 37490,
+        "dimensions": [
+          736,
+          1030
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2ec6313f9395c6829f278ec5d6479a75.jpg": {
+        "sha256": "6be111cb4474bd723130152cdc0f46e3da9432902662892bead895375a7d8aca",
+        "bytes": 61359,
+        "dimensions": [
+          469,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2f16f0f5681a469cf91adc3c22e0ca3d.jpg": {
+        "sha256": "eae351f609af091d4088aa33a2a9d27d6b23115db5c9e84ac96b8e42ce11ef12",
+        "bytes": 142463,
+        "dimensions": [
+          560,
+          1240
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2f994dc0c489c6fe405b050c0b1fb4bf.jpg": {
+        "sha256": "e135e6807b049be2b688fc7ceef1cc1043b6fba8681a91b0155bf8c563fc2a4a",
+        "bytes": 241550,
+        "dimensions": [
+          736,
+          1472
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2fbe70d808abf334ebad1a9cc95793f0.jpg": {
+        "sha256": "0a8d8bfbf3c924f4809f151ba9cc53512018e3a5d6d52e5c28f180fb98e508f4",
+        "bytes": 43002,
+        "dimensions": [
+          640,
+          360
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/302f0918d608f1e1047ed0fa46f91e79.jpg": {
+        "sha256": "9ff77b497d55bbfbaf372e81d1a4ae51df66c9e0e0656adbd93df3cbbf0f5ea0",
+        "bytes": 32670,
+        "dimensions": [
+          426,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/30eabb4dbe6bed79311bb06b4a32252d.jpg": {
+        "sha256": "7072e41b6e61ca633fffd16699943224e833fab50c4e21460909434eb9d604b4",
+        "bytes": 126006,
+        "dimensions": [
+          736,
+          980
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/312080ce0333423fcfecd0e4934e839a.jpg": {
+        "sha256": "ae6bb4cfaeac45ef1e0704c7d6ba995aa7eba9d23b841a921f7fd9c94cea4072",
+        "bytes": 27865,
+        "dimensions": [
+          419,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/317772c23b44d0dea1deb5877d8df991.jpg": {
+        "sha256": "fba9f07b62e10c6c21e00248d34b5ee4961b1da40a4496b18d556ac6480a3e06",
+        "bytes": 64830,
+        "dimensions": [
+          640,
+          481
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/31e51aaaebb3ebfda1e8d53b910c464e.jpg": {
+        "sha256": "4222a9cca47161c8407535d6398931b2831bd1e3257645cf3aeb5ec409911507",
+        "bytes": 111628,
+        "dimensions": [
+          736,
+          1173
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/324b09c16145360bd60c13f515ad3736.jpg": {
+        "sha256": "a42d3c61ba9296a7cf8613f972177e4a11ef9ade5acc54156b729317859427a4",
+        "bytes": 23517,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/325b15cafc2a9dea53a37236067c5b00.jpg": {
+        "sha256": "f983f7f249ed6b4249cde611d00684e995bbb464a823cfbae26ef765075cf58b",
+        "bytes": 154397,
+        "dimensions": [
+          704,
+          1408
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/32c2c4486791a0755ac4b97492c21218.jpg": {
+        "sha256": "d42f48642ce5eb6afb647be90260abd1684ab5320a01cd5a1d58db1c173cc073",
+        "bytes": 62307,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3389bcf784d4a62e36002c9d14f5ad35.jpg": {
+        "sha256": "0b36a35a8fe49f879a49c31bbc107f4ec5d0d2d09c91ff3e59031ca39a506f17",
+        "bytes": 44036,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/358a855ba1de85976ef6f2b7bf3605f2.jpg": {
+        "sha256": "15a80c7700d36c81c23b3e4a87c011ee9a307df1e6ec06bf4947446579022d83",
+        "bytes": 174113,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/35ab21f6a5965958c7cd991ceb40df86.jpg": {
+        "sha256": "4caa46efe2e230da064044d2f0b0350643172720107cbfb55c29d770cf403a3e",
+        "bytes": 93464,
+        "dimensions": [
+          610,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/35c0c86fac9cb978a11abba935aca104.jpg": {
+        "sha256": "66350a01a545c5fadb2cb0fd19d59e1b6bf76542ce894a3bd480157a5550c203",
+        "bytes": 58454,
+        "dimensions": [
+          736,
+          552
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/36d716791ed363b0affd4a4bd28e8a7d.jpg": {
+        "sha256": "02797265831c30c8c16ea159d8be0e74636e34a64f5bbc4d980a2f0f1c5dbbe8",
+        "bytes": 33265,
+        "dimensions": [
+          640,
+          427
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/37b3cd1bd37dab5608d9e09c12b6e233.jpg": {
+        "sha256": "c83ef5adb8541eda6f045a3eb1797b05d9a9e062e680a5898c1323e0b0a63e61",
+        "bytes": 8786,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/38304cf3af4f5e39ec6a8d02501f626d.jpg": {
+        "sha256": "4467d5aaa2fdb610b27ebae732fcc79486bef4ab316d9e433315b88863f99416",
+        "bytes": 52977,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3883361cfd6a13f7dd8cdb96d2f99389.jpg": {
+        "sha256": "2d49b07cdf495351421dbf6b64a866414a8b3dfbe9398076ba67b6920cb499ef",
+        "bytes": 36083,
+        "dimensions": [
+          640,
+          429
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3a3047e8b09c8f32cda7a6980a3e6aef.jpg": {
+        "sha256": "137e5a55fe12ddb5e8b2ec35a932cd125389dac103436cacc86ebbb2a2fca14c",
+        "bytes": 159947,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3bcfc636f086a1cfe60b8bf6455ab42d.jpg": {
+        "sha256": "9c55c482efad669ed7749cd5f86d80f7a553ad04a9a8146ead6feab7c7027707",
+        "bytes": 155345,
+        "dimensions": [
+          580,
+          1740
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3c666a0ba1e5781de47d003ad1c1e149.jpg": {
+        "sha256": "feee2c56b56d3dc6f383d3afff81cf7706d224eddd4ac3db59217b6d06b8c3ee",
+        "bytes": 48957,
+        "dimensions": [
+          478,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3c7f87f1fb29956966d34b52d3cd5ae2.jpg": {
+        "sha256": "351042e8c7476a3f6d977cc2015d71204ae2e015761d05243c6d9ff0a6a2ee9b",
+        "bytes": 65005,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3ca192457107265c73e7b0a4da4f9365.jpg": {
+        "sha256": "b8d14bcaa5c4f3059795dcd2f5e6a679b535d1ea19ada2193eb32389d15ff890",
+        "bytes": 69203,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3cc4df5795138c387c76b7f4e3f41420.jpg": {
+        "sha256": "22e9cf1708663f1117fc4250ea7121660224d8fbd053643c453c6495dbc1ecc5",
+        "bytes": 36132,
+        "dimensions": [
+          640,
+          360
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3d6ddca46a7f33b352f3629d8d369cf4.jpg": {
+        "sha256": "940aae7ce440e61945dcf31901bede11b133e3bcb1a99e3a6e35199db753710c",
+        "bytes": 15793,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3da2698496974d62f3c2ba43742504da.jpg": {
+        "sha256": "68652841ad685a95cd38d56b2e15d43f64b073c15c049403780c7cf463c5af05",
+        "bytes": 64811,
+        "dimensions": [
+          736,
+          861
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3e65efb19b2c528d57a09508f5d643b6.jpg": {
+        "sha256": "405912cf159e86d1bb872e1559d9c069b16e8f3242c49cacfd0ed82cdd533377",
+        "bytes": 52622,
+        "dimensions": [
+          736,
+          1165
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3ecc40202e0a8808ae80c7294edb1dd1.jpg": {
+        "sha256": "91b0a18e99306549cd4ef5352814e62672d2722993026dcadba80713c2581c43",
+        "bytes": 72541,
+        "dimensions": [
+          640,
+          516
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3f0c2c126a7cff143e59c120d47b21c1.jpg": {
+        "sha256": "e1817675e8409385e6579c5b89acb1f8ad5fd09f6ff86be10dbef2365661ad94",
+        "bytes": 55811,
+        "dimensions": [
+          440,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/3f4d3221c0f2553081944fe3595eff6a.jpg": {
+        "sha256": "42d76a5bad33a0ef2c5024ff9cab9200dfaaa12df5e460a167f9571ca3ae2fb9",
+        "bytes": 110686,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/40b88e623a83d7c296243afc1952ff81.jpg": {
+        "sha256": "7d640cad38a74a1436905555cb62933b829d1253c6b225c286d198a1421627f3",
+        "bytes": 20821,
+        "dimensions": [
+          480,
+          360
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/41144a630a47eb9d9dd0c1f2ac1c489e.jpg": {
+        "sha256": "c4d0bf243e25bd9e497e23908647e31a1418ed63f9e1bb0652a5fb483f25cb40",
+        "bytes": 17234,
+        "dimensions": [
+          236,
+          419
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/420a79b667da981032baa5d7305b90c4.jpg": {
+        "sha256": "1201dac860cc94d126cafb524a81d0d16f6ebabc56888e159fe090b065779802",
+        "bytes": 12192,
+        "dimensions": [
+          366,
+          488
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/430daa4b869ed7b7cf312d00f3ec46eb.jpg": {
+        "sha256": "8760fa2d6b4868e851bb35daf88d838efc61a9be3965b4cb8f97cfb07c5cff81",
+        "bytes": 52990,
+        "dimensions": [
+          735,
+          490
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/430ec137617501b66c36fb103a006790.jpg": {
+        "sha256": "fb0ba52b908ddb77a31e8e9ccf5bd0c4eac269bd40b23a1fd945a9a47f77fc49",
+        "bytes": 73948,
+        "dimensions": [
+          736,
+          919
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/431e4e1ea02def2c54e762ed9ddc014c.jpg": {
+        "sha256": "c3cc33d61e9873e99238a2ab796d3cc1f14d23c00de13ecaae7f56058e1c5032",
+        "bytes": 77092,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/438e012237391f21424359fd09ef8937.jpg": {
+        "sha256": "57257e485f70971498c7eb4e45b067641c0acb7f4341a43084636b6d5e1e8e04",
+        "bytes": 28666,
+        "dimensions": [
+          720,
+          720
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/43f24f0f19636505d5ccf8873efe3061.jpg": {
+        "sha256": "6171ee11555ca589cf1f718d14edc197950c6c2a2f195597190b851a8e14e9d5",
+        "bytes": 171200,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/449bfcd47ac5d3aff5e4f2e158c35eea.jpg": {
+        "sha256": "5fd3fb18331b8120990af2b33931d9a33a8ecf063743ed38ab07ceca2ef878a0",
+        "bytes": 42724,
+        "dimensions": [
+          600,
+          600
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/453f69c3decc0edd7c49a6a8f28f20f2.jpg": {
+        "sha256": "221b7509faee783b4768fa57e68c7224dbfc6bbd5c8d82e965c10c0aa5b56851",
+        "bytes": 75697,
+        "dimensions": [
+          736,
+          728
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/455f69c3729151c1254c88d7c9db3309.jpg": {
+        "sha256": "e5735703bf92d0b455299ed32a2332c61849514700e0a9b282c13251a2b7f08e",
+        "bytes": 56058,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/46102231f11db178a60a15d6ff166ce6.jpg": {
+        "sha256": "f22b91435cfba50d81adeb8bc86719ecf745d087175d3ce23dec18e4ab934065",
+        "bytes": 41906,
+        "dimensions": [
+          735,
+          490
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/463f6fc7257429c2d73534d8f183b4a4.jpg": {
+        "sha256": "93f17ae3fa2d292e73e5f9cce774eefd889b5a77e1173fdecb30f9e013ceb6b0",
+        "bytes": 24134,
+        "dimensions": [
+          338,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/4656a3ce6c18e54b0c6f3db66a93cf9c.jpg": {
+        "sha256": "1db304de907f232c1e7a4c616b8ae1617b54ed6b49d7614ed035eb35134e54b9",
+        "bytes": 57062,
+        "dimensions": [
+          640,
+          424
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/4700c5e50effabb92e630d91faf83adc.jpg": {
+        "sha256": "a8b2c3b55c34db5d8746d0283d42b13d74d1a175cbca5033150ba463d421f70e",
+        "bytes": 46825,
+        "dimensions": [
+          600,
+          600
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/475dd8c959b60eb734b7c99c2cec50b1.jpg": {
+        "sha256": "bb2d93f472c4d696ea2ca83ae8a03004773dc07cec1e79c8e0c737d7904f8b2f",
+        "bytes": 138852,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/499f1aa0ca344f7d8eaa064287de23ea.jpg": {
+        "sha256": "1603e65bfe11b2f7fa09786381fe7c3a64078174ba35ee641faa3034f8fd1d95",
+        "bytes": 33396,
+        "dimensions": [
+          360,
+          690
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/49d3de01f24d0231f0bd43467b82a111.jpg": {
+        "sha256": "2ffc64690f33a134e8c7de577beaabed6137dfb437b4470526848ec5c7aef2f0",
+        "bytes": 78410,
+        "dimensions": [
+          640,
+          427
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/4a8f2a707f7af8d1fa881422924fe212.jpg": {
+        "sha256": "77a68d49eeaa641c8ac76f26bf5dfaeb9417b1a22368e9d682eecfd4289cf5c5",
+        "bytes": 124835,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/4b601097645f4489df379c2c9ebdd0f5.jpg": {
+        "sha256": "6dc97273bb2440c6126570a37ca38df67e519060485aac7c4532c7e10d5cef55",
+        "bytes": 98574,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/4bcaee49f40a8cde021e7dd4a3b649e2.jpg": {
+        "sha256": "f2128118467a66c3ef764ab2b5afc38c54b6605d64c1d6a743becc759d914670",
+        "bytes": 90359,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/4c16377e06f3847df0caaa3206e9f4d6.jpg": {
+        "sha256": "13726ac24e0430ec8326629ddffcf97d552553ad6f96a0143f5b3bcff39cb15c",
+        "bytes": 62731,
+        "dimensions": [
+          430,
+          576
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/4ccb4ac15cf553db8be3b2b4dd270f55.jpg": {
+        "sha256": "f4af7966496f2d5435ca77755f215443742eca4a265e00b29fd2264c3ac5ba9f",
+        "bytes": 53864,
+        "dimensions": [
+          640,
+          427
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/4d99ed1cb5c37e72289344195b912c68.jpg": {
+        "sha256": "074984aa5c15a3fbf01a9a75cd798b130ffde2e215824b7a363d1cfe5dbe3fd9",
+        "bytes": 27468,
+        "dimensions": [
+          360,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/4ec04fccbd2ff9c1a72b09e9fa1a3c09.jpg": {
+        "sha256": "96d82dbd9f4a1bb99a0690b0f3dfa788c1da5a36f2ba59ac701a99b7e8eef70d",
+        "bytes": 129458,
+        "dimensions": [
+          736,
+          1046
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/4ed0857304ac75e921634a5b15fe916b.jpg": {
+        "sha256": "59ca11f02f31803c97b6dd332415a055d27adfce8a39116a6c70c093b5897741",
+        "bytes": 23609,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/4f0c1a162251e37e72470a193fdb3e86.jpg": {
+        "sha256": "4681531c2621d76000e2938d8e188894a94827b54f5c1a58ba4593988d3d930d",
+        "bytes": 134320,
+        "dimensions": [
+          735,
+          741
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/5058ec6c3af9a3c618c0cd1dcc964262.jpg": {
+        "sha256": "5676678ce0973ecd496192baecaaac0014502eadbd716f38913441ee435f2a9a",
+        "bytes": 111098,
+        "dimensions": [
+          736,
+          1173
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/50933ac9326fbbe969689b8050882937.jpg": {
+        "sha256": "367623fc25a96040c8fa4478be86737eaf3f554b43e6c9f9bca8ccc011f5461e",
+        "bytes": 54094,
+        "dimensions": [
+          720,
+          626
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/51054773ae1496e5f0cd2e705a9c6b26.jpg": {
+        "sha256": "77e267f6a50910996ac6e2fe547bd0e24154ac0bbfea45e3af88b9bca2ec746d",
+        "bytes": 28503,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/5132eb86480cd15185864d703d8b1522.jpg": {
+        "sha256": "5f0d7b795be5d0477e73229371076ea5494f917db737d77280d2b94d45e2876b",
+        "bytes": 115233,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/515c1690ceca58c6936077885e7aa993.jpg": {
+        "sha256": "9a254aec9de90152ed1558977a5eca47f0fa1b672b7bbac337b1a0eec17b6236",
+        "bytes": 35651,
+        "dimensions": [
+          452,
+          639
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/525d34387f1d5ca4341e318757ac371b.jpg": {
+        "sha256": "99746289b0870eb3acd17ce845a3aca15c466e178ab530531e17e67360fe2e72",
+        "bytes": 44520,
+        "dimensions": [
+          639,
+          467
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/5276d08f38554a0964738ed74d0fea42.jpg": {
+        "sha256": "005c0f08262c1a14849568e5c4fbb24745245275894b3494cfcb6cc6bfd68c02",
+        "bytes": 65959,
+        "dimensions": [
+          457,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/531594d60364b860429155415ec7d17b.jpg": {
+        "sha256": "6d2fa0e2df4b8f05ae9d3e088b41a6674ad5c3175fb906c3161cafc99a5576c0",
+        "bytes": 43412,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/53e318540678f7b86ad2cecdb031fd65.jpg": {
+        "sha256": "245f8e383c2ac78984594fe4f63777b3c109a50ff4bbb4f3ebc3e4c3448a9da5",
+        "bytes": 89145,
+        "dimensions": [
+          576,
+          1024
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/546b8b6d351fbd42d4b77125b04d2df6.jpg": {
+        "sha256": "8afa81d77e9898af59f648d9eed324fa48a0cecc5ac96a06080fa7bb01aa2908",
+        "bytes": 101308,
+        "dimensions": [
+          736,
+          966
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/5537079aa60710209310fec665aa64ff.jpg": {
+        "sha256": "2a308f1dab8b24b106b5fa368e8a945a82d603593eda0258319870613366cd7e",
+        "bytes": 34371,
+        "dimensions": [
+          424,
+          639
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/55f29b1077a9d0ec8954fe2f79d5dff1.jpg": {
+        "sha256": "3eed1941cee84c1da172de16cb2795493c5fcb68113e026661eda1349789aa82",
+        "bytes": 49321,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/569dba78da295b5486e0a827a879884b.jpg": {
+        "sha256": "647449952565fd40fb35b980a327a893cff2a03c9bcb2ec278c79629c280da99",
+        "bytes": 141038,
+        "dimensions": [
+          736,
+          1265
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/57000a7b0a2b2d0d893d6b74309849b6.jpg": {
+        "sha256": "7ca4fc96b4ac002753305d61c92742c7d66ba3806ebacba468bab8957a48db45",
+        "bytes": 47402,
+        "dimensions": [
+          640,
+          425
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/58f40701320f3e4f5611f7724738ac95.jpg": {
+        "sha256": "fa6e4c891316aecc335f472b0b4e324e5a30c2c522f9aac8d2a8a79623ce0fe0",
+        "bytes": 31006,
+        "dimensions": [
+          666,
+          1024
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/59099dd8ce542cac25881153f3a91ef7.jpg": {
+        "sha256": "7eab07ba494315b527a7b62cf329c2a62ccb2adaf58ea6a332d4552fcc1333f6",
+        "bytes": 65625,
+        "dimensions": [
+          640,
+          400
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/591f554a855b6bb67a7b75fd6836a4e9.jpg": {
+        "sha256": "ced6139336f88148e09b16d4c78e7f2ab4cdfb782ebdd3e10130a3923fa0215c",
+        "bytes": 61970,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/599af02c3cdf65abcbb21fd47715630e.jpg": {
+        "sha256": "fc433d0af415f83c6a454384324e479cdc4d19faed818ea0db12db3f4a3ea5c5",
+        "bytes": 47943,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/59d756cdff58c7118778ee8ff649096d.jpg": {
+        "sha256": "97ced5d7c639be744e31a6c50d66bfdc6716328300715fb9e5357b2e85bd978d",
+        "bytes": 155519,
+        "dimensions": [
+          683,
+          1024
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/5a66aaab65b294e6f8dff3b8d4bb7cfd.jpg": {
+        "sha256": "3a6ddbd420b9f211ee1274dacc95fb32fec30badc60f58fed998dbe1d09cf512",
+        "bytes": 24234,
+        "dimensions": [
+          426,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/5a78fe5e01ea0d505a68ef34bc23d944.jpg": {
+        "sha256": "8e12556db3328d6f2c26ecc4c02c552bce1ad8b450cf812f1453053fad4d7f12",
+        "bytes": 84046,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/5aa2c78e8e2fa6b1f8b24f3f6c35e1fd.jpg": {
+        "sha256": "4c547a00546e9f55898128b4a7872b8100ceed53eb0b426f8d4388881a78ba30",
+        "bytes": 32726,
+        "dimensions": [
+          640,
+          326
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/5d5ce17d3eabaef73d46b850f5fa01c8.jpg": {
+        "sha256": "e34b241aa97688e6b311e315e246d905539e28910e355684b9e8c30807d17e70",
+        "bytes": 80487,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/5e8b8ac6a74aad61a1edde173bd1a401.jpg": {
+        "sha256": "a27da9cb99bd73056e09620c199f3679e1d2917954efdf23e25ce669b1342d4b",
+        "bytes": 129607,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/601d75bfcee452f0c714b385b84cef2f.jpg": {
+        "sha256": "cebfebd13eaaa7df91860ba01bdd9fe5c813294ab730644969ba75569bc0a586",
+        "bytes": 127781,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/6089c1a021690201fbd9a812e439ea44.jpg": {
+        "sha256": "0994f603e9bf26fe7d0b7bd4c22eccd379fbccfa1d6c46f8a63bfc44ef621314",
+        "bytes": 75345,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/61064fa710308f1c4460cd8618348295.jpg": {
+        "sha256": "4bf928e540113f03f5bbb71d668fe31e40d31e26b0fd955eb5afa85790dffd9b",
+        "bytes": 17431,
+        "dimensions": [
+          600,
+          600
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/620bc9d23a2a91d5281771986b61f99d.jpg": {
+        "sha256": "5f4da87f85933d88f690727e99267b7e9f09dc89f7391b622713022f01b4f808",
+        "bytes": 65980,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/62399cb4c31484661a441c6a087a5fcc.jpg": {
+        "sha256": "8d6b69346309aa047a8527577635d33e2edf02b0cca57a5cb75edf082222a607",
+        "bytes": 49022,
+        "dimensions": [
+          480,
+          583
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/629147238705e3f0a48c4a14dfc042d7.jpg": {
+        "sha256": "ecd6fc4c1a85fb6828a455fd7fcb8156ebf865d52956b92a8d71cc33a1ce570d",
+        "bytes": 158281,
+        "dimensions": [
+          736,
+          1592
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/6441d3c9276b8407df3f865985e9cd74.jpg": {
+        "sha256": "bbcafe0a13a7d94febacf9a5617601498a2c7ff5ee3db5cc7f55f9bf932ef3b3",
+        "bytes": 33377,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/659f40936076a829060201901c63f74d.jpg": {
+        "sha256": "ee8dd6eb9f58f052f5010d976dda0bf8c721b3534cef4ef9db283b46b148bcc3",
+        "bytes": 31386,
+        "dimensions": [
+          426,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/65c9ff3745e6a0c20a3a0abce36ea264.jpg": {
+        "sha256": "bc7c7f15bef374d2a13712959ab72971b77f853f074edd380c4b0ca9ec73f5d3",
+        "bytes": 128155,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/67b18cbc668f558e2ef97f29c51152df.jpg": {
+        "sha256": "aa9de1a9a67df319d4291e86d833e94ff40d54d43e3fbed0cc98b41ca19d8e7e",
+        "bytes": 71762,
+        "dimensions": [
+          736,
+          982
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/67bc2e5016a2b146122b5e381c40308e.jpg": {
+        "sha256": "66e12f8864c68cceb9f87e297bf51e0e6c2686c46ce566aecd80edea1d70d7c2",
+        "bytes": 44142,
+        "dimensions": [
+          639,
+          426
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/686db814054781408950392a49e89cf2.jpg": {
+        "sha256": "e8d985bfa223afdd59a8e4cc591c7e23d47924feb7056d85a4d95a5b54a80def",
+        "bytes": 41917,
+        "dimensions": [
+          631,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/68d9044c01a69a4a54f464268773702c.jpg": {
+        "sha256": "c528915eb458a5f671821689b2ed3d19408f9dc5df4ad146b729e9dee6231a64",
+        "bytes": 56645,
+        "dimensions": [
+          640,
+          426
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/695f0c1bb1c416c35ddb9c17c401aa16.jpg": {
+        "sha256": "1d6a75d0ed1f9b343f68145213056ac0f53671fae3758f0f34e6f9bb15c77cc9",
+        "bytes": 50531,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/69a941bd4bf960463122afc6bcc04015.jpg": {
+        "sha256": "e790303762d1f794724d17b687f64c88ea5eca9e890c6f6fae75c6b02019db22",
+        "bytes": 119939,
+        "dimensions": [
+          700,
+          700
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/69dae8e9d07ac7b8f338c73c67277199.jpg": {
+        "sha256": "00cf4e0b0721f114c439495bb7398ae0d2605810a88641803ed2f292ad307945",
+        "bytes": 28861,
+        "dimensions": [
+          366,
+          550
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/6a9217a54f940d7b12e8c4a5b72fa61c.jpg": {
+        "sha256": "ab07434a5ec5640e97cba1e115088c19c1a376116dcfa5b8df407e32b1efc3e0",
+        "bytes": 16510,
+        "dimensions": [
+          424,
+          639
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/6bd5f524ec576c6e7b8283d14e6bd728.jpg": {
+        "sha256": "d5d843ca6b6f35530ea0e5d080c3cacad8bf913c0483334d58a270fafdd92417",
+        "bytes": 28310,
+        "dimensions": [
+          736,
+          1012
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/6e272bd2773b2ce863a9d5c015486cd6.jpg": {
+        "sha256": "99b72d0a0fce7ddd26545c03f6c572e5e5f24713b077036016a8946935b81264",
+        "bytes": 15537,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/6e354110930065383602b86c273a9b1a.jpg": {
+        "sha256": "01b9562c05c39f100d7b795cf24fef287abb79d15d6b7c6f28faa787af4a756b",
+        "bytes": 44965,
+        "dimensions": [
+          735,
+          453
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/6ecbee9bbe25f19b8814519e6b579b59.jpg": {
+        "sha256": "70bd187b1785daa050b25dfe65cc0b80a925b04f99dc6d09d15e90a5690752aa",
+        "bytes": 109499,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/6f5905f7ab28f4df08a4ca722c3b07c4.jpg": {
+        "sha256": "7b451fe344ba2887eaf7ec60fbfe6d8694946c8b5532850401614aaa688c0997",
+        "bytes": 46108,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/6ff0b899e742b900494edaf4dc70007c.jpg": {
+        "sha256": "0ae0e15772c713c827877c9ff95f8987f6bf122303486b5e2b78117c6f458513",
+        "bytes": 46848,
+        "dimensions": [
+          526,
+          636
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/6ffc576b4121972856105ef94e935627.jpg": {
+        "sha256": "f6889465a4fa98b3de58098aa54860ab1f07143b02cfca0d0f586f5e08c29349",
+        "bytes": 66014,
+        "dimensions": [
+          736,
+          552
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/70032eafad68e9b125d76350d2e38a41.jpg": {
+        "sha256": "7f871d785d595cf566dbc28bff5764864627d8efc49e392059aea0036b887e07",
+        "bytes": 97132,
+        "dimensions": [
+          640,
+          1136
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/714afaeec59560e63232ac6d946ed7d2.jpg": {
+        "sha256": "cec76277fa9e51955b4ae33dbfa2862056718878279068a028b712afd5b119dc",
+        "bytes": 68006,
+        "dimensions": [
+          736,
+          1030
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/71892557905dc64c4b1b0f64dcb8e46e.jpg": {
+        "sha256": "bf72ea7601c42925f6060e45ca1b3edaffd4d9469738b14abdcf1676a01307da",
+        "bytes": 62556,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7216d06e8289612be4641214cb003ca2.jpg": {
+        "sha256": "542b92ad37e4c31dbcecc6320743d048b1be36a90dd681119605487f869bfb48",
+        "bytes": 47604,
+        "dimensions": [
+          478,
+          639
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/724f7192a711d5386d076260ca44ab37.jpg": {
+        "sha256": "36760481ad7d360545b23fa1a37e9408bf81cacd3feb0d4f42ce3b6df9015466",
+        "bytes": 78981,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7265daebf906c492405441c06b9a8652.jpg": {
+        "sha256": "98b96564ae3b3b45ab8d33a2d368d9b68266a4eb0482ed124a673d0b364320aa",
+        "bytes": 54984,
+        "dimensions": [
+          675,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/72e3918ec10b129b59a046a23dec2ffd.jpg": {
+        "sha256": "375fe21abd1d8c1130262fbc1d0d8e740a1366c070ba65868622aa3f43cb1469",
+        "bytes": 47762,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/73c6e954e84d5d0f96ac2c0f40b50af0.jpg": {
+        "sha256": "b5c9a51573d2175cd95e5855e2362208311feebbec8d49e216245426743631f6",
+        "bytes": 66912,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/73db9bdeea57b9076c414639d707d3bc.jpg": {
+        "sha256": "ef20bf79b12719c310a9b3f5312de740fed0376e2d938bbd54c98b42ab64aa3e",
+        "bytes": 47987,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/743c4768c40dc0e771517b29db40b49a.jpg": {
+        "sha256": "cd73a4e7487a002409057f22182fb67c5a95f8d8366949b9d882f9c899f4ab9a",
+        "bytes": 196193,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/74a1cd49ea2cb9e52238bad6b0512208.jpg": {
+        "sha256": "5849dc970f1e85d767c6f4981bf7b4a0d7f227366777f96a2afbd2eddbbc0f88",
+        "bytes": 25508,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/74b721aa87183641a64867ba6dfffdc3.jpg": {
+        "sha256": "384d3e07cea67944a2bdf07ea5eb8df9f6da72838c962aa16cba24037d96f112",
+        "bytes": 36435,
+        "dimensions": [
+          639,
+          426
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/74d7e17e4ffba37a05af6655ead5a655.jpg": {
+        "sha256": "3374d35562ef2776b6e060836ce4ae8e3282e141cf8e67d81c0db10a2aa7cfe9",
+        "bytes": 81887,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/75739f93e111cfec119860b08efb4887.jpg": {
+        "sha256": "b5edf7d68bb9cd4c816e5c0a2b5d144c8f66f93e91ed591cf122c301bd3d8df2",
+        "bytes": 160278,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/75a0747783caf34c7f7e055b2d2d12d4.jpg": {
+        "sha256": "b14fbe72c5f8368cc87a31fded852161ab3e73105416b987622f77ca13244b92",
+        "bytes": 63398,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/75b59ad0d8ea0350713653dd2e82d27e.jpg": {
+        "sha256": "c06783c046ef91d725034f0f72d710c9e7fc80071c9646beac5f9d9ec329f4d2",
+        "bytes": 47805,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/762301da6d0a9b292a3df73af82acb8a.jpg": {
+        "sha256": "cd753a9396cfe5c2acffbec9779ab175d34e91e3fc23c8d4caa0c898ab66f85d",
+        "bytes": 86145,
+        "dimensions": [
+          736,
+          1010
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/76234d70da0ad9de939f668591f80ef7.jpg": {
+        "sha256": "9f31af8345133986e338f542ef205ea7f93b459f00ecc966aa7a14aa7d816076",
+        "bytes": 45052,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/766d09231f6cd01b92de0cd1f812a1fd.jpg": {
+        "sha256": "0ea8fbccbc4c1cf2f6063f138d0092e56d6fd1b2e81163223c3af53e86549232",
+        "bytes": 68097,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7768981a6fcd03461b01ef79b8027375.jpg": {
+        "sha256": "3fb0343924bde5b175a965f69de6b44784cdeab77415b1099331b3d51d6a6352",
+        "bytes": 10376,
+        "dimensions": [
+          300,
+          375
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/792563d95c91b56ae4fdcd88ecc307e0.jpg": {
+        "sha256": "97f3831ba4a515645719685caa0d506e22f64f0b93c062cc970947dbc8c79c17",
+        "bytes": 64835,
+        "dimensions": [
+          720,
+          957
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7959ef6f6ed20dd8021f65ad69fe44b2.jpg": {
+        "sha256": "c08d1336db9b25defd089e9229ba209af6ab604e73f0b90a9c1b635c19f45af5",
+        "bytes": 18546,
+        "dimensions": [
+          400,
+          400
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7a6680d9efdfa0e105510822a0cc85e8.jpg": {
+        "sha256": "720f8876f67373bbc3569737e883173f72e847956a9d74babcdc3ab5b41f4fc8",
+        "bytes": 35354,
+        "dimensions": [
+          640,
+          360
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7a7c682741350f8d8ca608449c65e411.jpg": {
+        "sha256": "340fde3dfb02817b488179ce71c30554d2e53d3d83f4fa7380f95cdfbfc37470",
+        "bytes": 32838,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7ba3261e220972d5afdadd948224480d.jpg": {
+        "sha256": "84557fabed7d6d75643e5728fdaab738d8149cba86bc533bb03f4e0b0ecfddcb",
+        "bytes": 119370,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7c55c387f96d308ec82e7ed4a740db28.jpg": {
+        "sha256": "74b19542f2b87a7771e530a79bdd6484479275375194811f0c662fd666f44378",
+        "bytes": 88561,
+        "dimensions": [
+          734,
+          473
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7c86516f304b0c50bdedbe9ac656faf7.jpg": {
+        "sha256": "5bcee1891f8c9c2531ce69940d303f0bee1c716043e9b52651c94bc08ab2a358",
+        "bytes": 35695,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7c98cb22ab5fde1532153bdc024d91bf.jpg": {
+        "sha256": "f8c1b86facce7a469a9728b4a1a258fc4be20fdbfbde24825b844da96e70be42",
+        "bytes": 38737,
+        "dimensions": [
+          640,
+          316
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7cc79f23c9b8ae343ef381ec959a7a00.jpg": {
+        "sha256": "bf00110afb4c9a917727e013b6a297e3a3d54d985674cbf3090901ad8120b572",
+        "bytes": 29461,
+        "dimensions": [
+          736,
+          1006
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7d560580d37245e05b5244b9ae5269c7.jpg": {
+        "sha256": "b13a46c8c7fa2065f255a82610680c6d83da3032b8495f19c90c032460d7457c",
+        "bytes": 29671,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7d8734ddf56788820a8006d481afff84.jpg": {
+        "sha256": "3063933d3f001f04555bf263cd9c38dfacb2b5d30653cb98af07bd7f2ac602f5",
+        "bytes": 16926,
+        "dimensions": [
+          312,
+          556
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7dbfe421ab0ecec4afe48d0f70ccb565.jpg": {
+        "sha256": "29f9e09e084774eff9debfa086e01dfae481d0feca6a2919f4fc9d12bea6b3e0",
+        "bytes": 127322,
+        "dimensions": [
+          736,
+          949
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7e673f959b6dd3fa0f5b76139328b325.jpg": {
+        "sha256": "591606635d2c5dcf2efaf317a83bc0212611aed84206fc329139b8703cc0b61f",
+        "bytes": 135006,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7f6aa4587b8115d3de504fb4914de7f8.jpg": {
+        "sha256": "6acc1c44cc9b1385e9517f04a059ff05d5fd413b7ea31047191e8ef1685ae80a",
+        "bytes": 58054,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7f84352fdcefd9fdc7631128283a313a.jpg": {
+        "sha256": "8e54a8f58a70d5e812c22c68eb033050117a73eb6689554f9ac09c96242db509",
+        "bytes": 42449,
+        "dimensions": [
+          640,
+          547
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/802a31d922e9c7153da285e79928674a.jpg": {
+        "sha256": "408e0945fd03832487b86bfd6371b014b300ec50772830ef72f1cbd51ec41c4c",
+        "bytes": 80017,
+        "dimensions": [
+          736,
+          453
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/80c3f6a9553dfea89157795d9e0f29bb.jpg": {
+        "sha256": "5f10d37f9a4204f74271859292abc874270285fb78a0800881653a2afe3c9fae",
+        "bytes": 55426,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/81ed2908c2d4a1093db5fa8c618dcac0.jpg": {
+        "sha256": "9d45d3de018b8b9306913409130521062a9f0809538af5710622deccd7499467",
+        "bytes": 59765,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8306d5eafbe6ac5c364040d97298ca0a.jpg": {
+        "sha256": "cb135e472a7d73ae8d00e58a888fe8045a2f87fa7edec1c20a838eb6841f3955",
+        "bytes": 194660,
+        "dimensions": [
+          736,
+          1472
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8381179d92c88c7c9c5bd14f591b2c11.jpg": {
+        "sha256": "74573b40e27c3bdd4cdfd7805488c445adeae3e73d1b70b6bec226955bc87593",
+        "bytes": 95609,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8431d245fe4f1c0fff14c44c918de051.jpg": {
+        "sha256": "e7f1107485ed3635d3db01929dfd4fa2bd7050e0a6d84715fe60339db802d758",
+        "bytes": 164186,
+        "dimensions": [
+          736,
+          1313
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/84971560e35585fa888a478b487be888.jpg": {
+        "sha256": "5b463b90ab8ce52f32c6c06298fb256cccafdd2ebe08ed4f0e758aafa44143fa",
+        "bytes": 44720,
+        "dimensions": [
+          512,
+          512
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/84d42297258cb61bb47aa1b2f5b96335.jpg": {
+        "sha256": "bec54d826d2f2df19cd76027f6059153f4b0f52ed97c536570e9cf5ef1807ad0",
+        "bytes": 27390,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/85d3be4498688b58c40a855d36eb2336.jpg": {
+        "sha256": "768cccd2d15a0187d9dd220eb5210b88c335d086102a48b91a49c2d2e87aef04",
+        "bytes": 207786,
+        "dimensions": [
+          736,
+          1472
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/86e9b4716cfe151de2824957e2aea813.jpg": {
+        "sha256": "e02ade74baab64a661522e25cb8bc8d04a720cbf579f71dacf5ff1001888081f",
+        "bytes": 24315,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/871e0001c8790fdc8ff8e77e84bebe7d.jpg": {
+        "sha256": "f1fdcae263162f4dd34283b3eafc1568c4be77d760d34ab3f4d6fcb5679f878b",
+        "bytes": 214382,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/87e8ddf850e4dff0c5580f49dbcc6b3f.jpg": {
+        "sha256": "5880de728c47c2c6f2e0ebc196fa47afe0c5f60444434224ddf03fb118ac9790",
+        "bytes": 61517,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/889e0af48344abcc7e3793ce03222ade.jpg": {
+        "sha256": "a2cbb5e79ea09fa2f966e37f428e682ea4a39883354a1d656135d3515b301d5c",
+        "bytes": 28869,
+        "dimensions": [
+          432,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/88a495f41c5ff024402aa8a72b43a9c3.jpg": {
+        "sha256": "d00234a96a109d41533253e52f890505daba56cdc7484f7e780341817c0dc295",
+        "bytes": 51464,
+        "dimensions": [
+          630,
+          390
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/88edd8bbf2c8343338e0e2250ed68598.jpg": {
+        "sha256": "aae2c22f0b39aa813027865a8410158cd32f8bd4886de9863f567ecb74ecb31f",
+        "bytes": 46181,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/89433504b0c38d7e24a485c194bbcfb6.jpg": {
+        "sha256": "7752fa5f4bf6a21cccc487358d6da9409bf315acdc83fad8fc09c3af33d3ad02",
+        "bytes": 39529,
+        "dimensions": [
+          640,
+          427
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8998405ec25c512e89ec866efb468c16.jpg": {
+        "sha256": "359509a73d7192ad248e0a5dba100e3f9d9e41af1adf7a15849eaa924268f53a",
+        "bytes": 14413,
+        "dimensions": [
+          375,
+          375
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8a127ceb77767f7a89fd1ae76096c62c.jpg": {
+        "sha256": "18663ef0911aa0fd87f09e79f3ffce3a2de444df90bfeddef72e82977bb0737b",
+        "bytes": 85718,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8bdde4a9e77bd0278de9e25c6ddad8b8.jpg": {
+        "sha256": "12b0fe132cfa71f0b99e4b9e8680a8c594ceefe0f4a15de67d7a9b6979e8a221",
+        "bytes": 53029,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8c6cf7623a37fde13288e211f6a86c3e.jpg": {
+        "sha256": "0fe54475bdc0fd8609972e828a8a52ea95cbca70c6139a9fed982f66f509b288",
+        "bytes": 64033,
+        "dimensions": [
+          736,
+          1103
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8d605b0c438801c8658b9bcd4345bc6e.jpg": {
+        "sha256": "9714a4b4d9b434e232975b17e5e13934e6fa8d924ec7824e55bc13e09e53dad6",
+        "bytes": 89501,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8e840810d1896c07da4e06c59f05ea16.jpg": {
+        "sha256": "c8def7932ab8991673b59c7602d07cbb726a6c4b654a8f4f254c28bf250c9054",
+        "bytes": 11709,
+        "dimensions": [
+          640,
+          427
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8f0918bc4ee8401e18db3e42d97f3fa0.jpg": {
+        "sha256": "0d4978b213b17125cb24901977b0ed635c1ae80bc4fb6ec7388d1e4d22cc460a",
+        "bytes": 57212,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8fa17ea5e68c3bc9d83509a521e80d0b.jpg": {
+        "sha256": "e9589bff08d209f32a7041dc01a81060f445cd400b24af065f018dfd1a551440",
+        "bytes": 105364,
+        "dimensions": [
+          512,
+          910
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/916544e0281adc797c1647e494a1517d.jpg": {
+        "sha256": "667322f48d6546a0a528bea125353cbc16c17f011e43aacc7c3dff2849e1ac0d",
+        "bytes": 103610,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/91c83f32796909ec23fe36a8df32c469.jpg": {
+        "sha256": "f3eedceae66330de181afbeb2523a08afbf0d5e4cf2a080a12b9d36dc9dba211",
+        "bytes": 42959,
+        "dimensions": [
+          736,
+          552
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/91db852adcd474d246c3396210ad2c2f.jpg": {
+        "sha256": "7e63c5af09063ae49a540b7faa608dc7055b8e065e83833072f60fc3c020aed0",
+        "bytes": 95201,
+        "dimensions": [
+          736,
+          920
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/92a4ed570a364f49a35e85e7b29945bd.jpg": {
+        "sha256": "c85310647a84def9c4ead5713b80a3de9c6830718ca6c980d10b49f838a3f5de",
+        "bytes": 74103,
+        "dimensions": [
+          735,
+          743
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/92eb387e8fcd9b4713256be135401b57.jpg": {
+        "sha256": "4c5cdb33f4630d664a142d862a69d363841cca7dbbb819be076e6624fcc08fa0",
+        "bytes": 86882,
+        "dimensions": [
+          675,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/92fbe00e8cf2658e033c3fd57495c867.jpg": {
+        "sha256": "99549975b0c2175af385e497b416c57ad5d9f1add0df87475f06366b16f0a0c0",
+        "bytes": 20151,
+        "dimensions": [
+          426,
+          639
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/935c80a5632ad434333dcd525e835eaa.jpg": {
+        "sha256": "fc0a2390d58543fc020b8e49927d76363b8b2628eae4e0aaef26d7eb27a6a992",
+        "bytes": 20797,
+        "dimensions": [
+          340,
+          270
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/93791ae5ed73bbe3491066c7fbc97b06.jpg": {
+        "sha256": "1e6748dde51950f5bca1de21d40602700aeff51befc8ada405965d11f18b4dd0",
+        "bytes": 42298,
+        "dimensions": [
+          736,
+          272
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/94f863a403e4ef1ccd23ff004d4d82f1.jpg": {
+        "sha256": "743b43090f90b023bc3a6aab90310f609545e92ff4ebf1fdf6c803eced03fb6a",
+        "bytes": 29275,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/95087a1f43a90dcf82ee043df0707e0b.jpg": {
+        "sha256": "23298bb43801c6a912c8333257be384d3323bc38ac36fec3acd0ab476b97ffbc",
+        "bytes": 134173,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/95c2ddfd5a25f49906683776cfed68a9.jpg": {
+        "sha256": "c3928ce34f3e219a1536af71655fa95c85db14bf6ef04c164ddb32e98f626239",
+        "bytes": 92808,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/95dded27a1fb5f099931f987880ef372.jpg": {
+        "sha256": "1b37c69ea49abf39583422b68049f380777d3d0fb9748489777d016ba1761949",
+        "bytes": 118863,
+        "dimensions": [
+          735,
+          918
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/96845f6112be253f15d734aeb375c5b0.jpg": {
+        "sha256": "4827a24e1827035255293a177ff43fc00b0cef3c35fd7415406e212af956ffa8",
+        "bytes": 102496,
+        "dimensions": [
+          736,
+          1030
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/96f7a0752ca0e83c4c2ebaab26dbb4e0.jpg": {
+        "sha256": "176c5d4b67273ee0d7d32882fd01db86de1f8b872803387b7f3b57de0bd2da61",
+        "bytes": 67145,
+        "dimensions": [
+          735,
+          1000
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9762d3d3a40a70cec6a7486ea992b2ed.jpg": {
+        "sha256": "12c9d271ea54567e96661a349b4c325aaef163803fc875d6ed7564515997b947",
+        "bytes": 27216,
+        "dimensions": [
+          600,
+          900
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/98fcc8fecd5e4d8040d86786e8236049.jpg": {
+        "sha256": "e2809c8b6d0d4f70e459b75cfa61e8d3dc5e3cfbe27140896ec83ce9957c057b",
+        "bytes": 119599,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/995e060da87779aca39b7a60375b3524.jpg": {
+        "sha256": "ec421d08a996ac9c6f24c760940290b1fa1f6ba3031a782e038b1cd71c819f05",
+        "bytes": 59264,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9962630dc9fba33b00619bb7dcd2cad0.jpg": {
+        "sha256": "aa4c066a8a09449403c36e87d3201b5ff65ff245dd37fd7e746d1fa79ba47633",
+        "bytes": 42476,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9a09e814200f30b2e3cd620c2c69e7ec.jpg": {
+        "sha256": "7d61ee5a364977fabaefd1418fe4096a04047129723d6cf1c0657d3a23be8df7",
+        "bytes": 94776,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9a22488ea22872937ae2d9d7b0652de1.jpg": {
+        "sha256": "00eaf91cb858b292c86beb8b63c9783af5de4532889098a09329a9f046f287d5",
+        "bytes": 30977,
+        "dimensions": [
+          640,
+          425
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9a53fc1a417cd3da58797421024cf2ef.jpg": {
+        "sha256": "388e70bee8bfd7807a93a6c1f4c8d55a9d5f2ee97cc12879a5fa05cff0c5ff8a",
+        "bytes": 82327,
+        "dimensions": [
+          736,
+          1128
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9afcbb748d4640b53369d59c0ceb9001.jpg": {
+        "sha256": "dca3986a5450cfb3a45118ec379171eb95c6d4ee165c19180a84acc22dfbfd4e",
+        "bytes": 43161,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9b8c64a012a9f2c966ec69062985fb3c.jpg": {
+        "sha256": "d3ba1f5648379c8c8d5d65500af01987e5585296d340353e3bdecced019ba1f3",
+        "bytes": 28121,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9c68748168fceb54613fc481322388c3.jpg": {
+        "sha256": "7be6cb777c72145cb10b87f7bd5c3bde1c1e81e63e63abf52ccc997d94b07533",
+        "bytes": 25831,
+        "dimensions": [
+          640,
+          360
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9cda5ee64467443f6eefbf0e6c72791b.jpg": {
+        "sha256": "f9a149ce7ce2c959083af7744bfcbc11e5fb616f9534ed0ff1abc101566602f5",
+        "bytes": 20712,
+        "dimensions": [
+          735,
+          732
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9e1ee9d1a969e90aba9f78fb921e26a6.jpg": {
+        "sha256": "c6f6bb69e876c75d28a159181dacffc329e12f6604bcac7a66a28e7ef21a6dde",
+        "bytes": 80916,
+        "dimensions": [
+          720,
+          1280
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9eab5fd66079e07faa1666adbfe8a906.jpg": {
+        "sha256": "fcc64567ec5d740f4ea53db85f4bc1933a5a8a16070c6ff3c1d3cdb0d7e1feae",
+        "bytes": 41899,
+        "dimensions": [
+          640,
+          541
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/9f3f77bfd5112538484a2230e6b70bf9.jpg": {
+        "sha256": "f9083bbe1d8e0b518bba01dfdb9933d2864b2347681260ea9031da5861b3b1d8",
+        "bytes": 135626,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a02493bded6c11a6c5953d18c3f10e86.jpg": {
+        "sha256": "c72e2576d6a33db183ccc7865459cdd68ef20e4f1c4c0f22b0e86adf2030b69e",
+        "bytes": 75217,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a0450936b6deb8655ce33b351519ec98.jpg": {
+        "sha256": "6c4910e1ddcfdd8f2ba2e1f274bd3a667e288761375406180a3d65f8916f45a1",
+        "bytes": 68854,
+        "dimensions": [
+          736,
+          623
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a17b3d869d1dd755a332263b8526437f.jpg": {
+        "sha256": "0804d0813ac52a5e664f6f452acfa1b76d1bb0ce85e8f696eef1e8cfdc13d9f3",
+        "bytes": 34004,
+        "dimensions": [
+          639,
+          379
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a19ad527099cd262449990c72b46e2de.jpg": {
+        "sha256": "219bc4e85afac651b5dc39cd5837e2e1448efea16c14d5f9d5c7efee2f8aec79",
+        "bytes": 125761,
+        "dimensions": [
+          736,
+          978
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a2665ec4b72f7857515284b7105c806f.jpg": {
+        "sha256": "4b548131e136d839accbf39ef90177b3d48fd1de56686dfac45b21ea303815e8",
+        "bytes": 84338,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a3156424979258118f5cd5f8e0ef6e0a.jpg": {
+        "sha256": "be5e3af5434940b2917514477f2994d4cd00483e0083c69b14371083a80ec647",
+        "bytes": 49358,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a3d487c3f988584a760660c25a354690.jpg": {
+        "sha256": "a2e0be28d91088fadafcb5dfe5edc9c50c9184efacf493c8632a8a0002bb82af",
+        "bytes": 128651,
+        "dimensions": [
+          736,
+          913
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a41b2c3306773f5c03b9affed0281104.jpg": {
+        "sha256": "23823f3275a276bf0c5efd685e197dd2347eb3839544e8d4ef2bc6f74f744da7",
+        "bytes": 42061,
+        "dimensions": [
+          736,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a54f3d65e9d4917b434af286bdd45bad.jpg": {
+        "sha256": "4d9a13a87b73a0376cc5986e606950804c0d85cec449e25473aae21cecf13a74",
+        "bytes": 70380,
+        "dimensions": [
+          736,
+          980
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a57c43eb65b581a467fcb3911dbd5348.jpg": {
+        "sha256": "50ada0c9290c10ee607febae61755899687a38df1b13ece89c2195c58db75e13",
+        "bytes": 152553,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a5c81cd59f34b58df0b142db92c8e495.jpg": {
+        "sha256": "c6a8e3abb726a5ca4815ccc485e2b47ef01738a182f894599aafed2a68866dcb",
+        "bytes": 90855,
+        "dimensions": [
+          380,
+          843
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a6dba0abbd3241d443b667848d03b383.jpg": {
+        "sha256": "b7ae8cbfa6d6d0263c255e0983c242e6ff55ced7acfc5fff22f9f7b08a1cb41e",
+        "bytes": 107870,
+        "dimensions": [
+          735,
+          918
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a6f6abd83012a8f09ab63b4510eafa51.jpg": {
+        "sha256": "d9856b96acef17b9698f434ef5b652fb62bd5e32bba6ecdcada8020b234a2408",
+        "bytes": 19256,
+        "dimensions": [
+          434,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a6f8776079691c76f3ccf5e5d64a44e6.jpg": {
+        "sha256": "c269d4062439668a38982009f16ea1971a177e3fbb06a4c946c07118a10af7f4",
+        "bytes": 205230,
+        "dimensions": [
+          736,
+          1311
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a726a3246b9816c35f8807eb4805209f.jpg": {
+        "sha256": "ae88329dd0775d0ddc727a2c0f544d5abf2d3432bad2f29c272026d22e56e441",
+        "bytes": 34302,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a7ebbcb4cb77b2a248c1396147a0971f.jpg": {
+        "sha256": "ed9224d1f400ae65b7e90b164df07691781e000554b7ed37351bf118f0e5f56a",
+        "bytes": 160421,
+        "dimensions": [
+          736,
+          1341
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a7fa7affc339c95dc4404eb4e1afe415.jpg": {
+        "sha256": "faad8b0fbf5b5ca110f7a9dadfa2788ee442082a17abc42241d651dbaac03bdc",
+        "bytes": 50607,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a843528b84d32de26fc92bfdd8cde332.jpg": {
+        "sha256": "41fbd2bc5ecdf25f309b35ddeea27770d3654be1f8fa07589921d9d81cb24ae6",
+        "bytes": 46161,
+        "dimensions": [
+          512,
+          512
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a89fd2e07b9e0935ffc0f1d509d1c434.jpg": {
+        "sha256": "8407f421085087020006b54c07c278096e0cbfa5c1ea51c7b93e1f21d08b7083",
+        "bytes": 33948,
+        "dimensions": [
+          426,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a8a6dbca5131c73444dc238620b05c92.jpg": {
+        "sha256": "f8a09c4b47612450fe68e840efc6149815229bf64afa16fb67c639fbc5eccd3d",
+        "bytes": 16390,
+        "dimensions": [
+          456,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a91b0343b5af12b061e66d1d1c401d90.jpg": {
+        "sha256": "5342e4520ec44d5f0ac59e8df869102f8f40528a6308b5cdca4f95228bc05d01",
+        "bytes": 37136,
+        "dimensions": [
+          736,
+          552
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a928a9535adfb398956844db832b180e.jpg": {
+        "sha256": "9a9ad1833684acdd9a076784a9156ccd8ec6e449111b118a47ba4f9c9e0813f9",
+        "bytes": 26465,
+        "dimensions": [
+          640,
+          360
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a95a835941eba749e0467abcd3895146.jpg": {
+        "sha256": "7dce243c4f0a2add3af0237fce86fd926821216b215c275a68bec9d24182cd54",
+        "bytes": 76725,
+        "dimensions": [
+          735,
+          797
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a9a903b357accc894b291995a2a7daa7.jpg": {
+        "sha256": "1c7c7c827e5c7fc58c695f068bca438740d30ac27b8f87444402ba4ad211f1a9",
+        "bytes": 113106,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a9bf833e0fad1505106de42e80b043a9.jpg": {
+        "sha256": "095be6d3fce138920c88bcc2ab1b9d0faa29994dbc93603bc9ecab3bd0ab541c",
+        "bytes": 63591,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/a9cda4f64580659dd868071dee775bcf.jpg": {
+        "sha256": "2844049734cffc52416dc7e9b044600059b9c75e964edfd639291c90223f5f6b",
+        "bytes": 162901,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ab24bbb7b05d05bf8d3ff472109fb441.jpg": {
+        "sha256": "7bd704fd1aed0797f5671f0685b9a36dacecac065c3c9cbdccaafdd684e9e2e5",
+        "bytes": 52896,
+        "dimensions": [
+          640,
+          400
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ab48f5c43db4738f33c9e875da691be0.jpg": {
+        "sha256": "ec2f233e528bd9778262877f9566198ca254d43d7cab367392f4934e9f41c214",
+        "bytes": 19190,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ab707ff4d4012f9b57f6100ae550ed5f.jpg": {
+        "sha256": "186ef42070a12bafab0b63882b5237aec0e6374277fbc3628ed3327f80b186a7",
+        "bytes": 32774,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ac3228b57c5de4c9077771a4b11bce26.jpg": {
+        "sha256": "78ffac6e49ddf096adb764a2cb7db35fcd974203bd4d2157428241de00e6b201",
+        "bytes": 134689,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ac5982f5fd7e453dec05eb7bf48bd0b2.jpg": {
+        "sha256": "30239ac9fc75d1a1c201cdf48584d9d45ee332465b8fe7522d9c626cdb97909e",
+        "bytes": 21811,
+        "dimensions": [
+          426,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/aca010583e07b3af5f5da7d2e70d447a.jpg": {
+        "sha256": "100908f6a0164f2c28a0025dbc7dbc7708df34c2304779f3700442ec9f9602b3",
+        "bytes": 86368,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ad27693294b0ecfa85f4a4e6f2892031.jpg": {
+        "sha256": "59ee4fc21083e86869ff51dfe34ec56de40f860938b2323d36a0036f6a148868",
+        "bytes": 87353,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ad7be3c918651da3f3f1c384c9a56ce9.jpg": {
+        "sha256": "af83b35e32b3a30c5c76a99e6b4441752e1deffca9a68c473c44bedd16eb5814",
+        "bytes": 40618,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/adc488c3f1ee9f6bc10eaf7b4f63b48e.jpg": {
+        "sha256": "f599289156459dddb6288f98120781c3b3312d9e5a7311420292b848842dad3a",
+        "bytes": 78319,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ae4da66cbdb1b558d3a1af28e51027c7.jpg": {
+        "sha256": "be597f1b3f7fc1e7b5fd4881bbecc76fdfb096a0424e7164516087c7964dfe97",
+        "bytes": 56505,
+        "dimensions": [
+          639,
+          514
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/af1a232687a91aa83af748fdfbda11a7.jpg": {
+        "sha256": "a92ddd24771aed19232066670ca0a032056c2cb4bcc861ecfe051fb759d2c85f",
+        "bytes": 38079,
+        "dimensions": [
+          552,
+          690
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/af267d6e784403c08d539bc12f8ddf7c.jpg": {
+        "sha256": "1d990ab129605c944cca8c0961d90b3bcb0c49f8c2016fa9d5a7ed1850cf9805",
+        "bytes": 69841,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/af40f472bdd3e13eddcfe3700fdfeb5d.jpg": {
+        "sha256": "c5093dc74d1c80970fd451983ec2714733f178449f16084cf7c741ce7ab25b2a",
+        "bytes": 75341,
+        "dimensions": [
+          612,
+          612
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/aff0ffcfa11ad15a589a8b92e09a4156.jpg": {
+        "sha256": "9add8d8d15e32912248d8f2e8f9b47cc7d9ba1b9d453d7faaab71e8574a9a3d1",
+        "bytes": 63528,
+        "dimensions": [
+          735,
+          1036
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b061d008b6203364b3d21fc6da6a3190.jpg": {
+        "sha256": "0b81554c58fbfac0f37848100df60099404a3d273ef608c3c0afbce0201a4ff8",
+        "bytes": 77554,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b09379680ddb06679674c5c13f809ba7.jpg": {
+        "sha256": "34f6704d7608bc6f17f594e36f2e1ea066f3e99e37debdaadebca20fde9d865b",
+        "bytes": 74928,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b1769095c0af448d11934484935c9b54.jpg": {
+        "sha256": "e19dd92360de335be34add8fb185740d7dfbec2d2c43dd01cb26c007583399e0",
+        "bytes": 54254,
+        "dimensions": [
+          640,
+          460
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b2197b6adda1f2b70ce32613c5caaafd.jpg": {
+        "sha256": "c69088494a728c5fd9f1e670fc3cb088fe6cc1be352792b64c566ecadc9aeb1f",
+        "bytes": 131388,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b2662e15125314c3785457cfcdd0a372.jpg": {
+        "sha256": "368a6b1131943a8452c16b26f05168f5137308f557d212dcb1b58433fa90875f",
+        "bytes": 46697,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b2c578ec27079b1b50bc8daf9b3381df.jpg": {
+        "sha256": "6fc599e4c872ee2d8fffeca68e8f163ea19453330e55d5938e3bc5dbce743c72",
+        "bytes": 53238,
+        "dimensions": [
+          734,
+          410
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b3048d9b2e3714975082129d57ab81a9.jpg": {
+        "sha256": "f70b1861952edf14f62caddc70dc8edf278613773e3130a05f8ffa40db443886",
+        "bytes": 48456,
+        "dimensions": [
+          736,
+          654
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b35ecf79a75a8e3e9e764f050bc3f902.jpg": {
+        "sha256": "9c7f8eedb05785ec5f5a87d54eef76871662851543ffecb6f7be25ddcd335c49",
+        "bytes": 151034,
+        "dimensions": [
+          736,
+          1102
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b38449317bd413379a458212c7c424f7.jpg": {
+        "sha256": "4c38bfff4b2586202f672308438a39fb88c8c9241991d1db5e976b53be36b097",
+        "bytes": 81176,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b3df3330d9a8b098a2d9d30b04e2d718.jpg": {
+        "sha256": "85cba9717999b528b45b6c1461d4099187253d40b4b06f23ad169061eee112bf",
+        "bytes": 164495,
+        "dimensions": [
+          720,
+          1440
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b5a74a6f603651ed10d9e086b7af139b.jpg": {
+        "sha256": "b58d225b9550c4bd450d8a5804ea5ea7939229f3e5b77e6d6bea1e977388adfc",
+        "bytes": 30523,
+        "dimensions": [
+          640,
+          478
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b684b813071df8734e12bf503febe1ec.jpg": {
+        "sha256": "c99419f1fd82a8604338f7d2a1ceb1794303d190b62d90aedf41d197e9edaa1f",
+        "bytes": 47656,
+        "dimensions": [
+          736,
+          1103
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b734c1d021ad9d8f5bb8232894a63666.jpg": {
+        "sha256": "f559d8bbafe691ddc0f7e57490096e436f52a8de2969728341bc70b5d13ad8c4",
+        "bytes": 26869,
+        "dimensions": [
+          640,
+          360
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b79b97f33fbc3eaf3fd51ea3907b0127.jpg": {
+        "sha256": "341e68bfc7d07fe1f80e55fd995beb1f72f6dae63efcbe4c5f2894690249b4f4",
+        "bytes": 27718,
+        "dimensions": [
+          375,
+          666
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b7a0a500edbd0cac2f65b662569739fc.jpg": {
+        "sha256": "0315fd7b3c687a39ffa9128b39ac7fe229f24a2c5631976957daf2bd41df2666",
+        "bytes": 106255,
+        "dimensions": [
+          705,
+          900
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b8be3401a335f885858bb010626cb6f5.jpg": {
+        "sha256": "273027db4ac27fb169050adfcccc7417e521debb910a424776385d7aa6eb10be",
+        "bytes": 97597,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b9755b2184271119fa685130b9d1b2c2.jpg": {
+        "sha256": "ba074008b236b8398c5f64cbc315b99eccf577dfac15d32af699e86ce764514f",
+        "bytes": 40417,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b976fa916b58498f08f02e72a9f10a7e.jpg": {
+        "sha256": "0812307eb149fc6e15ecb6f1f0fceb14a1d175f9e3cf406a87a0591653bbc389",
+        "bytes": 62028,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b999eb714184baefd959ca5b8b5d2303.jpg": {
+        "sha256": "c8cbfea13b194beda2b07f527bd753a5c8ac4e642f40e23ec9825cd6cea3c05a",
+        "bytes": 53463,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b9a7770797fcf68fc7334a055c8ec1ff.jpg": {
+        "sha256": "a2aec20961d8f595c68dfd61e9f9ba6ebed0bf14235c0b543cb912ea04697255",
+        "bytes": 130452,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b9b682c7a4f5bf2494446da5d617049e.jpg": {
+        "sha256": "60a4230cea123d9cbef72cfbb1d60162e138fe7b758b9a3ecf1286b5acf16ded",
+        "bytes": 65760,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/b9bb29a4bf097fccfb73391d318d8916.jpg": {
+        "sha256": "8034356ac31b686bb9dcceed04fced1473fa781e17f924fa2df7e415433be6c9",
+        "bytes": 89015,
+        "dimensions": [
+          736,
+          910
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ba2bed034d7716d83c0fbe2eb3fcb248.jpg": {
+        "sha256": "9f07379810c77c60fcf1362a9b7842548add3e0a2b61e5216079baa94571b39d",
+        "bytes": 23499,
+        "dimensions": [
+          639,
+          428
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/bc0895b22fb26002d8034deb7e46f582.jpg": {
+        "sha256": "7bee48eb537f64f7b35628959d5f712b5cd6549d1ec0716168e9f1d2246a75d4",
+        "bytes": 61494,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/bd57a4591b455201f6882caa6bd11dfb.jpg": {
+        "sha256": "3e08381fb2feef74e66c0b794cec58ccfbaaa99fa3284d983e24d7db40b9c6d4",
+        "bytes": 122464,
+        "dimensions": [
+          736,
+          1309
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/bd6674d34d82f6ee3bab29f756f0d00b.jpg": {
+        "sha256": "242b789169d3631dd6e99ba7523a0a8f346387a5494bf77577991243fbe5f5c6",
+        "bytes": 38765,
+        "dimensions": [
+          736,
+          883
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/bd81bcb8d709f2082a0db1a0c232f8d8.jpg": {
+        "sha256": "fe4ba3ccd69bc182b90a79cdc858ae2cde1e9b1831c6e2ed88d7bb128e35881f",
+        "bytes": 79022,
+        "dimensions": [
+          639,
+          592
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/be2d8f797e482e946727c3fa70d82374.jpg": {
+        "sha256": "5aee8616222c0b429391b42cd73c53b0f62aca5b63079c74c7f6221677cfc8d8",
+        "bytes": 88183,
+        "dimensions": [
+          736,
+          1287
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/be550444990af350a7119a6919682fd5.jpg": {
+        "sha256": "38c3a6de5a9018be1f76ab082dd113afbcad5be2ecc8266535d6b7006a53567a",
+        "bytes": 121096,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/be886ff5506aa109e2507409d2a28dd5.jpg": {
+        "sha256": "ba37d5f72dd030eebab043f94def08ac6d5f70017978dfda2da51d6c79d7b706",
+        "bytes": 157463,
+        "dimensions": [
+          736,
+          1312
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/bea6627da95563cc864e952cc92e7bd3.jpg": {
+        "sha256": "6cab1d12740b0df06665dacce51dc9ae2e2a46958e71d8e277611c583bab0f95",
+        "bytes": 67876,
+        "dimensions": [
+          640,
+          360
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/bf0b8bd28affd4d843ce1ac73d8b3a2d.jpg": {
+        "sha256": "868990a695949184e8ef6e181197a90a912d5b94592f8958d2a2aff4e64a088e",
+        "bytes": 66974,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/bf5795a903950508179fe1c5c9e9388a.jpg": {
+        "sha256": "bd57293e23c6703a773d7149d803f390e56827ca5e78688eb6636e2f8816c29a",
+        "bytes": 131394,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/bfbe2ac96db3329031081f5daa434110.jpg": {
+        "sha256": "aaf12f3b5e44de60d1f25f16c54f32ed13c6ee1eccbc58ba9fd052cb9c6e373f",
+        "bytes": 15834,
+        "dimensions": [
+          388,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/bfea163107678db471b400441292c5ac.jpg": {
+        "sha256": "4e44a2742ad653652b30a8104c8ecde021ffaa418da8e1d2c6ef2c4c80eea1c2",
+        "bytes": 90885,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c04371c353ac5191b30c282379bf0c62.jpg": {
+        "sha256": "b8466e0210233bc44f42a31a68fe6b060d2a5767e659a0091ff4c20ad8156710",
+        "bytes": 29138,
+        "dimensions": [
+          424,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c052cbe30a5aa884a63c67418ea49631.jpg": {
+        "sha256": "919f474b8fbbdbf76798621540dcd5c461d20ec36d37810b07b1b7b4d286ad2e",
+        "bytes": 47631,
+        "dimensions": [
+          600,
+          600
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c0eb9a79a03ecaabfefd981650c5bf61.jpg": {
+        "sha256": "f576cf2c2f0093ac3ceb18eae6aa0df9b18f6e9e2fc65b6dcdf71ad4facb5068",
+        "bytes": 25534,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c1506a8506a27347fc8448158cce48af.jpg": {
+        "sha256": "770e4105c89c371d546a82f739b355f8fe8476a33c48b9a5413ed18a5f43b0a6",
+        "bytes": 53267,
+        "dimensions": [
+          640,
+          424
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c2082672b5b0ee1a84a78732c50155a4.jpg": {
+        "sha256": "8b66729eb3550a230666ee97615c906f05038b4ddb5a324bb65911aad8aeae2a",
+        "bytes": 73222,
+        "dimensions": [
+          735,
+          741
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c2e61982c920211453e8a20ead73a1b9.jpg": {
+        "sha256": "7da5a0f24779f3fcf49f434c8648761725963444ccd4e9cd3f884e79099b86a9",
+        "bytes": 61012,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c48378bb2e6b7841d56ed9bee56ed073.jpg": {
+        "sha256": "f4f0ba2afd18fc2f33b62bcf4c9d6716b324f49197c8a3087849bc69d770c62c",
+        "bytes": 70075,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c4d21332724d84a52a92bcfed389d243.jpg": {
+        "sha256": "c72b9919db1f2a0d4cbd28c72e4b3b93d276851481f3fe5c58f882972c443008",
+        "bytes": 25041,
+        "dimensions": [
+          278,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c576e84ddffa7bcf1b02886a42fcf65d.jpg": {
+        "sha256": "29e9e9fd89dd5306e92d7a821c08f9938a74c6f1f9eb2ca015d4a5b7e048be9b",
+        "bytes": 196681,
+        "dimensions": [
+          736,
+          980
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c57902af975c547c7a723bdb9763f077.jpg": {
+        "sha256": "4b8ce64cc3874de89cce66bb7b3706c2994d28876bd117cd39c01c8013e5e113",
+        "bytes": 19025,
+        "dimensions": [
+          400,
+          600
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c5f476381859047b12c6c9a2ade417b1.jpg": {
+        "sha256": "500dc00ec41b6f3e0fa8cba10a97c3ad535d2251038fa48b00417124bec0c1c4",
+        "bytes": 44601,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c61b495c960c4acc0912a6ecc6edf1f4.jpg": {
+        "sha256": "f53771e838a8dc539bd53ef3756444a54a37620454569558bb8a517e2c170eb7",
+        "bytes": 72114,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c72a3a065bde5f1854693498e1bfdf06.jpg": {
+        "sha256": "985353f4fc374f971c7e642705187e8aa5c8deac824307b8c125affb1e28ba77",
+        "bytes": 61923,
+        "dimensions": [
+          736,
+          1030
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c762549721c01eaed25841c4b681edab.jpg": {
+        "sha256": "339322455545ce6b3aca6fae6f4cf35dc868ffc4780fb26ae2701f5ce5ae64e0",
+        "bytes": 15796,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c773d2fd92307fdfdb419097b7c74e6a.jpg": {
+        "sha256": "c10bdc3e85b5aaaec0be2ca47236707749d2228f0a9e3682e6b1bcace02c9a6f",
+        "bytes": 93378,
+        "dimensions": [
+          690,
+          1070
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c947eae5f6f14c329a1ce07398d94559.jpg": {
+        "sha256": "f608c545d4554a954eb1970000dc6386d64fafe89bf51142e21d700575547523",
+        "bytes": 54750,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c9a3ebae85075992e60256a30e60ad1d.jpg": {
+        "sha256": "7a5187b9642fc0ef5b911c01d064566124ab63b46fd2681f2e944616dcdd475e",
+        "bytes": 48674,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c9bad94b3668902ce092efb9d9d4a613.jpg": {
+        "sha256": "92b671cadf38ceb79797b8bcca0519506732b07490c00b84e4acd21e29092477",
+        "bytes": 68456,
+        "dimensions": [
+          459,
+          816
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/c9c8c6af8ac7574a8c409e9cb4e43112.jpg": {
+        "sha256": "0d986dcdf74d2b2423765240fb5b11f8b9cc86a36d049d06660093702fc0f63f",
+        "bytes": 27350,
+        "dimensions": [
+          500,
+          375
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ca4b915f0d0804c6a2b4eb08d02b0f09.jpg": {
+        "sha256": "92490f363e47d4d75e936f91bbca3c8a1dbc66e2759cefc462570872921b9650",
+        "bytes": 144069,
+        "dimensions": [
+          736,
+          551
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ca61aae8278b6e6598676e57924b2bd7.jpg": {
+        "sha256": "5e0e34efb859fb390d66de1c8ed3687929a1ff65d7cb2c7b4921a87e8bcf4074",
+        "bytes": 47574,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ca8d381cab692d0e82eca895e09c6f9c.jpg": {
+        "sha256": "95c9416c5d36525e279535f3270e3427dd350d522ee6d89552875e7229759f19",
+        "bytes": 104017,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/cab255f7c2b503a69bb7c5fb6a577d14.jpg": {
+        "sha256": "1f1fb22ddd3af37da85812119bffbd9e11da4bcade671d3c2a3e3280a2c8812d",
+        "bytes": 27960,
+        "dimensions": [
+          640,
+          532
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/cbc5f05c25381522e082cec833a88817.jpg": {
+        "sha256": "a5a82ab0179d0b75e31d7d5e5e6869a680e902a57cfc98f14ca702514e2ac04d",
+        "bytes": 62401,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/cbe9abad81b435c9611c6edbf4cf5ea5.jpg": {
+        "sha256": "2b587e8aa2a08a397727cec56a30d504a12d0306c82d9bb47687594c36b36f17",
+        "bytes": 73528,
+        "dimensions": [
+          446,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/cc063f5c2b474093b5b0867a2ea65b44.jpg": {
+        "sha256": "47d6ee39429a451cdfa429d3a68b579e7161952912f159f09085d4c7a87380cf",
+        "bytes": 70998,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/cc3c4438154e7233916d5d619448e40c.jpg": {
+        "sha256": "f23752c44b0fb75ccd67fdf49daec827d63384b92e33db8b901daaabfbb4d5a0",
+        "bytes": 30530,
+        "dimensions": [
+          288,
+          512
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/cc597b2b79ff17789b1d16d52d1c734f.jpg": {
+        "sha256": "9efbf9b2ba6ea3360545866daec07cfde2916eade0c509fe201f8d16d0b4f16f",
+        "bytes": 30245,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ccfc563797da74428a970276d9c2e198.jpg": {
+        "sha256": "e2ee79109488d5e597d260391be4714b8289a23e39f728eb5e3567fa5e911464",
+        "bytes": 70653,
+        "dimensions": [
+          736,
+          1039
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/cd5bebc23b9422944c17f513933f43a9.jpg": {
+        "sha256": "d9ec2b0738e50fb3fbea5b41f226bd44eb44ad9369b5b42294ec0b22e1b7d3fc",
+        "bytes": 118622,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/cd7ba0695e9fcfc9f8011ca828227362.jpg": {
+        "sha256": "2356c620cc32ff5521ff3b0644de99e6c0d352060d6f5e45fd7c7d26533358ca",
+        "bytes": 37759,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/cdf97254d0e2e77262e9973c37e443d2.jpg": {
+        "sha256": "0ba42d83f044b442c48f25d1bf26d5bf0ee8eeedf91891c87447ed7b8ce5bed6",
+        "bytes": 49009,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ce4ff5062e09327e8ac545cb4c437d8e.jpg": {
+        "sha256": "f4a9e35c589759d6c0cc57be049212ee8a059a57a382c6e66365f6ef01e33d73",
+        "bytes": 51965,
+        "dimensions": [
+          624,
+          443
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ce97f475fd1b9a2e1c7ebe1385cec62f.jpg": {
+        "sha256": "7e62bcfb2cc8c1879b3d4e9dc49eb89a6f11c3e47726ecb9899c9b3c5bf0dc79",
+        "bytes": 24834,
+        "dimensions": [
+          639,
+          334
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/cf8852cf56643dc6aadbbf3562b620a7.jpg": {
+        "sha256": "43c2d79534f781496904ff8f048457f992aee2219c4b90681fd51780c0b68cbf",
+        "bytes": 92666,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/cff660415acbb0bfb2324a663716e670.jpg": {
+        "sha256": "de1cef452eb665866d204fe10f52481fdb65d1c8d20ba0def231bd10c2e0570e",
+        "bytes": 149472,
+        "dimensions": [
+          736,
+          980
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d13034efacefefbbd569c92e065abad0.jpg": {
+        "sha256": "d2c5ff06d975118dd9a01c02e75955ac4621f30d6abd38a03485aa6ff53c6dd1",
+        "bytes": 70528,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d2412926af2f52c7b0189ece37d1cc4f.jpg": {
+        "sha256": "8c5ea1eda8ce721a8b672f13be18cd1b9c0846701946804a6c717b7efa0d7c8c",
+        "bytes": 93543,
+        "dimensions": [
+          538,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d4105816a093ef227b8c9daae53acdb2.jpg": {
+        "sha256": "50bd8415720ff81cb2baffba5e68250a8f01c2ec90a86e0e7269c5ebb475e0fe",
+        "bytes": 83460,
+        "dimensions": [
+          736,
+          917
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d4383be43e21f085e5708873201e5d6b.jpg": {
+        "sha256": "5c6e67eb5cc1d7d1563d317943a15678957782cfdac25f7a5290d2cc0f8e5407",
+        "bytes": 176074,
+        "dimensions": [
+          736,
+          902
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d4e69855341871f5081a1ec65ed68a5a.jpg": {
+        "sha256": "8d7e9f4717d0609b818a264ac367052cc69b0a9853b4e174b437b4cc8b6dd64a",
+        "bytes": 52963,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d582cb497de010450c444730d79e41ee.jpg": {
+        "sha256": "0cf61b1da7991e359e18fea23cea838f476410b441bfc6b55f26cf082c04bf41",
+        "bytes": 71591,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d67fc05e59609bce763ea1d0eaf57b65.jpg": {
+        "sha256": "f9435e968e6ec71751c3cba48e3f30d2b22baa54e150cf10b9e41c2ef6cdad2a",
+        "bytes": 33057,
+        "dimensions": [
+          444,
+          639
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d693f80dfa573d05156591d988c462df.jpg": {
+        "sha256": "ca5d5e31089de9ed69fd8eaccc85d9f5125cdae2955943516118df98af384a58",
+        "bytes": 63948,
+        "dimensions": [
+          735,
+          723
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d6c29c5954ac17dc5ca78a8a2f9fdb17.jpg": {
+        "sha256": "fd92d891a32440b5a42f1acb2fdb3a32bc15bb945a0feb3eba51bbe4d4d7a556",
+        "bytes": 47154,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d7256421454f800c96d9f4ca0431f2ca.jpg": {
+        "sha256": "190ef311e2166e9e6000676e188ca34cc11fcde05df0a5253310b371d00b47ce",
+        "bytes": 104262,
+        "dimensions": [
+          736,
+          1472
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d767b061762584b5839f54e164f03875.jpg": {
+        "sha256": "8f1d1f6d5eccb9ad91f99714547ef67c0d02d83d977428380172866c0bb356c4",
+        "bytes": 52668,
+        "dimensions": [
+          640,
+          437
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d86c6bc673bd8909a118c993473c8335.jpg": {
+        "sha256": "f97a3351da93233c9d407643a725207a9896dd835f336308beb1c4352552b01c",
+        "bytes": 25205,
+        "dimensions": [
+          512,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/d87e5f27fe0ea12d40517a3aad57ccd0.jpg": {
+        "sha256": "2845fa21bafbbe34cccae3ef1c94d807165d54b7187831e7a6f6a51833ce00be",
+        "bytes": 31866,
+        "dimensions": [
+          580,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/da549a45a879ec5934f6c71eacc9295e.jpg": {
+        "sha256": "17bff40e60c6d555e03d7c850745b0ce955ef880463dc43c57cd3e11e05b7131",
+        "bytes": 50145,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dada5e68f3fbfa771e09205a01b46b4d.jpg": {
+        "sha256": "674e906f4632a6b3781ad50b176be601f7fac1a39e369f8a3f1f6927aab379eb",
+        "bytes": 65499,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dbb9dc38478e4c2dd6db2441125a0e9d.jpg": {
+        "sha256": "ae7282cb6fe3e241ce79b79447ff9d61521a51e121e1083a30c1a2727f008547",
+        "bytes": 39042,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dbdb11fc446f17c59d6a7eb78846c098.jpg": {
+        "sha256": "2da0844eefa5155af992e96a379646948f53c335e87b1faba799b6d265962f98",
+        "bytes": 25262,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dc0506b2fd6d1bf1c01ab6aa2c17b182.jpg": {
+        "sha256": "78c8b6dd377f9eefbd5324df26383486b65035c781e66adff6da4e74b9fae748",
+        "bytes": 98399,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dc0a1b1ff12d039d674e4b1530abd9b0.jpg": {
+        "sha256": "0deb01b7a760838baf659ed589ef20822216859d6995dab7fc896f342fe7a6f2",
+        "bytes": 62947,
+        "dimensions": [
+          736,
+          815
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dc13a2b82cacc9cd496338b29e7c0418.jpg": {
+        "sha256": "8928390c1d2587b91215507fee8daa2653c99b00d45d319f80d76e4a30e1db2d",
+        "bytes": 241088,
+        "dimensions": [
+          736,
+          1545
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dc7b66bb8851f39ade5ad14c0d2f8d7d.jpg": {
+        "sha256": "710292cbb385c892752bd3d764370d73be789e9b637fc54c7a41460535605a29",
+        "bytes": 110112,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dca91057b4aeb78806bcd7603c920d01.jpg": {
+        "sha256": "503be7c6d7c6833dc14c2f3e684a296768458239591d5fbf0853c6da90b76a1f",
+        "bytes": 111323,
+        "dimensions": [
+          612,
+          612
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dcb64d24cda1d9054eeb746a128e975d.jpg": {
+        "sha256": "a66574475366c8ce7360fa3ea79face19d02ebd3390370d2db64205103e6d281",
+        "bytes": 174283,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dd202ae1f2ae155fb504748c48150c03.jpg": {
+        "sha256": "f94beb4cc6820813caeaab610cb572e661a0c521cfd3dcd8b7ef5c9b662728af",
+        "bytes": 59070,
+        "dimensions": [
+          640,
+          513
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dd940cc4ed062af0862bfa406fdbaabd.jpg": {
+        "sha256": "bcbe5f149224008b2e15ce32320465e1afbe29fb0799db41eacee9027b487656",
+        "bytes": 31680,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ddcd1f8a0365314cbb4b36348a0c05f1.jpg": {
+        "sha256": "cf3198c29db293de85a9be5b315d25a40f21e95a7b1cb089c10c5790c3192d05",
+        "bytes": 84085,
+        "dimensions": [
+          736,
+          920
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dec5c1f26fa05a1a25998a22f5d7fcd7.jpg": {
+        "sha256": "df41d51b19e192123f71fe5f1110993ed28bb76bf4191c3f798d995779d63684",
+        "bytes": 30090,
+        "dimensions": [
+          474,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/deef394c70a7187edae474d1365f15b2.jpg": {
+        "sha256": "d0578133a6fdaa2b33fc0012b3e347e6b6b24a97da32ba8af7a62310dbd8452b",
+        "bytes": 71983,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/df4c8d42603cb6613c3ab733e54b055f.jpg": {
+        "sha256": "2bc938acce4bb974adf747eccbc05b4d18c7a2f14284833d4ffec0c7a4946563",
+        "bytes": 76274,
+        "dimensions": [
+          619,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/df53164e89296ddb64d75e5f0215f1ef.jpg": {
+        "sha256": "ba8cae65e4ce7c6b61b21389fc86e0324d9ad53aad0e71a578fa5ba19f51f558",
+        "bytes": 100124,
+        "dimensions": [
+          720,
+          1080
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/dfbdbdaf8245380423ba7b7ca1ea8f7f.jpg": {
+        "sha256": "77eb521ebd04569518673f0a07b748fb0af0fea2d05917666b9c39561b203e94",
+        "bytes": 22306,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e1925f898cee752f29e0449e69351ed2.jpg": {
+        "sha256": "84c37cd2ac40ba9885b4720c84d96c51fab3e6a8c188e99525f33b276a249dbc",
+        "bytes": 49199,
+        "dimensions": [
+          720,
+          891
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e1f34731803b680ef6d88cad68394265.jpg": {
+        "sha256": "36df49e7b86f967089d1d9e60ccc90f6c31dae308c317e1600324bf7c48c588a",
+        "bytes": 50271,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e219b89f432cd18a76df4ca6728916df.jpg": {
+        "sha256": "0453cfdaf349ff1a96adcd9911e09380a192bef1958ec5f335fe81006529b630",
+        "bytes": 10632,
+        "dimensions": [
+          550,
+          733
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e23c4267eb105aa2aed0047e0f36c5ff.jpg": {
+        "sha256": "a82407400b817c7cab3104b5d09df43d9cfe3bd61bf63ea93a44efd14ce5edb4",
+        "bytes": 96786,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e24dd4f725ed33b8c1dc5b528a12b740.jpg": {
+        "sha256": "466c5438ed1656f9694bde84172b84c6d1a82d1bd9bac89debf78b359854b435",
+        "bytes": 87128,
+        "dimensions": [
+          640,
+          853
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e30221560a5127b662d66d1caf651f3a.jpg": {
+        "sha256": "68c7d104605fb93fb6a23fdb46d88f3c8e224ae4995e7cfe2f7bf9e933203639",
+        "bytes": 171260,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e371f9505f142fffa950c0f993265cd3.jpg": {
+        "sha256": "9bf18bdf1d8dcfca82cc698c23a1c084b5bc8fee33eef252069ad9c8665c216e",
+        "bytes": 19569,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e378e90239d8fdc7e747dee805339f89.jpg": {
+        "sha256": "33665391509836c4aaaaa108a063b12716eb156e48bd3d6fb48ac6a0ce87aa45",
+        "bytes": 24594,
+        "dimensions": [
+          640,
+          427
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e5281fa5c7abf88d8e92f5d387fdcad6.jpg": {
+        "sha256": "7a16f8f3863bf3fa989ffc6ec245db27738b61fea8d74b44069688a2e10f3fae",
+        "bytes": 32523,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e56fdae12d3c2cf520426e08fb5af186.jpg": {
+        "sha256": "be35b3a749572153bbd06af82e57a6598a9a1fcbaa255c613baef303a1c5e06b",
+        "bytes": 75269,
+        "dimensions": [
+          735,
+          885
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e58569ea6c11cba2736a688e6926285b.jpg": {
+        "sha256": "9d115b91b5c9b1b59965fcc7744d5d699cbc070b5d6c808de68af52b5b561066",
+        "bytes": 19967,
+        "dimensions": [
+          600,
+          800
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e596f7eb04ad46894835786298f47eb5.jpg": {
+        "sha256": "6e6fd23b979866759bc9c2094c9c58524ba39d78eba647ed23287fa5ae2b9686",
+        "bytes": 103892,
+        "dimensions": [
+          735,
+          898
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e5d58a9658abe07580ac95b1c7541b07.jpg": {
+        "sha256": "dd7b0807f3f2737b2d56e6a3a8d4eb4df9e5c7caee9f9b11064955f24b09b8f3",
+        "bytes": 55772,
+        "dimensions": [
+          720,
+          1280
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e5e120fac695819c0be4bd1029afc263.jpg": {
+        "sha256": "4a7b922dc11eb79ed716c175ea13fa90b2cd31d4afcf8590216f04ec666b5384",
+        "bytes": 98790,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e5e177b510e096eb4a3da71c4f8db5b5.jpg": {
+        "sha256": "4da75abf541b9f3e5bf6a2694cc416bdb2267a09714a74bd40ad42b8056e9685",
+        "bytes": 130072,
+        "dimensions": [
+          736,
+          1313
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e6761858919e9008ff7483f4029d6aa6.jpg": {
+        "sha256": "645607de99d151a5a1c709382bcaf5cb8d24ed0088d1622d14f251fc47926bfd",
+        "bytes": 91033,
+        "dimensions": [
+          639,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e6a611efa03bd79a0a74ca1a22a2fabe.jpg": {
+        "sha256": "4cc9cfff9830aa3a248afedb17653ca3a1065773d3241c50df5250890d3a43e1",
+        "bytes": 11522,
+        "dimensions": [
+          450,
+          450
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e6b7114f998bda7254e2fefbaeb7345c.jpg": {
+        "sha256": "845c9f72963df8c01f86de543e7bc851848cb08e22d6ef68e562240ab239a726",
+        "bytes": 48436,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e72929e075cc88264a9a590b0eed2ece.jpg": {
+        "sha256": "a0f12c3292aff1ca9f10df0e83456db38a3d726aaf790d6222f61ea68e1e1214",
+        "bytes": 88173,
+        "dimensions": [
+          701,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e7393bd472614f7fe36de470b233ac9f.jpg": {
+        "sha256": "2267f5ac4b6a6a4297c05e9535238b47c7dea99ac804b97b24713b4493b1de62",
+        "bytes": 89673,
+        "dimensions": [
+          736,
+          500
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e75bd01ab92f567889c5c8ba8d0127aa.jpg": {
+        "sha256": "63eaa20a7d4ed9ea2302bfbe300ed332e24fa4e365a8b25f7bb8304c7ff7b895",
+        "bytes": 185699,
+        "dimensions": [
+          736,
+          1472
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e7daebe4467967ab50a5e88a990cc23d.jpg": {
+        "sha256": "df506bb53d40df8bb43ba1ddf0d8de4313f04093abe94a3503c7fb72d4b4b256",
+        "bytes": 113993,
+        "dimensions": [
+          736,
+          920
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e7ff981789fc2685d8be9af73c9af36f.jpg": {
+        "sha256": "dd2bd44931c0a6ac46be22b38679de6c9cc015e8af4dacf2ae5e04b247192391",
+        "bytes": 96339,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e87952c25ff35cea0debb167f3f477ba.jpg": {
+        "sha256": "22d3e507f7ddd28d34e3724ffd0eeb72ce94cc1782dc4093befd9adfc222b870",
+        "bytes": 129443,
+        "dimensions": [
+          674,
+          1198
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e8cce27de9d65ec8641ebdacc6652d5c.jpg": {
+        "sha256": "48feb371cd54556f610a6fd7953798131388860a0699e42f356e237c199e6241",
+        "bytes": 86845,
+        "dimensions": [
+          612,
+          612
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/e908c58e95022da1cb503515b312ad61.jpg": {
+        "sha256": "7ddc23bb931ebd9f0c8c39d38c07bbee24ccf0486e984e623e03d650210a4e90",
+        "bytes": 45146,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ea01d377dba756e70ca22024145eb95e.jpg": {
+        "sha256": "450e1dc07e505da161eb6bb6bd6217b38b802c9785e7cce86583e04ffeb5209a",
+        "bytes": 39197,
+        "dimensions": [
+          425,
+          639
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ea160a54e4b7b1ff2c97be703f64cf64.jpg": {
+        "sha256": "f69f6611f0347c5964a11e9c8d7a827dda0e2fd95e2f42d679c2391aabda1ab0",
+        "bytes": 24900,
+        "dimensions": [
+          674,
+          900
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ea71dd72f2098c9828a0c665b2135796.jpg": {
+        "sha256": "b4cba78b836aa3ab559a2f20ae8ef7ea277f410faa434ba62500d0cfa557e99b",
+        "bytes": 37371,
+        "dimensions": [
+          426,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ea9c99d0cad05bd6edbcdd4b9408b646.jpg": {
+        "sha256": "161fee48f4edc49ba1d59453e708116c80b3dec2f0abd00f7201bb40823a6b59",
+        "bytes": 38819,
+        "dimensions": [
+          640,
+          428
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ead39c7d1f691b32059f22df4f4fa54c.jpg": {
+        "sha256": "ade1c69dfaf0902bf84d5ffdee5bc93eade77d2b832d8d1a927c4594b08a073d",
+        "bytes": 42974,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/eb27b4d51f67dba62c4818a03abf6d49.jpg": {
+        "sha256": "e2d3985884acbf11bc7a390e9a10a20ce9afebc34c85e51dced10b22d8019544",
+        "bytes": 61497,
+        "dimensions": [
+          640,
+          425
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ebb4c75454a0579679bd7850fcda66df.jpg": {
+        "sha256": "2b6a37b75817cd4faa6160aaa0e46de755b33688ef971979c5cdd4ff1e45f2b5",
+        "bytes": 125400,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ebd34a9c54fc7c8f280130b144dbdfac.jpg": {
+        "sha256": "93801a991b667a104712ff28e9c92d41cca3402fbde00c4fe4bb59f344ece9c2",
+        "bytes": 109276,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ebeb35b1dedc9dbc300c93aab401034c.jpg": {
+        "sha256": "97820707b467d53c04dddf0e9ce20554e17f5c3a8575021e51f8aebe8177ea01",
+        "bytes": 84318,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ed8902cd20182edec82a27788f95ae82.jpg": {
+        "sha256": "6477b0294513d750958b0fd1c8e23396d812b02589f3a1359c0b3691e874ba42",
+        "bytes": 35743,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/eda4eaeebf3c2372b1c1dd7506e21615.jpg": {
+        "sha256": "423312097c493b258c25a048808b76cd5fd52410b2f3e4d6dd483d474feb278b",
+        "bytes": 28142,
+        "dimensions": [
+          639,
+          463
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/edfcf5d9392519434dad7f77462211cf.jpg": {
+        "sha256": "0f69cd83f74dd2fcca630359f2c2e2969cd106857e421193bf11bc33e3f8c275",
+        "bytes": 52871,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ee37b8f465de0f8f1788e487987fda21.jpg": {
+        "sha256": "35cea78a0a96fc4aaa37faae087e985a0be218d3a6e5483d4ffbfa2d5c6e5ff4",
+        "bytes": 46415,
+        "dimensions": [
+          735,
+          992
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ee7f8a0878808620c6984d5940fadeac.jpg": {
+        "sha256": "7d0b16b079ade7ff664cb43d76a3565c2ff046a5969d8ee5bf5cd1e66f53eb43",
+        "bytes": 69583,
+        "dimensions": [
+          626,
+          424
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/eeba347821faf30b325522c01a1a01b4.jpg": {
+        "sha256": "3249c7cb6a2260516bd7de6f46ed59af6ed9c943005377c0f5939b5a0b45a24a",
+        "bytes": 19197,
+        "dimensions": [
+          344,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ef1e7fb7a99a9919f68dc28852bec9a4.jpg": {
+        "sha256": "66d58c890339b9e6ac83aa724ae935372ec2021339da4fbee4aabf7585e25841",
+        "bytes": 27813,
+        "dimensions": [
+          316,
+          487
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ef2c149700a3cba461a65c73e8c42f58.jpg": {
+        "sha256": "00638d156e5206de2e2bfac1ebc8bf1815b85d9280ad8e0332e7b4d8fdfb780f",
+        "bytes": 169885,
+        "dimensions": [
+          736,
+          843
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/eff4f596721717c628e633484857d823.jpg": {
+        "sha256": "02240b68efc16cbc7a43b568ab4c0a4dca87b47ef0cb0059f22d075a23ca55c9",
+        "bytes": 86181,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f1306af0b6fc506b57d6a6feaa7caf66.jpg": {
+        "sha256": "0206cd1d880d6a2dfd902b2a70b089e2339b8ac764fe05c798cc274ff810c1c3",
+        "bytes": 13641,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f1969fec50a2e164590827c9ed79fb1b.jpg": {
+        "sha256": "587d47a1e1a7b2fd6a9ef91ae2334695645dca0d65de8c9655623057bf49295b",
+        "bytes": 32187,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f1bb776bae08b168f252efe2247652ba.jpg": {
+        "sha256": "f4dc39a8db0598cf3e0abbca2f69857958678ce5d2a98d33641a00629e565a2c",
+        "bytes": 61995,
+        "dimensions": [
+          640,
+          639
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f3384a1fd4b588d20a4eccc37408cda0.jpg": {
+        "sha256": "1932841bc5c18e338a2509c9a1d553a22a506f53f44e46dbb0665d21835b1f5e",
+        "bytes": 33672,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f3933eee69c6d588502c9c18bf7e1430.jpg": {
+        "sha256": "2d1eb0fba70c3851a659f9920c9214d7980cf44a53142115a89a54b48a1d2cd5",
+        "bytes": 49826,
+        "dimensions": [
+          640,
+          390
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f4923afd64b1416a60e2925d7f49a97a.jpg": {
+        "sha256": "d9d24f35d95805c5211366357d78b5ef25c57d6deb23965cd13dd96287ab1f2a",
+        "bytes": 118172,
+        "dimensions": [
+          735,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f5285ad5b6edbcc0ce05325374bcbf9a.jpg": {
+        "sha256": "47a532f272090d4a16c86ed1b5770b9aaf81d471bd9cd6c1e8f774712c8dcfae",
+        "bytes": 58038,
+        "dimensions": [
+          736,
+          552
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f545a6709be067875b5c021b4764885c.jpg": {
+        "sha256": "8c4c858527e68b7007e212811549588605d0707b2367edea80911f4dd08ff3f3",
+        "bytes": 24145,
+        "dimensions": [
+          639,
+          338
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f597c358ae45126386d8f861481e87a0.jpg": {
+        "sha256": "c6fc964f6e761c6015de41dc7263beb2d8cafd0872e77346ecf4c4fa9a79ddb7",
+        "bytes": 50057,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f5a741701e837ff6de42e77a4f7ccaa0.jpg": {
+        "sha256": "c32efd521f2771660e11465748839697825119ae4ffe0713c231520ca40d2741",
+        "bytes": 52154,
+        "dimensions": [
+          500,
+          615
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f624fde6de083974b2e448c019700bbe.jpg": {
+        "sha256": "c0a990c33c796fa0e4c25091ef0aba092504f60804cb5cbc84cf9191cae15105",
+        "bytes": 33598,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f6b4edcc64a0b6e4661137dccbb396bb.jpg": {
+        "sha256": "c6bcf290e1c0becde1d7d6951387ac2a012e179604a3503a8d21db012c9bf9c5",
+        "bytes": 94279,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f6f022ce2a33bc5e893dcccdd4413a32.jpg": {
+        "sha256": "c2eb10374957be2e58c10c3b120993da3d875c71a5f465e29fed2da20cf942a4",
+        "bytes": 71397,
+        "dimensions": [
+          405,
+          720
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f77c9d37b14bad87c58efbf550ed59a6.jpg": {
+        "sha256": "475928041d4929413fc981225c1e21e2e1e2c78d0333eec2c548cf0d6deacb16",
+        "bytes": 25610,
+        "dimensions": [
+          361,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/f9b6b1e4eeb58143e06687a5f2a2364c.jpg": {
+        "sha256": "da71c6e538c8834b4ee4f8b310791919d15276e9534d9bacca81ab377a3ef6a5",
+        "bytes": 123421,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/fb00cb3a2135bf12e41d5729d4e88986.jpg": {
+        "sha256": "4c6610f85e23bb480d39dc35d3477afc1824fd67c2bfbfd637d337ae3c97930f",
+        "bytes": 45109,
+        "dimensions": [
+          735,
+          982
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/fb2f3ac6b8a3d78505b103470eb56a72.jpg": {
+        "sha256": "40641b7278a5e373dc0dfb315ca67130ec7304025317184a5bdecdb76fb0767a",
+        "bytes": 112779,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/fc5612c89f17306737f7b2eddab86279.jpg": {
+        "sha256": "e0ae66e7f7abc04239bd72c8b225d8a070585ff989b2689f600ee860d62373fa",
+        "bytes": 31980,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/fc9b1b0e68525dec59219689cbdbeb43.jpg": {
+        "sha256": "e15484f885474d7e7f193b499e638bb7065f08c666150070331b9df4ecdd47a7",
+        "bytes": 28412,
+        "dimensions": [
+          427,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/fce3d238b426ab44b7cb9cc33db3d05f.jpg": {
+        "sha256": "af0cc1916b07fd04b4ca4e1ce0eac57b622d1c56017ddb91a3f4630af0c8e1e3",
+        "bytes": 140041,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/fce706cb382b69e0d8718e1426474627.jpg": {
+        "sha256": "a27e3169d93929f13fca163c5d3c69cfe189dac98957fb4216eb70f047751b1f",
+        "bytes": 66971,
+        "dimensions": [
+          720,
+          861
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/fcf28310f576a1e60bed655b7369bb11.jpg": {
+        "sha256": "e201ef3aec7719219e3085c748d0c387f855fa158e8ebdc13efdf8a878bb8e38",
+        "bytes": 44227,
+        "dimensions": [
+          639,
+          427
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/fd0af2a5d99f9fd496897f28adda77ff.jpg": {
+        "sha256": "f01731c70bcf3a1ad56e536f36b4a21b041806c98c58aa3e88eda97c2e309ec7",
+        "bytes": 16201,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/fd0e569d041e5b19d9bbd99baa5ccab4.jpg": {
+        "sha256": "a27d1881288cf677b274ba0dbc6cd5349256e3c03ba513701acb6c3472043dac",
+        "bytes": 93787,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/fdcaeeba11778c806f7a5fdfd5b30bc9.jpg": {
+        "sha256": "0e5cff3d365f4c9312abb5376eafd73f4d33cf6b555fc7fede9a450a6b84750f",
+        "bytes": 48736,
+        "dimensions": [
+          640,
+          427
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/feaa3f6be69e0bc0fc562b30abea3ca0.jpg": {
+        "sha256": "2794b02381e34d022591a8d39d746f18e9cf60f6a6d7cd877b0d16943696dc42",
+        "bytes": 93946,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/ff5a01489ed33c12af401cb8a8a320e6.jpg": {
+        "sha256": "341a56385dd88c94d2a554effd6303d357790903765919d5a4766da158d697cd",
+        "bytes": 97768,
+        "dimensions": [
+          736,
+          920
+        ]
+      }
+    },
+    "packages": {
+      "torch": "2.5.1+cu121",
+      "transformers": "4.57.3",
+      "Pillow": "13.0.0"
+    }
+  },
+  "hostname": "lrdn2996.leonardo.local",
+  "slurm_job_id": "65007071",
+  "runtime": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.3",
+    "cuda": "12.1",
+    "cudnn": 90100,
+    "gpu_name": "NVIDIA A100-SXM-64GB",
+    "gpu_total_memory_bytes": 68099571712,
+    "model_load_seconds": 156.9857715399703
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "eligible_rows": 990,
+  "exact_six_families": 165,
+  "disjoint_reference_components": true,
+  "no_label_conflicts_eligible": true,
+  "canonical_positive_labels_nonempty_unique": true,
+  "manifest_sha256": "fd57e9eff51ee459862607693d9a05e88097e07f7b727796c19cb4e44d70d858"
+}

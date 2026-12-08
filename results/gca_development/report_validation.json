@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "document_date": "2026-11-23",
+  "pages": 10,
+  "pdf": "output/pdf/group_12_gca_development_results.pdf",
+  "pdf_sha256": "a4b427aeac27ee13e341a0e933550f92c7d4b3be292eaf64ca8198be6ae32f9a",
+  "source_sha256": "c98500ff8ae1e5a0e7158a2a0dca8f7c79ca915c626221b8c2a5aa457228503a",
+  "analysis_summary_sha256": "cbc05f2f06fc31b1f339b392d73dd666740ebb140c407d661dcce29b2327628b",
+  "independent_audit_sha256": "fe42f58886757567750e92ac028e541bf891015760948dbdef79c955cc074ded",
+  "protocol_sha256": "cc2d334577a4082d6a321f92bf7914cc60ee7485b65de5a47ff2777f60ec2916",
+  "builder_sha256": "7905de0068c8993270fd8a5e4a1a393d0143a4eee6ba6662e4b3536d337eac97",
+  "posthoc_diagnostic_sha256": "ee1e818367758fae8a5de6fb9ecd28b93b051683245a43380368c7880f622d05",
+  "runtime_ledger_sha256": "3887a9876460e1dfb75b4ae14139c045a364576a2609721c7ebd7456925361c2",
+  "development_gate_passed": false,
+  "generalization_success_claimed": false,
+  "historical_artifacts_preserved": true
+}

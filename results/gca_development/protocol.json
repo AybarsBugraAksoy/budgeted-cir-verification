@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "study": "GCA_FIXED_SETTING_FULL_DEVELOPMENT_V1",
+  "created_utc": "2026-11-23T00:01:55.692106+00:00",
+  "document_date": "2026-11-23",
+  "split": "development",
+  "query_count": 216,
+  "family_count": 36,
+  "reference_component_count": 36,
+  "expected_total_contexts": 1296,
+  "expected_reused_contexts": 72,
+  "expected_new_contexts": 1224,
+  "new_query_count": 204,
+  "sensitivity_family_count": 34,
+  "shards": 4,
+  "controller_config": {
+    "order_seed": "gca-order-v1",
+    "min_label_mass": 0.9,
+    "min_score_margin": 0.0,
+    "include_third_order": false
+  },
+  "analysis_plan_sha256": "5c3c85d55633fd1384202f86b1e2cbf0ccfde1e9101081e32186bd45a54b970d",
+  "model_integrity_sha256": "31799d8dc02ec781c06d2027a1f0a63c1940954dfdbb7b60dbb297170915ec8f",
+  "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "model_dtype": "bfloat16",
+  "attention_implementation": "sdpa",
+  "seed": 586,
+  "batch_size": 1,
+  "min_pixels": 200704,
+  "max_pixels": 401408,
+  "max_input_tokens": 8192,
+  "pre_inference_tests_passed": 170,
+  "source_artifacts": [
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/prompts/gca_setwise_v1.json",
+      "sha256": "6ac0c356220436fc1411b05a5c7e09eebdda226361b88cc911bfe995ca646b7b"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/research/gca_development_analysis_spec.md",
+      "sha256": "1acaa5312812380a56addcaf256f30258c57a631cfb4517b9c3052264d8642d4"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/research/gca_development_plan.md",
+      "sha256": "5a7ff27be7f8efe82da245f2de82c86708214914db6aede8bb1fd6d8e53e5d7d"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/coverage/top100_manifest.jsonl",
+      "sha256": "7c48a3f548b8c5c6a23b6e813034b27e2ee9a2b723fc7b6e337fdd5ed36dd908"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/rankings.jsonl",
+      "sha256": "1333b83ad4dd3653936eb7fc3573118ea1e10b02a3997576e513ee9bbbad7a58"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/model_scores.jsonl",
+      "sha256": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/model_scores.jsonl.provenance.json",
+      "sha256": "e19866280f609de98590a5fbb5da7d92d5531bcd2a4ae1213297137900dd9a7d"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/full_gallery/fullgallery_manifest.jsonl",
+      "sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/all_images.json",
+      "sha256": "b2c28eb2aafb4e18592b9447d71ae70f4f483e7931292191558a89075254f275"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/analysis_plan.json",
+      "sha256": "5c3c85d55633fd1384202f86b1e2cbf0ccfde1e9101081e32186bd45a54b970d"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/inputs.jsonl",
+      "sha256": "56773483c826d257406a4373d35044fb1519ba8d1a17defbf2d52eb34e9e6bd6"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/manifest.json",
+      "sha256": "12ef84911f9a39a95031837df91a1a81fdcb78b4b5124a0668e69e20997c8d59"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/model_integrity.json",
+      "sha256": "31799d8dc02ec781c06d2027a1f0a63c1940954dfdbb7b60dbb297170915ec8f"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/runtime_audit/pre_inference_tests.log",
+      "sha256": "1c1732d1473f81382271576881e86efc0f5bbb7370332f753a86f71ca5c75f78"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/shards/shard_0/inputs.jsonl",
+      "sha256": "c24ac276eff5f148eb8edbf38b1132fefd88688f2965e3703875bfa36834e4a4"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/shards/shard_0/manifest.json",
+      "sha256": "45fcab54e6fed0e409512b78df8620c109223d19c927c0d6326e070c186d5771"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/shards/shard_1/inputs.jsonl",
+      "sha256": "28c6a974444a7fc2a4c6159a3e773678fe63bf1c1a921f1237ae6670d58ad40f"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/shards/shard_1/manifest.json",
+      "sha256": "97b62a5e49501d46651e23ed8395a215f4600be732b3be941fbea4d8a6992f65"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/shards/shard_2/inputs.jsonl",
+      "sha256": "a482972bea113871930991ec53b41bbfe874b6a38c40419b07fc4938f4d7b2af"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/shards/shard_2/manifest.json",
+      "sha256": "abfe5093ce97136a97c0e7dc67950d71af31e8d885fec60ceb2cc71186ab581d"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/shards/shard_3/inputs.jsonl",
+      "sha256": "b874aeeeb6bed7c2dbc753bb1eaa72f4cf4320306a8ed5ce0fee8cc188707b42"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_development/shards/shard_3/manifest.json",
+      "sha256": "9751016e8c3ca04e461f3b76fda2f140903abc2cb2aee1ec3bf95f40f52dba56"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/analysis_summary.json",
+      "sha256": "eec125b0cb365abdd1aeab567c390ebd1c9599717f04508cda33f4d3c66a63c9"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/audit_utf8_amendment.json",
+      "sha256": "ca715fffa2e9c70990945047b64926bda405aabc72ac586a58d0d7f11f905f1f"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/independent_audit.json",
+      "sha256": "b6d182302ca8de7881a23d072383607c76e76d2df22a751b0c2cafd77eb704a8"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/inputs.jsonl",
+      "sha256": "83df22c6dfba7d1fb2988def4509aa5e3095a850c5c21dd28d58c445c7291ff4"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/manifest.json",
+      "sha256": "a9900e3f8bac192d4a3a3cf49b194bc86f63e495be6e721439f4c503d31be1dd"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/protocol.json",
+      "sha256": "aca378f73f2c37359e76cd787cbdb2c5c062bac9281a820bebf3774f65540228"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/protocol.sha256",
+      "sha256": "4850f0afcce68e6b1b86008258742904473f8188bbfbfb97db8b886b799e73ea"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/setwise_scores.jsonl",
+      "sha256": "f35e8b9bbd1a437547681a415b53d7f8f62b1e219991f5cab44f2bc387fca25e"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/setwise_scores.jsonl.batches.jsonl",
+      "sha256": "fdfa1f86caf6dad71a1ac83f898bb1392bae52ab666bcb48b9774e397ec6f1d7"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/setwise_scores.jsonl.judgments.jsonl",
+      "sha256": "f35e8b9bbd1a437547681a415b53d7f8f62b1e219991f5cab44f2bc387fca25e"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/setwise_scores.jsonl.provenance.json",
+      "sha256": "387e5d12a506a608bd73ca291ef89067f520a0155fe9c868e2a188f64f216576"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/setwise_scores.jsonl.summary.json",
+      "sha256": "b4ff7e5aaefcc2bcfd7cee45f451858a99f5cf972cfb089ada87e2b64ffe7d19"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/model_pilot/model_checksums.json",
+      "sha256": "a3a1e6bf8691dc8a6c033af93dd7e45e2a6232224011687627879be7d142d225"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/analyze_gca_development.py",
+      "sha256": "6a3bc02fb101f958ea9b7f6f2aa34002750fbb0a3cc60257205fc401ae906c46"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/audit_gca_development.py",
+      "sha256": "8bd2e13ebc5d1df2a21bb1ccbf730c4afc3cc80eba4a16fbaa7a26e34a2611b2"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/audit_gca_smoke_corrected.py",
+      "sha256": "2e6cf5051433514643e205730831009d9b0c24a8de8a5e31d0d610da1107bf45"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/freeze_gca_development.py",
+      "sha256": "2ed12589adc8ecba88a53be9eb8cb31c7e0bde560b6e1ae7e310d63938a7b1bb"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/merge_gca_development.py",
+      "sha256": "c51de0d923d46bb9afdb281e8f66e78547893225ad8d01400ed951433203d63f"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/prepare_gca_development.py",
+      "sha256": "14763b56a736a3f87a0b8225d0bc4f8fbed819296cb6211b0804c0fe306de842"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_gca_development.py",
+      "sha256": "2962c1c206cbd3a24510a79bc40159c528ccea83089d4f55004a61310496cae0"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_local_verifier.py",
+      "sha256": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/slurm/gca_development.sbatch",
+      "sha256": "72cfba447e97d0cad780b0787ecc293dd8d5206269175b4a72ff62032a188fc3"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/verify_gca_model_integrity.py",
+      "sha256": "870d69022f72aceab6c516bea5f2d46b768d824c68fa20f600b09e26579a0b82"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/budgeted_cir.py",
+      "sha256": "190be5ea810c333c31aa8d7cef14bc42273d3702610931f12e9737d3400e8b41"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/gca_development_io.py",
+      "sha256": "13355fb0187912b2241f33d5e23d7ae387235d9ca8891d59889ba57751a7f7af"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/gca_verifier.py",
+      "sha256": "4a0e9e478c7ccc0c01ca015595fa9d7d05ca7be47a71fc3b21c6c26b64d99509"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/grouped_setwise_admission.py",
+      "sha256": "85ffb2f7839bc88697e49c3fc59f242670a6b29f7a725f0b4e0d781caf8d2e54"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/tests/test_gca_development.py",
+      "sha256": "7d1d227ce14d57fac26cf43814726480a37fb2a86c774e2fb99abcac4bf7ee9b"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/tests/test_gca_development_analysis.py",
+      "sha256": "e0454044e2e62e673c2afa74e2a7684006c00b9c57edba9d5e39099ea1ad96c1"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/tests/test_gca_development_audit.py",
+      "sha256": "fa2bbc0634ab1087536aa6ffb1b2ef991031f545a9d7c773f298fc9570f29e90"
+    }
+  ],
+  "frozen_before_remaining_204_GCA_outputs": true,
+  "pilot_12_GCA_outputs_previously_observed": true,
+  "all_216_public_labels_and_pointwise_results_previously_used_in_development": true,
+  "untouched_validation_or_population_confirmation": false,
+  "threshold_route_prompt_model_tuning_on_new_outputs_allowed": false,
+  "budget_per_input": {
+    "ranking_prompts": 26,
+    "image_presentations": 100,
+    "distinct_candidates": 44
+  },
+  "physical_new_collection": {
+    "setwise_prompts": 1224,
+    "image_presentations": 12240
+  },
+  "scope": "Local pre-new-inference development advancement protocol. Original pilot records and all historical frozen artifacts preserved. No external preregistration, independent confirmation or safety guarantee."
+}

@@ -1,0 +1,797 @@
+{
+  "actual_judgment_count": 12960,
+  "aggregate_driver_wall_seconds": 4506.1836179732345,
+  "aggregate_gpu_forward_seconds": 2350.553632057272,
+  "aggregate_preprocessing_seconds": 764.5119801000692,
+  "common_generation_profile": {
+    "attention_implementation": "sdpa",
+    "dtype": "bfloat16",
+    "enforce_anchor_gate": false,
+    "max_new_tokens": 160,
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "packages": {
+      "Pillow": "13.0.0",
+      "torch": "2.5.1+cu121",
+      "transformers": "4.57.3"
+    },
+    "rewrite_system_sha256": "9449df1bd04f75fac25a4bf87e7d895844f70b18f6233db78b75b14e72ef2e0c",
+    "script_sha256": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4",
+    "seed": 586,
+    "system_prompt": "Rewrite one image-modification instruction into two different sentences without changing its meaning. Work only from the supplied instruction. Do not infer image contents or add details.\n\nPreserve every requested change and every requirement to keep an attribute unchanged. Preserve objects, colors, materials, quantities, negations, comparisons, and relationships.\n\nKeep the original reference binding explicit. When the instruction refers to this item, these items, the same item, the pictured item, or the reference image, both rewrites must preserve that binding. Do not turn a request for the same object with an edit into a request for an arbitrary object.\n\nKeep ambiguous language ambiguous. If the source says style, design, look, or aesthetic without resolving its meaning, preserve that level of ambiguity. Do not replace an ambiguous design or style request with a more specific request for a surface pattern, a shape, or a physical material. Preserve the distinction between an object's material and its appearance.\n\nPreserve the scope of quantifiers and plural nouns. Do not introduce all, every, entire, or additional quantities unless they are explicit in the source. Do not broaden a request about components into a stronger statement about every part.\n\nChange wording or sentence structure while retaining these constraints. Each rewrite must differ from the original and from the other rewrite. Return exactly one JSON object with the single key rewrites, whose value is a list of the two rewritten strings. Do not provide explanations or additional keys.\n"
+  },
+  "common_runtime_profile": {
+    "cuda": "12.1",
+    "cudnn": 90100,
+    "gpu_name": "NVIDIA A100-SXM-64GB",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.3"
+  },
+  "common_score_profile": {
+    "attention_implementation": "sdpa",
+    "batch_size": 2,
+    "dtype": "bfloat16",
+    "max_pixels": 401408,
+    "min_pixels": 200704,
+    "model_files": {
+      "chat_template.json": {
+        "bytes": 1050
+      },
+      "config.json": {
+        "bytes": 1374
+      },
+      "generation_config.json": {
+        "bytes": 216
+      },
+      "merges.txt": {
+        "bytes": 1671839
+      },
+      "model-00001-of-00005.safetensors": {
+        "bytes": 3900233256
+      },
+      "model-00002-of-00005.safetensors": {
+        "bytes": 3864726320
+      },
+      "model-00003-of-00005.safetensors": {
+        "bytes": 3864726424
+      },
+      "model-00004-of-00005.safetensors": {
+        "bytes": 3864733680
+      },
+      "model-00005-of-00005.safetensors": {
+        "bytes": 1089994880
+      },
+      "model.safetensors.index.json": {
+        "bytes": 57619
+      },
+      "preprocessor_config.json": {
+        "bytes": 350
+      },
+      "source.json": {
+        "bytes": 1323
+      },
+      "tokenizer.json": {
+        "bytes": 7031645
+      },
+      "tokenizer_config.json": {
+        "bytes": 5702
+      },
+      "vocab.json": {
+        "bytes": 2776833
+      }
+    },
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "model_path": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/models/qwen2.5-vl-7b",
+    "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "packages": {
+      "Pillow": "13.0.0",
+      "torch": "2.5.1+cu121",
+      "transformers": "4.57.3"
+    },
+    "script_sha256": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4",
+    "seed": 586,
+    "system_prompt": "Judge whether a candidate image satisfies an image modification request. Compare the reference image with the candidate. Require the requested change and preserve attributes the request implies should stay the same. Answer with exactly one token: True or False."
+  },
+  "expected_judgment_count": 12960,
+  "full_release_index_scope": true,
+  "heldout_inputs_used": false,
+  "input_count": 216,
+  "intent_count": 36,
+  "merged_cache_sha256": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73",
+  "query_ids": [
+    "00656",
+    "00657",
+    "00658",
+    "00659",
+    "00660",
+    "00661",
+    "00764",
+    "00765",
+    "00766",
+    "00767",
+    "00768",
+    "00769",
+    "00854",
+    "00855",
+    "00856",
+    "00857",
+    "00858",
+    "00859",
+    "00962",
+    "00963",
+    "00964",
+    "00965",
+    "00966",
+    "00967",
+    "00986",
+    "00987",
+    "00988",
+    "00989",
+    "00990",
+    "00991",
+    "01278",
+    "01279",
+    "01280",
+    "01281",
+    "01282",
+    "01283",
+    "01509",
+    "01510",
+    "01511",
+    "01512",
+    "01513",
+    "01514",
+    "01659",
+    "01660",
+    "01661",
+    "01662",
+    "01663",
+    "01664",
+    "01723",
+    "01724",
+    "01725",
+    "01726",
+    "01727",
+    "01728",
+    "01896",
+    "01897",
+    "01898",
+    "01899",
+    "01900",
+    "01901",
+    "01914",
+    "01915",
+    "01916",
+    "01917",
+    "01918",
+    "01919",
+    "02202",
+    "02203",
+    "02204",
+    "02205",
+    "02206",
+    "02207",
+    "02316",
+    "02317",
+    "02318",
+    "02319",
+    "02320",
+    "02321",
+    "02400",
+    "02401",
+    "02402",
+    "02403",
+    "02404",
+    "02405",
+    "02560",
+    "02561",
+    "02562",
+    "02563",
+    "02564",
+    "02565",
+    "02650",
+    "02651",
+    "02652",
+    "02653",
+    "02654",
+    "02655",
+    "03034",
+    "03035",
+    "03036",
+    "03037",
+    "03038",
+    "03039",
+    "03166",
+    "03167",
+    "03168",
+    "03169",
+    "03170",
+    "03171",
+    "03268",
+    "03269",
+    "03270",
+    "03271",
+    "03272",
+    "03273",
+    "03352",
+    "03353",
+    "03354",
+    "03355",
+    "03356",
+    "03357",
+    "03364",
+    "03365",
+    "03366",
+    "03367",
+    "03368",
+    "03369",
+    "03484",
+    "03485",
+    "03486",
+    "03487",
+    "03488",
+    "03489",
+    "03610",
+    "03611",
+    "03612",
+    "03613",
+    "03614",
+    "03615",
+    "04279",
+    "04280",
+    "04281",
+    "04282",
+    "04283",
+    "04284",
+    "04285",
+    "04286",
+    "04287",
+    "04288",
+    "04289",
+    "04290",
+    "04662",
+    "04663",
+    "04664",
+    "04665",
+    "04666",
+    "04667",
+    "06287",
+    "06288",
+    "06289",
+    "06290",
+    "06291",
+    "06292",
+    "06341",
+    "06342",
+    "06343",
+    "06344",
+    "06345",
+    "06346",
+    "06359",
+    "06360",
+    "06361",
+    "06362",
+    "06363",
+    "06364",
+    "06425",
+    "06426",
+    "06427",
+    "06428",
+    "06429",
+    "06430",
+    "06437",
+    "06438",
+    "06439",
+    "06440",
+    "06441",
+    "06442",
+    "06785",
+    "06786",
+    "06787",
+    "06788",
+    "06789",
+    "06790",
+    "07253",
+    "07254",
+    "07255",
+    "07256",
+    "07257",
+    "07258",
+    "07529",
+    "07530",
+    "07531",
+    "07532",
+    "07533",
+    "07534",
+    "07889",
+    "07890",
+    "07891",
+    "07892",
+    "07893",
+    "07894",
+    "07907",
+    "07908",
+    "07909",
+    "07910",
+    "07911",
+    "07912"
+  ],
+  "reference_groups": 36,
+  "scope": "Controlled AI-reviewed DEVELOPMENT paraphrase-allocation diagnostic; not fully automatic end-to-end retrieval",
+  "shard_count": 4,
+  "shard_plan": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shards.json",
+  "shard_plan_sha256": "6364187632bb0effce0fd704bd7bc9f424f7b7a5e9b8a319ae68b7139863b3f8",
+  "shards": [
+    {
+      "generation_run_fingerprint": "e2f7d4079ace3d4de3d2282cae8d6a1d34ac90d15ba998a90dfe82a2b90bad9f",
+      "review_scope": "Controlled AI-reviewed paraphrase-allocation diagnostic; not fully automatic end-to-end CIR",
+      "reviewer": "AI source-only reviewer; project context; not independent human",
+      "runtime_sanity": {
+        "all_judgments_have_batch_timings": true,
+        "answer_label_token_ids": {
+          "False": 4049,
+          "True": 2514
+        },
+        "batch_count": 1620,
+        "batch_gpu_seconds": {
+          "max": 32.725635322742164,
+          "mean": 0.356339049333833,
+          "median": 0.3498106214683503,
+          "min": 0.19820871390402317,
+          "p95": 0.3668368071084842
+        },
+        "binary_answer_label_mass": {
+          "max": 0.9999848719600027,
+          "mean": 0.9991705872272582,
+          "median": 0.9993030201427582,
+          "min": 0.9957078682764993,
+          "p95": 0.9999554015236767
+        },
+        "cache_sha256": "8caa20b0781912d86b10ab583a1a036cf1bfe3356b621e0c49db651ee3417cd9",
+        "driver_wall_seconds": 1109.6316646621563,
+        "evidence_label": "controlled_AI_reviewed_DEVELOPMENT_allocation_diagnostic",
+        "expected_judgments": 3240,
+        "finite_scores_and_exact_logit_normalization": true,
+        "full_cache_journal_alignment": true,
+        "gpu_forward_seconds": 577.2692599208094,
+        "input_count": 54,
+        "input_tokens": {
+          "max": 1103,
+          "mean": 982.3638888888889,
+          "median": 1022.5,
+          "min": 601,
+          "p95": 1083.0
+        },
+        "intent_count": 9,
+        "interpretation": "Inference mechanics and measured costs; rewrite meaning requires a separate audit. Accuracy and robustness require complete policy replay.",
+        "judgments_per_driver_wall_second": 2.91988783592118,
+        "judgments_per_gpu_forward_second": 5.61263213711478,
+        "judgments_per_preprocessing_plus_gpu_second": 4.254576972783317,
+        "model_runtime": {
+          "cuda": "12.1",
+          "cudnn": 90100,
+          "gpu_name": "NVIDIA A100-SXM-64GB",
+          "gpu_total_memory_bytes": 68099571712,
+          "model_load_seconds": 183.1644799360074,
+          "torch": "2.5.1+cu121",
+          "transformers": "4.57.3"
+        },
+        "peak_allocated_bytes": 17026096640,
+        "peak_allocated_gib": 15.856788158416748,
+        "peak_reserved_bytes": 18029215744,
+        "peak_reserved_gib": 16.791015625,
+        "preprocessing_seconds": 184.26356008136645,
+        "reference_groups": 9,
+        "relevance_scores": {
+          "max": 0.9859363729567544,
+          "mean": 0.3570015529291765,
+          "median": 0.28157819676649193,
+          "min": 3.535625074174431e-05,
+          "p95": 0.8807970779778823
+        },
+        "run_fingerprint": "59153418346cfb4f0fa0d96a26e78cbddb31b96abad0e06a480e33cb3d4f3f98",
+        "successful_unique_judgments": 3240,
+        "timed_judgments": 3240,
+        "visual_tokens_per_image_merge_size_2": {
+          "max": 510.0,
+          "mean": 443.0337962962963,
+          "median": 484.0,
+          "min": 256.0,
+          "p95": 500.0
+        }
+      },
+      "score_run_fingerprint": "59153418346cfb4f0fa0d96a26e78cbddb31b96abad0e06a480e33cb3d4f3f98",
+      "shard_id": 0,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/generated_rewrites.jsonl",
+          "sha256": "dc7ed4bc32ae658caa3529f4628f8cf3a77ce09b6edaf134d20803556f8d1c78"
+        },
+        "generation_journal": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/generated_rewrites.jsonl.judgments.jsonl",
+          "sha256": "9f45ff6e30b22a6f26758001d541a0841a98cafeee717af0805afb56befdea47"
+        },
+        "generation_provenance": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/generated_rewrites.jsonl.provenance.json",
+          "sha256": "8352e2d0016ee9629809c7341e3f3adb18dcbc5b9d4ff6a18939deec3062d228"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/inputs.jsonl",
+          "sha256": "695effab72fc4631626f07da8a4afa733438965f17d4d84aff5bf74bbb0066c7"
+        },
+        "model_scores": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/model_scores.jsonl",
+          "sha256": "8caa20b0781912d86b10ab583a1a036cf1bfe3356b621e0c49db651ee3417cd9"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/reviewed_rewrites.jsonl",
+          "sha256": "a5c2e2de190b9d310b615e72c2145808e3368d150fd10f3a7935123219e456ed"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/rewrite_review.json",
+          "sha256": "6bb6b7ffe8dae1d28657848cd719a31eab55b886394196d308d3e8f6d44a3448"
+        },
+        "score_provenance": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/model_scores.jsonl.provenance.json",
+          "sha256": "e19866280f609de98590a5fbb5da7d92d5531bcd2a4ae1213297137900dd9a7d"
+        }
+      }
+    },
+    {
+      "generation_run_fingerprint": "0936f7c3298727aabff174576c83a0e90fc1ae59716c48fbeec008a87e89f426",
+      "review_scope": "Controlled AI-reviewed paraphrase-allocation diagnostic; not fully automatic end-to-end CIR",
+      "reviewer": "AI source-only reviewer with project context; no human validation",
+      "runtime_sanity": {
+        "all_judgments_have_batch_timings": true,
+        "answer_label_token_ids": {
+          "False": 4049,
+          "True": 2514
+        },
+        "batch_count": 1620,
+        "batch_gpu_seconds": {
+          "max": 32.71896826708689,
+          "mean": 0.3630046699584151,
+          "median": 0.35568263195455074,
+          "min": 0.19794020801782608,
+          "p95": 0.37627413044683633
+        },
+        "binary_answer_label_mass": {
+          "max": 0.9999853720371048,
+          "mean": 0.9992150437766891,
+          "median": 0.9993249093260415,
+          "min": 0.9968670295976236,
+          "p95": 0.9999520787521039
+        },
+        "cache_sha256": "97f9e7c73418ac030687431318fe2639f17f7c4712275d48576f29bd35e5c5bc",
+        "driver_wall_seconds": 1129.5890271971002,
+        "evidence_label": "controlled_AI_reviewed_DEVELOPMENT_allocation_diagnostic",
+        "expected_judgments": 3240,
+        "finite_scores_and_exact_logit_normalization": true,
+        "full_cache_journal_alignment": true,
+        "gpu_forward_seconds": 588.0675653326325,
+        "input_count": 54,
+        "input_tokens": {
+          "max": 1111,
+          "mean": 1004.4555555555555,
+          "median": 1063.0,
+          "min": 599,
+          "p95": 1088.0
+        },
+        "intent_count": 9,
+        "interpretation": "Inference mechanics and measured costs; rewrite meaning requires a separate audit. Accuracy and robustness require complete policy replay.",
+        "judgments_per_driver_wall_second": 2.868299817004736,
+        "judgments_per_gpu_forward_second": 5.50957099320269,
+        "judgments_per_preprocessing_plus_gpu_second": 4.146448436370014,
+        "model_runtime": {
+          "cuda": "12.1",
+          "cudnn": 90100,
+          "gpu_name": "NVIDIA A100-SXM-64GB",
+          "gpu_total_memory_bytes": 68099571712,
+          "model_load_seconds": 183.16443155007437,
+          "torch": "2.5.1+cu121",
+          "transformers": "4.57.3"
+        },
+        "peak_allocated_bytes": 17024726528,
+        "peak_allocated_gib": 15.855512142181396,
+        "peak_reserved_bytes": 18155044864,
+        "peak_reserved_gib": 16.908203125,
+        "preprocessing_seconds": 193.32403997005895,
+        "reference_groups": 9,
+        "relevance_scores": {
+          "max": 0.9840936082881853,
+          "mean": 0.26685326187546826,
+          "median": 0.20181322226037882,
+          "min": 5.829126566113865e-05,
+          "p95": 0.707048705376654
+        },
+        "run_fingerprint": "1e9b08d71687cc238fff9787ab6b90d76457c5fcea53be5ed2818a2fc3c84ffc",
+        "successful_unique_judgments": 3240,
+        "timed_judgments": 3240,
+        "visual_tokens_per_image_merge_size_2": {
+          "max": 512.0,
+          "mean": 454.28333333333336,
+          "median": 484.0,
+          "min": 256.0,
+          "p95": 494.0
+        }
+      },
+      "score_run_fingerprint": "1e9b08d71687cc238fff9787ab6b90d76457c5fcea53be5ed2818a2fc3c84ffc",
+      "shard_id": 1,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_1/generated_rewrites.jsonl",
+          "sha256": "55005a9b211e95bed5da8be9553aa70cb7024a06991ae89eb0cd32dd34db8998"
+        },
+        "generation_journal": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_1/generated_rewrites.jsonl.judgments.jsonl",
+          "sha256": "f5ea8926182ff2aa814fc088e00c4242611c43d55ba05f1404fd61877913a257"
+        },
+        "generation_provenance": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_1/generated_rewrites.jsonl.provenance.json",
+          "sha256": "adbc3c50036024636295b44ac5ee2d5372cbfdbb7beb9e75d771707fdd3a1ca3"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_1/inputs.jsonl",
+          "sha256": "70de40db537fee3318db4398af4580070948ecf029e2e9a5aa48867b7cc931e7"
+        },
+        "model_scores": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_1/model_scores.jsonl",
+          "sha256": "97f9e7c73418ac030687431318fe2639f17f7c4712275d48576f29bd35e5c5bc"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_1/reviewed_rewrites.jsonl",
+          "sha256": "dc5700d9a54e3b60c37a09c6659d86310ce5852d06c39727d9212f177278dbe1"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_1/rewrite_review.json",
+          "sha256": "696afa76529208f2ba367ae71947e08f122d4c9049ac057a238d290b267d480d"
+        },
+        "score_provenance": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_1/model_scores.jsonl.provenance.json",
+          "sha256": "2aeeaac193c0ac0f6231b56ad3e29e6ed086bca0e11c9c95335f268bc7d7a7ea"
+        }
+      }
+    },
+    {
+      "generation_run_fingerprint": "4b40d2162cd3ef15b1c4e58e873c9173bd6aa4d2bf2c1c086da787e441fd6a46",
+      "review_scope": "Controlled AI-reviewed paraphrase-allocation diagnostic; not fully automatic end-to-end CIR",
+      "reviewer": "/root/policy_code, AI research assistant; source-only text review with project context available; not independent human certification",
+      "runtime_sanity": {
+        "all_judgments_have_batch_timings": true,
+        "answer_label_token_ids": {
+          "False": 4049,
+          "True": 2514
+        },
+        "batch_count": 1620,
+        "batch_gpu_seconds": {
+          "max": 33.13288669520989,
+          "mean": 0.3618905412774809,
+          "median": 0.35539653594605625,
+          "min": 0.21907493192702532,
+          "p95": 0.37941445207688956
+        },
+        "binary_answer_label_mass": {
+          "max": 0.9999864213423892,
+          "mean": 0.9993570625724492,
+          "median": 0.9995252886916379,
+          "min": 0.9968568740703425,
+          "p95": 0.999973725307643
+        },
+        "cache_sha256": "bcac78d6455402a29c9ff19832b971e7acf7331cff7b9e6c9a0e11c97b196f6d",
+        "driver_wall_seconds": 1125.7524684229866,
+        "evidence_label": "controlled_AI_reviewed_DEVELOPMENT_allocation_diagnostic",
+        "expected_judgments": 3240,
+        "finite_scores_and_exact_logit_normalization": true,
+        "full_cache_journal_alignment": true,
+        "gpu_forward_seconds": 586.262676869519,
+        "input_count": 54,
+        "input_tokens": {
+          "max": 1128,
+          "mean": 996.2521604938272,
+          "median": 1057.0,
+          "min": 628,
+          "p95": 1096.0
+        },
+        "intent_count": 9,
+        "interpretation": "Inference mechanics and measured costs; rewrite meaning requires a separate audit. Accuracy and robustness require complete policy replay.",
+        "judgments_per_driver_wall_second": 2.8780749684153593,
+        "judgments_per_gpu_forward_second": 5.526532948167033,
+        "judgments_per_preprocessing_plus_gpu_second": 4.15915165532277,
+        "model_runtime": {
+          "cuda": "12.1",
+          "cudnn": 90100,
+          "gpu_name": "NVIDIA A100-SXM-64GB",
+          "gpu_total_memory_bytes": 68099571712,
+          "model_load_seconds": 183.1643872060813,
+          "torch": "2.5.1+cu121",
+          "transformers": "4.57.3"
+        },
+        "peak_allocated_bytes": 17035361792,
+        "peak_allocated_gib": 15.865417003631592,
+        "peak_reserved_bytes": 18490589184,
+        "peak_reserved_gib": 17.220703125,
+        "preprocessing_seconds": 192.74233869742602,
+        "reference_groups": 9,
+        "relevance_scores": {
+          "max": 0.9964063974185798,
+          "mean": 0.3021529741024487,
+          "median": 0.18242552380635632,
+          "min": 3.535625074174431e-05,
+          "p95": 0.9324533088603709
+        },
+        "run_fingerprint": "2818c7eb7bd8fbff7d86eb8facc28257fedc06957138748260a9a76c7d46c1d3",
+        "successful_unique_judgments": 3240,
+        "timed_judgments": 3240,
+        "visual_tokens_per_image_merge_size_2": {
+          "max": 512.0,
+          "mean": 450.58287037037036,
+          "median": 484.0,
+          "min": 256.0,
+          "p95": 512.0
+        }
+      },
+      "score_run_fingerprint": "2818c7eb7bd8fbff7d86eb8facc28257fedc06957138748260a9a76c7d46c1d3",
+      "shard_id": 2,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_2/generated_rewrites.jsonl",
+          "sha256": "bf59ce6c77cdf363501cec5c8c55da58c244c514cabbe2f361d2ea07b3645bc5"
+        },
+        "generation_journal": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_2/generated_rewrites.jsonl.judgments.jsonl",
+          "sha256": "8e0f3e12e5aedb652c19226d1b4f6304237361a010f16525f930800fa7f9ef0b"
+        },
+        "generation_provenance": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_2/generated_rewrites.jsonl.provenance.json",
+          "sha256": "90a9d28a32980135ed053adce45c934233a75ccde82890d9e2fbda441b8e57eb"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_2/inputs.jsonl",
+          "sha256": "e95434879ee61586b4e2fb0bae7b05d2f2f63760602076032a3f3ce8792e9eb5"
+        },
+        "model_scores": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_2/model_scores.jsonl",
+          "sha256": "bcac78d6455402a29c9ff19832b971e7acf7331cff7b9e6c9a0e11c97b196f6d"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_2/reviewed_rewrites.jsonl",
+          "sha256": "23d36c42704ca5a2484015b5ad67d96d4200166ead07decfd7009d750fa6959a"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_2/rewrite_review.json",
+          "sha256": "ec86bb2d1a058747b5c7afc1681523d41c961418d716aa53dbdd97efcc0a9a59"
+        },
+        "score_provenance": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_2/model_scores.jsonl.provenance.json",
+          "sha256": "c5c40cbee9c6df774d3a961ede8689741740be9dedb33e60795e1a5d04464f42"
+        }
+      }
+    },
+    {
+      "generation_run_fingerprint": "f19f66c124e4fbc47d8dd7609341be6dfaf97310e33c6c5ccfa3ba882193a146",
+      "review_scope": "Controlled AI-reviewed paraphrase-allocation diagnostic; not fully automatic end-to-end CIR",
+      "reviewer": "Root AI source-text reviewer with broader project context; not independent human validation; current full-gallery verifier outcomes unavailable",
+      "runtime_sanity": {
+        "all_judgments_have_batch_timings": true,
+        "answer_label_token_ids": {
+          "False": 4049,
+          "True": 2514
+        },
+        "batch_count": 1620,
+        "batch_gpu_seconds": {
+          "max": 33.125769924838096,
+          "mean": 0.36972477156438943,
+          "median": 0.35636356356553733,
+          "min": 0.26733115315437317,
+          "p95": 0.3780327981803566
+        },
+        "binary_answer_label_mass": {
+          "max": 0.9999842947332663,
+          "mean": 0.9993887725249616,
+          "median": 0.9994812028402378,
+          "min": 0.9967676283984,
+          "p95": 0.9999659846050044
+        },
+        "cache_sha256": "a7649a9d4009cacc7b1a09e05e35bd75d7955e425272ad0b9f2d9653071f8490",
+        "driver_wall_seconds": 1141.2104576909915,
+        "evidence_label": "controlled_AI_reviewed_DEVELOPMENT_allocation_diagnostic",
+        "expected_judgments": 3240,
+        "finite_scores_and_exact_logit_normalization": true,
+        "full_cache_journal_alignment": true,
+        "gpu_forward_seconds": 598.9541299343109,
+        "input_count": 54,
+        "input_tokens": {
+          "max": 1117,
+          "mean": 1019.4280864197531,
+          "median": 1058.0,
+          "min": 785,
+          "p95": 1091.0
+        },
+        "intent_count": 9,
+        "interpretation": "Inference mechanics and measured costs; rewrite meaning requires a separate audit. Accuracy and robustness require complete policy replay.",
+        "judgments_per_driver_wall_second": 2.8390907024769865,
+        "judgments_per_gpu_forward_second": 5.40942926690453,
+        "judgments_per_preprocessing_plus_gpu_second": 4.085048844448177,
+        "model_runtime": {
+          "cuda": "12.1",
+          "cudnn": 90100,
+          "gpu_name": "NVIDIA A100-SXM-64GB",
+          "gpu_total_memory_bytes": 68099571712,
+          "model_load_seconds": 183.1642146469094,
+          "torch": "2.5.1+cu121",
+          "transformers": "4.57.3"
+        },
+        "peak_allocated_bytes": 17031851008,
+        "peak_allocated_gib": 15.862147331237793,
+        "peak_reserved_bytes": 18473811968,
+        "peak_reserved_gib": 17.205078125,
+        "preprocessing_seconds": 194.18204135121778,
+        "reference_groups": 9,
+        "relevance_scores": {
+          "max": 0.9859363729567544,
+          "mean": 0.351851802488208,
+          "median": 0.2689414213699951,
+          "min": 1.473898197449493e-05,
+          "p95": 0.9149009549929797
+        },
+        "run_fingerprint": "602a8bccd79388c985fef34d05ece52cbfe5c50d28ac8e98b77d7123db65aa07",
+        "successful_unique_judgments": 3240,
+        "timed_judgments": 3240,
+        "visual_tokens_per_image_merge_size_2": {
+          "max": 512.0,
+          "mean": 462.6523148148148,
+          "median": 484.0,
+          "min": 256.0,
+          "p95": 506.0
+        }
+      },
+      "score_run_fingerprint": "602a8bccd79388c985fef34d05ece52cbfe5c50d28ac8e98b77d7123db65aa07",
+      "shard_id": 3,
+      "sources": {
+        "generated_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/generated_rewrites.jsonl",
+          "sha256": "800bf7ea923adccfbbe39a787e7d037cebbe82f93bd4b2e721763ecce0be21b7"
+        },
+        "generation_journal": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/generated_rewrites.jsonl.judgments.jsonl",
+          "sha256": "ecde6573c895049aa024b24cb866c823b6eb9add61ff564f2116ac277caf3d69"
+        },
+        "generation_provenance": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/generated_rewrites.jsonl.provenance.json",
+          "sha256": "393db1cf9b9487aaee275b75097152bf9e5a08e1eb7ead3428aaf788ac231cb9"
+        },
+        "inputs": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/inputs.jsonl",
+          "sha256": "a2e6580e30957b9ecc94a056be30196537f40a14eaaee2c6037f52d1ba76795e"
+        },
+        "model_scores": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/model_scores.jsonl",
+          "sha256": "a7649a9d4009cacc7b1a09e05e35bd75d7955e425272ad0b9f2d9653071f8490"
+        },
+        "reviewed_rewrites": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/reviewed_rewrites.jsonl",
+          "sha256": "92f2a4089e8c655829552be22024d9a2d965cab6f6c64a8a7e7fec7cd1670283"
+        },
+        "rewrite_review": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/rewrite_review.json",
+          "sha256": "b743a7a9d48c2229a491aa98d730becb0817593901ceb2c3f50c9ee79bb44a95"
+        },
+        "score_provenance": {
+          "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_3/model_scores.jsonl.provenance.json",
+          "sha256": "b5b06e26e50debf48abbe832585c3180dee4d85d2948f416a7db98153534e9e8"
+        }
+      }
+    }
+  ],
+  "source_retrieval": {
+    "expected_queries": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/queries.jsonl",
+    "expected_queries_sha256": "98a19bd35fd91ffbe60f9cf893a14929c16f55b26165bd956de4d550729e91e7",
+    "release_index_sha256": "eb8a387ca71f70c85d84bb4f764b461bcca2a3500a773f80fbc33f18f533d095",
+    "retrieval_manifest": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/lincir/retrieval_manifest.jsonl",
+    "retrieval_manifest_sha256": "0095b3994bba957a3a1a32a8d3e8c705f2e5799a4f77bc28963e9b11f852ff7a",
+    "retrieval_provenance": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/lincir/retrieval_run.json",
+    "retrieval_provenance_sha256": "a5b1e86d9dd0c51363945a336edd6b95612c4a1ffc33b249190dfb0c62b163f1",
+    "strict_manifest": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/data_audit/strict_manifest.jsonl",
+    "strict_manifest_sha256": "fd57e9eff51ee459862607693d9a05e88097e07f7b727796c19cb4e44d70d858"
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "screen_index": 1,
+    "intent_id": "mf_64a2bee1ba8968c0",
+    "split": "development",
+    "reference_signature": "280408c808b01f4b42d5d947a4f28d43",
+    "query_ids": [
+      "query_01896",
+      "query_01897",
+      "query_01898",
+      "query_01899",
+      "query_01900",
+      "query_01901"
+    ],
+    "instructions": [
+      "Design an elegant tablescape using this",
+      "Elegant tablescape with these plates",
+      "Style a classy table around this china",
+      "How would you set an elegant table using the plates from the image?",
+      "Create a refined dinner setting that incorporates these plates",
+      "I'm seeking inspiration for an elegant, cohesive tablescape featuring these plates as the central element"
+    ],
+    "sampled_positive_signatures": [
+      "0da99fd6ce35b0b4856003aaafb4ad56",
+      "2a0e0c9875c778a6bcd1add6491168e0"
+    ],
+    "sampled_negative_signature": "06e1cdf8e3d5d290c1d94e78ac9accda",
+    "positive_count": 3,
+    "negative_count": 26,
+    "contact_sheet": "results/data_audit/semantic_screen_1.png"
+  },
+  {
+    "screen_index": 2,
+    "intent_id": "mf_21b4a2a6e5b03554",
+    "split": "development",
+    "reference_signature": "1b9b337abcb48dae228b3ae66eaf86a9",
+    "query_ids": [
+      "query_03166",
+      "query_03167",
+      "query_03168",
+      "query_03169",
+      "query_03170",
+      "query_03171"
+    ],
+    "instructions": [
+      "Turn this object into a bamboo design",
+      "make this chime from bamboo",
+      "Turn these chimes into a bamboo design",
+      "Can you convert this item to a bamboo style?",
+      "Show the same wind chime rendered with bamboo materials",
+      "Please transform the depicted wind chime so its components are crafted from bamboo"
+    ],
+    "sampled_positive_signatures": [
+      "1b23863c84f9a3703f7c2172a4d753bf",
+      "70c587adae91379382c3895412734b2f"
+    ],
+    "sampled_negative_signature": "02392959cb5db39556077a5b5f4a64d1",
+    "positive_count": 8,
+    "negative_count": 29,
+    "contact_sheet": "results/data_audit/semantic_screen_2.png"
+  },
+  {
+    "screen_index": 3,
+    "intent_id": "mf_9479c64c82de809b",
+    "split": "development",
+    "reference_signature": "0b13dec3d4a417dd1e003d4f962582e7",
+    "query_ids": [
+      "query_07253",
+      "query_07254",
+      "query_07255",
+      "query_07256",
+      "query_07257",
+      "query_07258"
+    ],
+    "instructions": [
+      "Make the skirt a solid grey color instead of plaid.",
+      "make the skirt solid grey not plaid",
+      "turn the skirt in the photo into a plain grey",
+      "Can you change the plaid skirt in the image to a solid grey?",
+      "convert the plaid grey mini skirt from the picture into a flat solid grey color",
+      "I am looking for the same skirt shown but with the plaid pattern removed and replaced by a uniform solid grey color"
+    ],
+    "sampled_positive_signatures": [
+      "0820ea3658b17d33e16bf58fdca77bce",
+      "93b5b37272a6f36cdfd865ecdb3b2977"
+    ],
+    "sampled_negative_signature": "005cbbf867034aaa8a38f8364dfb4cae",
+    "positive_count": 5,
+    "negative_count": 31,
+    "contact_sheet": "results/data_audit/semantic_screen_3.png"
+  },
+  {
+    "screen_index": 4,
+    "intent_id": "mf_11a98b11939fc66c",
+    "split": "development",
+    "reference_signature": "a0450936b6deb8655ce33b351519ec98",
+    "query_ids": [
+      "query_00986",
+      "query_00987",
+      "query_00988",
+      "query_00989",
+      "query_00990",
+      "query_00991"
+    ],
+    "instructions": [
+      "Make this scene cooler toned",
+      "cool down this image",
+      "Make the colors cooler, keep the scene",
+      "Can you make this painting cooler in tone?",
+      "Same seascape, recolored toward a cooler color palette rather than the current one.",
+      "Apply a cool color grade to this seascape painting—dial down warm tones, emphasize cool tones, keep the composition unchanged"
+    ],
+    "sampled_positive_signatures": [
+      "1c25ebad28c5209f466d187455b7d6ea",
+      "33d8e69b9e275808f4d1c0ebf1575ff1"
+    ],
+    "sampled_negative_signature": "018a136e090a2e6fca08be23600aaeb6",
+    "positive_count": 18,
+    "negative_count": 44,
+    "contact_sheet": "results/data_audit/semantic_screen_4.png"
+  },
+  {
+    "screen_index": 5,
+    "intent_id": "mf_e227b24c0c461053",
+    "split": "development",
+    "reference_signature": "14e97b684ac833b1a90c00f31bbb3cc5",
+    "query_ids": [
+      "query_03364",
+      "query_03365",
+      "query_03366",
+      "query_03367",
+      "query_03368",
+      "query_03369"
+    ],
+    "instructions": [
+      "Convert to Carolina style",
+      "Carolina-style BBQ sauce",
+      "Make this BBQ sauce Carolina style",
+      "Can you turn this sauce into Carolina style?",
+      "Show this barbecue sauce converted from Kansas City to Carolina style",
+      "I’d like a Carolina-style rendition of this barbecue sauce, preserving the sauce context while changing the regional style."
+    ],
+    "sampled_positive_signatures": [
+      "0348e1355442ea0c72a1a51abec057f9",
+      "1107b7d333212e02fbc3d3cd694c5638"
+    ],
+    "sampled_negative_signature": "0534ca4e01dd01be42bbc7de3e0f311f",
+    "positive_count": 8,
+    "negative_count": 34,
+    "contact_sheet": "results/data_audit/semantic_screen_5.png"
+  },
+  {
+    "screen_index": 6,
+    "intent_id": "mf_141a9b03f9ecebea",
+    "split": "development",
+    "reference_signature": "2d4c36870d718e3d8fdb87f5440ee93f",
+    "query_ids": [
+      "query_01278",
+      "query_01279",
+      "query_01280",
+      "query_01281",
+      "query_01282",
+      "query_01283"
+    ],
+    "instructions": [
+      "Make this interior midnight blue",
+      "recolor this interior midnight blue",
+      "Turn the car's interior midnight blue",
+      "Could you change this car interior to a midnight-blue color?",
+      "Same classic car cabin, just recolored to a midnight blue shade",
+      "Please render the existing interior in a midnight blue palette while keeping materials and details unchanged"
+    ],
+    "sampled_positive_signatures": [
+      "b2c578ec27079b1b50bc8daf9b3381df",
+      "f5285ad5b6edbcc0ce05325374bcbf9a"
+    ],
+    "sampled_negative_signature": "04e3564a9ef680dff105e4e11327deba",
+    "positive_count": 2,
+    "negative_count": 40,
+    "contact_sheet": "results/data_audit/semantic_screen_6.png"
+  }
+]

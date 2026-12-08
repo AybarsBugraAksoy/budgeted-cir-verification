@@ -1,0 +1,54 @@
+{
+  "validated_utc": "2026-11-22T23:02:26.162803+00:00",
+  "input_contract_passed": true,
+  "queries": 12,
+  "groups": 36,
+  "contexts": 72,
+  "new_image_slots": 720,
+  "unique_actual_images": 173,
+  "source_artifacts": [
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_gca_setwise_pilot.py",
+      "sha256": "d2b6196d83a7e12a82fb40c7476493e5bd49fff6e5624d5274c3f3890986dc78"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/gca_verifier.py",
+      "sha256": "4a0e9e478c7ccc0c01ca015595fa9d7d05ca7be47a71fc3b21c6c26b64d99509"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/grouped_setwise_admission.py",
+      "sha256": "85ffb2f7839bc88697e49c3fc59f242670a6b29f7a725f0b4e0d781caf8d2e54"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_local_verifier.py",
+      "sha256": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/manifest.json",
+      "sha256": "a9900e3f8bac192d4a3a3cf49b194bc86f63e495be6e721439f4c503d31be1dd"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/inputs.jsonl",
+      "sha256": "83df22c6dfba7d1fb2988def4509aa5e3095a850c5c21dd28d58c445c7291ff4"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/prompts/gca_setwise_v1.json",
+      "sha256": "6ac0c356220436fc1411b05a5c7e09eebdda226361b88cc911bfe995ca646b7b"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/model_scores.jsonl",
+      "sha256": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/coverage/top100_manifest.jsonl",
+      "sha256": "7c48a3f548b8c5c6a23b6e813034b27e2ee9a2b723fc7b6e337fdd5ed36dd908"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/full_gallery/fullgallery_manifest.jsonl",
+      "sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234"
+    }
+  ],
+  "wall_seconds": 76.33810477890074,
+  "protocol_scope": "Temporary source snapshot for pre-freeze CPU input-contract check; actual protocol must separately bind final sources",
+  "model_inference_performed": false
+}

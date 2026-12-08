@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "phase": "source-program preparation only, not a frozen semantic scoring study",
+  "document_date": "2026-11-23",
+  "queries": 36,
+  "components": 6,
+  "unique_reference_images_viewed": 6,
+  "raw_ready_queries": 36,
+  "reviewed_ready_queries": 29,
+  "reviewed_fallback_original20_queries": 7,
+  "ready_with_keep_channel": 16,
+  "ready_without_keep_channel": 13,
+  "full_logical_judgments_including_fallback_original20": 1040,
+  "new_semantic_judgments_if_only_ready_programs_collected": 900,
+  "candidate_pool_size": 20,
+  "new_neural_planning_calls": 0,
+  "new_candidate_scoring_calls": 0,
+  "planning_latency_measured": false,
+  "independent_human_certification": false,
+  "review_is_same_AI_author_self_review": true,
+  "review_changes": [
+    {
+      "query_id": "02565",
+      "changed_fields": [
+        "status",
+        "fallback_reason",
+        "unresolved.blocks_execution"
+      ],
+      "reason": "High-resolution is an explicit required property that the planned resized visual check cannot certify; do not silently replace it with generic attractive photography."
+    },
+    {
+      "query_id": "03364",
+      "changed_fields": [
+        "status",
+        "fallback_reason",
+        "unresolved.blocks_execution"
+      ],
+      "reason": "The source does not establish one faithful visually verifiable Carolina-style predicate; retain the original20 method rather than inventing a regional color/ingredient rule."
+    },
+    {
+      "query_id": "03365",
+      "changed_fields": [
+        "status",
+        "fallback_reason",
+        "unresolved.blocks_execution"
+      ],
+      "reason": "The source does not establish one faithful visually verifiable Carolina-style predicate; retain the original20 method rather than inventing a regional color/ingredient rule."
+    },
+    {
+      "query_id": "03366",
+      "changed_fields": [
+        "status",
+        "fallback_reason",
+        "unresolved.blocks_execution"
+      ],
+      "reason": "The source does not establish one faithful visually verifiable Carolina-style predicate; retain the original20 method rather than inventing a regional color/ingredient rule."
+    },
+    {
+      "query_id": "03367",
+      "changed_fields": [
+        "status",
+        "fallback_reason",
+        "unresolved.blocks_execution"
+      ],
+      "reason": "The source does not establish one faithful visually verifiable Carolina-style predicate; retain the original20 method rather than inventing a regional color/ingredient rule."
+    },
+    {
+      "query_id": "03368",
+      "changed_fields": [
+        "status",
+        "fallback_reason",
+        "unresolved.blocks_execution"
+      ],
+      "reason": "The source does not establish one faithful visually verifiable Carolina-style predicate; retain the original20 method rather than inventing a regional color/ingredient rule."
+    },
+    {
+      "query_id": "03369",
+      "changed_fields": [
+        "status",
+        "fallback_reason",
+        "unresolved.blocks_execution"
+      ],
+      "reason": "The source does not establish one faithful visually verifiable Carolina-style predicate; retain the original20 method rather than inventing a regional color/ingredient rule."
+    }
+  ],
+  "authoring_data_boundary": "Exactly the query-only projection and its six reference images; no candidate/label/rank/score/outcome data read for authoring or review.",
+  "inherited_context_limit": "The agent inherits prior broad project aggregate context; no global blindness claim is made.",
+  "source_sha256": {
+    "results/precision_probe/query_projection.jsonl": "fa6ab84d6368cf1d9f0f606ebd2595b234286b36c7f33389bd6994740e5d2561",
+    "src/change_keep_program.py": "f963fe6e5d15ff20261fde9ad254c519fab8d54870ef6c681768ca665b520cca",
+    "scripts/prepare_change_keep_programs.py": "8c6299863e95486d073598182414494ae66604578f716701e380c6829b20f534",
+    "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/537eb9fbd030777d43adec75d9a3fb51.jpg": "252c4f056b0fbeced5787d45bf608a70facdd6e970e6d2eb2ea4a40035af1143",
+    "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/7462997f8f0d5cf599e9f47193b6d13a.jpg": "0e099987e95eae4e95d30773e73d857a736b891a27c2f2d79e54097d49e8127c",
+    "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/8c075a2d8f4589e00f46844d92d737f9.jpg": "c9f80c9b6aff33615683e08712c6172b337e6f93c63e9e9c350e1a66d1b918df",
+    "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/2f16f0f5681a469cf91adc3c22e0ca3d.jpg": "eae351f609af091d4088aa33a2a9d27d6b23115db5c9e84ac96b8e42ce11ef12",
+    "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/14e97b684ac833b1a90c00f31bbb3cc5.jpg": "b8c4a84824638c83373d674f4609c313eeee9d5e6677a261f971a8de5b2d053b",
+    "/leonardo_scratch/large/userexternal/aaksoy00/ee586/full_gallery/images/83da8e56fbf25f81b9577516462df1d6.jpg": "9203f39b10f510d79f7f76092e3ea2ae1815f22dec9f8e5c3cace90bc73f308e"
+  },
+  "source_hashes_unchanged": true,
+  "artifact_sha256": {
+    "programs_raw.jsonl": "839931c346174c7161c11389517f00052e4936c512ede2c39ed15b49a0c11f90",
+    "programs_reviewed.jsonl": "5ccb564a998cbb9d060e793b730915c44d177d8ef58feb7612d068dcc7bde187"
+  },
+  "semantic_faithfulness_certified_by_schema": false,
+  "ready_for_neural_collection_without_further_freeze": false
+}

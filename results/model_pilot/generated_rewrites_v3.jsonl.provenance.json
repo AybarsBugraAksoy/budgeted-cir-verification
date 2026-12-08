@@ -1,0 +1,594 @@
+{
+  "run_fingerprint": "b07988aef3c3f7b6eece3bea0edf9d34a5dac9add76b50b67aa91493cf3e99fb",
+  "configuration": {
+    "input_sha256": "ecbcd78f1fb0182fe40637b260cef278541b21480c0c7ba5a80cb6e156a3643c",
+    "script_sha256": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4",
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "model_path": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/models/qwen2.5-vl-7b",
+    "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "revision_verification": "declared_revision_with_local_artifacts",
+    "mode": "generate_rewrites",
+    "system_prompt": "Rewrite one image-modification instruction into two different sentences without changing its meaning. Work only from the supplied instruction. Do not infer image contents or add details.\n\nPreserve every requested change and every requirement to keep an attribute unchanged. Preserve objects, colors, materials, quantities, negations, comparisons, and relationships.\n\nKeep the original reference binding explicit. When the instruction refers to this item, these items, the same item, the pictured item, or the reference image, both rewrites must preserve that binding. Do not turn a request for the same object with an edit into a request for an arbitrary object.\n\nKeep ambiguous language ambiguous. If the source says style, design, look, or aesthetic without resolving its meaning, preserve that level of ambiguity. Do not replace an ambiguous design or style request with a more specific request for a surface pattern, a shape, or a physical material. Preserve the distinction between an object's material and its appearance.\n\nPreserve the scope of quantifiers and plural nouns. Do not introduce all, every, entire, or additional quantities unless they are explicit in the source. Do not broaden a request about components into a stronger statement about every part.\n\nChange wording or sentence structure while retaining these constraints. Each rewrite must differ from the original and from the other rewrite. Return exactly one JSON object with the single key rewrites, whose value is a list of the two rewritten strings. Do not provide explanations or additional keys.\n",
+    "rewrite_system_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/prompts/rewrites_v2.txt",
+    "rewrite_system_sha256": "9449df1bd04f75fac25a4bf87e7d895844f70b18f6233db78b75b14e72ef2e0c",
+    "enforce_anchor_gate": true,
+    "max_rewrite_attempts": 2,
+    "anchor_gate_note": "Lexical/reference checks do not prove semantic equivalence",
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "min_pixels": 200704,
+    "max_pixels": 401408,
+    "batch_size": 2,
+    "seed": 586,
+    "max_new_tokens": 160,
+    "model_files": {
+      "model-00001-of-00005.safetensors": {
+        "bytes": 3900233256
+      },
+      "config.json": {
+        "bytes": 1374
+      },
+      "model-00004-of-00005.safetensors": {
+        "bytes": 3864733680
+      },
+      "preprocessor_config.json": {
+        "bytes": 350
+      },
+      "source.json": {
+        "bytes": 1323
+      },
+      "merges.txt": {
+        "bytes": 1671839
+      },
+      "model-00005-of-00005.safetensors": {
+        "bytes": 1089994880
+      },
+      "chat_template.json": {
+        "bytes": 1050
+      },
+      "tokenizer.json": {
+        "bytes": 7031645
+      },
+      "model.safetensors.index.json": {
+        "bytes": 57619
+      },
+      "model-00003-of-00005.safetensors": {
+        "bytes": 3864726424
+      },
+      "vocab.json": {
+        "bytes": 2776833
+      },
+      "generation_config.json": {
+        "bytes": 216
+      },
+      "model-00002-of-00005.safetensors": {
+        "bytes": 3864726320
+      },
+      "tokenizer_config.json": {
+        "bytes": 5702
+      }
+    },
+    "images": {
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/0b4e83f2a6a5eb3eb818ffb6dfe4dfc6.jpg": {
+        "sha256": "3f8e8e7197b56deb01c8e2cbff0205d69af00ef76a8b5b868fee1e19dac253a0",
+        "bytes": 35631,
+        "dimensions": [
+          436,
+          298
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/0b8c78400cdfbdd79deab80cd0713bca.jpg": {
+        "sha256": "b1f2d1a1e325907adf8ceabbcdddde27788b3d2d3d10eecae63967693e8f6be9",
+        "bytes": 107926,
+        "dimensions": [
+          736,
+          1448
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/0d2fa4308a58ed6a2659a49e98b901d4.jpg": {
+        "sha256": "c3de10a76acf93ffec782d00b84787f9599d5574e0d9c7826584a2dcbd37ee6f",
+        "bytes": 93877,
+        "dimensions": [
+          720,
+          1280
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/14a61b5a3790c23584895996f36655a8.jpg": {
+        "sha256": "86b2a400bfad705adb2192458d35a6de4eabeddc75309a18327b553a73a9f8c5",
+        "bytes": 115609,
+        "dimensions": [
+          675,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/173f6130cbcfb2ce695926432f9008a6.jpg": {
+        "sha256": "ade5e3523c5d18674f8b746360e2b3f15c0aafd55407efec5cc4a183c831fb23",
+        "bytes": 107042,
+        "dimensions": [
+          736,
+          879
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/1991e9aed6adf93148e172109c878c2e.jpg": {
+        "sha256": "5684df87e499d21dba8bdb26b578d3e941443a867ec7a28f2369724bae090f1c",
+        "bytes": 29088,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/19fae146326a56fe5558c977239c0f4c.jpg": {
+        "sha256": "ce2dd32350c6f39ad398c6b6e52b6a7e92bd203ad95c093fc858c4db796c6a07",
+        "bytes": 88725,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/1b23863c84f9a3703f7c2172a4d753bf.jpg": {
+        "sha256": "425d224337eecb47a5d158e0e8100619187f35e90e8fa1b418722959c73336b6",
+        "bytes": 110711,
+        "dimensions": [
+          735,
+          1186
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/1b9b337abcb48dae228b3ae66eaf86a9.jpg": {
+        "sha256": "3319521e115edb3c9a079dc4e827d73bd4e5b9bb7f5a796780388296d11a8b90",
+        "bytes": 82223,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/1b9c0b854603943f5186a617f4a4b028.jpg": {
+        "sha256": "b4b412919012f3fb5823492e4ba6b5cfe7b7b3ec065291ddd1f756420b1b0509",
+        "bytes": 196238,
+        "dimensions": [
+          736,
+          1350
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/1e9764c1df9141ea57077ed151f96373.jpg": {
+        "sha256": "aadca2e5ede79cd9a9c53447bb540071e7049a675b78155498befe58267e11a7",
+        "bytes": 32191,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/2042a59035ef66ec514659256121ee10.jpg": {
+        "sha256": "35040676d840d64a30a13b6570e818c941e19ddbfea1c63985d949a37e443768",
+        "bytes": 58036,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/26c1549e06c05505410ef870c06f6cb3.jpg": {
+        "sha256": "db323be10f1f64ce53dfc94fe0e94b5a40b5994a81ea33d680dc4c4d10ff7039",
+        "bytes": 8971,
+        "dimensions": [
+          640,
+          487
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/2e5f325e64b66a1e9435b68a111e9389.jpg": {
+        "sha256": "d101a237ab668dd99ef48491f3df7e8a08f7e90f4682ee6d5a222736384d7025",
+        "bytes": 18235,
+        "dimensions": [
+          480,
+          360
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/37506504addd4ff9f59d2bdd7daefb7c.jpg": {
+        "sha256": "28459eb81ef8c45f667a4cc72db31633a866a8103dda8845e72e0dff44a90e4d",
+        "bytes": 68913,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/3a04fbaee7cc6273ca9bd763af6a6f5a.jpg": {
+        "sha256": "9a8a119ab8e3bd02305380faad5bf12081987067569be32e3d2c29a38c5769d0",
+        "bytes": 98780,
+        "dimensions": [
+          735,
+          926
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/3eb756847da51e1e6e51b2fba76b1e69.jpg": {
+        "sha256": "a53919139bb1c1710ae60c9aa996cbfd7cd96907b97d7b845d94e9f05481c997",
+        "bytes": 47764,
+        "dimensions": [
+          550,
+          1677
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/4560c376ea8463d93a26a68a2fa7e936.jpg": {
+        "sha256": "d143b91d2ee1bf1595d3d32a741e1c1a11b003454d582d1abe19bb3793f29e63",
+        "bytes": 140124,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/46d3eca70396d0a3f3916ff6c72d8d5e.jpg": {
+        "sha256": "6b31a2ee8aff112af1e83f367981ccf44adfc606c9cb130ec9bdfdf188e6b4cf",
+        "bytes": 25817,
+        "dimensions": [
+          360,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/49d64b1bdcc66a0262eac3ea34f2870f.jpg": {
+        "sha256": "32478891ebeb0edb26c816d22571fd35af62543485581a0683a49caabee9c00a",
+        "bytes": 35017,
+        "dimensions": [
+          405,
+          720
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/52328968047ca3d9dc75a44b4f7c8bd9.jpg": {
+        "sha256": "c892c1619c39cd2a833fc2e0e96fe22934bfa684903bce89a9ed8bdded42453c",
+        "bytes": 35119,
+        "dimensions": [
+          736,
+          1174
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/6443dc739309592ee6a7f942f4db809e.jpg": {
+        "sha256": "756cf811514003ffc2a3c8453aac7aa7f0b69b4ef0a234a78166c375a606202f",
+        "bytes": 59575,
+        "dimensions": [
+          735,
+          980
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/6b96128d70a6f25d2104266798f93310.jpg": {
+        "sha256": "fce0d3b6082e32b02a4a7a4c79ab17b8f4ced69940aa81b9087c62343d2fc3e4",
+        "bytes": 41354,
+        "dimensions": [
+          426,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/6cd50b54b7ef1222912cc249f2074f44.jpg": {
+        "sha256": "fb788db21a953e0e4dab10b8df81ef0da0ab7b8ffc9f0b322f7bd4b20ead2c57",
+        "bytes": 79646,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/70c587adae91379382c3895412734b2f.jpg": {
+        "sha256": "fbdd746650fcb742bb327f6b56e28fa817dc5d36efd297f5499cb90bce976b82",
+        "bytes": 102322,
+        "dimensions": [
+          736,
+          1104
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/72141d3d928c101dfac49b6b7069016f.jpg": {
+        "sha256": "58976668af3712a558ead6784132415d18385b07c14aa51ebc9fc47eb4a9bab0",
+        "bytes": 43719,
+        "dimensions": [
+          720,
+          720
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/72321c0dc35089310234d95402731d94.jpg": {
+        "sha256": "d59a1cebd3d1660d8bf6de5a88fa50afcfa67cab650b63327f656815062c6066",
+        "bytes": 42511,
+        "dimensions": [
+          736,
+          622
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/7caa9e91e127abca2a4f8dd020670b25.jpg": {
+        "sha256": "79e4779d268860811f4c525a4ef5ed7fe80844a0470b64e5e2b79c526f7a955c",
+        "bytes": 112946,
+        "dimensions": [
+          564,
+          943
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/8138a8d854563706c0ea2149caaf3d0d.jpg": {
+        "sha256": "da19d6ed45cc9c83334af0595c64fb590e3bfab819f065b6032874839ea2c814",
+        "bytes": 96023,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/86606776d5a81ab2cebf35db04951d96.jpg": {
+        "sha256": "a575d69e06e44c0d28f9801353dee5636bf676dcdc88d57a427fe571284f8230",
+        "bytes": 62402,
+        "dimensions": [
+          736,
+          1308
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/8921c6c802156608c80849f28238ae91.jpg": {
+        "sha256": "57fdffca8273e9daabfe806bc72ff3d6eed127ad0c2842ed04b7f79620be4175",
+        "bytes": 45468,
+        "dimensions": [
+          375,
+          666
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/90933c86523f1e226c35e27bb1af0651.jpg": {
+        "sha256": "ebde057ba76eee9bdd64f32acb1b03c5206d26aa465bce11d7fe6748d29d1f72",
+        "bytes": 122379,
+        "dimensions": [
+          736,
+          1047
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/92c9d46f39cc7f75e4ef1053425aebee.jpg": {
+        "sha256": "82fc3b6fe02de14d720f75ff3df182f1bd8b001de696f42154fc98ac8504a968",
+        "bytes": 101050,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/964373c4276956d29f7614567da0a000.jpg": {
+        "sha256": "848f70e7ecf8a438000953ba8c113a2add756c6fffd856899a5cac9dcd078672",
+        "bytes": 97392,
+        "dimensions": [
+          736,
+          552
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/9c789e6ff9c2ff0d88e53f5fdbc76106.jpg": {
+        "sha256": "2342c7d090333811949117e4d797dce49e99f8b71537af1257b67bd7329c70bf",
+        "bytes": 125272,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/a0b8825139c2b5231c234df325fa775d.jpg": {
+        "sha256": "2fdbe54827dde5e332688e4efebebc91f6e9bfa6bd12caa43183c87f6f55ff0f",
+        "bytes": 56785,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/a1dbe41feed80561eaf01854979b3f98.jpg": {
+        "sha256": "ed234f6cfe4265f814de76274fa112cc6ee23160f7e755375eb59a310f5ef5b4",
+        "bytes": 65858,
+        "dimensions": [
+          736,
+          1256
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/a21b42cac9506b0ff2fb79c608ee884d.jpg": {
+        "sha256": "fd8232d9d9ce413aa827c3a3b82451db09779c8e0806afffdb607927ad9eb44d",
+        "bytes": 22572,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/ab5ceadc89bb61830d2715cda325e687.jpg": {
+        "sha256": "026e0ed8d0ee002bfb6472c269bcc6ef15ed1a0a79d7b8754aac57ee7d472e1f",
+        "bytes": 40958,
+        "dimensions": [
+          360,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/ace0f98639a16189ad4c1b74791f5b8c.jpg": {
+        "sha256": "3462748a4e3bb4525b8658da7b332fcb3eb8133a79b1f99063764547cd9c23a2",
+        "bytes": 84080,
+        "dimensions": [
+          623,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/af4fea8d634111ad34ddaaf3adf8ca73.jpg": {
+        "sha256": "0f0262e1a2721a4c3753d67e02508e4337b1d7a246b6ef9e13f4fea219db80c9",
+        "bytes": 55523,
+        "dimensions": [
+          474,
+          711
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/afa226f44cb1ee30a23836e2cb6ae295.jpg": {
+        "sha256": "ef5afac8247549173162fb08ef1dcdda6e82b24b3cf11960dda27332e108d8c1",
+        "bytes": 92482,
+        "dimensions": [
+          600,
+          900
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/b27308a7e15120cf0596509535d492b8.jpg": {
+        "sha256": "d9bff8a7f87f2db1b1fe2dbcb7621685e8313fcb3bcbb08f4ec1e68ed46c4465",
+        "bytes": 113459,
+        "dimensions": [
+          570,
+          760
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/b78199e1d8746b11b2aeb614f9e5cd56.jpg": {
+        "sha256": "67a2236b91540a79ff59affa5ef386c4aa6e6bf0bb6d8809bf95f8d07ae98c8a",
+        "bytes": 90613,
+        "dimensions": [
+          574,
+          1024
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/b91f5ac15fb0b193e0b26815823e91f2.jpg": {
+        "sha256": "89b5d2ac050decb0459273212a304bc94ff52f08f10f936c11b11167b3dbf326",
+        "bytes": 65746,
+        "dimensions": [
+          735,
+          921
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/b9c3ff9ad168a321d0fd25a9ebfaa41d.jpg": {
+        "sha256": "a5267a2ad2d24cb29e43b711e2071f87761ed93db785fa42b6acf43293450a4e",
+        "bytes": 54360,
+        "dimensions": [
+          735,
+          1185
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/ba14074abc05489900838b6490946c02.jpg": {
+        "sha256": "f17333beaea43843e0a24216b4209941bc92017888ceafcd13c97f9585d41756",
+        "bytes": 82678,
+        "dimensions": [
+          736,
+          943
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/c06eaf14be64a3fd9a9e51b0e4444d98.jpg": {
+        "sha256": "23efcb4b260e910cb0c3c73f5f824dce99417b8fb9a1ad9fdbfd06451d3ad31c",
+        "bytes": 42707,
+        "dimensions": [
+          640,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/cacfa96c85a5a16a8c60e8f7f4a470c7.jpg": {
+        "sha256": "4bea58b915e4f92e9a7b70170a9427af0f3555e647878365f3c75499222b6ad0",
+        "bytes": 21898,
+        "dimensions": [
+          304,
+          540
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/ce18a69532ece4b2d930d1b6f416f8db.jpg": {
+        "sha256": "a574e19794e765b6ac017311f235db80f7650b198b1b254a9d5ea39917714ee9",
+        "bytes": 63458,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/d085938be5e72f0971a09f032f84a53b.jpg": {
+        "sha256": "efb98fdf1d5f05acab4394da92c1246d7323e64bdf00f9a6e9aa0a7552285281",
+        "bytes": 131575,
+        "dimensions": [
+          736,
+          1107
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/d10c6a13f5454c353423cb1eb6a3d89f.jpg": {
+        "sha256": "01467b99f90dde8a6b6308ef4741a8f9ee71e718353e29bce88483a362a2a9cf",
+        "bytes": 34571,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/d1f2876a50bd979b702ae66284e33cc3.jpg": {
+        "sha256": "1ef99c85ae7aa8ef28ceb7757f493c9478503b4bfab69eda3316949b40e41f07",
+        "bytes": 28462,
+        "dimensions": [
+          480,
+          480
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/d6b6df6eeee00168493c535ed67648e3.jpg": {
+        "sha256": "bb518374c54d2b8936f5e093933a6ca2ded39469f5fad2089995ed77cb28e5c5",
+        "bytes": 61009,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/da5b46632d18e82ad895f3674f41a97e.jpg": {
+        "sha256": "4908b832e85e8cfe6489dfa5a021fd09bc785503c5210c74ed5676d8f4744881",
+        "bytes": 63108,
+        "dimensions": [
+          425,
+          637
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/dd0d01bce15a6771c26520360a48e968.jpg": {
+        "sha256": "25418658c05e74fc1e03299fb1bc46fafe11584632eb240cdabf289fbbd677d5",
+        "bytes": 32802,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/e40566b503b61d938f96c940c9307d2f.jpg": {
+        "sha256": "ee7cf6c16e63df1093958a925dc35b227b321bbacaa2a5a9c443325fadc9bc32",
+        "bytes": 58907,
+        "dimensions": [
+          655,
+          800
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/e6ef0ec9ddb132acfed0b65288edcb99.jpg": {
+        "sha256": "f5543557d2328f19dffcf60c95c5ffcd0e398334ae829121f387957fa5d57aed",
+        "bytes": 135382,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/e7ce2b1df105510c573d8c0e3164ae6c.jpg": {
+        "sha256": "85dd3ead041e5e0d52c96390fbfaa7a11f6ad4a6483b3b377163a1f8a844bc4e",
+        "bytes": 31592,
+        "dimensions": [
+          512,
+          640
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/eaaf3160e8a8997583aff4fb31cd074f.jpg": {
+        "sha256": "6d3b144ed4a6af9b14c4edab7993021721a62391c1686a1a9ca7faa3d4a9feb7",
+        "bytes": 106012,
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/eee5fcee769145a38c10ca9f255ee0e9.jpg": {
+        "sha256": "b5b8ca1c064fbfeb2814df265d710097770eb3a63b2efff77479378cc3f182d0",
+        "bytes": 26906,
+        "dimensions": [
+          736,
+          736
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/f9127f3a52475e277223ccc2c2bf3916.jpg": {
+        "sha256": "4a15b46fed5f49f2595a8fe10c7dc829c295a72951f9ad4153c042c6ccb6281d",
+        "bytes": 72005,
+        "dimensions": [
+          675,
+          1200
+        ]
+      },
+      "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images/fe0db5b399e169940a416d337d65822a.jpg": {
+        "sha256": "ab29556baa4deccd2a89cd6d18fc99389d5b5de53f2499b2c6745d21ad768820",
+        "bytes": 165489,
+        "dimensions": [
+          736,
+          981
+        ]
+      }
+    },
+    "packages": {
+      "torch": "2.5.1+cu121",
+      "transformers": "4.57.3",
+      "Pillow": "13.0.0"
+    }
+  },
+  "hostname": "lrdn0008.leonardo.local",
+  "slurm_job_id": "65006721",
+  "runtime": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.3",
+    "cuda": "12.1",
+    "cudnn": 90100,
+    "gpu_name": "NVIDIA A100-SXM-64GB",
+    "gpu_total_memory_bytes": 68099571712,
+    "model_load_seconds": 14.084290266036987
+  }
+}

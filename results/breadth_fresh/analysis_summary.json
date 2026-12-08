@@ -1,0 +1,86 @@
+{
+  "study": "PROSPECTIVELY_FIXED_SUPPLEMENTAL_AP_VALIDATION",
+  "inputs": 96,
+  "reference_components": 96,
+  "one_input_per_component": true,
+  "same_gallery_as_development": true,
+  "external_dataset_validation": false,
+  "old_heldout_inputs_used": false,
+  "worst_wording_robustness_evaluated": false,
+  "physical_judgments": 4800,
+  "rewrites_used": false,
+  "logical_judgments_per_input": {
+    "retrieval20": 0,
+    "original20": 20,
+    "original50": 50
+  },
+  "parent_protocol_sha256": "5cb71955c38ef3be8a6ff12888a90a2a3305d7d340ea7e28b277f51b0db34d44",
+  "scoring_protocol_sha256": "7e1f3c1be2dbb89d32bc589e912a726b94da3cb75aaa61c6615f0e1d9d275301",
+  "selection_manifest_sha256": "f6cc6d7d8510a988d8da99005fa2144d0c266c844609d55550232d09f2e5c7d1",
+  "scores_sha256": "2ed44c677be172ff7fcfdba50a007866bf28d3c290dc878ed91378c91cc0f5fe",
+  "analysis_script_sha256": "c4a8c1d743ab7d2d1e872a4189fedc21d622362cfc23dfd95cbaa6fe8c184f06",
+  "summaries": {
+    "retrieval20": {
+      "explicit_negative_rate10": 0.10520833333333333,
+      "unjudged_rate10": 0.7083333333333334,
+      "shortlist_hit": 0.7604166666666666,
+      "known_positive_recall": 0.36834702588473694,
+      "positive_first_ap10_ceiling": 0.402897652116402,
+      "mean_ap10": 0.18053927213246404
+    },
+    "original20": {
+      "explicit_negative_rate10": 0.07604166666666666,
+      "unjudged_rate10": 0.6843749999999997,
+      "shortlist_hit": 0.7604166666666666,
+      "known_positive_recall": 0.36834702588473694,
+      "positive_first_ap10_ceiling": 0.402897652116402,
+      "mean_ap10": 0.27875032970364066
+    },
+    "original50": {
+      "explicit_negative_rate10": 0.06145833333333334,
+      "unjudged_rate10": 0.6822916666666662,
+      "shortlist_hit": 0.8541666666666666,
+      "known_positive_recall": 0.4848731807833175,
+      "positive_first_ap10_ceiling": 0.5243344907407407,
+      "mean_ap10": 0.273400827441316
+    }
+  },
+  "original50_minus_original20": {
+    "mean_ap10": {
+      "difference": -0.005349502262324686,
+      "ci95": [
+        -0.030087655772667865,
+        0.01992298463318583
+      ],
+      "reference_groups": 96,
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 586,
+      "interval_warning": null,
+      "inputs": 96
+    }
+  },
+  "primary_criterion_checks": {
+    "mean_point_gain_at_least_one_pp": false,
+    "mean_nominal_ci_lower_strictly_positive": false
+  },
+  "primary_criterion_met": false,
+  "diagnostic_counts": {
+    "inputs_helped": 29,
+    "inputs_harmed": 35,
+    "inputs_unchanged": 32,
+    "zero_positive_top20": 23,
+    "zero_positive_top50": 14,
+    "zero_positive_top20_recovered_in_top50": 9
+  },
+  "new_candidate_promotions": {
+    "new_candidates_in_top10": 405,
+    "new_known_positives_in_top10": 52,
+    "new_explicit_negatives_in_top10": 19,
+    "new_unjudged_in_top10": 334
+  },
+  "gpu_forward_seconds": 962.9547822903842,
+  "preprocessing_seconds": 341.7336207702756,
+  "max_worker_wall_seconds": 718.1167775243521,
+  "peak_memory_allocated_bytes": 17025883648,
+  "scope": "Supplemental AP comparison on96 metadata-screened public PinPoint inputs from reference components disjoint from the old165-family study. One incoming wording/component; no native-six robustness or crossdataset claim. Public metadata/released-baseline auditing was global; new-method query outcomes were reserved. Nominal paired component-bootstrap intervals condition on cohort, public labels and realized cache, omitting annotation and numerical-run uncertainty. No authoritative relabeling or independent human certification."
+}

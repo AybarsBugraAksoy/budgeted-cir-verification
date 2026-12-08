@@ -1,0 +1,16 @@
+{
+  "queries": 216,
+  "families": 36,
+  "gallery": 109598,
+  "split": "development",
+  "scope": "full released index with2explicit image failures, exploratory/publiclabels",
+  "mean_ap10": 0.12939194993841158,
+  "worst_wording_ap10": 0.04369708994708995,
+  "mean_ap10_ceiling": 0.36865997942386836,
+  "worst_wording_ap10_ceiling": 0.18389550264550264,
+  "zero_positive_shortlists": 52,
+  "zero_ceiling_intents": 16,
+  "positive_hit20": 0.7592592592592593,
+  "positive_recall20": 0.3236259429059138,
+  "known_labels_modified": false
+}

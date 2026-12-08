@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "protocol_sha256": "6bad689ddd11e67d58a6f031e89d80d8f1d57de3437ad1949a6838a0afe5c7db",
+  "analysis_sha256": "b82e83c6b176515d219b8b6ada4125c5db9dad652ad9db871090aadebbc0404c",
+  "all_new_sources_and_raw_caches_verified": true,
+  "nested_selections_models_predictions_reconstructed": true,
+  "rankings_metrics_blind_bootstrap_gate_verified": true,
+  "previously_observed_cohort_status_verified": true,
+  "independent_implementation": "standard library and NumPy; imports no primary feature, router, pipeline or evaluator modules",
+  "development_queries": 216,
+  "development_components": 36,
+  "retrospective_supplement_queries": 96,
+  "source_artifact_count": 29,
+  "raw_source_sha256": {
+    "results/breadth_development/coverage/top100_manifest.jsonl": "7c48a3f548b8c5c6a23b6e813034b27e2ee9a2b723fc7b6e337fdd5ed36dd908",
+    "results/breadth_development/rankings.jsonl": "1333b83ad4dd3653936eb7fc3573118ea1e10b02a3997576e513ee9bbbad7a58",
+    "results/development_full/model_scores.jsonl": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73",
+    "results/breadth_development/novel_scores.jsonl": "93715b1407465b9ed2a3c174be46220c61ea2e2dc788763b648195cd23a4ae0a",
+    "results/breadth_fresh/lincir/retrieval_manifest.jsonl": "ce7bd17ecbcaabff748903786d4ed063bb6acd73efb70ab7c0034d45e79b0afa",
+    "results/breadth_fresh/rankings.jsonl": "634265c2bd8dd230b1d22a7ca42af2c39c4e1d4f27c2807165ac6aaa423406b0",
+    "results/breadth_fresh/model_scores.jsonl": "2ed44c677be172ff7fcfdba50a007866bf28d3c290dc878ed91378c91cc0f5fe"
+  },
+  "bootstrap_draw_indices_sha256": "22d3e857ae1970eb7acc3f482c4c5b46c1e2d01c814088446c26dc18fc8c1462",
+  "feasibility_passed": false,
+  "scope": "Retrospective development reconstruction; neither untouched confirmation nor measured neural runtime savings."
+}

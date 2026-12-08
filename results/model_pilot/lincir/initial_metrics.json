@@ -1,0 +1,95 @@
+{
+  "scope": "Actual frozen LinCIR restricted1500 gallery on2developmentintents; not fullbenchmark",
+  "families": [
+    {
+      "intent_id": "mf_21b4a2a6e5b03554",
+      "mean_ap10": 0.8127728174603175,
+      "worst_ap10": 0.4641369047619048,
+      "ap_range10": 0.5358630952380952,
+      "wordings": [
+        {
+          "query_id": "03166",
+          "ap10": 0.4641369047619048,
+          "positive_hit20": true,
+          "positive_recall20": 1.0
+        },
+        {
+          "query_id": "03167",
+          "ap10": 0.875,
+          "positive_hit20": true,
+          "positive_recall20": 1.0
+        },
+        {
+          "query_id": "03168",
+          "ap10": 1.0,
+          "positive_hit20": true,
+          "positive_recall20": 1.0
+        },
+        {
+          "query_id": "03169",
+          "ap10": 0.5375000000000001,
+          "positive_hit20": true,
+          "positive_recall20": 1.0
+        },
+        {
+          "query_id": "03170",
+          "ap10": 1.0,
+          "positive_hit20": true,
+          "positive_recall20": 1.0
+        },
+        {
+          "query_id": "03171",
+          "ap10": 1.0,
+          "positive_hit20": true,
+          "positive_recall20": 1.0
+        }
+      ]
+    },
+    {
+      "intent_id": "mf_05e95543774fb7c1",
+      "mean_ap10": 0.0,
+      "worst_ap10": 0.0,
+      "ap_range10": 0.0,
+      "wordings": [
+        {
+          "query_id": "06425",
+          "ap10": 0.0,
+          "positive_hit20": false,
+          "positive_recall20": 0.0
+        },
+        {
+          "query_id": "06426",
+          "ap10": 0.0,
+          "positive_hit20": true,
+          "positive_recall20": 1.0
+        },
+        {
+          "query_id": "06427",
+          "ap10": 0.0,
+          "positive_hit20": true,
+          "positive_recall20": 1.0
+        },
+        {
+          "query_id": "06428",
+          "ap10": 0.0,
+          "positive_hit20": true,
+          "positive_recall20": 1.0
+        },
+        {
+          "query_id": "06429",
+          "ap10": 0.0,
+          "positive_hit20": false,
+          "positive_recall20": 0.0
+        },
+        {
+          "query_id": "06430",
+          "ap10": 0.0,
+          "positive_hit20": false,
+          "positive_recall20": 0.0
+        }
+      ]
+    }
+  ],
+  "mean_ap10": 0.40638640873015874,
+  "worst_wording_ap10": 0.2320684523809524
+}

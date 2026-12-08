@@ -1,0 +1,2347 @@
+{
+  "closure_required_before_scoring": true,
+  "decisions_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/review_decisions.json",
+  "decisions_sha256": "0b9ef5c3bc73276539acba1e2ba4257bb5c9f11d765a86816462a58a004939f2",
+  "development_inputs_used": false,
+  "heldout_inputs_used": true,
+  "inputs_corrected": 71,
+  "inputs_reviewed": 96,
+  "original_generations_preserved": true,
+  "passed_for_diagnostic_scoring": true,
+  "protocol": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/protocol.json",
+    "sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46"
+  },
+  "readonly_candidate_contract": {
+    "benchmark_wordings_substituted": false,
+    "candidate_order_changed": false,
+    "full_gallery_scope_changed": false,
+    "original_instructions_changed": false,
+    "public_labels_changed": false,
+    "reference_grouping_changed": false
+  },
+  "review_rubric": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/research/heldout_review_rubric.md",
+    "sha256": "e241456c970e92db10891b6733f7b022374fae70e61663226531c808a3cf6d36"
+  },
+  "reviewer": "AI source-only reviewer /root/heldout_policy with project context; no human validation",
+  "reviewer_scope": "AI-assisted project-context review; not independent human certification",
+  "reviews": [
+    {
+      "edits": [
+        {
+          "after": "Present a couch that resembles this.",
+          "before": "Present a couch that mirrors the appearance of this.",
+          "reason": "Preserve broad resemblance rather than strengthening it to mirroring the appearance.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Show a couch that resembles this",
+      "notes": "Checked couch category and resemblance to this reference; soften an exact-mirroring reading.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00572",
+      "scored_rewrites": [
+        "Display a couch that looks similar to this.",
+        "Present a couch that resembles this."
+      ],
+      "source_model_rewrites": [
+        "Display a couch that looks similar to this.",
+        "Present a couch that mirrors the appearance of this."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "sofa like this",
+      "notes": "Both retain a sofa similar to this; no edit or attribute is introduced.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00573",
+      "scored_rewrites": [
+        "a sofa similar to this",
+        "a sofa resembling this"
+      ],
+      "source_model_rewrites": [
+        "a sofa similar to this",
+        "a sofa resembling this"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Find a couch with this look and vibe",
+      "notes": "Both retain a couch with the referenced look/style and vibe/feel.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00574",
+      "scored_rewrites": [
+        "Locate a couch that matches this style and atmosphere.",
+        "Search for a couch with this aesthetic and feel."
+      ],
+      "source_model_rewrites": [
+        "Locate a couch that matches this style and atmosphere.",
+        "Search for a couch with this aesthetic and feel."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Which sofa matches this image's aesthetic and color palette?",
+          "before": "What sofa complements the image's aesthetic and color palette?",
+          "reason": "Replace complementary compatibility with the requested matching aesthetic and palette.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "What sofa matches this image's aesthetic and color palette?",
+      "notes": "Checked the referenced image, sofa category, aesthetic and color palette; complementing need not match.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00575",
+      "scored_rewrites": [
+        "Which sofa aligns with the image's style and color scheme?",
+        "Which sofa matches this image's aesthetic and color palette?"
+      ],
+      "source_model_rewrites": [
+        "Which sofa aligns with the image's style and color scheme?",
+        "What sofa complements the image's aesthetic and color palette?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A couch with a similar color palette and aesthetic to this one.",
+          "before": "A couch that matches the same color palette and aesthetic as this.",
+          "reason": "Remove added exact-sameness language while retaining the couch and reference.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A couch in a similar palette and aesthetic to this",
+      "notes": "The source requests a similar palette/aesthetic, not necessarily the exact same palette.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00576",
+      "scored_rewrites": [
+        "A couch with a comparable color scheme and style to this one.",
+        "A couch with a similar color palette and aesthetic to this one."
+      ],
+      "source_model_rewrites": [
+        "A couch with a comparable color scheme and style to this one.",
+        "A couch that matches the same color palette and aesthetic as this."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please display sofas that closely resemble the reference image in color palette, silhouette, and overall aesthetic.",
+          "before": "Please display sofas that match the reference image in terms of their color scheme, shape, and general style.",
+          "reason": "Preserve closeness and silhouette rather than a potentially exact match and broader shape.",
+          "view_index": 1
+        },
+        {
+          "after": "Show sofas that are close to the reference image in their color palette, silhouette, and overall aesthetic.",
+          "before": "Show sofas that are similar to the reference image in their color choice, form, and overall look.",
+          "reason": "Retain the explicit close resemblance and silhouette constraints.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please show sofas that closely resemble the reference image in its color palette, silhouette, and overall aesthetic",
+      "notes": "Retain close resemblance, reference binding, palette, silhouette and overall aesthetic in both views.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "00577",
+      "scored_rewrites": [
+        "Please display sofas that closely resemble the reference image in color palette, silhouette, and overall aesthetic.",
+        "Show sofas that are close to the reference image in their color palette, silhouette, and overall aesthetic."
+      ],
+      "source_model_rewrites": [
+        "Please display sofas that match the reference image in terms of their color scheme, shape, and general style.",
+        "Show sofas that are similar to the reference image in their color choice, form, and overall look."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Attach a spoiler to this vehicle",
+      "notes": "Both preserve adding/installing a spoiler on this vehicle.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01290",
+      "scored_rewrites": [
+        "Install a spoiler on this vehicle.",
+        "Add a spoiler to this vehicle."
+      ],
+      "source_model_rewrites": [
+        "Install a spoiler on this vehicle.",
+        "Add a spoiler to this vehicle."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Rear external element on this car.",
+          "before": "The outermost part of the vehicle.",
+          "reason": "Restore rear location and this-car binding; remove unsupported outermost superlative.",
+          "view_index": 1
+        },
+        {
+          "after": "An exterior element at the rear of this car.",
+          "before": "The exterior detail of the automobile.",
+          "reason": "Restore the rear location and this-car reference without inventing an operation or subtype.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Rear exterior element on this car",
+      "notes": "Native fragment remains ambiguous; retain rear position, exterior element and this car without inferring a spoiler.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01291",
+      "scored_rewrites": [
+        "Rear external element on this car.",
+        "An exterior element at the rear of this car."
+      ],
+      "source_model_rewrites": [
+        "The outermost part of the vehicle.",
+        "The exterior detail of the automobile."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you add a spoiler to this car?",
+          "before": "Could you add a spoiler to this vehicle?",
+          "reason": "Retain car rather than broadening the source category to vehicle.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please add a spoiler to this car",
+      "notes": "Keep the spoiler-addition request and the source car category.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01292",
+      "scored_rewrites": [
+        "Please include a spoiler on this car.",
+        "Could you add a spoiler to this car?"
+      ],
+      "source_model_rewrites": [
+        "Please include a spoiler on this car.",
+        "Could you add a spoiler to this vehicle?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Could you install a rear wing on this vehicle?",
+      "notes": "Both preserve the rear-wing installation request on this vehicle.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01293",
+      "scored_rewrites": [
+        "Could you add a rear wing to this vehicle?",
+        "Would it be possible to attach a rear wing to this vehicle?"
+      ],
+      "source_model_rewrites": [
+        "Could you add a rear wing to this vehicle?",
+        "Would it be possible to attach a rear wing to this vehicle?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Display the same car with a spoiler added at the back.",
+          "before": "Display the car with a spoiler added to the rear end.",
+          "reason": "Restore the explicit same-car constraint.",
+          "view_index": 1
+        },
+        {
+          "after": "Present the same car with a spoiler attached to its rear.",
+          "before": "Present the vehicle with a spoiler attached to the back.",
+          "reason": "Restore the same car while retaining rear spoiler placement.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Show the same car with a spoiler fitted at the back",
+      "notes": "Both views must explicitly preserve the same car and spoiler at its back.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01294",
+      "scored_rewrites": [
+        "Display the same car with a spoiler added at the back.",
+        "Present the same car with a spoiler attached to its rear."
+      ],
+      "source_model_rewrites": [
+        "Display the car with a spoiler added to the rear end.",
+        "Present the vehicle with a spoiler attached to the back."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Modify the depicted vehicle by installing a rear spoiler while keeping its color and design intact",
+      "notes": "Both retain the depicted vehicle, rear-spoiler installation, and unchanged color/design.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01295",
+      "scored_rewrites": [
+        "Install a rear spoiler on the depicted vehicle, ensuring its color and design remain unchanged.",
+        "Preserve the color and design of the depicted vehicle as you install a rear spoiler."
+      ],
+      "source_model_rewrites": [
+        "Install a rear spoiler on the depicted vehicle, ensuring its color and design remain unchanged.",
+        "Preserve the color and design of the depicted vehicle as you install a rear spoiler."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Add purple accessories to this outfit",
+      "notes": "Both retain purple accessories added to this outfit/ensemble.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01860",
+      "scored_rewrites": [
+        "Include purple accessories in this ensemble.",
+        "Integrate purple accessories into this outfit."
+      ],
+      "source_model_rewrites": [
+        "Include purple accessories in this ensemble.",
+        "Integrate purple accessories into this outfit."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Accessories in purple for this look.",
+          "before": "this look should include purple accessories",
+          "reason": "Preserve accessories for this look without converting the fragment into a new inclusion demand.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "purple accessories for this look",
+      "notes": "Keep the fragmentary accessory-for-look relation; avoid adding a should-inclusion requirement.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01861",
+      "scored_rewrites": [
+        "purple accessories for this style",
+        "Accessories in purple for this look."
+      ],
+      "source_model_rewrites": [
+        "purple accessories for this style",
+        "this look should include purple accessories"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Style this outfit using purple accessories.",
+          "before": "Enhance this outfit with purple accents.",
+          "reason": "Retain accessories rather than broadening them to any purple accents.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Style this outfit with purple accessories",
+      "notes": "Purple accessories are the requested styling addition; generic purple accents are broader.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01862",
+      "scored_rewrites": [
+        "Add purple accessories to complement this outfit.",
+        "Style this outfit using purple accessories."
+      ],
+      "source_model_rewrites": [
+        "Add purple accessories to complement this outfit.",
+        "Enhance this outfit with purple accents."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "What purple accessories would work with this outfit?",
+      "notes": "Both preserve the question about purple accessories suitable for this outfit.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01863",
+      "scored_rewrites": [
+        "What purple accessories could complement this outfit?",
+        "Which purple accessories would be suitable for this outfit?"
+      ],
+      "source_model_rewrites": [
+        "What purple accessories could complement this outfit?",
+        "Which purple accessories would be suitable for this outfit?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "I want this outfit kept the same, just add purple accessories.",
+      "notes": "Both retain the outfit unchanged and add purple accessories; the unchanged-outfit condition preserves the just-add scope.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01864",
+      "scored_rewrites": [
+        "I would like the outfit to remain unchanged, but please add some purple accessories.",
+        "The outfit should stay the same, so please include some purple accessories."
+      ],
+      "source_model_rewrites": [
+        "I would like the outfit to remain unchanged, but please add some purple accessories.",
+        "The outfit should stay the same, so please include some purple accessories."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Please furnish styling references that integrate purple accessories with this outfit while keeping the rest unchanged.",
+      "notes": "Both retain styling references integrating purple accessories with this outfit and leaving the rest unchanged.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01865",
+      "scored_rewrites": [
+        "Please provide styling references that incorporate purple accessories with this outfit, maintaining the rest of the look as it is.",
+        "Furnish styling references that include purple accessories with this outfit, ensuring the rest remains unaltered."
+      ],
+      "source_model_rewrites": [
+        "Please provide styling references that incorporate purple accessories with this outfit, maintaining the rest of the look as it is.",
+        "Furnish styling references that include purple accessories with this outfit, ensuring the rest remains unaltered."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Create a home bar setting for this mood",
+      "notes": "Both retain creating a home-bar setting/setup matching this mood/ambiance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02262",
+      "scored_rewrites": [
+        "Establish a home bar setup to match this ambiance.",
+        "Design a home bar environment to fit this atmosphere."
+      ],
+      "source_model_rewrites": [
+        "Establish a home bar setup to match this ambiance.",
+        "Design a home bar environment to fit this atmosphere."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Reference-image mood, home bar",
+          "before": "Reference image mood: home bar setting",
+          "reason": "Remove the added setting interpretation and preserve the fragmentary native ambiguity.",
+          "view_index": 1
+        },
+        {
+          "after": "Home bar; mood of the reference image",
+          "before": "Reference image: mood for a home bar",
+          "reason": "Retain the home-bar and reference-mood terms without imposing a for-a-bar interpretation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Reference image mood home bar",
+      "notes": "Keep the native ambiguous fragment and reference-image mood, without resolving whether the reference is itself a bar.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02263",
+      "scored_rewrites": [
+        "Reference-image mood, home bar",
+        "Home bar; mood of the reference image"
+      ],
+      "source_model_rewrites": [
+        "Reference image mood: home bar setting",
+        "Reference image: mood for a home bar"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Create a home bar that aligns with this suit's atmosphere.",
+          "before": "Create a home bar that aligns with the suit's atmosphere.",
+          "reason": "Restore explicit this-suit reference binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Design a home bar that fits this suit's vibe.",
+          "before": "Design a home bar that embodies the suit's style.",
+          "reason": "Preserve the broad source vibe and this-suit reference.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Design a home bar that matches this suit’s vibe",
+      "notes": "Preserve this-suit binding and the broad vibe rather than style alone.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02264",
+      "scored_rewrites": [
+        "Create a home bar that aligns with this suit's atmosphere.",
+        "Design a home bar that fits this suit's vibe."
+      ],
+      "source_model_rewrites": [
+        "Create a home bar that aligns with the suit's atmosphere.",
+        "Design a home bar that embodies the suit's style."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Can you display a home bar that matches this suit's color scheme and style?",
+          "before": "Can you display a home bar that matches the suit's color scheme and style?",
+          "reason": "Preserve explicit this-suit reference binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Would it be possible to present a home bar that aligns with this suit's color palette and aesthetic?",
+          "before": "Would it be possible to present a home bar that aligns with the suit's color palette and aesthetic?",
+          "reason": "Preserve explicit this-suit reference binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you show a home bar that fits this suit’s color palette and aesthetic?",
+      "notes": "Both retain a home bar, this suit, its color palette and aesthetic.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02265",
+      "scored_rewrites": [
+        "Can you display a home bar that matches this suit's color scheme and style?",
+        "Would it be possible to present a home bar that aligns with this suit's color palette and aesthetic?"
+      ],
+      "source_model_rewrites": [
+        "Can you display a home bar that matches the suit's color scheme and style?",
+        "Would it be possible to present a home bar that aligns with the suit's color palette and aesthetic?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A refined home bar interior reflecting the color palette, pattern approach, and overall aesthetic of this suit.",
+          "before": "A home bar interior that mirrors the color scheme, pattern, and overall style of this suit.",
+          "reason": "Restore refined, broad pattern approach, and this-suit binding.",
+          "view_index": 1
+        },
+        {
+          "after": "A refined home bar interior that echoes this suit's color palette, pattern approach, and overall aesthetic.",
+          "before": "This home bar interior should reflect the color palette, pattern, and aesthetic of the suit.",
+          "reason": "Restore refined and pattern approach; avoid implying an existing this-home-bar interior.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A refined home bar interior echoing the color palette, pattern approach, and overall aesthetic in this suit.",
+      "notes": "Retain refined home-bar interior, this suit, palette, pattern approach and overall aesthetic; keep broad pattern approach.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02266",
+      "scored_rewrites": [
+        "A refined home bar interior reflecting the color palette, pattern approach, and overall aesthetic of this suit.",
+        "A refined home bar interior that echoes this suit's color palette, pattern approach, and overall aesthetic."
+      ],
+      "source_model_rewrites": [
+        "A home bar interior that mirrors the color scheme, pattern, and overall style of this suit.",
+        "This home bar interior should reflect the color palette, pattern, and aesthetic of the suit."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please design a home bar concept that preserves the color palette of the image, the linework of the image, and the aesthetic conveyed by the image.",
+      "notes": "Both retain designing a home-bar concept preserving the image color palette, linework and aesthetic.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02267",
+      "scored_rewrites": [
+        "Please create a home bar concept that maintains the color scheme, line work, and overall aesthetic seen in the image.",
+        "Design a home bar concept that keeps the color palette, linework, and visual style consistent with the image."
+      ],
+      "source_model_rewrites": [
+        "Please create a home bar concept that maintains the color scheme, line work, and overall aesthetic seen in the image.",
+        "Design a home bar concept that keeps the color palette, linework, and visual style consistent with the image."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Choose living room curtains in this style",
+      "notes": "Both preserve living-room curtain selection in this style.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02322",
+      "scored_rewrites": [
+        "Select curtains for the living room in this style.",
+        "Find curtains for the living room in this style."
+      ],
+      "source_model_rewrites": [
+        "Select curtains for the living room in this style.",
+        "Find curtains for the living room in this style."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "living room curtains featuring the textile approach and color scheme from the reference image",
+          "before": "living room curtains featuring the textile style and color scheme from the reference image",
+          "reason": "Preserve the source textile approach without narrowing it to style.",
+          "view_index": 1
+        },
+        {
+          "after": "curtains for the living room adopting the textile approach and color palette seen in the reference image",
+          "before": "curtains for the living room adopting the textile style and color palette seen in the reference image",
+          "reason": "Preserve broad textile approach and the image color palette.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "living room curtains with the textile approach and color palette of the reference image",
+      "notes": "Retain the broad textile approach rather than restricting it to style.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02323",
+      "scored_rewrites": [
+        "living room curtains featuring the textile approach and color scheme from the reference image",
+        "curtains for the living room adopting the textile approach and color palette seen in the reference image"
+      ],
+      "source_model_rewrites": [
+        "living room curtains featuring the textile style and color scheme from the reference image",
+        "curtains for the living room adopting the textile style and color palette seen in the reference image"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Curtains for my living room with the textile approach and color palette of this.",
+          "before": "Curtains featuring the textile approach and color palette similar to this for my living room.",
+          "reason": "Retain the source of-this relation rather than substituting a weaker similarity condition.",
+          "view_index": 1
+        },
+        {
+          "after": "For my living room, curtains adopting this textile approach and color palette.",
+          "before": "Curtains adopting the textile approach and color palette akin to this for my living room.",
+          "reason": "Retain the referenced approach and palette without adding akin-to weakening.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Curtains with the textile approach and color palette of this for my living room",
+      "notes": "Keep living-room curtains, the source textile approach and the palette of this reference.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02324",
+      "scored_rewrites": [
+        "Curtains for my living room with the textile approach and color palette of this.",
+        "For my living room, curtains adopting this textile approach and color palette."
+      ],
+      "source_model_rewrites": [
+        "Curtains featuring the textile approach and color palette similar to this for my living room.",
+        "Curtains adopting the textile approach and color palette akin to this for my living room."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "What living room curtains match this fabric look, including the textile approach and colors in the image?",
+          "before": "What curtains in the living room align with the fabric's style and color scheme as seen in the image?",
+          "reason": "Preserve target living-room curtains, this fabric look, and the broad textile approach.",
+          "view_index": 1
+        },
+        {
+          "after": "Which curtains for the living room match the fabric look, textile approach, and colors shown in the image?",
+          "before": "Can you find living room curtains that have the same fabric texture and color palette as depicted in the image?",
+          "reason": "Restore broad textile approach instead of narrowing it to fabric texture.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Which living room curtains match this fabric look with the textile approach and colors of the image?",
+      "notes": "Keep requested living-room curtains and both fabric look and textile approach; do not reduce the approach to texture.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02325",
+      "scored_rewrites": [
+        "What living room curtains match this fabric look, including the textile approach and colors in the image?",
+        "Which curtains for the living room match the fabric look, textile approach, and colors shown in the image?"
+      ],
+      "source_model_rewrites": [
+        "What curtains in the living room align with the fabric's style and color scheme as seen in the image?",
+        "Can you find living room curtains that have the same fabric texture and color palette as depicted in the image?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Living room window panels with this material aesthetic and these colors.",
+          "before": "Maintain the living room window panels in this material, aesthetic, and color scheme.",
+          "reason": "Remove the added maintain operation and preserve material aesthetic as an unresolved phrase.",
+          "view_index": 1
+        },
+        {
+          "after": "Window panels for the living room in this material aesthetic and colors.",
+          "before": "Retain the living room window panels with this material, aesthetic, and color.",
+          "reason": "Remove the added retain operation and avoid resolving material aesthetic into separate physical material and style.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Living room window panels in this material aesthetic and colors",
+      "notes": "Native material aesthetic remains ambiguous; no retain/maintain operation or actual-material list is asserted.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02326",
+      "scored_rewrites": [
+        "Living room window panels with this material aesthetic and these colors.",
+        "Window panels for the living room in this material aesthetic and colors."
+      ],
+      "source_model_rewrites": [
+        "Maintain the living room window panels in this material, aesthetic, and color scheme.",
+        "Retain the living room window panels with this material, aesthetic, and color."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please select living room curtain options that replicate the color palette, textile approach, and drape shown here.",
+          "before": "Please select curtain options that match the color scheme, fabric type, and draping style featured in the image.",
+          "reason": "Preserve textile approach and drape rather than replacing them with fabric type and draping style.",
+          "view_index": 1
+        },
+        {
+          "after": "Find living room curtain options reproducing the color palette, textile approach, and drape shown here.",
+          "before": "Find curtains that echo the color palette, fabric texture, and hanging style displayed here.",
+          "reason": "Restore living-room scope and replication; preserve broad textile approach and explicit drape.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please curate living room curtain options that replicate the color palette, textile approach, and drape shown here.",
+      "notes": "Retain living-room curtain options replicating palette, textile approach and drape shown here.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02327",
+      "scored_rewrites": [
+        "Please select living room curtain options that replicate the color palette, textile approach, and drape shown here.",
+        "Find living room curtain options reproducing the color palette, textile approach, and drape shown here."
+      ],
+      "source_model_rewrites": [
+        "Please select curtain options that match the color scheme, fabric type, and draping style featured in the image.",
+        "Find curtains that echo the color palette, fabric texture, and hanging style displayed here."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Convert this into a living space.",
+          "before": "Alter this into a livable space.",
+          "reason": "A livable space is broader than the requested living space.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Change this into a living space",
+      "notes": "Retain converting this to a living space, rather than merely making it habitable.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02388",
+      "scored_rewrites": [
+        "Transform this into a living area.",
+        "Convert this into a living space."
+      ],
+      "source_model_rewrites": [
+        "Transform this into a living area.",
+        "Alter this into a livable space."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this into a living space.",
+          "before": "transform this area into a living space.",
+          "reason": "Remove the inferred area while preserving the generic source referent.",
+          "view_index": 1
+        },
+        {
+          "after": "Alter this to make it a living space.",
+          "before": "alter this setting to function as a living space.",
+          "reason": "Remove the inferred setting while retaining the requested living-space conversion.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "make this a living space",
+      "notes": "Keep the generic this referent and living-space conversion; do not infer an area or setting.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02389",
+      "scored_rewrites": [
+        "Transform this into a living space.",
+        "Alter this to make it a living space."
+      ],
+      "source_model_rewrites": [
+        "transform this area into a living space.",
+        "alter this setting to function as a living space."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this scene into a home interior.",
+          "before": "Transform this outdoor setting into a cozy living room.",
+          "reason": "Remove inferred outdoor origin, cozy attribute, and living-room subtype.",
+          "view_index": 1
+        },
+        {
+          "after": "Modify this scene to make it a home interior.",
+          "before": "Modify this exterior view to resemble a warm, inviting home interior.",
+          "reason": "Remove exterior-origin and warm/inviting additions; preserve actual conversion rather than resemblance.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Turn this scene into a home interior.",
+      "notes": "Keep this scene and conversion to a home interior; no outdoor origin, room subtype or cozy/warm attribute is given.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02390",
+      "scored_rewrites": [
+        "Transform this scene into a home interior.",
+        "Modify this scene to make it a home interior."
+      ],
+      "source_model_rewrites": [
+        "Transform this outdoor setting into a cozy living room.",
+        "Modify this exterior view to resemble a warm, inviting home interior."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you transform this into a home living space?",
+          "before": "Could we transform this into a cozy living room?",
+          "reason": "Remove the cozy living-room narrowing.",
+          "view_index": 1
+        },
+        {
+          "after": "Is it possible to convert this to a home living space?",
+          "before": "Is it possible to redesign this as a comfortable family room?",
+          "reason": "Remove comfortable family-room narrowing and preserve generic source binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you convert this into a home living space?",
+      "notes": "Keep the generic this referent and home living space, without a cozy or family-room restriction.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02391",
+      "scored_rewrites": [
+        "Could you transform this into a home living space?",
+        "Is it possible to convert this to a home living space?"
+      ],
+      "source_model_rewrites": [
+        "Could we transform this into a cozy living room?",
+        "Is it possible to redesign this as a comfortable family room?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Reimagine this setting as a residential interior.",
+          "before": "Transform this setting into a cozy living space.",
+          "reason": "Remove cozy and living-space narrowing; retain residential interior.",
+          "view_index": 1
+        },
+        {
+          "after": "Imagine this scene as an interior for a residence.",
+          "before": "Imagine this area as a modern home interior.",
+          "reason": "Remove added modern style while retaining scene and residential-interior scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Reimagine this scene as a residential interior.",
+      "notes": "Preserve this scene and broad residential-interior target without adding cozy or modern.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02392",
+      "scored_rewrites": [
+        "Reimagine this setting as a residential interior.",
+        "Imagine this scene as an interior for a residence."
+      ],
+      "source_model_rewrites": [
+        "Transform this setting into a cozy living space.",
+        "Imagine this area as a modern home interior."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please convert the depicted setting into a residential living space suitable for a home environment, without a commercial or public vibe.",
+          "before": "Please convert the current scene into a comfortable living room suitable for a family home, eschewing any commercial or public atmosphere.",
+          "reason": "Remove added comfort/family-home and living-room restriction.",
+          "view_index": 1
+        },
+        {
+          "after": "Transform the setting shown into a residential living space appropriate for a home, avoiding a commercial or public atmosphere.",
+          "before": "Transform the existing environment into a cozy living area ideal for a private residence, ensuring it lacks any commercial or public feel.",
+          "reason": "Remove cozy and private-residence strengthening while retaining all native exclusions.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please transform the depicted setting into a residential living space appropriate for a home environment, avoiding a commercial or public vibe.",
+      "notes": "Preserve depicted setting, residential living space, home suitability and absence of commercial/public vibe.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02393",
+      "scored_rewrites": [
+        "Please convert the depicted setting into a residential living space suitable for a home environment, without a commercial or public vibe.",
+        "Transform the setting shown into a residential living space appropriate for a home, avoiding a commercial or public atmosphere."
+      ],
+      "source_model_rewrites": [
+        "Please convert the current scene into a comfortable living room suitable for a family home, eschewing any commercial or public atmosphere.",
+        "Transform the existing environment into a cozy living area ideal for a private residence, ensuring it lacks any commercial or public feel."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Incorporate patterns inspired by this into a sleeveless top.",
+          "before": "Incorporate designs resembling those on this to the sleeveless top.",
+          "reason": "Preserve inspiration and indefinite target; avoid literal source-pattern copying.",
+          "view_index": 1
+        },
+        {
+          "after": "Add patterns drawing inspiration from this to a top without sleeves.",
+          "before": "Enhance the sleeveless top with motifs similar to what you see here.",
+          "reason": "Preserve the broad patterns and inspiration relation without inferring visible motifs.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Add patterns inspired by this to a sleeveless top",
+      "notes": "Keep patterns inspired by this, on an unspecified sleeveless top; do not assert literal motifs already on the reference.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02656",
+      "scored_rewrites": [
+        "Incorporate patterns inspired by this into a sleeveless top.",
+        "Add patterns drawing inspiration from this to a top without sleeves."
+      ],
+      "source_model_rewrites": [
+        "Incorporate designs resembling those on this to the sleeveless top.",
+        "Enhance the sleeveless top with motifs similar to what you see here."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "This motif on a sleeveless top.",
+          "before": "this top with a motif design, sleeveless",
+          "reason": "Restore this binding to the motif rather than asserting this top with an unspecified motif.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "this motif sleeveless top",
+      "notes": "Keep the native fragment and this-motif binding; no particular existing top is specified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02657",
+      "scored_rewrites": [
+        "this motif top without sleeves",
+        "This motif on a sleeveless top."
+      ],
+      "source_model_rewrites": [
+        "this motif top without sleeves",
+        "this top with a motif design, sleeveless"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Apply the motif from this image to a sleeveless top.",
+          "before": "Apply the design from this image to a sleeveless top.",
+          "reason": "Keep the explicit motif rather than broadening it to design.",
+          "view_index": 1
+        },
+        {
+          "after": "Transfer the motif from this image onto a sleeveless top.",
+          "before": "Transfer the pattern from this image onto a sleeveless top.",
+          "reason": "Keep the motif target rather than general pattern.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Put the motif from this image on a sleeveless top",
+      "notes": "The requested transfer is of the image motif, not an unrestricted entire design.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02658",
+      "scored_rewrites": [
+        "Apply the motif from this image to a sleeveless top.",
+        "Transfer the motif from this image onto a sleeveless top."
+      ],
+      "source_model_rewrites": [
+        "Apply the design from this image to a sleeveless top.",
+        "Transfer the pattern from this image onto a sleeveless top."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you add the motif from this image to a sleeveless top?",
+      "notes": "Both preserve adding the motif from this image to a sleeveless top.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02659",
+      "scored_rewrites": [
+        "Could you incorporate the motif seen in this image onto a sleeveless top?",
+        "Would it be possible to include the motif from this image on a sleeveless top?"
+      ],
+      "source_model_rewrites": [
+        "Could you incorporate the motif seen in this image onto a sleeveless top?",
+        "Would it be possible to include the motif from this image on a sleeveless top?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A sleeveless top with repeating motifs inspired by the motif direction shown in the photo.",
+          "before": "A sleeveless top with motifs that repeat according to the motif direction shown in the photo.",
+          "reason": "Preserve the inspired-by relation instead of exact according-to direction.",
+          "view_index": 1
+        },
+        {
+          "after": "A sleeveless top displaying repeating motifs that draw inspiration from the photo's motif direction.",
+          "before": "The sleeveless top displays motifs that align with the motif direction depicted in the photo.",
+          "reason": "Restore repetition and preserve inspiration instead of exact alignment; keep native motif-direction ambiguity.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A sleeveless top featuring repeating motifs inspired by the motif direction of the photo",
+      "notes": "Keep repeating motifs inspired by the photo motif direction; do not strengthen inspiration into exact alignment.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02660",
+      "scored_rewrites": [
+        "A sleeveless top with repeating motifs inspired by the motif direction shown in the photo.",
+        "A sleeveless top displaying repeating motifs that draw inspiration from the photo's motif direction."
+      ],
+      "source_model_rewrites": [
+        "A sleeveless top with motifs that repeat according to the motif direction shown in the photo.",
+        "The sleeveless top displays motifs that align with the motif direction depicted in the photo."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please create a sleeveless top design that uses a motif derived from the image as a pattern.",
+          "before": "Please create a sleeveless top design featuring a motif inspired by the image.",
+          "reason": "Restore the as-a-pattern role and the derived-from-image relation.",
+          "view_index": 1
+        },
+        {
+          "after": "Design a sleeveless top using a motif derived from the image as a pattern.",
+          "before": "Design a sleeveless top with a pattern based on the motif seen in the image.",
+          "reason": "Avoid assuming a literal motif is already visible; preserve a motif derived from the image.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please generate a sleeveless top design that applies a motif, derived from the image, as a pattern",
+      "notes": "Retain generating a sleeveless-top design using a motif derived from the image as a pattern.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02661",
+      "scored_rewrites": [
+        "Please create a sleeveless top design that uses a motif derived from the image as a pattern.",
+        "Design a sleeveless top using a motif derived from the image as a pattern."
+      ],
+      "source_model_rewrites": [
+        "Please create a sleeveless top design featuring a motif inspired by the image.",
+        "Design a sleeveless top with a pattern based on the motif seen in the image."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Alter this so it is charred and cooked.",
+          "before": "Alter this to achieve a charred and cooked appearance.",
+          "reason": "Preserve charred/cooked state rather than only its appearance.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this charred and cooked",
+      "notes": "Keep actual charred and cooked state, not appearance alone.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03382",
+      "scored_rewrites": [
+        "Transform this into a charred and cooked state.",
+        "Alter this so it is charred and cooked."
+      ],
+      "source_model_rewrites": [
+        "Transform this into a charred and cooked state.",
+        "Alter this to achieve a charred and cooked appearance."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A cooked, charred version of the vegetable shown.",
+          "before": "a vegetable that has been cooked until it is charred",
+          "reason": "Restore reference binding to the vegetable shown.",
+          "view_index": 1
+        },
+        {
+          "after": "The depicted vegetable in a charred, cooked form.",
+          "before": "the vegetable depicted after being cooked to achieve a charred texture",
+          "reason": "Keep charred state rather than only charred texture.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "charred cooked version of the vegetable shown",
+      "notes": "Keep the shown vegetable and its charred cooked version, without narrowing charring to texture.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03383",
+      "scored_rewrites": [
+        "A cooked, charred version of the vegetable shown.",
+        "The depicted vegetable in a charred, cooked form."
+      ],
+      "source_model_rewrites": [
+        "a vegetable that has been cooked until it is charred",
+        "the vegetable depicted after being cooked to achieve a charred texture"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Cook this to produce a charred finish.",
+          "before": "Cook this dish to achieve a charred finish.",
+          "reason": "Remove the inferred dish category from the generic source referent.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Cook this with a charred finish",
+      "notes": "Keep cooking this with a charred finish; do not infer a dish category.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03384",
+      "scored_rewrites": [
+        "Achieve a charred finish when cooking this.",
+        "Cook this to produce a charred finish."
+      ],
+      "source_model_rewrites": [
+        "Achieve a charred finish when cooking this.",
+        "Cook this dish to achieve a charred finish."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please prepare this broccoli by cooking and charring it.",
+          "before": "Please prepare the broccoli by cooking and charring it.",
+          "reason": "Retain explicit this-broccoli binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Could you make this broccoli cooked and charred?",
+      "notes": "Keep cooking/charring this broccoli and the explicit source binding.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03385",
+      "scored_rewrites": [
+        "Could you cook and char this broccoli?",
+        "Please prepare this broccoli by cooking and charring it."
+      ],
+      "source_model_rewrites": [
+        "Could you cook and char this broccoli?",
+        "Please prepare the broccoli by cooking and charring it."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "These florets should be cooked through to the finish I'm after.",
+          "before": "These florets should be cooked until they achieve the desired finish.",
+          "reason": "Restore cooked-through completeness rather than only cooking until a finish.",
+          "view_index": 1
+        },
+        {
+          "after": "These florets, thoroughly cooked with the finish I want.",
+          "before": "The florets need to be cooked thoroughly to meet my expectations.",
+          "reason": "Restore these-floret binding and the explicit desired finish instead of general expectations.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "These florets, cooked through with the finish I’m after",
+      "notes": "Keep these florets cooked through and the unspecified finish the speaker wants; infer no named finish.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03386",
+      "scored_rewrites": [
+        "These florets should be cooked through to the finish I'm after.",
+        "These florets, thoroughly cooked with the finish I want."
+      ],
+      "source_model_rewrites": [
+        "These florets should be cooked until they achieve the desired finish.",
+        "The florets need to be cooked thoroughly to meet my expectations."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please cook the pictured item fully, giving it a char-kissed finish with darkened tips, tender stems, and crisp edges.",
+          "before": "Please cook the pictured item until it is fully cooked, with charred tips, soft stems, and crunchy edges.",
+          "reason": "Keep char-kissed intensity, darkened tips and tender stems rather than stronger charred tips.",
+          "view_index": 1
+        },
+        {
+          "after": "Turn the pictured item into a fully cooked, char-kissed version featuring darkened tips, tender stems, and crisp edges.",
+          "before": "Transform the pictured item by cooking it thoroughly, achieving a charred exterior, tender center, and crisp edges.",
+          "reason": "Restore tips/stems attribute roles and avoid the added charred exterior/tender center.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please transform the pictured item into a fully cooked, char-kissed version with darkened tips, tender stems, and crisp edges",
+      "notes": "Preserve fully cooked, char-kissed, darkened tips, tender stems and crisp edges without broadening charring or moving tenderness.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03387",
+      "scored_rewrites": [
+        "Please cook the pictured item fully, giving it a char-kissed finish with darkened tips, tender stems, and crisp edges.",
+        "Turn the pictured item into a fully cooked, char-kissed version featuring darkened tips, tender stems, and crisp edges."
+      ],
+      "source_model_rewrites": [
+        "Please cook the pictured item until it is fully cooked, with charred tips, soft stems, and crunchy edges.",
+        "Transform the pictured item by cooking it thoroughly, achieving a charred exterior, tender center, and crisp edges."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Restyle this with classic Italian flair",
+      "notes": "Both retain restyling this with classic Italian style/flair.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03616",
+      "scored_rewrites": [
+        "Apply a classic Italian style to this.",
+        "Give this a classic Italian flair."
+      ],
+      "source_model_rewrites": [
+        "Apply a classic Italian style to this.",
+        "Give this a classic Italian flair."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Restyling in a classic Italian style.",
+          "before": "Revamp the look with a classic Italian style.",
+          "reason": "Preserve the object-unspecified native restyle fragment.",
+          "view_index": 1
+        },
+        {
+          "after": "A classic Italian restyling.",
+          "before": "Update the design to reflect a classic Italian aesthetic.",
+          "reason": "Preserve generic restyling without introducing an unstated design object.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Classic Italian restyle",
+      "notes": "Keep the native generic classic-Italian restyle without inferring a specific design or look object.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03617",
+      "scored_rewrites": [
+        "Restyling in a classic Italian style.",
+        "A classic Italian restyling."
+      ],
+      "source_model_rewrites": [
+        "Revamp the look with a classic Italian style.",
+        "Update the design to reflect a classic Italian aesthetic."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Add a classic Italian flair to this car.",
+          "before": "Add a vintage Italian flair to this car.",
+          "reason": "Remove unsupported vintage-period narrowing.",
+          "view_index": 1
+        },
+        {
+          "after": "Give this car a classic Italian aesthetic.",
+          "before": "Give this vehicle a classic Italian aesthetic.",
+          "reason": "Retain the car category rather than broadening it to vehicle.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Give this car a classic Italian vibe",
+      "notes": "Keep this car and classic Italian vibe; classic does not require a vintage period.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03618",
+      "scored_rewrites": [
+        "Add a classic Italian flair to this car.",
+        "Give this car a classic Italian aesthetic."
+      ],
+      "source_model_rewrites": [
+        "Add a vintage Italian flair to this car.",
+        "Give this vehicle a classic Italian aesthetic."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could we give this a classic Italian flair?",
+          "before": "Could we give it a classic Italian flair?",
+          "reason": "Restore the explicit this reference.",
+          "view_index": 1
+        },
+        {
+          "after": "Would you consider restyling this with a classic Italian touch?",
+          "before": "Would you consider restyling it with a classic Italian touch?",
+          "reason": "Restore explicit this-reference binding while retaining restyling.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you restyle this with classic Italian flair?",
+      "notes": "Keep classic Italian restyling and explicit this reference.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03619",
+      "scored_rewrites": [
+        "Could we give this a classic Italian flair?",
+        "Would you consider restyling this with a classic Italian touch?"
+      ],
+      "source_model_rewrites": [
+        "Could we give it a classic Italian flair?",
+        "Would you consider restyling it with a classic Italian touch?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Modify the compact car in the picture to reflect a timeless Italian design.",
+          "before": "Modify the compact car in the picture to reflect a classic Italian design.",
+          "reason": "Retain the source timeless qualification.",
+          "view_index": 1
+        },
+        {
+          "after": "Alter the pictured compact car into a design with timeless Italian style.",
+          "before": "Alter the compact car's appearance to embody a traditional Italian style.",
+          "reason": "Restore pictured-car binding and timeless style instead of traditional narrowing.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Transform the pictured compact car into a design with timeless Italian style",
+      "notes": "Keep the pictured compact car and timeless Italian design; do not restrict timeless to traditional.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03620",
+      "scored_rewrites": [
+        "Modify the compact car in the picture to reflect a timeless Italian design.",
+        "Alter the pictured compact car into a design with timeless Italian style."
+      ],
+      "source_model_rewrites": [
+        "Modify the compact car in the picture to reflect a classic Italian design.",
+        "Alter the compact car's appearance to embody a traditional Italian style."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please reinterpret the shown vehicle in a timeless, classic Italian aesthetic, expressing iconic design sensibilities",
+      "notes": "Both retain the shown vehicle, timeless classic Italian aesthetic and iconic design sensibilities; grammatical awkwardness alone is not edited.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03621",
+      "scored_rewrites": [
+        "Please reenvision the displayed vehicle with a timeless, classic Italian aesthetic, capturing iconic design sensibilities.",
+        "Please reimagined the presented vehicle in a timeless, classic Italian aesthetic, embodying iconic design sensibilities."
+      ],
+      "source_model_rewrites": [
+        "Please reenvision the displayed vehicle with a timeless, classic Italian aesthetic, capturing iconic design sensibilities.",
+        "Please reimagined the presented vehicle in a timeless, classic Italian aesthetic, embodying iconic design sensibilities."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Update this with a minimalist Scandinavian aesthetic.",
+          "before": "Update this with a subtle Scandinavian design.",
+          "reason": "Retain minimal/minimalist rather than weaker subtle design.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Restyle this with minimal Scandinavian aesthetics",
+      "notes": "Keep minimalist Scandinavian restyling rather than substituting subtlety.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03622",
+      "scored_rewrites": [
+        "Update this with a minimalist Scandinavian aesthetic.",
+        "Modify this to reflect minimalist Scandinavian style."
+      ],
+      "source_model_rewrites": [
+        "Update this with a subtle Scandinavian design.",
+        "Modify this to reflect minimalist Scandinavian style."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Scandi minimalist restyle",
+      "notes": "Both preserve the Scandi/Scandinavian minimalist-restyle fragment.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03623",
+      "scored_rewrites": [
+        "Scandinavian minimalist restyling",
+        "Minimalist Scandinavian restyling"
+      ],
+      "source_model_rewrites": [
+        "Scandinavian minimalist restyling",
+        "Minimalist Scandinavian restyling"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this car's appearance to reflect a Nordic and minimalist style.",
+          "before": "Transform the car's appearance to reflect a Nordic and minimalist style.",
+          "reason": "Preserve explicit this-car binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Give this car a Nordic and minimalist aesthetic.",
+          "before": "Give the car a Nordic and minimalist aesthetic.",
+          "reason": "Preserve explicit this-car binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this car look Nordic and minimalist.",
+      "notes": "Both retain Nordic minimalist appearance and this-car reference.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03624",
+      "scored_rewrites": [
+        "Transform this car's appearance to reflect a Nordic and minimalist style.",
+        "Give this car a Nordic and minimalist aesthetic."
+      ],
+      "source_model_rewrites": [
+        "Transform the car's appearance to reflect a Nordic and minimalist style.",
+        "Give the car a Nordic and minimalist aesthetic."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could we transform this into a clean, minimalist Scandinavian style?",
+          "before": "Could we transform it into a sleek, minimalist Scandinavian style?",
+          "reason": "Restore this binding and clean appearance instead of added sleekness.",
+          "view_index": 1
+        },
+        {
+          "after": "Would it be possible to give this a clean Scandinavian minimalist look?",
+          "before": "Would it be possible to give it a modern, clean Scandinavian design?",
+          "reason": "Remove modern addition and restore the minimalist constraint and this referent.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you redesign this into a clean, Scandinavian minimalist look?",
+      "notes": "Keep this, clean appearance and Scandinavian minimalism; no modern or sleek attribute is required.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03625",
+      "scored_rewrites": [
+        "Could we transform this into a clean, minimalist Scandinavian style?",
+        "Would it be possible to give this a clean Scandinavian minimalist look?"
+      ],
+      "source_model_rewrites": [
+        "Could we transform it into a sleek, minimalist Scandinavian style?",
+        "Would it be possible to give it a modern, clean Scandinavian design?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Restyled into a Nordic design.",
+          "before": "Transformed into a Nordic-inspired design.",
+          "reason": "Preserve the as-a-Nordic-design relation rather than mere inspiration.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Restyled as a Nordic design.",
+      "notes": "Keep restyling as Nordic design, without weakening it to Nordic-inspired.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03626",
+      "scored_rewrites": [
+        "Restyled into a Nordic design.",
+        "Redesigned with a Nordic aesthetic."
+      ],
+      "source_model_rewrites": [
+        "Transformed into a Nordic-inspired design.",
+        "Redesigned with a Nordic aesthetic."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I would like this vehicle reinterpreted in a Scandinavian minimalist style, featuring clean lines, reduced visual clutter, subtle trim, and an understated presence.",
+          "before": "I would like this vehicle to be interpreted in a Scandinavian minimalist style, featuring clean lines, minimal visual clutter, subtle detailing, and a subdued presence.",
+          "reason": "Restore reinterpreted operation and the explicit subtle-trim attribute.",
+          "view_index": 1
+        },
+        {
+          "after": "Reimagine this vehicle in a Scandinavian minimalist idiom with clean lines, less visual clutter, subtle trim, and an understated presence.",
+          "before": "This vehicle should be reimagined in a Scandinavian minimalist aesthetic, characterized by sleek lines, a streamlined appearance, understated embellishments, and a refined impression.",
+          "reason": "Restore clean lines, reduced clutter, subtle trim and understated presence without substituting broader embellishment/refinement.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I want this vehicle reinterpreted in a Scandinavian minimalist idiom: clean lines, reduced visual clutter, subtle trim, and an understated presence.",
+      "notes": "Keep this vehicle, Scandinavian minimalism, clean lines, reduced clutter, subtle trim and understated presence.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03627",
+      "scored_rewrites": [
+        "I would like this vehicle reinterpreted in a Scandinavian minimalist style, featuring clean lines, reduced visual clutter, subtle trim, and an understated presence.",
+        "Reimagine this vehicle in a Scandinavian minimalist idiom with clean lines, less visual clutter, subtle trim, and an understated presence."
+      ],
+      "source_model_rewrites": [
+        "I would like this vehicle to be interpreted in a Scandinavian minimalist style, featuring clean lines, minimal visual clutter, subtle detailing, and a subdued presence.",
+        "This vehicle should be reimagined in a Scandinavian minimalist aesthetic, characterized by sleek lines, a streamlined appearance, understated embellishments, and a refined impression."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Make the denim jacket a solid dark blue wash without any fading.",
+      "notes": "Both retain the denim jacket, uniform/consistent dark blue wash and no fading.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06383",
+      "scored_rewrites": [
+        "Transform the denim jacket into a uniform dark blue wash with no fading.",
+        "Ensure the denim jacket has a consistent dark blue wash with no signs of fading."
+      ],
+      "source_model_rewrites": [
+        "Transform the denim jacket into a uniform dark blue wash with no fading.",
+        "Ensure the denim jacket has a consistent dark blue wash with no signs of fading."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Change the denim jacket to dark blue with no fading.",
+          "before": "change the color of the denim jacket to dark blue, ensuring it does not fade.",
+          "reason": "Remove future non-fading durability interpretation.",
+          "view_index": 1
+        },
+        {
+          "after": "Alter the denim jacket to dark blue, without fading.",
+          "before": "alter the denim jacket to be dark blue, maintaining its color integrity.",
+          "reason": "Restore explicit no fading rather than general color integrity.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "make denim jacket dark blue, no fading",
+      "notes": "Keep current dark-blue appearance without fading; no future colorfastness requirement is stated.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06384",
+      "scored_rewrites": [
+        "Change the denim jacket to dark blue with no fading.",
+        "Alter the denim jacket to dark blue, without fading."
+      ],
+      "source_model_rewrites": [
+        "change the color of the denim jacket to dark blue, ensuring it does not fade.",
+        "alter the denim jacket to be dark blue, maintaining its color integrity."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Change the photo jacket to solid dark blue wash, no fading",
+      "notes": "Both retain the native photo-jacket wording, solid dark blue wash and no fading; infer no material from neighboring inputs.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06385",
+      "scored_rewrites": [
+        "Modify the photo jacket to a solid dark blue wash, ensuring there is no fading.",
+        "Update the photo jacket to a solid dark blue wash, with no signs of fading."
+      ],
+      "source_model_rewrites": [
+        "Modify the photo jacket to a solid dark blue wash, ensuring there is no fading.",
+        "Update the photo jacket to a solid dark blue wash, with no signs of fading."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Can you transform the denim jacket in the image into a uniform dark blue wash without fading?",
+          "before": "Can you transform the denim jacket in the image into a uniform dark blue wash that doesn't fade?",
+          "reason": "Remove future does-not-fade interpretation.",
+          "view_index": 1
+        },
+        {
+          "after": "Could you change the denim jacket in the picture to a consistent dark blue wash with no fading?",
+          "before": "Could you change the denim jacket in the picture to a consistent dark blue wash that won't fade?",
+          "reason": "Remove future will-not-fade interpretation while retaining no fading.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you make the denim jacket from the image a uniform dark blue wash without fading",
+      "notes": "Keep the image denim jacket, uniform dark blue wash and current absence of fading, not future durability.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06386",
+      "scored_rewrites": [
+        "Can you transform the denim jacket in the image into a uniform dark blue wash without fading?",
+        "Could you change the denim jacket in the picture to a consistent dark blue wash with no fading?"
+      ],
+      "source_model_rewrites": [
+        "Can you transform the denim jacket in the image into a uniform dark blue wash that doesn't fade?",
+        "Could you change the denim jacket in the picture to a consistent dark blue wash that won't fade?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform the pictured denim trucker to a deep indigo uniform wash, preserving the same style and removing all fading.",
+          "before": "Transform the pictured denim trucker into a deep indigo uniform wash, preserving the style and eradicating all fading.",
+          "reason": "Restore explicit same-style preservation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Update the pictured denim trucker to a deep indigo uniform wash, keeping the same style and removing all fading",
+      "notes": "Keep pictured denim trucker, uniform deep indigo wash, the same style and removal of all fading.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06387",
+      "scored_rewrites": [
+        "Modify the pictured denim trucker to a deep indigo uniform wash, maintaining the same style and eliminating all fading.",
+        "Transform the pictured denim trucker to a deep indigo uniform wash, preserving the same style and removing all fading."
+      ],
+      "source_model_rewrites": [
+        "Modify the pictured denim trucker to a deep indigo uniform wash, maintaining the same style and eliminating all fading.",
+        "Transform the pictured denim trucker into a deep indigo uniform wash, preserving the style and eradicating all fading."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I need a denim jacket with the same design as the one shown, recolored to a solid dark indigo wash with no fading or distressing.",
+          "before": "I need a denim jacket with the same design as the one in the picture, but dyed in a solid dark indigo color with no fading or distressing.",
+          "reason": "Keep wash and recoloring without adding a specific dyeing process.",
+          "view_index": 1
+        },
+        {
+          "after": "I want the same denim jacket design as displayed, recolored with a solid dark indigo wash and absolutely no fading or distressing.",
+          "before": "I want a denim jacket featuring the identical design as the one displayed, colored in a solid dark indigo shade with zero signs of fading or distress.",
+          "reason": "Restore the explicit wash and distressing constraints.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I am seeking the same denim jacket design as shown, but recolored to a solid dark indigo wash with absolutely no fading or distressing",
+      "notes": "Preserve the same shown denim-jacket design, solid dark indigo wash, and absolute absence of fading/distressing; no dye process is specified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06388",
+      "scored_rewrites": [
+        "I need a denim jacket with the same design as the one shown, recolored to a solid dark indigo wash with no fading or distressing.",
+        "I want the same denim jacket design as displayed, recolored with a solid dark indigo wash and absolutely no fading or distressing."
+      ],
+      "source_model_rewrites": [
+        "I need a denim jacket with the same design as the one in the picture, but dyed in a solid dark indigo color with no fading or distressing.",
+        "I want a denim jacket featuring the identical design as the one displayed, colored in a solid dark indigo shade with zero signs of fading or distress."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Simplify the accessories by removing the large statement ring.",
+      "notes": "Both preserve accessory simplification by removing the large statement ring.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06869",
+      "scored_rewrites": [
+        "Remove the large statement ring to simplify the accessories.",
+        "Simplify the accessories by eliminating the large statement ring."
+      ],
+      "source_model_rewrites": [
+        "Remove the large statement ring to simplify the accessories.",
+        "Simplify the accessories by eliminating the large statement ring."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Eliminate the large statement ring.",
+          "before": "Eliminate the prominent statement ring.",
+          "reason": "Restore the large-size attribute instead of prominence alone.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Remove the large statement ring",
+      "notes": "The source identifies a large statement ring; prominence alone does not preserve size.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06870",
+      "scored_rewrites": [
+        "Eliminate the large statement ring.",
+        "Take out the big statement ring."
+      ],
+      "source_model_rewrites": [
+        "Eliminate the prominent statement ring.",
+        "Take out the big statement ring."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Take off the chunky flower ring in the picture",
+      "notes": "Both retain removal of the chunky flower ring and picture/photo reference.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06871",
+      "scored_rewrites": [
+        "Remove the chunky flower ring from the image.",
+        "Eliminate the chunky flower ring in the photo."
+      ],
+      "source_model_rewrites": [
+        "Remove the chunky flower ring from the image.",
+        "Eliminate the chunky flower ring in the photo."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could we simplify the accessories by removing the oversized statement ring she is wearing?",
+          "before": "Could we remove the large statement ring she is wearing?",
+          "reason": "Restore accessory simplification and the explicit oversized characteristic.",
+          "view_index": 1
+        },
+        {
+          "after": "Would it be possible to simplify the accessories by taking off the oversized statement ring she is wearing?",
+          "before": "Would it be possible to take out the big statement ring?",
+          "reason": "Restore accessory simplification, oversized ring and wearer binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you simplify the accessories by taking off the oversized statement ring she is wearing?",
+      "notes": "Retain accessory simplification and removal of the oversized statement ring she is wearing.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06872",
+      "scored_rewrites": [
+        "Could we simplify the accessories by removing the oversized statement ring she is wearing?",
+        "Would it be possible to simplify the accessories by taking off the oversized statement ring she is wearing?"
+      ],
+      "source_model_rewrites": [
+        "Could we remove the large statement ring she is wearing?",
+        "Would it be possible to take out the big statement ring?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Remove the large floral statement ring from her finger to simplify the accessories in the image.",
+          "before": "Remove the large floral statement ring from her finger to simplify the accessories.",
+          "reason": "Restore explicit image binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Simplify the accessories in the image by taking off the large floral statement ring from her finger.",
+          "before": "Simplify the accessories by taking off the large floral statement ring from her finger.",
+          "reason": "Restore explicit image binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Simplify the accessories in the image by removing the large floral statement ring from her finger",
+      "notes": "Preserve image binding, large floral statement ring, her finger and accessory simplification.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06873",
+      "scored_rewrites": [
+        "Remove the large floral statement ring from her finger to simplify the accessories in the image.",
+        "Simplify the accessories in the image by taking off the large floral statement ring from her finger."
+      ],
+      "source_model_rewrites": [
+        "Remove the large floral statement ring from her finger to simplify the accessories.",
+        "Simplify the accessories by taking off the large floral statement ring from her finger."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please maintain the outfit and other jewelry as is, but remove the prominent oversized statement ring to achieve a cleaner minimalist accessory style.",
+          "before": "Please maintain the outfit and other jewelry as is, but remove the large statement ring to achieve a sleeker, more minimalist accessory style.",
+          "reason": "Restore prominent oversized identification and cleaner rather than added sleeker styling.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Please keep the outfit and other jewelry the same but eliminate the prominent oversized statement ring to create a cleaner minimalist accessory look",
+      "notes": "Retain unchanged outfit/other jewelry, the prominent oversized ring, and cleaner minimalist accessories.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06874",
+      "scored_rewrites": [
+        "Please maintain the outfit and other jewelry as is, but remove the prominent oversized statement ring to achieve a cleaner minimalist accessory style.",
+        "Ensure the outfit and other jewelry remain unchanged, and take out the noticeable oversized statement ring to produce a cleaner, more minimalistic accessory appearance."
+      ],
+      "source_model_rewrites": [
+        "Please maintain the outfit and other jewelry as is, but remove the large statement ring to achieve a sleeker, more minimalist accessory style.",
+        "Ensure the outfit and other jewelry remain unchanged, and take out the noticeable oversized statement ring to produce a cleaner, more minimalistic accessory appearance."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Highlight the fuzzy, shaggy texture of the sweater.",
+          "before": "Highlight the soft, fluffy texture of the sweater.",
+          "reason": "Retain shaggy and avoid adding soft/fluffy substitutions.",
+          "view_index": 1
+        },
+        {
+          "after": "Draw attention to the sweater's fuzzy and shaggy texture.",
+          "before": "Draw attention to the thick, woolly texture of the sweater.",
+          "reason": "Remove added thick/woolly attributes and restore fuzzy/shaggy texture.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Emphasize the fuzzy, shaggy texture of the sweater.",
+      "notes": "Keep fuzzy and shaggy sweater texture without adding softness, thickness or wool material.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07097",
+      "scored_rewrites": [
+        "Highlight the fuzzy, shaggy texture of the sweater.",
+        "Draw attention to the sweater's fuzzy and shaggy texture."
+      ],
+      "source_model_rewrites": [
+        "Highlight the soft, fluffy texture of the sweater.",
+        "Draw attention to the thick, woolly texture of the sweater."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Enhance the fuzziness of the sweater in the image.",
+          "before": "enhance the texture of the sweater in the image.",
+          "reason": "Restore the specific fuzziness target.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "boost the sweater fuzz from the photo",
+      "notes": "Preserve boosting sweater fuzziness in the photo, not unspecified texture enhancement.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07098",
+      "scored_rewrites": [
+        "Enhance the fuzziness of the sweater in the image.",
+        "increase the fuzziness of the sweater in the photograph."
+      ],
+      "source_model_rewrites": [
+        "enhance the texture of the sweater in the image.",
+        "increase the fuzziness of the sweater in the photograph."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Enhance the sweater in the picture to appear fluffier and shaggier.",
+          "before": "enhance the sweater's texture to appear fluffier and shaggier.",
+          "reason": "Restore explicit picture binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Give the sweater in the picture a fluffier, shaggier appearance.",
+          "before": "give the sweater a softer, more voluminous appearance.",
+          "reason": "Restore fluffier/shaggier targets and image binding instead of soft/voluminous substitutions.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "make the sweater in the picture look fluffier and shaggier",
+      "notes": "Retain the pictured sweater becoming fluffier and shaggier, without adding unrelated softness or bulk.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07099",
+      "scored_rewrites": [
+        "Enhance the sweater in the picture to appear fluffier and shaggier.",
+        "Give the sweater in the picture a fluffier, shaggier appearance."
+      ],
+      "source_model_rewrites": [
+        "enhance the sweater's texture to appear fluffier and shaggier.",
+        "give the sweater a softer, more voluminous appearance."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you enhance the fuzzy shag texture on the sweater displayed?",
+          "before": "Could you improve the fuzzy shag texture on the sweater displayed?",
+          "reason": "Preserve the requested enhancement rather than unspecified improvement.",
+          "view_index": 1
+        },
+        {
+          "after": "Would it be possible to accentuate the fuzzy shag texture of the sweater shown?",
+          "before": "Would it be possible to refine the fuzzy shag texture of the sweater presented?",
+          "reason": "Preserve amplification rather than potentially smoothing/refining the texture.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you enhance the fuzzy shag texture of the sweater shown?",
+      "notes": "Keep amplification of fuzzy shag texture on the shown sweater; general refinement could weaken that texture.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07100",
+      "scored_rewrites": [
+        "Could you enhance the fuzzy shag texture on the sweater displayed?",
+        "Would it be possible to accentuate the fuzzy shag texture of the sweater shown?"
+      ],
+      "source_model_rewrites": [
+        "Could you improve the fuzzy shag texture on the sweater displayed?",
+        "Would it be possible to refine the fuzzy shag texture of the sweater presented?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Accentuate the soft, long hair mohair-style texture on the black and white sweater.",
+          "before": "accentuate the soft, long hair mohair texture on the black and white sweater.",
+          "reason": "Restore style qualification rather than asserting actual mohair texture/material.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "emphasize the soft long hair mohair style texture on the black and white sweater",
+      "notes": "Keep soft long-hair mohair-style texture on the black-and-white sweater; mohair style does not certify material.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07101",
+      "scored_rewrites": [
+        "Accentuate the soft, long hair mohair-style texture on the black and white sweater.",
+        "highlight the soft, long hair mohair style texture on the black and white sweater."
+      ],
+      "source_model_rewrites": [
+        "accentuate the soft, long hair mohair texture on the black and white sweater.",
+        "highlight the soft, long hair mohair style texture on the black and white sweater."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I would like versions of the black and white sweater from the image with the fluffy shaggy mohair texture emphasized and made more prominent.",
+          "before": "I would like to see the black and white sweater from the image with the fluffy shaggy mohair texture emphasized and made more prominent.",
+          "reason": "Restore the explicit versions request.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "I want versions of the black and white sweater from the image where the fluffy shaggy mohair texture is more pronounced and visually highlighted",
+      "notes": "Retain plural versions/variations of the pictured black-and-white sweater and visually stronger fluffy shaggy mohair texture.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07102",
+      "scored_rewrites": [
+        "I would like versions of the black and white sweater from the image with the fluffy shaggy mohair texture emphasized and made more prominent.",
+        "Please create variations of the black and white sweater in the image that showcase the fluffy shaggy mohair texture more vividly."
+      ],
+      "source_model_rewrites": [
+        "I would like to see the black and white sweater from the image with the fluffy shaggy mohair texture emphasized and made more prominent.",
+        "Please create variations of the black and white sweater in the image that showcase the fluffy shaggy mohair texture more vividly."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Take away the bandana.",
+          "before": "Unfasten the bandana.",
+          "reason": "Preserve complete removal rather than only unfastening.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Remove the bandana.",
+      "notes": "Take-off is removal; merely unfastening could leave the bandana present.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07277",
+      "scored_rewrites": [
+        "Take off the bandana.",
+        "Take away the bandana."
+      ],
+      "source_model_rewrites": [
+        "Take off the bandana.",
+        "Unfasten the bandana."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Eliminate the head bandana in the picture.",
+          "before": "eliminate the headband in the picture",
+          "reason": "Restore bandana category instead of headband.",
+          "view_index": 1
+        },
+        {
+          "after": "Take away the head bandana from the image.",
+          "before": "take away the head covering in the image",
+          "reason": "Retain the specific bandana rather than broad head covering.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "remove the head bandana in the image",
+      "notes": "Keep removal of the head bandana in the image; neither a headband nor an unspecified covering is equivalent.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07278",
+      "scored_rewrites": [
+        "Eliminate the head bandana in the picture.",
+        "Take away the head bandana from the image."
+      ],
+      "source_model_rewrites": [
+        "eliminate the headband in the picture",
+        "take away the head covering in the image"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please take away the headscarf from the photo.",
+          "before": "Please take away the head covering from the photo.",
+          "reason": "Preserve the explicit headscarf category.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please take off the head scarf from the picture",
+      "notes": "Retain removing the headscarf and image reference, not a broader unspecified covering.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07279",
+      "scored_rewrites": [
+        "Please remove the headscarf from the image.",
+        "Please take away the headscarf from the photo."
+      ],
+      "source_model_rewrites": [
+        "Please remove the headscarf from the image.",
+        "Please take away the head covering from the photo."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you edit the photo so the woman is not wearing a bandana",
+      "notes": "Both retain photo editing so the woman is no longer wearing a bandana.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07280",
+      "scored_rewrites": [
+        "Can you modify the photo to remove the bandana the woman is wearing?",
+        "Would it be possible to alter the photo to take away the bandana on the woman?"
+      ],
+      "source_model_rewrites": [
+        "Can you modify the photo to remove the bandana the woman is wearing?",
+        "Would it be possible to alter the photo to take away the bandana on the woman?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Remove the patterned headscarf, yet keep her sunglasses and green bikini unchanged.",
+          "before": "Remove the patterned headscarf, yet retain her sunglasses and green bikini.",
+          "reason": "Make the explicit unchanged condition apply to both retained items.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Remove the patterned headscarf while keeping her sunglasses and green bikini unchanged",
+      "notes": "Retain patterned-headscarf removal and unchanged sunglasses/green bikini.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07281",
+      "scored_rewrites": [
+        "Take off the patterned headscarf but leave her sunglasses and green bikini untouched.",
+        "Remove the patterned headscarf, yet keep her sunglasses and green bikini unchanged."
+      ],
+      "source_model_rewrites": [
+        "Take off the patterned headscarf but leave her sunglasses and green bikini untouched.",
+        "Remove the patterned headscarf, yet retain her sunglasses and green bikini."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please remove the head bandana from the image, ensuring the hair is visible, while keeping all other elements unchanged.",
+          "before": "Please remove the headband from the image, ensuring the hair is visible, while keeping all other elements unchanged.",
+          "reason": "Restore bandana category instead of headband.",
+          "view_index": 1
+        },
+        {
+          "after": "Eliminate the head bandana from the image, allowing the hair to be seen, but leave all other parts of the image untouched.",
+          "before": "Eliminate the headband from the image, allowing the hair to be seen, but leave all other parts of the image untouched.",
+          "reason": "Restore bandana category instead of headband.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please retouch the provided image to eliminate the head bandana, leaving hair visible and all other elements untouched",
+      "notes": "Preserve head bandana removal, visible hair and all other image elements untouched.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07282",
+      "scored_rewrites": [
+        "Please remove the head bandana from the image, ensuring the hair is visible, while keeping all other elements unchanged.",
+        "Eliminate the head bandana from the image, allowing the hair to be seen, but leave all other parts of the image untouched."
+      ],
+      "source_model_rewrites": [
+        "Please remove the headband from the image, ensuring the hair is visible, while keeping all other elements unchanged.",
+        "Eliminate the headband from the image, allowing the hair to be seen, but leave all other parts of the image untouched."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Make the bouquet more lush with more white and pink flowers.",
+      "notes": "Both retain a lusher bouquet with more white and pink flowers.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07763",
+      "scored_rewrites": [
+        "Increase the number of white and pink flowers in the bouquet to make it more lush.",
+        "Add more white and pink flowers to the bouquet to enhance its lushness."
+      ],
+      "source_model_rewrites": [
+        "Increase the number of white and pink flowers in the bouquet to make it more lush.",
+        "Add more white and pink flowers to the bouquet to enhance its lushness."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A more lush bridal bouquet with more white and pink.",
+          "before": "A more lush bridal bouquet with increased white and pink tones.",
+          "reason": "Preserve bare color scope without narrowing it to tones.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Lusher bridal bouquet, more white and pink",
+      "notes": "Keep the native bridal-bouquet fragment with more white and pink; do not decide whether the colors belong to added flowers.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07764",
+      "scored_rewrites": [
+        "A more lush bridal bouquet with more white and pink.",
+        "The bridal bouquet should be more lush, incorporating more white and pink."
+      ],
+      "source_model_rewrites": [
+        "A more lush bridal bouquet with increased white and pink tones.",
+        "The bridal bouquet should be more lush, incorporating more white and pink."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Make the bouquet in the photo fuller by adding extra white and pink.",
+          "before": "Add more white and pink flowers to make the bouquet in the photo fuller.",
+          "reason": "Remove the inferred flower category while retaining the ambiguous bare colors.",
+          "view_index": 1
+        },
+        {
+          "after": "Enhance the bouquet in the photo to be fuller, with extra white and pink.",
+          "before": "Enhance the bouquet in the photo by adding extra white and pink blooms.",
+          "reason": "Remove inferred blooms while preserving native color ambiguity and fuller target.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make the bouquet in the photo fuller with extra white and pink",
+      "notes": "Keep the photo bouquet fuller with extra white/pink; the native phrase does not explicitly identify added flowers.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07765",
+      "scored_rewrites": [
+        "Make the bouquet in the photo fuller by adding extra white and pink.",
+        "Enhance the bouquet in the photo to be fuller, with extra white and pink."
+      ],
+      "source_model_rewrites": [
+        "Add more white and pink flowers to make the bouquet in the photo fuller.",
+        "Enhance the bouquet in the photo by adding extra white and pink blooms."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Could you enhance the bouquet from the image with more abundant white and pink blooms?",
+      "notes": "Both retain the image bouquet with more abundant white and pink blooms.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07766",
+      "scored_rewrites": [
+        "Could you add more white and pink blooms to the bouquet in the image?",
+        "Please increase the number of white and pink blooms in the bouquet shown."
+      ],
+      "source_model_rewrites": [
+        "Could you add more white and pink blooms to the bouquet in the image?",
+        "Please increase the number of white and pink blooms in the bouquet shown."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Expand the bridal bouquet shown by adding many more white and pale pink flowers throughout.",
+          "before": "Expand the bridal bouquet by incorporating numerous additional white and pale pink blooms.",
+          "reason": "Restore reference binding, many-more extent and throughout scope.",
+          "view_index": 1
+        },
+        {
+          "after": "Increase the volume of the displayed bridal bouquet with many additional white and pale pink flowers throughout.",
+          "before": "Enhance the bridal bouquet by including a greater number of white and pale pink flowers.",
+          "reason": "Restore explicit volume, many-more extent, reference binding and throughout scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Increase the volume of the bridal bouquet shown, adding many more white and pale pink flowers throughout.",
+      "notes": "Retain volume increase of the shown bridal bouquet, many more flowers, white/pale-pink colors and throughout scope.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07767",
+      "scored_rewrites": [
+        "Expand the bridal bouquet shown by adding many more white and pale pink flowers throughout.",
+        "Increase the volume of the displayed bridal bouquet with many additional white and pale pink flowers throughout."
+      ],
+      "source_model_rewrites": [
+        "Expand the bridal bouquet by incorporating numerous additional white and pale pink blooms.",
+        "Enhance the bridal bouquet by including a greater number of white and pale pink flowers."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Request a denser, more luxurious bridal bouquet matching the photo, with extra white and blush pink flowers while keeping the same greenery and shape.",
+          "before": "Request a more densely packed and opulent bridal bouquet similar to the photo, incorporating extra white and blush pink blooms alongside the existing greenery and form.",
+          "reason": "Restore matching rather than similarity and explicit same greenery/shape.",
+          "view_index": 1
+        },
+        {
+          "after": "Seek a denser and more luxurious bridal bouquet that matches the photo, adding white and blush pink flowers but retaining the same greenery and shape.",
+          "before": "Seek a richer and more lavish bridal bouquet akin to the photo, featuring increased amounts of white and blush pink flowers along with the current greenery and structure.",
+          "reason": "Restore denser, matching and unchanged greenery/shape rather than broader richer structure.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Request a denser, more luxurious bridal bouquet matching the photo, emphasizing additional white and blush pink flowers while keeping the same greenery and shape.",
+      "notes": "Retain denser luxurious bridal bouquet matching the photo, additional white/blush-pink flowers, and unchanged greenery/shape.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07768",
+      "scored_rewrites": [
+        "Request a denser, more luxurious bridal bouquet matching the photo, with extra white and blush pink flowers while keeping the same greenery and shape.",
+        "Seek a denser and more luxurious bridal bouquet that matches the photo, adding white and blush pink flowers but retaining the same greenery and shape."
+      ],
+      "source_model_rewrites": [
+        "Request a more densely packed and opulent bridal bouquet similar to the photo, incorporating extra white and blush pink blooms alongside the existing greenery and form.",
+        "Seek a richer and more lavish bridal bouquet akin to the photo, featuring increased amounts of white and blush pink flowers along with the current greenery and structure."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Take away all scratches and scars from the orca's skin, ensuring it looks smooth and pristine.",
+          "before": "Take away all the marks and blemishes from the orca's skin, ensuring it appears flawless.",
+          "reason": "Preserve named scratches/scars rather than broadening removal to every mark/blemish.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Remove all the scratches and scars from the orca's skin, making it look smooth and pristine.",
+      "notes": "Keep all scratches/scars removed from orca skin for smooth pristine appearance, without removing unrelated natural marks.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07805",
+      "scored_rewrites": [
+        "Eliminate all the scratches and scars on the orca's skin, leaving it smooth and spotless.",
+        "Take away all scratches and scars from the orca's skin, ensuring it looks smooth and pristine."
+      ],
+      "source_model_rewrites": [
+        "Eliminate all the scratches and scars on the orca's skin, leaving it smooth and spotless.",
+        "Take away all the marks and blemishes from the orca's skin, ensuring it appears flawless."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Eliminate scratches and scars on the orca.",
+          "before": "eliminate any visible scratches and scars on the orca.",
+          "reason": "Remove the added visible-only scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "erase scratches and scars on the orca",
+      "notes": "Removal/erasure of scratches and scars has an absence scope; retain it without adding a visible-only restriction.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07806",
+      "scored_rewrites": [
+        "remove all scratches and scars from the orca.",
+        "Eliminate scratches and scars on the orca."
+      ],
+      "source_model_rewrites": [
+        "remove all scratches and scars from the orca.",
+        "eliminate any visible scratches and scars on the orca."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Render the orca in the picture as smooth and free of scars.",
+          "before": "render the orca in the picture as smooth and unmarked.",
+          "reason": "Preserve unscarred rather than stronger unmarked appearance.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "make the orca in the photo look smooth and unscarred",
+      "notes": "Preserve the pictured orca looking smooth and unscarred without removing unrelated natural markings.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07807",
+      "scored_rewrites": [
+        "ensure the orca appears smooth and free of scars in the image.",
+        "Render the orca in the picture as smooth and free of scars."
+      ],
+      "source_model_rewrites": [
+        "ensure the orca appears smooth and free of scars in the image.",
+        "render the orca in the picture as smooth and unmarked."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you retouch the orca so its skin looks smooth with no scratches or scars?",
+      "notes": "Both retain the retouched orca skin appearing smooth without scratches or scars.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07808",
+      "scored_rewrites": [
+        "Can you make sure the orca's skin appears smooth without any visible scratches or scars?",
+        "Would it be possible to ensure the orca's skin has a smooth texture with no signs of scratches or scars?"
+      ],
+      "source_model_rewrites": [
+        "Can you make sure the orca's skin appears smooth without any visible scratches or scars?",
+        "Would it be possible to ensure the orca's skin has a smooth texture with no signs of scratches or scars?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Please remove every visible scratch and scar from the orca in the image to achieve a flawless surface",
+      "notes": "Both retain every visible scratch/scar removed from the pictured orca for a flawless surface.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07809",
+      "scored_rewrites": [
+        "Please eliminate all visible scratches and scars on the orca in the image to ensure a perfect surface.",
+        "Please remove any visible scratches and scars from the orca in the image to achieve a flawless finish."
+      ],
+      "source_model_rewrites": [
+        "Please eliminate all visible scratches and scars on the orca in the image to ensure a perfect surface.",
+        "Please remove any visible scratches and scars from the orca in the image to achieve a flawless finish."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Thoroughly clean up the pictured orca's skin, removing all scratches, scars, and blemishes so its body appears pristine and silky smooth.",
+          "before": "Cleanse the orca thoroughly, removing all visible scratches, scars, and blemishes to achieve a pristine and silky smooth appearance.",
+          "reason": "Restore pictured skin-cleanup scope and all-item removal rather than visible-only cleansing.",
+          "view_index": 1
+        },
+        {
+          "after": "Give the pictured orca a thorough skin cleanup that eliminates all scratches, scars, and blemishes, leaving the body looking pristine and silky smooth.",
+          "before": "Thoroughly clean the orca, eradicating all scratches, scars, and blemishes to ensure its body looks immaculate and smooth.",
+          "reason": "Restore pictured reference, skin scope and silky-smooth appearance.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Perform a thorough skin cleanup on the pictured orca, eliminating all scratches, scars, and blemishes so the body appears pristine and silky smooth",
+      "notes": "Keep thorough pictured-orca skin cleanup, all scratches/scars/blemishes, and pristine silky-smooth body appearance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07810",
+      "scored_rewrites": [
+        "Thoroughly clean up the pictured orca's skin, removing all scratches, scars, and blemishes so its body appears pristine and silky smooth.",
+        "Give the pictured orca a thorough skin cleanup that eliminates all scratches, scars, and blemishes, leaving the body looking pristine and silky smooth."
+      ],
+      "source_model_rewrites": [
+        "Cleanse the orca thoroughly, removing all visible scratches, scars, and blemishes to achieve a pristine and silky smooth appearance.",
+        "Thoroughly clean the orca, eradicating all scratches, scars, and blemishes to ensure its body looks immaculate and smooth."
+      ],
+      "status": "corrected"
+    }
+  ],
+  "rewrites_edited": 116,
+  "rewrites_reviewed": 192,
+  "scope": "Controlled AI-reviewed held-out paraphrase-allocation evaluation under the frozen protocol; not fully automatic end-to-end CIR",
+  "scored_rewrite_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/reviewed_rewrites.jsonl",
+  "semantic_equivalence_note": "Explicit review decisions and lexical checks do not prove semantic equivalence",
+  "shard_plan": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shards.json",
+    "sha256": "70cd762837d81a6efde938ec4ca703d5cd50a2d00dc406c610442f2fd9a86914"
+  },
+  "source_generation_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_2/generated_rewrites.jsonl",
+  "source_generation_sha256": "8409b9b0a7d6a4f22244ad4cd8907374252340897f19eb2bd4fb8f7eb338fbc8",
+  "source_sha256": "fd49de3ca64971e3d9702bbe45dda31b4d2180ab6f157f6ce06ec95222a38518",
+  "split": "heldout"
+}

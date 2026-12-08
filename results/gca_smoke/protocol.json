@@ -1,0 +1,188 @@
+{
+  "study": "GCA_development_execution_and_behavior_probe",
+  "created_utc": "2026-11-22T23:08:16.112798+00:00",
+  "split": "development",
+  "purpose": "Real ten-image inference, controller behavior and cost diagnostic; no confirmatory AP success claim",
+  "expected_queries": 12,
+  "expected_families": 2,
+  "expected_groups": 36,
+  "expected_comparisons": 72,
+  "new_physical_image_presentations": 720,
+  "cached_original_pointwise_scores_reused": 240,
+  "selection_seed": "aca-smoke-v1",
+  "config": {
+    "order_seed": "gca-order-v1",
+    "min_label_mass": 0.9,
+    "min_score_margin": 0.0,
+    "include_third_order": false
+  },
+  "target_slots": [
+    1,
+    5,
+    10
+  ],
+  "challenger_rank_groups": [
+    [
+      21,
+      28
+    ],
+    [
+      29,
+      36
+    ],
+    [
+      37,
+      44
+    ]
+  ],
+  "orders": [
+    "forward",
+    "reverse"
+  ],
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "U"
+  ],
+  "acceptance": "Average identity-mapped conditional ten-label support; unique challenger wins with margin at least0; both actual format guards must pass",
+  "single_order_U_or_winner_disagreement_is_veto": false,
+  "ranking_update": "At most3 disjoint exact swaps against original compared incumbents; no protected prefix",
+  "budget_per_query": {
+    "model_prompts": 26,
+    "image_presentations": 100,
+    "distinct_candidates": 44
+  },
+  "confirmatory_population_AP_or_noninferiority_guarantee": false,
+  "population_confidence_intervals": false,
+  "descriptive_metrics": [
+    "mean_AP10",
+    "observed_worst_wording_AP10",
+    "same_pool_and_same_slot_controls",
+    "known_AP_help_harm",
+    "negative_unjudged_exposure",
+    "order_and_format_behavior",
+    "actual_runtime_and_tokens"
+  ],
+  "frozen_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "dtype": "bfloat16",
+  "attention_implementation": "sdpa",
+  "seed": 586,
+  "batch_size": 1,
+  "min_pixels": 200704,
+  "max_pixels": 401408,
+  "max_input_tokens": 8192,
+  "source_artifacts": [
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/research/gca_pilot_plan.md",
+      "sha256": "f5e21552f3001b8ab04b310e746915e3193fb5cc1b355eee41bd396fb3ec0878"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/grouped_setwise_admission.py",
+      "sha256": "85ffb2f7839bc88697e49c3fc59f242670a6b29f7a725f0b4e0d781caf8d2e54"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/gca_verifier.py",
+      "sha256": "4a0e9e478c7ccc0c01ca015595fa9d7d05ca7be47a71fc3b21c6c26b64d99509"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/prepare_gca_smoke.py",
+      "sha256": "8722dad8f85c66a10dc38c89af8250af9f7749269342724d4b6fcc957956055a"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_gca_setwise_pilot.py",
+      "sha256": "d2b6196d83a7e12a82fb40c7476493e5bd49fff6e5624d5274c3f3890986dc78"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/analyze_gca_smoke.py",
+      "sha256": "5e950384c80b3d702b2d9cb448a13c58d4e4caae0cff1de84dff9381d101fe52"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/audit_gca_smoke_independent.py",
+      "sha256": "4fd3ee59dc00fca24ce980007e9980be46a9e380629b65c3a57784e9f028db95"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/freeze_gca_smoke.py",
+      "sha256": "d6e3111d5c657e6b0a71818806465ff9246d68062f3c4e3a20dbfa6ab4995132"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/slurm/gca_smoke.sbatch",
+      "sha256": "91853a6367236a3a2a320fa707aaccc916693c8094e4cae8f0ded66b28f65e2a"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/prompts/gca_setwise_v1.json",
+      "sha256": "6ac0c356220436fc1411b05a5c7e09eebdda226361b88cc911bfe995ca646b7b"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/tests/test_grouped_setwise_admission.py",
+      "sha256": "b0179ee462be8daba4938d3b16b182602d98c4b26f0e7067cd3e6614a5a65cd3"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/tests/test_gca_verifier.py",
+      "sha256": "2aaa7b7fe6fd11c88f93dd08eddbf7f4aecb53355600ea2e7b6ebd284c1c930e"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/tests/test_gca_smoke_analysis.py",
+      "sha256": "ea4f38794dfc2778c69a5a0809919e64040d37940c83e4f88e73875ef247f120"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/tests/test_gca_independent_audit.py",
+      "sha256": "b3b6364c9bacb5d19dd6ff0dd3b59150edabd549e7491c2bbddee666c9bf5d0e"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/manifest.json",
+      "sha256": "a9900e3f8bac192d4a3a3cf49b194bc86f63e495be6e721439f4c503d31be1dd"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/gca_smoke/inputs.jsonl",
+      "sha256": "83df22c6dfba7d1fb2988def4509aa5e3095a850c5c21dd28d58c445c7291ff4"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/scripts/run_local_verifier.py",
+      "sha256": "910337ee3fbf9d5c9ebda661e7c371f4a3338ee99ebce9240ae11dc68e332ef4"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/src/budgeted_cir.py",
+      "sha256": "190be5ea810c333c31aa8d7cef14bc42273d3702610931f12e9737d3400e8b41"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/model_scores.jsonl",
+      "sha256": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/development_full/shards/shard_0/model_scores.jsonl.provenance.json",
+      "sha256": "e19866280f609de98590a5fbb5da7d92d5531bcd2a4ae1213297137900dd9a7d"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/coverage/top100_manifest.jsonl",
+      "sha256": "7c48a3f548b8c5c6a23b6e813034b27e2ee9a2b723fc7b6e337fdd5ed36dd908"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/breadth_development/rankings.jsonl",
+      "sha256": "1333b83ad4dd3653936eb7fc3573118ea1e10b02a3997576e513ee9bbbad7a58"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/full_gallery/fullgallery_manifest.jsonl",
+      "sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/aca_smoke/selection.json",
+      "sha256": "d660222d754a365c82bd137d984895ed1dd9c67d3abb601ec5095430b30a3313"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/promotion_planning/gca_grouped_capacity.json",
+      "sha256": "c5ca659e9fea7bc5d1abd152a1bca3b6292bf05103be1298c7e36642452a567e"
+    },
+    {
+      "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/promotion_planning/gca_pointwise_controls.json",
+      "sha256": "31cb4be131238b302bb8f28c965fc245684aa5c43a72d4332c3c82b52148974b"
+    }
+  ]
+}

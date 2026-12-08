@@ -1,0 +1,479 @@
+{
+  "review_type": "AI source-only review of proposed final controlled paraphrase panel",
+  "reviewed_at_utc": "2026-11-21T04:05:05.413059+00:00",
+  "preliminary_input_file": "results/model_pilot/reviewed_rewrites.jsonl",
+  "preliminary_input_sha256": "644bc8088b734e01bd88bb66bc0b85c67632cf1a74aa82fd83d876e41a5b12af",
+  "source_only_second_review": "results/model_pilot/rewrite_second_review.json",
+  "proposed_text_projection_sha256": "94c9952fd0ed955b0dd777eebc5e287ed3f865bdddd7958b75660722f60db273",
+  "reviewer": "AI research assistant with broader project context; not independent human validation",
+  "blinding": "Only current t0 text, rewrites, edit provenance, and the three proposed corrections were reviewed. No verifier/classification outputs or method-comparison results were inspected for this pass. The reviewer has earlier project/retrieval context.",
+  "input_files_mutated": false,
+  "candidate_labels_changed": false,
+  "proposed_final_inference_not_yet_started_by_reviewer": true,
+  "comparison_unit": "Each proposed final rewrite compared against its own t0; cross-benchmark-wording equivalence remains outside this review.",
+  "summary": {
+    "inputs": 12,
+    "rewrites": 24,
+    "pass_AI_source_text_check": 24,
+    "remaining_identified_source_drift_flags": 0,
+    "new_proposed_corrections": 3,
+    "prior_AI_post_edits": 9,
+    "total_AI_post_edited_views_relative_to_V2": 12
+  },
+  "overall_status": "Proposed final panel passes this AI source-text check with controlled-panel qualification; not human-certified equivalence.",
+  "required_interpretation": [
+    "Preserve the already-scored preliminary panel and its three flags as a separate artifact.",
+    "If adopting these corrections, create a new immutable final input artifact and collect a separate complete score cache.",
+    "This is a frozen generated-and-AI-reviewed controlled paraphrase panel, not a fully automatic end-to-end rewrite pipeline.",
+    "No pass verdict establishes annotation correctness, cross-benchmark-wording equivalence, or deployment robustness.",
+    "Ordinary lexical equivalence judgments such as uniform/consistent in haircut context remain interpretive."
+  ],
+  "records": [
+    {
+      "query_id": "03166",
+      "instruction": "Turn this object into a bamboo design",
+      "checks": {
+        "object_binding": "This object/item binding retained in both views.",
+        "material_vs_appearance": "Both proposed views preserve bamboo design without selecting an appearance-only or a material-only interpretation.",
+        "negation": "No negation constraint in source.",
+        "color": "No explicit color constraint in source or rewrites.",
+        "quantifiers": "Singular object retained; no new quantity constraint."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "Transform this item into a bamboo-inspired design.",
+          "proposed_final_rewrite": "Transform this object into a bamboo design.",
+          "changed_after_second_review": true,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "Retains the original ambiguous bamboo design noun phrase and source object/plural binding without inspired/resemble appearance qualifiers."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "Modify this object into a bamboo design.",
+          "proposed_final_rewrite": "Modify this object into a bamboo design.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        }
+      ]
+    },
+    {
+      "query_id": "03167",
+      "instruction": "make this chime from bamboo",
+      "checks": {
+        "object_binding": "Both post-edited rewrites retain this chime.",
+        "material_vs_appearance": "Using/out of bamboo preserves the explicit from-bamboo material constraint.",
+        "negation": "No negation constraint in source.",
+        "color": "No explicit color constraint introduced.",
+        "quantifiers": "Singular chime retained."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "Create this chime using bamboo.",
+          "proposed_final_rewrite": "Create this chime using bamboo.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "Construct this chime out of bamboo.",
+          "proposed_final_rewrite": "Construct this chime out of bamboo.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        }
+      ]
+    },
+    {
+      "query_id": "03168",
+      "instruction": "Turn these chimes into a bamboo design",
+      "checks": {
+        "object_binding": "These chimes and plural reference binding retained.",
+        "material_vs_appearance": "Both proposed views preserve bamboo design and plural these chimes binding; give/transform retains the design-change request without an inspiration/resemblance qualifier.",
+        "negation": "No negation constraint in source.",
+        "color": "No explicit color constraint introduced.",
+        "quantifiers": "Plural chimes retained; no new all/each constraint."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "Transform these chimes into a bamboo-inspired design.",
+          "proposed_final_rewrite": "Transform these chimes into a bamboo design.",
+          "changed_after_second_review": true,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "Retains the original ambiguous bamboo design noun phrase and source object/plural binding without inspired/resemble appearance qualifiers."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "Modify these chimes to resemble a bamboo design.",
+          "proposed_final_rewrite": "Give these chimes a bamboo design.",
+          "changed_after_second_review": true,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "Retains the original ambiguous bamboo design noun phrase and source object/plural binding without inspired/resemble appearance qualifiers."
+        }
+      ]
+    },
+    {
+      "query_id": "03169",
+      "instruction": "Can you convert this item to a bamboo style?",
+      "checks": {
+        "object_binding": "This item retained in both views.",
+        "material_vs_appearance": "The source explicitly requests bamboo style; inspired style/aesthetic preserves that stylistic request on an ordinary reading.",
+        "negation": "No negation constraint in source.",
+        "color": "No explicit color constraint introduced.",
+        "quantifiers": "Singular item retained."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "Could we transform this item into a bamboo-inspired style?",
+          "proposed_final_rewrite": "Could we transform this item into a bamboo-inspired style?",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "Is it possible to give this item a bamboo aesthetic?",
+          "proposed_final_rewrite": "Is it possible to give this item a bamboo aesthetic?",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        }
+      ]
+    },
+    {
+      "query_id": "03170",
+      "instruction": "Show the same wind chime rendered with bamboo materials",
+      "checks": {
+        "object_binding": "Both edited views retain the explicit same wind chime constraint.",
+        "material_vs_appearance": "Bamboo materials retained in both views; version/render wording keeps the requested image variation.",
+        "negation": "No negation constraint in source.",
+        "color": "No explicit color constraint introduced.",
+        "quantifiers": "Same singular wind chime retained."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "Render the same wind chime using bamboo materials.",
+          "proposed_final_rewrite": "Render the same wind chime using bamboo materials.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "Create a version of the same wind chime with bamboo materials.",
+          "proposed_final_rewrite": "Create a version of the same wind chime with bamboo materials.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        }
+      ]
+    },
+    {
+      "query_id": "03171",
+      "instruction": "Please transform the depicted wind chime so its components are crafted from bamboo",
+      "checks": {
+        "object_binding": "Depicted wind chime retained in both views.",
+        "material_vs_appearance": "Its components made/crafted using bamboo preserves the source material request.",
+        "negation": "No negation constraint in source.",
+        "color": "No explicit color constraint introduced.",
+        "quantifiers": "Post-edits retain its components rather than adding each component/all parts."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "Please modify the depicted wind chime so its components are made of bamboo.",
+          "proposed_final_rewrite": "Please modify the depicted wind chime so its components are made of bamboo.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "Please adjust the depicted wind chime so its components are crafted using bamboo.",
+          "proposed_final_rewrite": "Please adjust the depicted wind chime so its components are crafted using bamboo.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        }
+      ]
+    },
+    {
+      "query_id": "06425",
+      "instruction": "Remove the finger wave pattern, make the hair a simple buzz cut.",
+      "checks": {
+        "object_binding": "Hair/pattern binding retained explicitly in view 1 and by the same request context in view 2.",
+        "material_vs_appearance": "Simple buzz cut preserved as straightforward/basic buzz cut.",
+        "negation": "Eliminate/take out the finger-wave pattern preserves removal.",
+        "color": "Source omits explicit lavender; neither rewrite adds it.",
+        "quantifiers": "No new spatial/quantity constraint."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "Eliminate the finger wave pattern and give the hair a straightforward buzz cut.",
+          "proposed_final_rewrite": "Eliminate the finger wave pattern and give the hair a straightforward buzz cut.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "Take out the finger wave pattern and switch to a basic buzz cut.",
+          "proposed_final_rewrite": "Take out the finger wave pattern and switch to a basic buzz cut.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        }
+      ]
+    },
+    {
+      "query_id": "06426",
+      "instruction": "simple lavender buzz cut no finger waves",
+      "checks": {
+        "object_binding": "Hairstyle noun phrase remains the same target description.",
+        "material_vs_appearance": "Simple buzz cut preserved as straightforward/basic buzz cut.",
+        "negation": "No finger waves preserved as without finger waves.",
+        "color": "Lavender retained in both views.",
+        "quantifiers": "No added quantity or spatial scope."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "a straightforward lavender buzz cut without finger waves",
+          "proposed_final_rewrite": "a straightforward lavender buzz cut without finger waves",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "a basic lavender buzz cut without finger waves",
+          "proposed_final_rewrite": "a basic lavender buzz cut without finger waves",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        }
+      ]
+    },
+    {
+      "query_id": "06427",
+      "instruction": "Change the hair in the photo to a plain buzzcut without waves",
+      "checks": {
+        "object_binding": "Hair/hairstyle in the photo/picture/image retained.",
+        "material_vs_appearance": "Plain buzzcut preserved as simple/straightforward buzzcut.",
+        "negation": "Without waves retained as no waves/without any waves.",
+        "color": "Source omits explicit lavender; neither rewrite adds it.",
+        "quantifiers": "Any waves occurs under negation and preserves absence of waves."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "Alter the hairstyle in the picture to a simple buzzcut with no waves.",
+          "proposed_final_rewrite": "Alter the hairstyle in the picture to a simple buzzcut with no waves.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "Modify the hair in the image to a straightforward buzzcut without any waves.",
+          "proposed_final_rewrite": "Modify the hair in the image to a straightforward buzzcut without any waves.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        }
+      ]
+    },
+    {
+      "query_id": "06428",
+      "instruction": "Can you make the hairstyle from the image a uniform buzz cut without finger waves?",
+      "checks": {
+        "object_binding": "Hairstyle in the image retained.",
+        "material_vs_appearance": "Uniform/consistent buzz cut treated as ordinary synonyms in this hairstyle context; lexical judgment remains interpretive.",
+        "negation": "Without finger waves preserved as eliminating/removing finger waves.",
+        "color": "Source omits explicit lavender; neither rewrite adds it.",
+        "quantifiers": "Any/all occur inside the removal clause and preserve the source absence constraint."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "Can you transform the hairstyle in the image into a consistent buzz cut, eliminating any finger waves?",
+          "proposed_final_rewrite": "Can you transform the hairstyle in the image into a consistent buzz cut, eliminating any finger waves?",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "Would it be possible to give the hairstyle in the image a uniform buzz cut, removing all finger waves?",
+          "proposed_final_rewrite": "Would it be possible to give the hairstyle in the image a uniform buzz cut, removing all finger waves?",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        }
+      ]
+    },
+    {
+      "query_id": "06429",
+      "instruction": "Replace the sculpted finger wave pattern in the picture with an even lavender buzz cut all over",
+      "checks": {
+        "object_binding": "Sculpted finger-wave pattern in picture/photo retained.",
+        "material_vs_appearance": "Even/uniform/consistent buzz cut preserves the intended plain haircut on an ordinary reading.",
+        "negation": "Replace/substitute the finger-wave pattern preserves removal through replacement.",
+        "color": "Lavender retained in both views.",
+        "quantifiers": "All over retained exactly; added intricate adjective was removed by the prior edit."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "Replace the sculpted finger wave pattern in the picture with a uniform lavender buzz cut all over.",
+          "proposed_final_rewrite": "Replace the sculpted finger wave pattern in the picture with a uniform lavender buzz cut all over.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "Substitute the sculpted finger wave pattern in the photo with a consistent lavender buzz cut all over.",
+          "proposed_final_rewrite": "Substitute the sculpted finger wave pattern in the photo with a consistent lavender buzz cut all over.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        }
+      ]
+    },
+    {
+      "query_id": "06430",
+      "instruction": "Transform the hair shown in the provided image by removing the finger wave texture and rendering it as a neat, uniform lavender buzz cut",
+      "checks": {
+        "object_binding": "Hair in the provided image retained as hair in the image.",
+        "material_vs_appearance": "Neat/uniform preserved as clean/consistent or tidy/even in this haircut context.",
+        "negation": "Removing finger-wave texture preserved as eliminate/take away.",
+        "color": "Lavender retained in both views.",
+        "quantifiers": "Uniform/even distribution retained; no extra all-parts requirement introduced."
+      },
+      "views": [
+        {
+          "view_index": 1,
+          "preliminary_rewrite": "Modify the hair in the image to eliminate the finger wave texture and give it a clean, consistent lavender buzz cut.",
+          "proposed_final_rewrite": "Modify the hair in the image to eliminate the finger wave texture and give it a clean, consistent lavender buzz cut.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        },
+        {
+          "view_index": 2,
+          "preliminary_rewrite": "Alter the hair in the image by taking away the finger wave texture and presenting it as a tidy, even lavender buzz cut.",
+          "proposed_final_rewrite": "Alter the hair in the image by taking away the finger wave texture and presenting it as a tidy, even lavender buzz cut.",
+          "changed_after_second_review": false,
+          "verdict": "pass_AI_source_text_check",
+          "reason": "No clear source-constraint addition, deletion, or reversal identified in this source-only pass."
+        }
+      ]
+    }
+  ],
+  "proposed_text_projection": [
+    {
+      "query_id": "03166",
+      "instruction": "Turn this object into a bamboo design",
+      "rewrites": [
+        "Transform this object into a bamboo design.",
+        "Modify this object into a bamboo design."
+      ]
+    },
+    {
+      "query_id": "03167",
+      "instruction": "make this chime from bamboo",
+      "rewrites": [
+        "Create this chime using bamboo.",
+        "Construct this chime out of bamboo."
+      ]
+    },
+    {
+      "query_id": "03168",
+      "instruction": "Turn these chimes into a bamboo design",
+      "rewrites": [
+        "Transform these chimes into a bamboo design.",
+        "Give these chimes a bamboo design."
+      ]
+    },
+    {
+      "query_id": "03169",
+      "instruction": "Can you convert this item to a bamboo style?",
+      "rewrites": [
+        "Could we transform this item into a bamboo-inspired style?",
+        "Is it possible to give this item a bamboo aesthetic?"
+      ]
+    },
+    {
+      "query_id": "03170",
+      "instruction": "Show the same wind chime rendered with bamboo materials",
+      "rewrites": [
+        "Render the same wind chime using bamboo materials.",
+        "Create a version of the same wind chime with bamboo materials."
+      ]
+    },
+    {
+      "query_id": "03171",
+      "instruction": "Please transform the depicted wind chime so its components are crafted from bamboo",
+      "rewrites": [
+        "Please modify the depicted wind chime so its components are made of bamboo.",
+        "Please adjust the depicted wind chime so its components are crafted using bamboo."
+      ]
+    },
+    {
+      "query_id": "06425",
+      "instruction": "Remove the finger wave pattern, make the hair a simple buzz cut.",
+      "rewrites": [
+        "Eliminate the finger wave pattern and give the hair a straightforward buzz cut.",
+        "Take out the finger wave pattern and switch to a basic buzz cut."
+      ]
+    },
+    {
+      "query_id": "06426",
+      "instruction": "simple lavender buzz cut no finger waves",
+      "rewrites": [
+        "a straightforward lavender buzz cut without finger waves",
+        "a basic lavender buzz cut without finger waves"
+      ]
+    },
+    {
+      "query_id": "06427",
+      "instruction": "Change the hair in the photo to a plain buzzcut without waves",
+      "rewrites": [
+        "Alter the hairstyle in the picture to a simple buzzcut with no waves.",
+        "Modify the hair in the image to a straightforward buzzcut without any waves."
+      ]
+    },
+    {
+      "query_id": "06428",
+      "instruction": "Can you make the hairstyle from the image a uniform buzz cut without finger waves?",
+      "rewrites": [
+        "Can you transform the hairstyle in the image into a consistent buzz cut, eliminating any finger waves?",
+        "Would it be possible to give the hairstyle in the image a uniform buzz cut, removing all finger waves?"
+      ]
+    },
+    {
+      "query_id": "06429",
+      "instruction": "Replace the sculpted finger wave pattern in the picture with an even lavender buzz cut all over",
+      "rewrites": [
+        "Replace the sculpted finger wave pattern in the picture with a uniform lavender buzz cut all over.",
+        "Substitute the sculpted finger wave pattern in the photo with a consistent lavender buzz cut all over."
+      ]
+    },
+    {
+      "query_id": "06430",
+      "instruction": "Transform the hair shown in the provided image by removing the finger wave texture and rendering it as a neat, uniform lavender buzz cut",
+      "rewrites": [
+        "Modify the hair in the image to eliminate the finger wave texture and give it a clean, consistent lavender buzz cut.",
+        "Alter the hair in the image by taking away the finger wave texture and presenting it as a tidy, even lavender buzz cut."
+      ]
+    }
+  ]
+}

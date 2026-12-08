@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "study": "FIXED_GCA_FULL_DEVELOPMENT",
+  "document_date": "2026-11-23",
+  "role": "Development advancement diagnostic after observed pilot; not independent confirmation",
+  "cohorts": {
+    "all216": {
+      "inputs": 216,
+      "families": 36,
+      "reference_components": 36,
+      "bootstrap_seed": 58620261123
+    },
+    "exclude_pilot204": {
+      "inputs": 204,
+      "families": 34,
+      "reference_components": 34,
+      "bootstrap_seed": 58620261124
+    }
+  },
+  "policies": [
+    "gca",
+    "original20",
+    "original44",
+    "original50",
+    "same_slot_pointwise44",
+    "agreement_required",
+    "forward_only",
+    "reverse_only",
+    "rank_fusion"
+  ],
+  "metrics": [
+    "mean_ap10",
+    "worst_wording_ap10",
+    "explicit_negative_rate10",
+    "unjudged_rate10"
+  ],
+  "main_method": {
+    "controller_version": "gca-fixed-groups-v1",
+    "config": {
+      "order_seed": "gca-order-v1",
+      "min_label_mass": 0.9,
+      "min_score_margin": 0.0,
+      "include_third_order": false
+    },
+    "source": "src/grouped_setwise_admission.py",
+    "changing_method_settings_after_new_outcomes_allowed": false
+  },
+  "rank_fusion": {
+    "candidate_pool": 44,
+    "rule": "Ascending initial retrieval rank + descending original pointwise score rank",
+    "pointwise_ties": "Earlier initial retrieval rank",
+    "rank_sum_ties": "Earlier initial retrieval rank",
+    "weights": [
+      1,
+      1
+    ],
+    "trained_or_tuned": false
+  },
+  "agreement_required": {
+    "rule": "Both actual orders pass format guards and have the same unique canonical challenger argmax; otherwise retain",
+    "exact_frozen_group_slot_swaps": true
+  },
+  "single_order": {
+    "rule": "Use only the named actual observation; unique canonical challenger argmax plus its own format guard; otherwise retain",
+    "missing_second_observation_synthesized": false
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "unit": "Complete reference-connected components; all families and six wordings retained",
+    "component_order": "lexicographically sorted IDs",
+    "generator": "Python standard-library random.Random(cohort seed)",
+    "draw_rule": "Nested replicate then G loops; exactly rng.randrange(G) for each draw",
+    "paired_shared_index_matrix": true,
+    "percentiles": [
+      0.025,
+      0.975
+    ],
+    "quantile_rule": "Linear interpolation at (N-1)*p",
+    "equal_family_weight": true,
+    "worst_definition": "For each method separately, family minimum of six AP values, then average family minima",
+    "interval_role": "Nominal conditional development diagnostics; not simultaneous or post-selection-valid confirmation"
+  },
+  "advancement": {
+    "all_conditions_required": true,
+    "numeric_tolerance": 1e-12,
+    "nonstrict_comparisons": "Allow tolerance1e-12",
+    "strict_positive_comparisons": "Require value>1e-12",
+    "all216": {
+      "gca_minus_original50_mean_minimum": 0.01,
+      "gca_minus_original50_mean_ci_lower_strictly_positive": true,
+      "mean_strictly_better_than": [
+        "original44",
+        "same_slot_pointwise44",
+        "rank_fusion"
+      ],
+      "worst_wording_point_no_lower_than": "original20",
+      "negative_exposure_point_no_greater_than": [
+        "original20",
+        "original50"
+      ]
+    },
+    "exclude_pilot204": {
+      "mean_strictly_better_than": "original50",
+      "negative_exposure_point_no_greater_than": "original20"
+    },
+    "point_guards_are_formal_noninferiority_or_safety": false,
+    "if_failed": "Do not advance unchanged GCA to external validation; preserve result and separately specify any new development version"
+  },
+  "collection": {
+    "queries_total": 216,
+    "reused_pilot_queries": 12,
+    "new_queries": 204,
+    "contexts_total": 1296,
+    "contexts_reused": 72,
+    "contexts_new": 1224,
+    "shards": 4,
+    "new_queries_per_shard": 51,
+    "new_contexts_per_shard": 306,
+    "physical_new_image_presentations": 12240,
+    "reused_comparative_image_presentations": 720,
+    "pointwise_judgments_reused": 4320,
+    "logical_prompts_full_panel": 5616,
+    "logical_image_presentations_full_panel": 21600
+  },
+  "cost_per_query": {
+    "gca": {
+      "prompts": 26,
+      "images": 100
+    },
+    "agreement_required": {
+      "prompts": 26,
+      "images": 100
+    },
+    "forward_only": {
+      "prompts": 23,
+      "images": 70
+    },
+    "reverse_only": {
+      "prompts": 23,
+      "images": 70
+    },
+    "original20": {
+      "prompts": 20,
+      "images": 40
+    },
+    "original44": {
+      "prompts": 44,
+      "images": 88
+    },
+    "original50": {
+      "prompts": 50,
+      "images": 100
+    },
+    "same_slot_pointwise44": {
+      "prompts": 44,
+      "images": 88
+    },
+    "rank_fusion": {
+      "prompts": 44,
+      "images": 88
+    }
+  },
+  "evidence_limits": {
+    "all216_labels_previously_used_in_development": true,
+    "pilot_gca_outputs_previously_observed": true,
+    "other_204_gca_outputs_unseen_before_new_collection": true,
+    "sensitivity_is_untouched_validation": false,
+    "unjudged_images_are_certified_negatives": false,
+    "equal_images_are_equal_compute": false,
+    "population_or_generalization_success_claim_allowed": false
+  }
+}

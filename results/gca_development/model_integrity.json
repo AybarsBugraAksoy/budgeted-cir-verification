@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-22T23:46:55.562467+00:00",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "model_path": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/models/qwen2.5-vl-7b",
+  "reference_path": "results/model_pilot/model_checksums.json",
+  "reference_sha256": "a3a1e6bf8691dc8a6c033af93dd7e45e2a6232224011687627879be7d142d225",
+  "verification_source_sha256": "870d69022f72aceab6c516bea5f2d46b768d824c68fa20f600b09e26579a0b82",
+  "file_count": 14,
+  "total_bytes": 16595961188,
+  "files": [
+    {
+      "file": "chat_template.json",
+      "bytes": 1050,
+      "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "config.json",
+      "bytes": 1374,
+      "sha256": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "generation_config.json",
+      "bytes": 216,
+      "sha256": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "merges.txt",
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "model-00001-of-00005.safetensors",
+      "bytes": 3900233256,
+      "sha256": "e97b877e47fde53a6c6e77aafb36e58e91ee9d95c4a3eeac6f1b5c0e6a1c986e",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "model-00002-of-00005.safetensors",
+      "bytes": 3864726320,
+      "sha256": "a9a300a43b4724eee2abe7c18ceb26768d0ab011eb0cad19d9bfd2476a24d024",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "model-00003-of-00005.safetensors",
+      "bytes": 3864726424,
+      "sha256": "111223d173e00bbee81cba1216fad28668df3476706b7fd26f4d5b50f8b3a507",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "model-00004-of-00005.safetensors",
+      "bytes": 3864733680,
+      "sha256": "ef47f634fa57d46ee134edcc09f34085a47da1e16c12a2abe0d67118be6d72ed",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "model-00005-of-00005.safetensors",
+      "bytes": 1089994880,
+      "sha256": "0c859795ad3a627a9b95bcb762e059d5b768a4a36fdd4affeff269d93fdecc67",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "model.safetensors.index.json",
+      "bytes": 57619,
+      "sha256": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "preprocessor_config.json",
+      "bytes": 350,
+      "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "tokenizer.json",
+      "bytes": 7031645,
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "tokenizer_config.json",
+      "bytes": 5702,
+      "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+      "matches_historical_sha256": true
+    },
+    {
+      "file": "vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "matches_historical_sha256": true
+    }
+  ],
+  "wall_seconds": 20.18538030399941,
+  "scope": "Actual pre-inference SHA256 recheck of checkpoint, tokenizer, template and configuration files; no neural inference"
+}

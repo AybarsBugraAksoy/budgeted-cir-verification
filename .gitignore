@@ -1,0 +1,11 @@
+.venv*/
+__pycache__/
+*.py[cod]
+/reproduced/
+/local-data/
+/external/
+*.aux
+*.log
+!results/adaptive_depth/pre_fit_tests.log
+*.out
+.DS_Store

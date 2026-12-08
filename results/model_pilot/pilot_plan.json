@@ -1,0 +1,37 @@
+{
+  "purpose": "restricted-gallery development real-model diagnostic",
+  "not_full_gallery_benchmark": true,
+  "label_conditioned_gallery": true,
+  "construction": "All annotated positives, explicit negatives and references for the selected development families, then seeded background signatures from the official index. Actual model retrieval selects the top-20 shortlist without labels.",
+  "selected_family_ids": [
+    "mf_21b4a2a6e5b03554",
+    "mf_05e95543774fb7c1"
+  ],
+  "selected_query_ids": [
+    "03166",
+    "03167",
+    "03168",
+    "03169",
+    "03170",
+    "03171",
+    "06425",
+    "06426",
+    "06427",
+    "06428",
+    "06429",
+    "06430"
+  ],
+  "families": 2,
+  "incoming_instructions": 12,
+  "required_annotation_or_reference_signatures": 98,
+  "background_signatures": 1402,
+  "requested_gallery_size": 1500,
+  "background_seed": 586,
+  "download_workers": 12,
+  "strict_manifest_sha256": "fd57e9eff51ee459862607693d9a05e88097e07f7b727796c19cb4e44d70d858",
+  "official_gallery_sha256": "eb8a387ca71f70c85d84bb4f764b461bcca2a3500a773f80fbc33f18f533d095",
+  "gallery_signature_sequence_sha256": "1ecc92c3ba3abdba9e0e4ba95dd24daffdeec36edf2e9bcb3260b31ef0ad395c",
+  "image_root": "/leonardo_scratch/large/userexternal/aaksoy00/ee586/model_pilot/images",
+  "internal_rewrites": "pending: generate from each incoming instruction alone on the frozen model; do not substitute other benchmark variants",
+  "semantic_status": "AI-assisted feasibility selection only; no human semantic certification or relabeling"
+}

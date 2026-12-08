@@ -1,0 +1,2312 @@
+{
+  "closure_required_before_scoring": true,
+  "decisions_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/review_decisions.json",
+  "decisions_sha256": "863599de4c28b1e2da8496076985078ac5c1aa50ff000d1256bc09c597806021",
+  "development_inputs_used": false,
+  "heldout_inputs_used": true,
+  "inputs_corrected": 66,
+  "inputs_reviewed": 96,
+  "original_generations_preserved": true,
+  "passed_for_diagnostic_scoring": true,
+  "protocol": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/protocol.json",
+    "sha256": "b4ba4481adf8251e8e331547174d076112cd44912897dd8ec5c21447ba696f46"
+  },
+  "readonly_candidate_contract": {
+    "benchmark_wordings_substituted": false,
+    "candidate_order_changed": false,
+    "full_gallery_scope_changed": false,
+    "original_instructions_changed": false,
+    "public_labels_changed": false,
+    "reference_grouping_changed": false
+  },
+  "review_rubric": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/research/heldout_review_rubric.md",
+    "sha256": "e241456c970e92db10891b6733f7b022374fae70e61663226531c808a3cf6d36"
+  },
+  "reviewer": "AI source-only reviewer /root/heldout_policy with project context; no human validation",
+  "reviewer_scope": "AI-assisted project-context review; not independent human certification",
+  "reviews": [
+    {
+      "edits": [],
+      "instruction": "Color this object pastel pink",
+      "notes": "Both preserve pastel-pink recoloring of this object; soft shade is an ordinary pastel-color description.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01010",
+      "scored_rewrites": [
+        "Apply a pastel pink hue to this object.",
+        "This object should be colored in a soft pastel pink shade."
+      ],
+      "source_model_rewrites": [
+        "Apply a pastel pink hue to this object.",
+        "This object should be colored in a soft pastel pink shade."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this jar into a soft pastel pink shade.",
+          "before": "Transform the jar into a soft pastel pink shade.",
+          "reason": "Restore explicit this-jar binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Alter this jar's color to a gentle pastel pink.",
+          "before": "Alter the jar's color to a gentle pastel pink.",
+          "reason": "Restore explicit this-jar binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this jar pastel pink",
+      "notes": "Preserve pastel-pink color and the explicit this-jar reference.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01011",
+      "scored_rewrites": [
+        "Transform this jar into a soft pastel pink shade.",
+        "Alter this jar's color to a gentle pastel pink."
+      ],
+      "source_model_rewrites": [
+        "Transform the jar into a soft pastel pink shade.",
+        "Alter the jar's color to a gentle pastel pink."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Change the mason jar to a soft pastel pink.",
+          "before": "Dye the mason jar a gentle shade of pink.",
+          "reason": "Restore pastel and remove the unstated dyeing process.",
+          "view_index": 1
+        },
+        {
+          "after": "Recolor the mason jar a gentle pastel pink.",
+          "before": "Paint the mason jar a soft pink hue.",
+          "reason": "Restore pastel and remove the unstated painting process.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Turn the mason jar a soft pastel pink",
+      "notes": "Keep a soft pastel-pink mason jar without inventing dye/paint processes or dropping pastel.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01012",
+      "scored_rewrites": [
+        "Change the mason jar to a soft pastel pink.",
+        "Recolor the mason jar a gentle pastel pink."
+      ],
+      "source_model_rewrites": [
+        "Dye the mason jar a gentle shade of pink.",
+        "Paint the mason jar a soft pink hue."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Could you recolor the subject in the image to a pastel pink?",
+      "notes": "Both preserve recoloring the image subject pastel pink; the soft pastel description does not change a constraint.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01013",
+      "scored_rewrites": [
+        "Could you change the color of the subject in the image to a pastel pink?",
+        "Please recolor the subject in the image to a soft pastel pink."
+      ],
+      "source_model_rewrites": [
+        "Could you change the color of the subject in the image to a pastel pink?",
+        "Please recolor the subject in the image to a soft pastel pink."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Recolor the pictured mason jar a light pastel pink while leaving everything else unchanged",
+      "notes": "Both retain the pictured mason jar, light pastel pink, and all other elements unchanged.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01014",
+      "scored_rewrites": [
+        "Transform the pictured mason jar into a light pastel pink, keeping all other elements unaltered.",
+        "Apply a light pastel pink color to the pictured mason jar, ensuring no other changes occur."
+      ],
+      "source_model_rewrites": [
+        "Transform the pictured mason jar into a light pastel pink, keeping all other elements unaltered.",
+        "Apply a light pastel pink color to the pictured mason jar, ensuring no other changes occur."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please adjust only the hue of the depicted Mason jar to a pale pastel pink, keeping all other details intact.",
+          "before": "Please adjust the color of the Mason jar to a pale pastel pink, keeping all other features intact.",
+          "reason": "Restore explicit only-hue scope and depicted reference.",
+          "view_index": 1
+        },
+        {
+          "after": "Please modify only the depicted Mason jar's hue to a pale pastel pink, ensuring no other aspects are altered.",
+          "before": "Please modify the Mason jar's color to a pale pastel pink, ensuring no other aspects are altered.",
+          "reason": "Restore only-hue scope and depicted-jar binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please alter only the hue of the depicted Mason jar, converting it to a pale pastel pink and preserving all remaining details.",
+      "notes": "Keep only the depicted Mason-jar hue changed to pale pastel pink and all remaining details preserved.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01015",
+      "scored_rewrites": [
+        "Please adjust only the hue of the depicted Mason jar to a pale pastel pink, keeping all other details intact.",
+        "Please modify only the depicted Mason jar's hue to a pale pastel pink, ensuring no other aspects are altered."
+      ],
+      "source_model_rewrites": [
+        "Please adjust the color of the Mason jar to a pale pastel pink, keeping all other features intact.",
+        "Please modify the Mason jar's color to a pale pastel pink, ensuring no other aspects are altered."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Give this vase a textured appearance.",
+          "before": "Apply a textured finish to this vase.",
+          "reason": "Preserve appearance rather than asserting a physical textured finish.",
+          "view_index": 1
+        },
+        {
+          "after": "Make this vase appear textured.",
+          "before": "Give this vase a rough texture.",
+          "reason": "Remove rough-texture narrowing and preserve appearance scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Give this vase a textured look",
+      "notes": "Keep a textured appearance for this vase; do not require a rough texture or actual finish.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01122",
+      "scored_rewrites": [
+        "Give this vase a textured appearance.",
+        "Make this vase appear textured."
+      ],
+      "source_model_rewrites": [
+        "Apply a textured finish to this vase.",
+        "Give this vase a rough texture."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A textured version of this vase.",
+          "before": "a vase with a textured surface",
+          "reason": "Restore version-of-this-vase binding.",
+          "view_index": 1
+        },
+        {
+          "after": "This vase in a textured version.",
+          "before": "a vase featuring a textured design",
+          "reason": "Restore this-vase binding and version relation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "textured version of this vase",
+      "notes": "Keep a textured version of this particular vase rather than any textured vase.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01123",
+      "scored_rewrites": [
+        "A textured version of this vase.",
+        "This vase in a textured version."
+      ],
+      "source_model_rewrites": [
+        "a vase with a textured surface",
+        "a vase featuring a textured design"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Give this vase a textured appearance.",
+          "before": "Give the vase a textured appearance.",
+          "reason": "Restore explicit this-vase binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Change this vase to have a textured look.",
+          "before": "Enhance the vase's texture.",
+          "reason": "Remove presupposed enhancement of existing texture; retain requested textured look.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this vase look textured",
+      "notes": "Keep this vase looking textured without presupposing an existing texture to enhance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01124",
+      "scored_rewrites": [
+        "Give this vase a textured appearance.",
+        "Change this vase to have a textured look."
+      ],
+      "source_model_rewrites": [
+        "Give the vase a textured appearance.",
+        "Enhance the vase's texture."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could we incorporate a textured surface on this vase?",
+          "before": "Could we incorporate a textured surface on the vase?",
+          "reason": "Restore explicit this-vase binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Would it be possible to give this vase a textured finish?",
+          "before": "Would it be possible to give the vase a textured finish?",
+          "reason": "Restore explicit this-vase binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you add surface texture to this vase?",
+      "notes": "Both retain adding surface texture and this-vase reference.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01125",
+      "scored_rewrites": [
+        "Could we incorporate a textured surface on this vase?",
+        "Would it be possible to give this vase a textured finish?"
+      ],
+      "source_model_rewrites": [
+        "Could we incorporate a textured surface on the vase?",
+        "Would it be possible to give the vase a textured finish?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Display the silhouette of the image with a textured exterior.",
+          "before": "Display the outline of the image with a rough texture.",
+          "reason": "Retain silhouette/exterior and remove rough-texture narrowing.",
+          "view_index": 1
+        },
+        {
+          "after": "Show the image's silhouette with texture on its exterior.",
+          "before": "Render the image as a silhouette with a granular exterior.",
+          "reason": "Remove granular-texture addition and avoid changing the relation to rendering the entire image as a silhouette.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Show the silhouette of the image with a textured exterior",
+      "notes": "Retain the native image-silhouette relation and generic textured exterior; infer neither vase nor texture subtype.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01126",
+      "scored_rewrites": [
+        "Display the silhouette of the image with a textured exterior.",
+        "Show the image's silhouette with texture on its exterior."
+      ],
+      "source_model_rewrites": [
+        "Display the outline of the image with a rough texture.",
+        "Render the image as a silhouette with a granular exterior."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please give this vase a pronounced surface texture while maintaining all other features.",
+          "before": "Please give this vase a noticeable surface texture while maintaining all other features.",
+          "reason": "Retain pronounced intensity rather than only noticeable.",
+          "view_index": 1
+        },
+        {
+          "after": "Apply a pronounced surface texture to this vase, ensuring no other elements are altered.",
+          "before": "Apply a distinct surface texture to this vase, ensuring no other elements are altered.",
+          "reason": "Preserve pronounced intensity rather than a merely distinct texture.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please apply a pronounced surface texture to this vase while keeping everything else the same",
+      "notes": "Keep pronounced surface texture on this vase and all other features unchanged.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "01127",
+      "scored_rewrites": [
+        "Please give this vase a pronounced surface texture while maintaining all other features.",
+        "Apply a pronounced surface texture to this vase, ensuring no other elements are altered."
+      ],
+      "source_model_rewrites": [
+        "Please give this vase a noticeable surface texture while maintaining all other features.",
+        "Apply a distinct surface texture to this vase, ensuring no other elements are altered."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Convert into alligator skin.",
+          "before": "Modify to resemble alligator skin.",
+          "reason": "Preserve into-alligator-skin conversion instead of resemblance only.",
+          "view_index": 1
+        },
+        {
+          "after": "Change into alligator skin.",
+          "before": "Convert into a texture similar to alligator skin.",
+          "reason": "Remove added texture/similarity interpretation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Transform into alligator skin",
+      "notes": "Keep bare conversion into alligator skin, without resolving the unspecified object or weakening the target to a similar texture.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02214",
+      "scored_rewrites": [
+        "Convert into alligator skin.",
+        "Change into alligator skin."
+      ],
+      "source_model_rewrites": [
+        "Modify to resemble alligator skin.",
+        "Convert into a texture similar to alligator skin."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "this bag in that material aesthetic",
+          "before": "that bag with that material style",
+          "reason": "Restore this-bag binding and retain the ambiguous material-aesthetic phrase.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "this bag with that material aesthetic",
+      "notes": "Keep this bag and that material aesthetic; material look is acceptable but that-bag changes the source pointer.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02215",
+      "scored_rewrites": [
+        "this bag with that material look",
+        "this bag in that material aesthetic"
+      ],
+      "source_model_rewrites": [
+        "this bag with that material look",
+        "that bag with that material style"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "turn this bag into alligator leather",
+      "notes": "Both preserve this bag converted to alligator leather.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02216",
+      "scored_rewrites": [
+        "convert this bag to alligator leather",
+        "change this bag to alligator leather"
+      ],
+      "source_model_rewrites": [
+        "convert this bag to alligator leather",
+        "change this bag to alligator leather"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you change this tote bag's material to alligator skin?",
+          "before": "Could you change the tote bag's material to alligator skin?",
+          "reason": "Restore explicit this-tote reference.",
+          "view_index": 1
+        },
+        {
+          "after": "Is it possible to switch this tote's material to alligator skin?",
+          "before": "Is it possible to switch the tote's material to alligator skin?",
+          "reason": "Restore explicit this-tote reference.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you convert this tote’s material to alligator skin?",
+      "notes": "Keep the conversion of this tote material to alligator skin.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02217",
+      "scored_rewrites": [
+        "Could you change this tote bag's material to alligator skin?",
+        "Is it possible to switch this tote's material to alligator skin?"
+      ],
+      "source_model_rewrites": [
+        "Could you change the tote bag's material to alligator skin?",
+        "Is it possible to switch the tote's material to alligator skin?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "The same bag shown should have an alligator-skin texture rather than the existing material.",
+          "before": "The bag should be displayed with an alligator-skin texture rather than the existing material.",
+          "reason": "Restore same-bag and shown-reference constraints.",
+          "view_index": 1
+        },
+        {
+          "after": "Present the same bag shown with an alligator-skin texture instead of its current material.",
+          "before": "The bag needs to be presented with an alligator-skin texture instead of the current material.",
+          "reason": "Restore the same shown bag while preserving texture versus current-material relation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Same bag shown with an alligator-skin texture instead of the current material.",
+      "notes": "Retain the same shown bag and alligator-skin texture replacing its current material; preserve native texture/material ambiguity.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02218",
+      "scored_rewrites": [
+        "The same bag shown should have an alligator-skin texture rather than the existing material.",
+        "Present the same bag shown with an alligator-skin texture instead of its current material."
+      ],
+      "source_model_rewrites": [
+        "The bag should be displayed with an alligator-skin texture rather than the existing material.",
+        "The bag needs to be presented with an alligator-skin texture instead of the current material."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please create a version of this bag using alligator leather instead of the current material, keeping the rest unchanged.",
+          "before": "Please create a version of this bag using alligator leather instead of the current material.",
+          "reason": "Restore the explicit unchanged-remainder condition.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Please generate a version of this bag with its material replaced by alligator leather while keeping the rest unchanged.",
+      "notes": "Retain generating a version of this bag with replaced alligator-leather material and the rest unchanged.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02219",
+      "scored_rewrites": [
+        "Please create a version of this bag using alligator leather instead of the current material, keeping the rest unchanged.",
+        "Replace the material of this bag with alligator leather, maintaining all other attributes."
+      ],
+      "source_model_rewrites": [
+        "Please create a version of this bag using alligator leather instead of the current material.",
+        "Replace the material of this bag with alligator leather, maintaining all other attributes."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Include a floral pattern on this.",
+          "before": "Include a floral design on this.",
+          "reason": "Preserve explicit pattern category.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Add floral pattern to this",
+      "notes": "Retain adding a floral pattern to generic this, rather than broadening to any floral design.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02340",
+      "scored_rewrites": [
+        "Apply a floral pattern to this.",
+        "Include a floral pattern on this."
+      ],
+      "source_model_rewrites": [
+        "Apply a floral pattern to this.",
+        "Include a floral design on this."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Include florals in this.",
+          "before": "Include floral patterns in this.",
+          "reason": "Preserve the unresolved florals category instead of narrowing to patterns.",
+          "view_index": 1
+        },
+        {
+          "after": "Integrate florals into this.",
+          "before": "Integrate floral designs into this.",
+          "reason": "Preserve native florals rather than narrowing to designs.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Add florals to this",
+      "notes": "Keep the native bare florals without deciding that they must be patterns or designs.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02341",
+      "scored_rewrites": [
+        "Include florals in this.",
+        "Integrate florals into this."
+      ],
+      "source_model_rewrites": [
+        "Include floral patterns in this.",
+        "Integrate floral designs into this."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Give this shirt a floral print",
+      "notes": "Both preserve a floral print added to this shirt.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02342",
+      "scored_rewrites": [
+        "Apply a floral print to this shirt.",
+        "This shirt should have a floral print."
+      ],
+      "source_model_rewrites": [
+        "Apply a floral print to this shirt.",
+        "This shirt should have a floral print."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could we incorporate a floral motif into this button-down?",
+          "before": "Could we incorporate a floral design into the button-down?",
+          "reason": "Restore this binding and the explicit motif category.",
+          "view_index": 1
+        },
+        {
+          "after": "Would it be possible to include a floral motif on this button-down?",
+          "before": "Would it be possible to include a floral pattern on the button-down?",
+          "reason": "Restore this binding and motif rather than broader pattern.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you add a floral motif to this button-down?",
+      "notes": "Preserve adding the floral motif and this button-down reference.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02343",
+      "scored_rewrites": [
+        "Could we incorporate a floral motif into this button-down?",
+        "Would it be possible to include a floral motif on this button-down?"
+      ],
+      "source_model_rewrites": [
+        "Could we incorporate a floral design into the button-down?",
+        "Would it be possible to include a floral pattern on the button-down?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "I would like the same shirt, with only a floral pattern added.",
+          "before": "I would like a shirt with the same design but featuring a floral pattern.",
+          "reason": "Preserve same-shirt and only-pattern-change scope, not merely same design.",
+          "view_index": 1
+        },
+        {
+          "after": "I prefer the same shirt, but with a floral pattern.",
+          "before": "I prefer the same shirt, but with a floral print.",
+          "reason": "Retain pattern rather than narrowing it to print.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "I want the same shirt, just with a floral pattern",
+      "notes": "Keep the same shirt with just a floral pattern, without limiting sameness to design or inferring printing.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02344",
+      "scored_rewrites": [
+        "I would like the same shirt, with only a floral pattern added.",
+        "I prefer the same shirt, but with a floral pattern."
+      ],
+      "source_model_rewrites": [
+        "I would like a shirt with the same design but featuring a floral pattern.",
+        "I prefer the same shirt, but with a floral print."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please add a floral pattern to this shirt, maintaining its color palette and silhouette.",
+          "before": "Please add a floral pattern to this shirt, maintaining its color scheme and shape.",
+          "reason": "Preserve explicit silhouette rather than broader shape.",
+          "view_index": 1
+        },
+        {
+          "after": "Apply a floral pattern to this shirt, keeping its color palette and silhouette intact.",
+          "before": "Apply a floral design to this shirt, keeping its color palette and silhouette intact.",
+          "reason": "Retain the pattern target rather than broadening it to floral design.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please apply a floral pattern to this shirt while preserving its color palette and silhouette",
+      "notes": "Keep floral pattern, this shirt, unchanged color palette and silhouette.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02345",
+      "scored_rewrites": [
+        "Please add a floral pattern to this shirt, maintaining its color palette and silhouette.",
+        "Apply a floral pattern to this shirt, keeping its color palette and silhouette intact."
+      ],
+      "source_model_rewrites": [
+        "Please add a floral pattern to this shirt, maintaining its color scheme and shape.",
+        "Apply a floral design to this shirt, keeping its color palette and silhouette intact."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Modify this to depict a winter scene.",
+          "before": "Modify this to depict a winter landscape.",
+          "reason": "Remove the narrower landscape target.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Transform this to a winter scene",
+      "notes": "Keep a winter scene/setting from this without a landscape-only restriction.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02382",
+      "scored_rewrites": [
+        "Modify this to depict a winter scene.",
+        "Alter this to showcase a winter setting."
+      ],
+      "source_model_rewrites": [
+        "Modify this to depict a winter landscape.",
+        "Alter this to showcase a winter setting."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Apply winterization to this scene.",
+          "before": "Prepare this scene for winter conditions.",
+          "reason": "Retain ambiguous winterization rather than selecting preparation for winter conditions.",
+          "view_index": 1
+        },
+        {
+          "after": "Make this scene winterized.",
+          "before": "Ensure this scene is ready for the winter season.",
+          "reason": "Preserve winterize meaning without imposing readiness for a season.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Winterize this scene",
+      "notes": "Native winterize is ambiguous between scene transformation and seasonal preparation; do not resolve it to weather readiness only.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02383",
+      "scored_rewrites": [
+        "Apply winterization to this scene.",
+        "Make this scene winterized."
+      ],
+      "source_model_rewrites": [
+        "Prepare this scene for winter conditions.",
+        "Ensure this scene is ready for the winter season."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this to have a winter appearance.",
+          "before": "Transform the scene to resemble a winter setting.",
+          "reason": "Remove inferred scene category and preserve generic this.",
+          "view_index": 1
+        },
+        {
+          "after": "Adjust this to give it the look of winter.",
+          "before": "Adjust the visual elements to give it a winter appearance.",
+          "reason": "Preserve explicit generic this without adding a visual-elements operation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this look like winter",
+      "notes": "Retain generic this acquiring a winter appearance; infer no scene subtype or extra element list.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02384",
+      "scored_rewrites": [
+        "Transform this to have a winter appearance.",
+        "Adjust this to give it the look of winter."
+      ],
+      "source_model_rewrites": [
+        "Transform the scene to resemble a winter setting.",
+        "Adjust the visual elements to give it a winter appearance."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could we transform this into a snowy winter scene?",
+          "before": "Could we transform this into a snowy winter landscape?",
+          "reason": "Retain broad scene instead of narrowing to landscape.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Can you turn this into a snowy winter scene?",
+      "notes": "Keep snowy winter scene; a landscape-only restriction is not stated.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02385",
+      "scored_rewrites": [
+        "Could we transform this into a snowy winter scene?",
+        "Would it be possible to convert this into a wintry snow scene?"
+      ],
+      "source_model_rewrites": [
+        "Could we transform this into a snowy winter landscape?",
+        "Would it be possible to convert this into a wintry snow scene?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Show the same location transformed into a cold, wintry landscape.",
+          "before": "Transform the scene into a chilly, snowy environment.",
+          "reason": "Restore same-location/landscape constraints and remove added snow.",
+          "view_index": 1
+        },
+        {
+          "after": "Reimagine the same location as a chilly, wintry landscape.",
+          "before": "Reimagine the setting as a frosty, wintry scene.",
+          "reason": "Restore same location and landscape while removing frost addition.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Show the same location reimagined as a cold, wintry landscape",
+      "notes": "Retain the same location, cold wintry landscape and reimagining, without adding snow or frost.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02386",
+      "scored_rewrites": [
+        "Show the same location transformed into a cold, wintry landscape.",
+        "Reimagine the same location as a chilly, wintry landscape."
+      ],
+      "source_model_rewrites": [
+        "Transform the scene into a chilly, snowy environment.",
+        "Reimagine the setting as a frosty, wintry scene."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please produce a winter rendition of this scene, with snow, frost, and a colder atmosphere while keeping the setting consistent",
+      "notes": "Both retain winter rendition of this scene with snow, frost, colder atmosphere and consistent setting.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02387",
+      "scored_rewrites": [
+        "Please create a winter version of this scene, featuring snow, frost, and a chillier ambiance while maintaining the same location.",
+        "Please transform this scene into a winter depiction, incorporating snow, frost, and a cooler atmosphere while preserving the original setting."
+      ],
+      "source_model_rewrites": [
+        "Please create a winter version of this scene, featuring snow, frost, and a chillier ambiance while maintaining the same location.",
+        "Please transform this scene into a winter depiction, incorporating snow, frost, and a cooler atmosphere while preserving the original setting."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this item into a layered shelf.",
+          "before": "Transform this item into a multi-tiered shelf.",
+          "reason": "Avoid resolving layered to multi-tiered.",
+          "view_index": 1
+        },
+        {
+          "after": "Convert this object into a layered shelf.",
+          "before": "Convert this object into a shelf with multiple levels.",
+          "reason": "Preserve native layered-shelf phrase rather than requiring multiple levels.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Turn this object into a layered shelf",
+      "notes": "Keep this object converted into a layered shelf; layered remains unresolved rather than necessarily tiered.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02638",
+      "scored_rewrites": [
+        "Transform this item into a layered shelf.",
+        "Convert this object into a layered shelf."
+      ],
+      "source_model_rewrites": [
+        "Transform this item into a multi-tiered shelf.",
+        "Convert this object into a shelf with multiple levels."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A layered shelf from this.",
+          "before": "This layered shelf",
+          "reason": "Restore from-this relation instead of asserting this layered shelf.",
+          "view_index": 1
+        },
+        {
+          "after": "From this, a layered shelf.",
+          "before": "The layered shelf from here",
+          "reason": "Preserve generic this rather than interpreting it as here.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Layered shelf from this",
+      "notes": "Keep the native from-this relation and layered-shelf target without changing it to location here or an already existing this shelf.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02639",
+      "scored_rewrites": [
+        "A layered shelf from this.",
+        "From this, a layered shelf."
+      ],
+      "source_model_rewrites": [
+        "This layered shelf",
+        "The layered shelf from here"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Make this into a multi-tier shelf",
+      "notes": "Both retain this converted to a multi-tier/multi-level shelf; tier count remains unspecified.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02640",
+      "scored_rewrites": [
+        "Transform this into a multi-level shelf.",
+        "Convert this into a multi-tiered shelf."
+      ],
+      "source_model_rewrites": [
+        "Transform this into a multi-level shelf.",
+        "Convert this into a multi-tiered shelf."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "What steps can be taken to transform this into a layered shelving unit?",
+          "before": "What steps can be taken to transform this into a multi-tiered shelving system?",
+          "reason": "Preserve the source layered phrase instead of interpreting it as multi-tiered.",
+          "view_index": 1
+        },
+        {
+          "after": "Could you outline how to convert this into a layered shelving unit?",
+          "before": "Could you outline the process for converting this into a shelving unit with multiple levels?",
+          "reason": "Preserve layered-shelving ambiguity rather than requiring multiple levels.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "How would you convert this into a layered shelving unit?",
+      "notes": "Retain the conversion question and layered shelving unit without resolving layered to multiple levels.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02641",
+      "scored_rewrites": [
+        "What steps can be taken to transform this into a layered shelving unit?",
+        "Could you outline how to convert this into a layered shelving unit?"
+      ],
+      "source_model_rewrites": [
+        "What steps can be taken to transform this into a multi-tiered shelving system?",
+        "Could you outline the process for converting this into a shelving unit with multiple levels?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Design a layered shelf based on this item.",
+          "before": "Design a multi-tiered shelf inspired by this item.",
+          "reason": "Preserve layered rather than multi-tiered and retain the source based-on relation.",
+          "view_index": 1
+        },
+        {
+          "after": "Construct a layered shelf based on this object.",
+          "before": "Construct a stacked shelf modelled after this object.",
+          "reason": "Remove stacked-construction narrowing while retaining broad based-on reference.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Create a layered shelf based on this object",
+      "notes": "Keep a layered shelf based on this object without assuming tiers or a stacked construction.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02642",
+      "scored_rewrites": [
+        "Design a layered shelf based on this item.",
+        "Construct a layered shelf based on this object."
+      ],
+      "source_model_rewrites": [
+        "Design a multi-tiered shelf inspired by this item.",
+        "Construct a stacked shelf modelled after this object."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please convert the pictured item into a layered, multi-tier shelving unit for practical home storage.",
+          "before": "Please convert the pictured item into a multi-tiered shelving unit designed for efficient home storage.",
+          "reason": "Restore layered and practical storage rather than added efficiency.",
+          "view_index": 1
+        },
+        {
+          "after": "Transform the pictured object into a layered, multi-tier shelving unit suitable for practical storage in a home.",
+          "before": "Transform the pictured object into a layered shelving unit ideal for practical home storage.",
+          "reason": "Restore explicit multi-tier and suitability without ideal strengthening.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please transform the pictured object into a layered, multi-tier shelving unit suitable for practical storage at home.",
+      "notes": "Retain pictured object, layered multi-tier shelf, practical storage and home suitability.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "02643",
+      "scored_rewrites": [
+        "Please convert the pictured item into a layered, multi-tier shelving unit for practical home storage.",
+        "Transform the pictured object into a layered, multi-tier shelving unit suitable for practical storage in a home."
+      ],
+      "source_model_rewrites": [
+        "Please convert the pictured item into a multi-tiered shelving unit designed for efficient home storage.",
+        "Transform the pictured object into a layered shelving unit ideal for practical home storage."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform this into a Mediterranean rendition.",
+          "before": "Transform this into a Mediterranean style.",
+          "reason": "Retain broad rendition rather than choosing a style interpretation.",
+          "view_index": 1
+        },
+        {
+          "after": "Give this a Mediterranean interpretation.",
+          "before": "Give this a Mediterranean aesthetic.",
+          "reason": "Avoid narrowing the generic rendition to visual aesthetic.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this a Mediterranean rendition",
+      "notes": "Preserve a Mediterranean rendition of generic this, not a visual-aesthetic-only interpretation.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03370",
+      "scored_rewrites": [
+        "Transform this into a Mediterranean rendition.",
+        "Give this a Mediterranean interpretation."
+      ],
+      "source_model_rewrites": [
+        "Transform this into a Mediterranean style.",
+        "Give this a Mediterranean aesthetic."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Create a Mediterranean version of this rice.",
+          "before": "Create a Mediterranean-inspired version of this rice dish.",
+          "reason": "Preserve version rather than weaker inspiration and avoid inferring a separate dish.",
+          "view_index": 1
+        },
+        {
+          "after": "Prepare this rice in a Mediterranean version.",
+          "before": "Prepare a rice dish inspired by Mediterranean flavors.",
+          "reason": "Restore this-rice binding and retain broad Mediterranean version.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Mediterranean version of this rice",
+      "notes": "Keep this rice and a Mediterranean version without introducing a different dish or flavor-only restriction.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03371",
+      "scored_rewrites": [
+        "Create a Mediterranean version of this rice.",
+        "Prepare this rice in a Mediterranean version."
+      ],
+      "source_model_rewrites": [
+        "Create a Mediterranean-inspired version of this rice dish.",
+        "Prepare a rice dish inspired by Mediterranean flavors."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Give this fried rice a Mediterranean touch.",
+          "before": "Add Mediterranean flavors to this fried rice.",
+          "reason": "Preserve broad twist instead of narrowing it to added flavors.",
+          "view_index": 1
+        },
+        {
+          "after": "Add a Mediterranean twist to this fried rice.",
+          "before": "Transform this fried rice with Mediterranean ingredients.",
+          "reason": "Preserve the broad twist without requiring ingredient replacement.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Give this fried rice a Mediterranean twist",
+      "notes": "Keep the broad Mediterranean twist on this fried rice without choosing flavors versus ingredients.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03372",
+      "scored_rewrites": [
+        "Give this fried rice a Mediterranean touch.",
+        "Add a Mediterranean twist to this fried rice."
+      ],
+      "source_model_rewrites": [
+        "Add Mediterranean flavors to this fried rice.",
+        "Transform this fried rice with Mediterranean ingredients."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could we transform this fried rice into a Mediterranean dish?",
+          "before": "Could we transform this fried rice into a Mediterranean-style meal?",
+          "reason": "Retain the source dish category.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Can you turn this fried rice into a Mediterranean dish?",
+      "notes": "Keep this fried rice converted into a Mediterranean dish, rather than a potentially broader meal.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03373",
+      "scored_rewrites": [
+        "Could we transform this fried rice into a Mediterranean dish?",
+        "Is it possible to convert this fried rice into a Mediterranean dish?"
+      ],
+      "source_model_rewrites": [
+        "Could we transform this fried rice into a Mediterranean-style meal?",
+        "Is it possible to convert this fried rice into a Mediterranean dish?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A one-pan rice similar to this, with Mediterranean flavors and ingredients.",
+          "before": "A pan of rice similar to this, but with Mediterranean flavors and ingredients.",
+          "reason": "Restore the explicit one-pan constraint.",
+          "view_index": 1
+        },
+        {
+          "after": "Rice like this, prepared in one pan but with Mediterranean flavors and ingredients.",
+          "before": "This dish should be a pan of rice, but with Mediterranean flavors and ingredients.",
+          "reason": "Restore one-pan and like-this reference relation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A one-pan rice like this, but with Mediterranean flavors and ingredients",
+      "notes": "Keep one-pan rice like this plus Mediterranean flavors and ingredients.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03374",
+      "scored_rewrites": [
+        "A one-pan rice similar to this, with Mediterranean flavors and ingredients.",
+        "Rice like this, prepared in one pan but with Mediterranean flavors and ingredients."
+      ],
+      "source_model_rewrites": [
+        "A pan of rice similar to this, but with Mediterranean flavors and ingredients.",
+        "This dish should be a pan of rice, but with Mediterranean flavors and ingredients."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please transform this stir-fried rice into a Mediterranean one-pan rice by substituting regional spices, vegetables, and proteins.",
+          "before": "Please transform this stir-fried rice into a Mediterranean one-pan dish by substituting regional spices, vegetables, and proteins.",
+          "reason": "Retain rice as the target rather than a generic dish.",
+          "view_index": 1
+        },
+        {
+          "after": "Reimagine this stir-fried rice as Mediterranean one-pan rice, swapping in regional spices, vegetables, and proteins.",
+          "before": "Consider reimagining this stir-fried rice as a Mediterranean one-pan rice, incorporating regional spices, vegetables, and proteins.",
+          "reason": "Preserve swapping/replacement rather than mere incorporation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please reinterpret this stir-fried rice as a Mediterranean one-pan rice, swapping in regional spices, vegetables, and proteins",
+      "notes": "Keep this stir-fried rice as Mediterranean one-pan rice and replacement with regional spices, vegetables and proteins.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03375",
+      "scored_rewrites": [
+        "Please transform this stir-fried rice into a Mediterranean one-pan rice by substituting regional spices, vegetables, and proteins.",
+        "Reimagine this stir-fried rice as Mediterranean one-pan rice, swapping in regional spices, vegetables, and proteins."
+      ],
+      "source_model_rewrites": [
+        "Please transform this stir-fried rice into a Mediterranean one-pan dish by substituting regional spices, vegetables, and proteins.",
+        "Consider reimagining this stir-fried rice as a Mediterranean one-pan rice, incorporating regional spices, vegetables, and proteins."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Ensure this outfit has a professional and sleek appearance in black.",
+          "before": "Ensure the outfit has a professional and sleek appearance in black.",
+          "reason": "Restore explicit this-outfit binding.",
+          "view_index": 1
+        },
+        {
+          "after": "Transform this outfit into a professional and sleek black ensemble.",
+          "before": "Transform the outfit into a professional and sleek black ensemble.",
+          "reason": "Restore explicit this-outfit binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this outfit professionally sleek in black",
+      "notes": "Keep this outfit, black color, professional presentation and sleek styling.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03550",
+      "scored_rewrites": [
+        "Ensure this outfit has a professional and sleek appearance in black.",
+        "Transform this outfit into a professional and sleek black ensemble."
+      ],
+      "source_model_rewrites": [
+        "Ensure the outfit has a professional and sleek appearance in black.",
+        "Transform the outfit into a professional and sleek black ensemble."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "a sleek all-black professional appearance",
+          "before": "a sleek black professional appearance",
+          "reason": "Restore all-black rather than unspecified black amount.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "sleek all-black professional look",
+      "notes": "Keep sleek, professional and entirely black scope.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03551",
+      "scored_rewrites": [
+        "a sleek all-black professional appearance",
+        "a professional sleek all-black look"
+      ],
+      "source_model_rewrites": [
+        "a sleek black professional appearance",
+        "a professional sleek all-black look"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Convert this into sleek black work attire.",
+          "before": "Convert this into a chic black work attire.",
+          "reason": "Preserve sleekness rather than replacing it with chic styling.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Turn this into a sleek black work outfit",
+      "notes": "Keep generic this as a sleek black work outfit; chic alone need not preserve sleekness.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03552",
+      "scored_rewrites": [
+        "Transform this into a streamlined black work ensemble.",
+        "Convert this into sleek black work attire."
+      ],
+      "source_model_rewrites": [
+        "Transform this into a streamlined black work ensemble.",
+        "Convert this into a chic black work attire."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Could you restyle this outfit into a sharp, all-black professional look?",
+      "notes": "Both retain this outfit, sharp/sleek professional styling and all-black scope.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03553",
+      "scored_rewrites": [
+        "Could you give this outfit a sleek, entirely black professional appearance?",
+        "Would it be possible to transform this outfit into a sharp, completely black professional style?"
+      ],
+      "source_model_rewrites": [
+        "Could you give this outfit a sleek, entirely black professional appearance?",
+        "Would it be possible to transform this outfit into a sharp, completely black professional style?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A polished, monochrome black version of this outfit, ready for office wear and minimal in style.",
+          "before": "A sleek, monochromatic black outfit suitable for office wear, maintaining a minimalist aesthetic.",
+          "reason": "Restore this-outfit version binding and polished character.",
+          "view_index": 1
+        },
+        {
+          "after": "This outfit should have a polished, monochrome black version that is office-ready and minimal.",
+          "before": "This outfit should be a refined, monochrome black ensemble, perfect for professional settings, with a clean, minimal design.",
+          "reason": "Restore office-specific readiness and the version relation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A polished monochrome black version of this outfit, office-ready and minimal",
+      "notes": "Keep a polished minimal monochrome-black version of this outfit and office readiness.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03554",
+      "scored_rewrites": [
+        "A polished, monochrome black version of this outfit, ready for office wear and minimal in style.",
+        "This outfit should have a polished, monochrome black version that is office-ready and minimal."
+      ],
+      "source_model_rewrites": [
+        "A sleek, monochromatic black outfit suitable for office wear, maintaining a minimalist aesthetic.",
+        "This outfit should be a refined, monochrome black ensemble, perfect for professional settings, with a clean, minimal design."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please convert the reference ensemble into an all-black, streamlined professional appearance with a clean, modern aesthetic.",
+          "before": "Please convert the reference ensemble into a sleek, all-black professional appearance with a contemporary, minimalist vibe.",
+          "reason": "Retain clean/modern without adding minimalist restriction.",
+          "view_index": 1
+        },
+        {
+          "after": "Please redesign the reference ensemble as an all-black, streamlined professional look with a clean and modern aesthetic.",
+          "before": "Please redesign the reference ensemble to achieve a polished, all-black, streamlined professional style with a fresh, modern aesthetic.",
+          "reason": "Remove extra polished/fresh attributes while retaining all stated constraints.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please transform the reference ensemble into an all-black, streamlined professional look with a clean, modern aesthetic",
+      "notes": "Keep reference ensemble, all-black streamlined professional look, clean and modern aesthetic.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03555",
+      "scored_rewrites": [
+        "Please convert the reference ensemble into an all-black, streamlined professional appearance with a clean, modern aesthetic.",
+        "Please redesign the reference ensemble as an all-black, streamlined professional look with a clean and modern aesthetic."
+      ],
+      "source_model_rewrites": [
+        "Please convert the reference ensemble into a sleek, all-black professional appearance with a contemporary, minimalist vibe.",
+        "Please redesign the reference ensemble to achieve a polished, all-black, streamlined professional style with a fresh, modern aesthetic."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "remove the main visual detail on the front",
+      "notes": "Both retain removal of the primary/dominant front visual feature without inferring a subtype.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03562",
+      "scored_rewrites": [
+        "eliminate the primary visual element on the front",
+        "take out the dominant feature on the front"
+      ],
+      "source_model_rewrites": [
+        "eliminate the primary visual element on the front",
+        "take out the dominant feature on the front"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A white crew-neck t-shirt with no print.",
+          "before": "a plain white crew-neck t-shirt with no designs",
+          "reason": "Retain no-print scope rather than broad no-design restriction.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "white crewneck tee no print",
+      "notes": "Keep white crewneck tee with no print; do not prohibit every possible design feature.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03563",
+      "scored_rewrites": [
+        "white crew-neck t-shirt without any prints",
+        "A white crew-neck t-shirt with no print."
+      ],
+      "source_model_rewrites": [
+        "white crew-neck t-shirt without any prints",
+        "a plain white crew-neck t-shirt with no designs"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Eliminate the prominent printed element to make this T-shirt plain.",
+          "before": "Eliminate the dominant graphic on the T-shirt.",
+          "reason": "Restore plain result and this-shirt binding; retain printed-element category.",
+          "view_index": 1
+        },
+        {
+          "after": "Make this T-shirt plain by taking away the prominent print.",
+          "before": "Remove the striking print from the T-shirt.",
+          "reason": "Restore plain result and explicit this-shirt reference.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make this T-shirt plain by removing the prominent printed element.",
+      "notes": "Retain this T-shirt made plain by removing its prominent printed element.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03564",
+      "scored_rewrites": [
+        "Eliminate the prominent printed element to make this T-shirt plain.",
+        "Make this T-shirt plain by taking away the prominent print."
+      ],
+      "source_model_rewrites": [
+        "Eliminate the dominant graphic on the T-shirt.",
+        "Remove the striking print from the T-shirt."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please present this tee with the primary print omitted.",
+          "before": "Please present this tee with the primary graphic omitted.",
+          "reason": "Retain the explicit print category.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you show this tee with the primary print removed?",
+      "notes": "Keep this tee with its primary print removed, without broadening print to arbitrary graphics.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03565",
+      "scored_rewrites": [
+        "Could you display this tee without the main print?",
+        "Please present this tee with the primary print omitted."
+      ],
+      "source_model_rewrites": [
+        "Could you display this tee without the main print?",
+        "Please present this tee with the primary graphic omitted."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "A T-shirt similar to this one, maintaining the silhouette and color palette of the image while removing the front motif.",
+          "before": "A T-shirt similar to this one, maintaining the silhouette and color scheme of the image while removing the front design.",
+          "reason": "Retain front motif rather than a broader front design.",
+          "view_index": 1
+        },
+        {
+          "after": "A T-shirt resembling this one, preserving the image's silhouette and color palette but eliminating the front motif.",
+          "before": "A T-shirt resembling this one, preserving the shape and color scheme but eliminating the front graphic.",
+          "reason": "Restore image/silhouette binding and the explicit motif category.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "A T-shirt like this, keeping the silhouette and color palette of the image but with the front motif removed",
+      "notes": "Keep a shirt like this with image silhouette and palette retained, and only the front motif removed.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03566",
+      "scored_rewrites": [
+        "A T-shirt similar to this one, maintaining the silhouette and color palette of the image while removing the front motif.",
+        "A T-shirt resembling this one, preserving the image's silhouette and color palette but eliminating the front motif."
+      ],
+      "source_model_rewrites": [
+        "A T-shirt similar to this one, maintaining the silhouette and color scheme of the image while removing the front design.",
+        "A T-shirt resembling this one, preserving the shape and color scheme but eliminating the front graphic."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please return the same tee, keeping the color palette and silhouette from the reference image, but completely removing any front graphic or logo",
+      "notes": "Both retain the same tee, reference palette/silhouette and complete removal of front graphic/logo; absence quantifiers remain equivalent.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "03567",
+      "scored_rewrites": [
+        "Please return the same tee, maintaining the color palette and silhouette from the reference image, and eliminate all front graphics or logos.",
+        "Please return the same tee, preserving the color palette and silhouette from the reference image, and remove any front graphic or logo."
+      ],
+      "source_model_rewrites": [
+        "Please return the same tee, maintaining the color palette and silhouette from the reference image, and eliminate all front graphics or logos.",
+        "Please return the same tee, preserving the color palette and silhouette from the reference image, and remove any front graphic or logo."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Show how these earrings look when worn.",
+      "notes": "Both retain how these earrings look when worn.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04650",
+      "scored_rewrites": [
+        "Demonstrate the appearance of these earrings when worn.",
+        "Illustrate the way these earrings look when worn."
+      ],
+      "source_model_rewrites": [
+        "Demonstrate the appearance of these earrings when worn.",
+        "Illustrate the way these earrings look when worn."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "these earrings in an on-ear view",
+          "before": "these earrings placed on the ear",
+          "reason": "Retain the native on-ear relation instead of potentially unattached placement.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "these earrings on‑ear",
+      "notes": "Keep the native on-ear presentation of these earrings, avoiding an unstated merely-placed interpretation.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04651",
+      "scored_rewrites": [
+        "these earrings worn on the ear",
+        "these earrings in an on-ear view"
+      ],
+      "source_model_rewrites": [
+        "these earrings worn on the ear",
+        "these earrings placed on the ear"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Show these earrings on someone’s ear",
+      "notes": "Both retain these earrings on an unspecified person ear without adding gender or wearer attributes.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04652",
+      "scored_rewrites": [
+        "Display these earrings on a person's ear.",
+        "Have these earrings shown on someone's ear."
+      ],
+      "source_model_rewrites": [
+        "Display these earrings on a person's ear.",
+        "Have these earrings shown on someone's ear."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "What do these earrings look like worn?",
+      "notes": "Both retain the question about the appearance of these earrings when worn.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04653",
+      "scored_rewrites": [
+        "What is the appearance of these earrings when worn?",
+        "How do these earrings appear when worn?"
+      ],
+      "source_model_rewrites": [
+        "What is the appearance of these earrings when worn?",
+        "How do these earrings appear when worn?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A close-up view of a person wearing these earrings.",
+          "before": "A detailed view of a person adorned with these earrings.",
+          "reason": "Restore explicit close-up and wearing condition instead of only detailed/adorned description.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "A close-up of a person wearing these earrings",
+      "notes": "Keep a close-up of a person wearing these earrings; detail alone does not guarantee a close-up.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04654",
+      "scored_rewrites": [
+        "A close-up view of a person wearing these earrings.",
+        "A magnified shot of a person wearing these earrings."
+      ],
+      "source_model_rewrites": [
+        "A detailed view of a person adorned with these earrings.",
+        "A magnified shot of a person wearing these earrings."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Please present an on-ear view demonstrating how these exact earrings look and fit on the earlobe",
+      "notes": "Both retain these exact/specific earrings on-ear, their appearance and fit on the earlobe.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04655",
+      "scored_rewrites": [
+        "Please show an on-ear perspective to illustrate the appearance and fit of these specific earrings on the earlobe.",
+        "Could you display an on-ear view to showcase how these particular earrings look and fit on the earlobe?"
+      ],
+      "source_model_rewrites": [
+        "Please show an on-ear perspective to illustrate the appearance and fit of these specific earrings on the earlobe.",
+        "Could you display an on-ear view to showcase how these particular earrings look and fit on the earlobe?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Present the flag of his country.",
+          "before": "Present the national flag.",
+          "reason": "Restore the his-country referent.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Display his country flag",
+      "notes": "Keep the flag of his country rather than an unspecified national flag.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04986",
+      "scored_rewrites": [
+        "Show the flag of his country.",
+        "Present the flag of his country."
+      ],
+      "source_model_rewrites": [
+        "Show the flag of his country.",
+        "Present the national flag."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "The national flag of the country depicted.",
+          "before": "the national flag displayed in the image",
+          "reason": "Restore country-shown binding instead of changing it to a displayed flag.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "national flag of the country shown",
+      "notes": "Keep the national flag corresponding to the shown country, without asserting that the flag itself is already shown.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04987",
+      "scored_rewrites": [
+        "The national flag of the country depicted.",
+        "the flag representing the nation depicted"
+      ],
+      "source_model_rewrites": [
+        "the national flag displayed in the image",
+        "the flag representing the nation depicted"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Show me his country's flag",
+      "notes": "Both retain showing the flag of his country/nation.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04988",
+      "scored_rewrites": [
+        "Display the flag of his nation.",
+        "Present the national flag of his country."
+      ],
+      "source_model_rewrites": [
+        "Display the flag of his nation.",
+        "Present the national flag of his country."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Which flag represents his country? Can you show it to me?",
+      "notes": "Both retain displaying the flag representing his country/nation.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04989",
+      "scored_rewrites": [
+        "Can you display the flag that represents his country?",
+        "Please present the flag that belongs to his nation."
+      ],
+      "source_model_rewrites": [
+        "Can you display the flag that represents his country?",
+        "Please present the flag that belongs to his nation."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Show the national flag that corresponds to the team jersey he is wearing.",
+          "before": "Show the national flag that corresponds to his team jersey.",
+          "reason": "Restore the explicit wearing condition.",
+          "view_index": 1
+        }
+      ],
+      "instruction": "Display the national flag matching the team jersey he is wearing.",
+      "notes": "Keep the national flag corresponding to the team jersey he is wearing, not merely his owned jersey.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04990",
+      "scored_rewrites": [
+        "Show the national flag that corresponds to the team jersey he is wearing.",
+        "Present the national flag that aligns with the team jersey he is wearing."
+      ],
+      "source_model_rewrites": [
+        "Show the national flag that corresponds to his team jersey.",
+        "Present the national flag that aligns with the team jersey he is wearing."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please display the official national flag corresponding to the country indicated by the football jersey worn in the image.",
+          "before": "Please display the official national flag corresponding to the country represented by the football jersey shown in the image.",
+          "reason": "Restore the worn-in-image condition instead of only shown jersey.",
+          "view_index": 1
+        },
+        {
+          "after": "Could you show the official national flag linked to the country indicated by the football jersey being worn in the picture?",
+          "before": "Could you show the official national flag linked to the country depicted on the football jersey in the picture?",
+          "reason": "Remove the added assumption that the country is depicted on the jersey and restore wearing condition.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please present the official national flag associated with the country indicated by the football jersey worn in the image.",
+      "notes": "Keep official national flag, country indicated by the football jersey, and jersey worn in the image; country need not be literally printed on it.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "04991",
+      "scored_rewrites": [
+        "Please display the official national flag corresponding to the country indicated by the football jersey worn in the image.",
+        "Could you show the official national flag linked to the country indicated by the football jersey being worn in the picture?"
+      ],
+      "source_model_rewrites": [
+        "Please display the official national flag corresponding to the country represented by the football jersey shown in the image.",
+        "Could you show the official national flag linked to the country depicted on the football jersey in the picture?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Remove the outer button-down shirt so that just the t-shirt remains.",
+          "before": "Unbutton the outer shirt completely, then leave the t-shirt.",
+          "reason": "Replace mere unbuttoning with removal of the outer shirt.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Remove the outer button-down shirt, leaving just the t-shirt.",
+      "notes": "Keep removing the outer button-down and leaving only the tee; unbuttoning alone is insufficient.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06185",
+      "scored_rewrites": [
+        "Take off the outer button-down shirt, keeping only the t-shirt.",
+        "Remove the outer button-down shirt so that just the t-shirt remains."
+      ],
+      "source_model_rewrites": [
+        "Take off the outer button-down shirt, keeping only the t-shirt.",
+        "Unbutton the outer shirt completely, then leave the t-shirt."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Keep only the tee and remove the button-down.",
+          "before": "keep the tee but remove the button-down.",
+          "reason": "Restore explicit only-tee scope.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "remove button down, keep only the tee",
+      "notes": "Keep removal of button-down and only the tee remaining.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06186",
+      "scored_rewrites": [
+        "remove the button-down shirt, keeping only the tee.",
+        "Keep only the tee and remove the button-down."
+      ],
+      "source_model_rewrites": [
+        "remove the button-down shirt, keeping only the tee.",
+        "keep the tee but remove the button-down."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "take off the outer white button down, leave just the tee",
+      "notes": "Both retain the outer white button-down removed and only the tee left; outer layering supports underneath.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06187",
+      "scored_rewrites": [
+        "remove the outer white button-down shirt, keeping only the tee underneath.",
+        "strip away the outer white button-down shirt, leaving just the tee."
+      ],
+      "source_model_rewrites": [
+        "remove the outer white button-down shirt, keeping only the tee underneath.",
+        "strip away the outer white button-down shirt, leaving just the tee."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you remove the button down shirt in the photo and leave only the t shirt?",
+      "notes": "Both preserve image button-down removal and only the t-shirt retained.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06188",
+      "scored_rewrites": [
+        "Can you take out the button-down shirt from the photo and keep only the t-shirt?",
+        "Could you eliminate the button-down shirt from the picture and retain just the t-shirt?"
+      ],
+      "source_model_rewrites": [
+        "Can you take out the button-down shirt from the photo and keep only the t-shirt?",
+        "Could you eliminate the button-down shirt from the picture and retain just the t-shirt?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Display the same outfit from the image without the outer button-down shirt, keeping only the white tee.",
+          "before": "display the outfit from the image, excluding the outer button-down shirt, and retain only the white tee.",
+          "reason": "Restore explicit same-outfit constraint.",
+          "view_index": 1
+        },
+        {
+          "after": "Present the same outfit seen in the image, removing the outer button-down shirt so only the white tee remains.",
+          "before": "present the outfit as seen in the image, removing the outer button-down shirt and focusing solely on the white tee.",
+          "reason": "Restore same outfit and actual only-tee remainder rather than attention/focus alone.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "show the same outfit from the image but without the outer button down, keeping only the white tee",
+      "notes": "Keep the same pictured outfit, remove its outer button-down, and retain only the white tee.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06189",
+      "scored_rewrites": [
+        "Display the same outfit from the image without the outer button-down shirt, keeping only the white tee.",
+        "Present the same outfit seen in the image, removing the outer button-down shirt so only the white tee remains."
+      ],
+      "source_model_rewrites": [
+        "display the outfit from the image, excluding the outer button-down shirt, and retain only the white tee.",
+        "present the outfit as seen in the image, removing the outer button-down shirt and focusing solely on the white tee."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please remove the outer button-down shirt from the look in the provided image so only the plain white t-shirt remains visible.",
+          "before": "Please remove the outer button-down shirt to reveal only the plain white t-shirt.",
+          "reason": "Restore the provided-image binding and visible-only condition.",
+          "view_index": 1
+        },
+        {
+          "after": "Please take out the outer button-down shirt in the provided image to leave just the plain white t-shirt visible.",
+          "before": "Please take out the outer button-down shirt to expose just the plain white t-shirt.",
+          "reason": "Restore explicit provided-image binding.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please modify the look in the provided image by removing the outer button down shirt so that only the plain white t shirt remains visible",
+      "notes": "Keep the provided-image look, outer button-down removal and only plain white t-shirt visible.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06190",
+      "scored_rewrites": [
+        "Please remove the outer button-down shirt from the look in the provided image so only the plain white t-shirt remains visible.",
+        "Please take out the outer button-down shirt in the provided image to leave just the plain white t-shirt visible."
+      ],
+      "source_model_rewrites": [
+        "Please remove the outer button-down shirt to reveal only the plain white t-shirt.",
+        "Please take out the outer button-down shirt to expose just the plain white t-shirt."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Make the nails natural and free of polish.",
+          "before": "Apply natural nail polish to the nails.",
+          "reason": "Reverse the incorrect polish-application operation to the source no-polish condition.",
+          "view_index": 1
+        },
+        {
+          "after": "Give the nails a natural look without polish.",
+          "before": "Use unpolished nails for the manicure.",
+          "reason": "Restore natural appearance and remove the added manicure setting.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make the nails natural with no polish.",
+      "notes": "Keep natural nails without polish; applying natural polish contradicts the source and a manicure is unstated.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06401",
+      "scored_rewrites": [
+        "Make the nails natural and free of polish.",
+        "Give the nails a natural look without polish."
+      ],
+      "source_model_rewrites": [
+        "Apply natural nail polish to the nails.",
+        "Use unpolished nails for the manicure."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "bare natural nails, no polish",
+      "notes": "Both preserve bare/natural nails and no polish.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06402",
+      "scored_rewrites": [
+        "natural nails without any polish",
+        "nails in their natural state, without any polish"
+      ],
+      "source_model_rewrites": [
+        "natural nails without any polish",
+        "nails in their natural state, without any polish"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Make the nails in the photo look natural without polish",
+      "notes": "Both retain pictured nails looking natural without polish; eliminating any polish expresses the same absence requirement.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06403",
+      "scored_rewrites": [
+        "Ensure the nails in the photo appear natural, free of polish.",
+        "Eliminate any polish on the nails in the photo to make them look natural."
+      ],
+      "source_model_rewrites": [
+        "Ensure the nails in the photo appear natural, free of polish.",
+        "Eliminate any polish on the nails in the photo to make them look natural."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you remove the nude polish and show the nails completely natural?",
+      "notes": "Both preserve nude-polish removal and completely natural nails.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06404",
+      "scored_rewrites": [
+        "Can you eliminate the nude polish and display the nails entirely in their natural state?",
+        "Could you take out the nude polish and reveal the nails in their complete natural condition?"
+      ],
+      "source_model_rewrites": [
+        "Can you eliminate the nude polish and display the nails entirely in their natural state?",
+        "Could you take out the nude polish and reveal the nails in their complete natural condition?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Transform the nails from the image by stripping all color so they appear clean, bare, and natural",
+      "notes": "Both preserve all-color removal from image nails for clean, bare and natural appearance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06405",
+      "scored_rewrites": [
+        "Remove any color from the nails in the image to make them appear clean, bare, and natural.",
+        "Strip away all color from the nails in the image to leave them looking clean, bare, and natural."
+      ],
+      "source_model_rewrites": [
+        "Remove any color from the nails in the image to make them appear clean, bare, and natural.",
+        "Strip away all color from the nails in the image to leave them looking clean, bare, and natural."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please display the same hand with natural nail beds, eliminating every trace of polish for a clean, untreated appearance.",
+          "before": "Please display the hand with natural nail beds, eliminating any polish for a clean, untreated appearance.",
+          "reason": "Restore same-hand constraint and every-trace removal scope.",
+          "view_index": 1
+        },
+        {
+          "after": "Show the same hand with the nail beds appearing natural and no trace of polish, for a clean, untreated look.",
+          "before": "Show the hand with unpolished nails, ensuring no traces of polish remain for a fresh, untreated look.",
+          "reason": "Restore same hand, nail-bed scope and clean rather than fresh substitution.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please present the same hand with the nail beds shown naturally, removing every trace of polish for a clean, untreated look",
+      "notes": "Keep the same hand, natural nail beds, every trace of polish removed and clean untreated appearance.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "06406",
+      "scored_rewrites": [
+        "Please display the same hand with natural nail beds, eliminating every trace of polish for a clean, untreated appearance.",
+        "Show the same hand with the nail beds appearing natural and no trace of polish, for a clean, untreated look."
+      ],
+      "source_model_rewrites": [
+        "Please display the hand with natural nail beds, eliminating any polish for a clean, untreated appearance.",
+        "Show the hand with unpolished nails, ensuring no traces of polish remain for a fresh, untreated look."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Enhance the boldness and prominence of the pink stripes on the cardigan.",
+          "before": "Enhance the visibility of the pink stripes on the cardigan.",
+          "reason": "Retain both source boldness and prominence targets.",
+          "view_index": 1
+        },
+        {
+          "after": "Increase the boldness and prominence of the pink stripes on the cardigan.",
+          "before": "Increase the boldness of the pink stripes on the cardigan.",
+          "reason": "Restore the explicit prominence condition alongside boldness.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Make the pink stripes on the cardigan bolder and more prominent.",
+      "notes": "Keep pink cardigan stripes both bolder and more prominent, without reducing the target to visibility alone.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07157",
+      "scored_rewrites": [
+        "Enhance the boldness and prominence of the pink stripes on the cardigan.",
+        "Increase the boldness and prominence of the pink stripes on the cardigan."
+      ],
+      "source_model_rewrites": [
+        "Enhance the visibility of the pink stripes on the cardigan.",
+        "Increase the boldness of the pink stripes on the cardigan."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "bolder pink stripes on the cardigan",
+      "notes": "Both preserve stronger/more prominent pink cardigan stripes; neither introduces a specific unrequested thickness.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07158",
+      "scored_rewrites": [
+        "strengthen the pink stripes on the cardigan",
+        "make the pink stripes on the cardigan more prominent"
+      ],
+      "source_model_rewrites": [
+        "strengthen the pink stripes on the cardigan",
+        "make the pink stripes on the cardigan more prominent"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "make the cardigan stripes thicker and the pink more vivid",
+      "notes": "Both preserve thicker cardigan stripes and more vivid pink.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07159",
+      "scored_rewrites": [
+        "increase the thickness of the cardigan stripes and enhance the vividness of the pink color.",
+        "make the stripes on the cardigan wider and intensify the pink hue."
+      ],
+      "source_model_rewrites": [
+        "increase the thickness of the cardigan stripes and enhance the vividness of the pink color.",
+        "make the stripes on the cardigan wider and intensify the pink hue."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you intensify the pink bands and make the cardigan stripes stand out more?",
+      "notes": "Both preserve intensification of pink bands and increased prominence of cardigan stripes.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07160",
+      "scored_rewrites": [
+        "Can you enhance the pink bands and ensure the cardigan stripes are more prominent?",
+        "Could you amplify the pink bands and make the cardigan stripes more noticeable?"
+      ],
+      "source_model_rewrites": [
+        "Can you enhance the pink bands and ensure the cardigan stripes are more prominent?",
+        "Could you amplify the pink bands and make the cardigan stripes more noticeable?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "enhance the cardigan from the photo by thickening the pink stripes and boosting contrast",
+      "notes": "Both retain the photographed cardigan, thickened pink stripes and increased contrast.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07161",
+      "scored_rewrites": [
+        "thicken the pink stripes on the cardigan from the photo and increase the contrast.",
+        "boost the contrast and thicken the pink stripes on the cardigan in the photo."
+      ],
+      "source_model_rewrites": [
+        "thicken the pink stripes on the cardigan from the photo and increase the contrast.",
+        "boost the contrast and thicken the pink stripes on the cardigan in the photo."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you enhance the cardigan in the image by making the pink stripe pattern wider, brighter, and significantly more prominent?",
+          "before": "Could you enhance the cardigan in the image by making the pink stripe pattern wider, brighter, and more dominant?",
+          "reason": "Retain significant degree of prominence rather than unspecified greater dominance.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please transform the cardigan in the provided image so the pink stripe pattern appears wider, brighter, and significantly more prominent",
+      "notes": "Keep image cardigan, wider/brighter pink stripe pattern and significant increased prominence.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07162",
+      "scored_rewrites": [
+        "Please make the pink stripe pattern on the cardigan in the image appear wider, brighter, and much more noticeable.",
+        "Could you enhance the cardigan in the image by making the pink stripe pattern wider, brighter, and significantly more prominent?"
+      ],
+      "source_model_rewrites": [
+        "Please make the pink stripe pattern on the cardigan in the image appear wider, brighter, and much more noticeable.",
+        "Could you enhance the cardigan in the image by making the pink stripe pattern wider, brighter, and more dominant?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Make the bikini top a strapless bandeau.",
+      "notes": "Both preserve bikini-top conversion to a strapless bandeau.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07187",
+      "scored_rewrites": [
+        "Transform the bikini top into a strapless bandeau.",
+        "Alter the bikini top to feature a strapless bandeau design."
+      ],
+      "source_model_rewrites": [
+        "Transform the bikini top into a strapless bandeau.",
+        "Alter the bikini top to feature a strapless bandeau design."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "A white bikini top in a strapless bandeau style.",
+          "before": "bikini top with white strapless bandeau",
+          "reason": "Preserve white as the bikini-top color and the bandeau target relation.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "white bikini top as strapless bandeau",
+      "notes": "Keep the entire white bikini top in strapless-bandeau form, not merely a white component.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07188",
+      "scored_rewrites": [
+        "white strapless bandeau bikini top",
+        "A white bikini top in a strapless bandeau style."
+      ],
+      "source_model_rewrites": [
+        "white strapless bandeau bikini top",
+        "bikini top with white strapless bandeau"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Make the bikini top from the photo a strapless bandeau",
+      "notes": "Both retain the photo bikini top converted to a strapless bandeau.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07189",
+      "scored_rewrites": [
+        "Transform the bikini top in the image into a strapless bandeau.",
+        "Alter the bikini top shown in the picture to be a strapless bandeau."
+      ],
+      "source_model_rewrites": [
+        "Transform the bikini top in the image into a strapless bandeau.",
+        "Alter the bikini top shown in the picture to be a strapless bandeau."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [],
+      "instruction": "Can you change the white bikini top in the image to a strapless bandeau?",
+      "notes": "Both retain the white image bikini top changed into a strapless bandeau.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07190",
+      "scored_rewrites": [
+        "Could you modify the white bikini top in the image to a strapless bandeau?",
+        "Is it possible to alter the white bikini top in the image into a strapless bandeau?"
+      ],
+      "source_model_rewrites": [
+        "Could you modify the white bikini top in the image to a strapless bandeau?",
+        "Is it possible to alter the white bikini top in the image into a strapless bandeau?"
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform the white scoop bikini top shown into a clean strapless bandeau style.",
+          "before": "Transform the white scoop bikini top into a sleek strapless bandeau style.",
+          "reason": "Restore shown reference and clean style instead of added sleekness.",
+          "view_index": 1
+        },
+        {
+          "after": "Alter the shown white scoop bikini top to a clean strapless bandeau design.",
+          "before": "Alter the white scoop bikini top to a minimalist strapless bandeau design.",
+          "reason": "Remove minimalist narrowing and restore shown/clean constraints.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Convert the white scoop bikini top shown to a clean strapless bandeau style",
+      "notes": "Keep the shown white scoop bikini top and a clean strapless-bandeau target; no minimalist or sleek restriction is stated.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07191",
+      "scored_rewrites": [
+        "Transform the white scoop bikini top shown into a clean strapless bandeau style.",
+        "Alter the shown white scoop bikini top to a clean strapless bandeau design."
+      ],
+      "source_model_rewrites": [
+        "Transform the white scoop bikini top into a sleek strapless bandeau style.",
+        "Alter the white scoop bikini top to a minimalist strapless bandeau design."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Transform the bikini top in the image into a matching white strapless bandeau with identical fit.",
+          "before": "Transform the bikini top in the image into a white strapless bandeau with identical fit.",
+          "reason": "Restore the explicit matching condition.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please transform the bikini top in the provided image into a matching white strapless bandeau design with the same fit",
+      "notes": "Keep the image bikini top, matching white strapless-bandeau design and same fit.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07192",
+      "scored_rewrites": [
+        "Please convert the bikini top in the image into a matching white strapless bandeau with the same fit.",
+        "Transform the bikini top in the image into a matching white strapless bandeau with identical fit."
+      ],
+      "source_model_rewrites": [
+        "Please convert the bikini top in the image into a matching white strapless bandeau with the same fit.",
+        "Transform the bikini top in the image into a white strapless bandeau with identical fit."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [],
+      "instruction": "Make the knit texture of the sweater chunkier and more pronounced.",
+      "notes": "Both retain chunkier and more pronounced knit texture on the sweater.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07499",
+      "scored_rewrites": [
+        "Enhance the knit texture of the sweater to make it appear chunkier and more pronounced.",
+        "Increase the visibility of the knit texture on the sweater by making it chunkier and more pronounced."
+      ],
+      "source_model_rewrites": [
+        "Enhance the knit texture of the sweater to make it appear chunkier and more pronounced.",
+        "Increase the visibility of the knit texture on the sweater by making it chunkier and more pronounced."
+      ],
+      "status": "pass"
+    },
+    {
+      "edits": [
+        {
+          "after": "Chunkier knit texture on the sweater in the photo.",
+          "before": "thicker knit texture for the sweater in the photo",
+          "reason": "Preserve chunkier rather than only thicker knit texture.",
+          "view_index": 1
+        },
+        {
+          "after": "The sweater in the photo with a chunkier knit texture.",
+          "before": "coarser knit texture for the sweater in the photo",
+          "reason": "Preserve chunkiness rather than potentially rougher/coarser texture.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "chunkier knit texture for the sweater in the photo",
+      "notes": "Keep chunkier knit texture of the photo sweater without resolving chunkiness to thickness or coarseness alone.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07500",
+      "scored_rewrites": [
+        "Chunkier knit texture on the sweater in the photo.",
+        "The sweater in the photo with a chunkier knit texture."
+      ],
+      "source_model_rewrites": [
+        "thicker knit texture for the sweater in the photo",
+        "coarser knit texture for the sweater in the photo"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Make the grey sweater appear thicker with a chunkier knit.",
+          "before": "enhance the thickness of the grey sweater by using a chunkier knit.",
+          "reason": "Preserve appearance scope instead of actual thickness.",
+          "view_index": 1
+        },
+        {
+          "after": "Give the grey sweater a thicker look with a more chunky knit.",
+          "before": "give the grey sweater a thicker appearance through a more substantial knit.",
+          "reason": "Restore chunkier-knit target rather than broader substantial knit.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "make the grey sweater look thicker with a more chunky knit",
+      "notes": "Keep grey sweater looking thicker with chunkier knit; no actual material-thickness change is asserted.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07501",
+      "scored_rewrites": [
+        "Make the grey sweater appear thicker with a chunkier knit.",
+        "Give the grey sweater a thicker look with a more chunky knit."
+      ],
+      "source_model_rewrites": [
+        "enhance the thickness of the grey sweater by using a chunkier knit.",
+        "give the grey sweater a thicker appearance through a more substantial knit."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Could you modify the sweater in the image to have a chunkier, more textured knit?",
+          "before": "Could you modify the sweater in the image to have a thicker, more textured knit?",
+          "reason": "Preserve explicit chunkier texture rather than only thickness.",
+          "view_index": 1
+        },
+        {
+          "after": "Would it be possible to alter the sweater in the image to feature a chunkier knit with more texture?",
+          "before": "Would it be possible to alter the sweater in the image to feature a chunkier, more intricate knit?",
+          "reason": "Restore more-textured condition instead of added intricacy.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Can you change the sweater in the image to a chunkier, more textured knit?",
+      "notes": "Keep image sweater with a chunkier and more textured knit, not merely thicker or more intricate.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07502",
+      "scored_rewrites": [
+        "Could you modify the sweater in the image to have a chunkier, more textured knit?",
+        "Would it be possible to alter the sweater in the image to feature a chunkier knit with more texture?"
+      ],
+      "source_model_rewrites": [
+        "Could you modify the sweater in the image to have a thicker, more textured knit?",
+        "Would it be possible to alter the sweater in the image to feature a chunkier, more intricate knit?"
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Enhance the knit definition on the grey crewneck sweater so the stitches appear chunky.",
+          "before": "enhance the texture of the knit on the grey crewneck sweater by making the stitches appear chunky.",
+          "reason": "Restore knit definition rather than general texture enhancement.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "increase the knit definition on the grey crewneck sweater so the stitches appear chunky",
+      "notes": "Keep increased knit definition on grey crewneck sweater and chunky-looking stitches.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07503",
+      "scored_rewrites": [
+        "augment the definition of the knit on the grey crewneck sweater to make the stitches look chunky.",
+        "Enhance the knit definition on the grey crewneck sweater so the stitches appear chunky."
+      ],
+      "source_model_rewrites": [
+        "augment the definition of the knit on the grey crewneck sweater to make the stitches look chunky.",
+        "enhance the texture of the knit on the grey crewneck sweater by making the stitches appear chunky."
+      ],
+      "status": "corrected"
+    },
+    {
+      "edits": [
+        {
+          "after": "Please update the grey sweater in the photo to feature a heavier gauge knit with pronounced texture throughout for a chunkier overall look.",
+          "before": "Please update the grey sweater in the photo to have a thicker knit with noticeable texture across the entire piece for a more substantial appearance.",
+          "reason": "Keep native heavier gauge and pronounced texture rather than resolving to thicker/noticeable knit.",
+          "view_index": 1
+        },
+        {
+          "after": "Could you adjust the grey sweater from the photo to have a heavier gauge knit and pronounced texture throughout, making its overall look chunkier?",
+          "before": "Could you adjust the grey sweater in the image to incorporate a denser knit with visible texture for a bulkier overall effect?",
+          "reason": "Preserve heavier-gauge ambiguity and source appearance target rather than denser knit/bulkier effect.",
+          "view_index": 2
+        }
+      ],
+      "instruction": "Please modify the grey sweater from the photo to feature a heavier gauge knit with pronounced texture throughout for a chunkier look overall",
+      "notes": "Preserve the native heavier-gauge phrase, pronounced texture throughout, photographed grey sweater and chunkier overall look without repairing possible textile ambiguity.",
+      "passed_for_controlled_diagnostic": true,
+      "query_id": "07504",
+      "scored_rewrites": [
+        "Please update the grey sweater in the photo to feature a heavier gauge knit with pronounced texture throughout for a chunkier overall look.",
+        "Could you adjust the grey sweater from the photo to have a heavier gauge knit and pronounced texture throughout, making its overall look chunkier?"
+      ],
+      "source_model_rewrites": [
+        "Please update the grey sweater in the photo to have a thicker knit with noticeable texture across the entire piece for a more substantial appearance.",
+        "Could you adjust the grey sweater in the image to incorporate a denser knit with visible texture for a bulkier overall effect?"
+      ],
+      "status": "corrected"
+    }
+  ],
+  "rewrites_edited": 111,
+  "rewrites_reviewed": 192,
+  "scope": "Controlled AI-reviewed held-out paraphrase-allocation evaluation under the frozen protocol; not fully automatic end-to-end CIR",
+  "scored_rewrite_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/reviewed_rewrites.jsonl",
+  "semantic_equivalence_note": "Explicit review decisions and lexical checks do not prove semantic equivalence",
+  "shard_plan": {
+    "path": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shards.json",
+    "sha256": "70cd762837d81a6efde938ec4ca703d5cd50a2d00dc406c610442f2fd9a86914"
+  },
+  "source_generation_file": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_3/generated_rewrites.jsonl",
+  "source_generation_sha256": "94274d5d21f5bad3dc642494bb9f7298a349da7f5c41a16b73ab3c79ae175c9e",
+  "source_sha256": "ae8d087a4ba1996bf786f8d84813a4328c32e6fd20a40897487b68f18038a4bf",
+  "split": "heldout"
+}

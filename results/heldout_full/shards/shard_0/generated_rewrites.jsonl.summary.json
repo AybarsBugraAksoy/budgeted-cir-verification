@@ -1,0 +1,18 @@
+{
+  "mode": "generate_rewrites",
+  "complete_inputs": 102,
+  "rewrite_count": 204,
+  "wall_seconds": 386.6632363498211,
+  "run_fingerprint": "673b73c991f9101d5288634cf75fc494dd8866e375df2c65d6913efcdd1585cf",
+  "model_runtime": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.3",
+    "cuda": "12.1",
+    "cudnn": 90100,
+    "gpu_name": "NVIDIA A100-SXM-64GB",
+    "gpu_total_memory_bytes": 68099571712,
+    "model_load_seconds": 137.82411805726588
+  },
+  "output": "/leonardo_work/AIFAC_S07_109/aaksoy/ee586/results/heldout_full/shards/shard_0/generated_rewrites.jsonl",
+  "semantic_equivalence": "requires_audit"
+}

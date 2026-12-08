@@ -1,0 +1,10 @@
+{
+  "parent_protocol_sha256": "5cb71955c38ef3be8a6ff12888a90a2a3305d7d340ea7e28b277f51b0db34d44",
+  "scoring_protocol_sha256": "7e1f3c1be2dbb89d32bc589e912a726b94da3cb75aaa61c6615f0e1d9d275301",
+  "checks": {
+    "mean_point_gain_at_least_one_pp": false,
+    "mean_nominal_ci_lower_strictly_positive": false
+  },
+  "primary_criterion_met": false,
+  "role": "Prospective supplemental AP result; no wording robustness or externaldataset conclusion"
+}

@@ -1,0 +1,336 @@
+{
+  "updated_utc": "2026-11-21T04:53:22.616596+00:00",
+  "preflight": {
+    "job_id": "65006062",
+    "status": "COMPLETED",
+    "gpu": "NVIDIA A100-SXM-64GB",
+    "driver": "535.274.02"
+  },
+  "experiment_scope": "Completed historical restricted-gallery pilots and completed full-release-index DEVELOPMENT experiment; confirmatory held-out evaluation remains separate.",
+  "families": 2,
+  "incoming_wordings": 12,
+  "gallery_images": 1500,
+  "expected_verifier_judgments": 720,
+  "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "model_scores_present": true,
+  "retrieval": {
+    "job_id": "65006399",
+    "status": "COMPLETED",
+    "retry_compatibility": "remove unsupported return_dict; no-op injection numerical check added"
+  },
+  "rewrites": {
+    "v1_job": "65006402",
+    "v2_job": "65006557",
+    "v3_job": "65006721",
+    "status": "V1/V2 retained; V3 lexical gate aborted; controlled final AI-reviewed panel constructed separately"
+  },
+  "history": [
+    {
+      "job_id": "65006208",
+      "stage": "retrieval",
+      "status": "FAILED",
+      "reason": "Upstream CLIP helper supplied return_dict keyword removed in transformers4.57.3; gallery embeddings preserved."
+    },
+    {
+      "job_id": "65006235",
+      "stage": "rewrites",
+      "status": "CANCELLED",
+      "reason": "dependency failed; no model inference started."
+    }
+  ],
+  "unfiltered_v2_scoring": {
+    "job_id": "65006732",
+    "status": "COMPLETED",
+    "successful_judgments": 720,
+    "scope": "quality ablation"
+  },
+  "preliminary_reviewed_scoring": {
+    "job_id": "65006814",
+    "status": "COMPLETED",
+    "successful_judgments": 720,
+    "scope": "preliminary panel retained after independent reviewer flagged three ambiguous phrases"
+  },
+  "final_reviewed_scoring": {
+    "job_id": "65006940",
+    "status": "COMPLETED",
+    "target_successful_judgments": 720,
+    "inputs": "reviewed_rewrites_final.jsonl",
+    "successful_judgments": 720
+  },
+  "full_gallery_retrieval": {
+    "job_id": "65006951",
+    "status": "COMPLETED",
+    "inputs": 216,
+    "families": 36,
+    "gallery_images_decoded": 109598,
+    "failed_gallery_images": 2
+  },
+  "development_generation": {
+    "job_id": "65007071",
+    "status": "COMPLETED",
+    "inputs": 216,
+    "rewrite_views": 432,
+    "gpu_count": 4,
+    "scope": "full-gallery development, source-only AI review before scoring",
+    "exit_code": "0:0",
+    "slurm_elapsed_seconds": 388,
+    "successful_inputs": 216,
+    "successful_rewrites": 432,
+    "shards": [
+      {
+        "shard_id": 0,
+        "complete_inputs": 54,
+        "rewrite_count": 108,
+        "driver_wall_seconds": 369.2810074649751,
+        "model_load_seconds": 156.9857967189746,
+        "run_fingerprint": "e2f7d4079ace3d4de3d2282cae8d6a1d34ac90d15ba998a90dfe82a2b90bad9f",
+        "raw_generation_sha256": "dc7ed4bc32ae658caa3529f4628f8cf3a77ce09b6edaf134d20803556f8d1c78"
+      },
+      {
+        "shard_id": 1,
+        "complete_inputs": 54,
+        "rewrite_count": 108,
+        "driver_wall_seconds": 368.740827155998,
+        "model_load_seconds": 156.98562415200286,
+        "run_fingerprint": "0936f7c3298727aabff174576c83a0e90fc1ae59716c48fbeec008a87e89f426",
+        "raw_generation_sha256": "55005a9b211e95bed5da8be9553aa70cb7024a06991ae89eb0cd32dd34db8998"
+      },
+      {
+        "shard_id": 2,
+        "complete_inputs": 54,
+        "rewrite_count": 108,
+        "driver_wall_seconds": 365.47233728005085,
+        "model_load_seconds": 156.9857715399703,
+        "run_fingerprint": "4b40d2162cd3ef15b1c4e58e873c9173bd6aa4d2bf2c1c086da787e441fd6a46",
+        "raw_generation_sha256": "bf59ce6c77cdf363501cec5c8c55da58c244c514cabbe2f361d2ea07b3645bc5"
+      },
+      {
+        "shard_id": 3,
+        "complete_inputs": 54,
+        "rewrite_count": 108,
+        "driver_wall_seconds": 364.7085669049993,
+        "model_load_seconds": 156.92724285204895,
+        "run_fingerprint": "f19f66c124e4fbc47d8dd7609341be6dfaf97310e33c6c5ccfa3ba882193a146",
+        "raw_generation_sha256": "800bf7ea923adccfbbe39a787e7d037cebbe82f93bd4b2e721763ecce0be21b7"
+      }
+    ]
+  },
+  "legacy_top_level_fields_scope": "families/incoming_wordings/gallery_images/expected_verifier_judgments describe the initial restricted-gallery pilot only",
+  "current_experiment": {
+    "scope": "Controlled AI-reviewed full-gallery DEVELOPMENT allocation diagnostic; not fully automatic end-to-end evaluation",
+    "families": 36,
+    "incoming_wordings": 216,
+    "gallery_images_available": 109598,
+    "gallery_images_failed": 2,
+    "released_index_signatures": 109600,
+    "expected_verifier_judgments": 12960,
+    "heldout_inputs_used": false,
+    "score_job_id": "65007542",
+    "status": "COMPLETED",
+    "observed_successful_judgments": 12960,
+    "completed_inputs": 216,
+    "analysis_status": "COMPLETE_EXPLORATORY",
+    "merged_cache": "results/development_full/model_scores.jsonl",
+    "merged_cache_sha256": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73",
+    "analysis_summary": "results/development_full/analysis_summary.json"
+  },
+  "development_review": {
+    "status": "COMPLETE_FOR_CONTROLLED_DIAGNOSTIC",
+    "inputs_reviewed": 216,
+    "rewrite_strings_reviewed": 432,
+    "rewrite_strings_edited": 246,
+    "inputs_with_edits": 141,
+    "reviewers": "Four AI research assistants; project context available, not independent human certification",
+    "note": "Edit counts include conservative binding/scope/terminology clarifications and are not a certified semantic-error rate. Original generation files are retained unchanged.",
+    "immutable_input_chain_readonly_audit": "All four generated→reviewed input contracts, edit reconstructions, source hashes, and common generator/scorer profiles passed."
+  },
+  "development_scoring": {
+    "job_id": "65007542",
+    "status": "COMPLETED",
+    "exit_code_at_observation": "0:0",
+    "slurm_elapsed_seconds_at_observation": 1160,
+    "observed_utc": "2026-11-21T04:50:41.230243+00:00",
+    "gpu_count": 4,
+    "target_inputs": 216,
+    "target_judgments": 12960,
+    "observed_successful_judgments": 12960,
+    "frozen_driver_and_inputs_unchanged": true,
+    "shards": [
+      {
+        "shard_id": 0,
+        "target_inputs": 54,
+        "target_judgments": 3240,
+        "observed_successful_judgments": 3240,
+        "reviewed_input_sha256": "a5c2e2de190b9d310b615e72c2145808e3368d150fd10f3a7935123219e456ed",
+        "observed_phase": "complete",
+        "observed_complete_inputs": 54,
+        "status": "COMPLETED",
+        "run_fingerprint": "59153418346cfb4f0fa0d96a26e78cbddb31b96abad0e06a480e33cb3d4f3f98",
+        "driver_wall_seconds": 1109.6316646621563,
+        "model_load_seconds": 183.1644799360074
+      },
+      {
+        "shard_id": 1,
+        "target_inputs": 54,
+        "target_judgments": 3240,
+        "observed_successful_judgments": 3240,
+        "reviewed_input_sha256": "dc5700d9a54e3b60c37a09c6659d86310ce5852d06c39727d9212f177278dbe1",
+        "observed_phase": "complete",
+        "observed_complete_inputs": 54,
+        "status": "COMPLETED",
+        "run_fingerprint": "1e9b08d71687cc238fff9787ab6b90d76457c5fcea53be5ed2818a2fc3c84ffc",
+        "driver_wall_seconds": 1129.5890271971002,
+        "model_load_seconds": 183.16443155007437
+      },
+      {
+        "shard_id": 2,
+        "target_inputs": 54,
+        "target_judgments": 3240,
+        "observed_successful_judgments": 3240,
+        "reviewed_input_sha256": "23d36c42704ca5a2484015b5ad67d96d4200166ead07decfd7009d750fa6959a",
+        "observed_phase": "complete",
+        "observed_complete_inputs": 54,
+        "status": "COMPLETED",
+        "run_fingerprint": "2818c7eb7bd8fbff7d86eb8facc28257fedc06957138748260a9a76c7d46c1d3",
+        "driver_wall_seconds": 1125.7524684229866,
+        "model_load_seconds": 183.1643872060813
+      },
+      {
+        "shard_id": 3,
+        "target_inputs": 54,
+        "target_judgments": 3240,
+        "observed_successful_judgments": 3240,
+        "reviewed_input_sha256": "92f2a4089e8c655829552be22024d9a2d965cab6f6c64a8a7e7fec7cd1670283",
+        "observed_phase": "complete",
+        "observed_complete_inputs": 54,
+        "status": "COMPLETED",
+        "run_fingerprint": "602a8bccd79388c985fef34d05ece52cbfe5c50d28ac8e98b77d7123db65aa07",
+        "driver_wall_seconds": 1141.2104576909915,
+        "model_load_seconds": 183.1642146469094
+      }
+    ],
+    "exit_code": "0:0",
+    "slurm_elapsed_seconds": 1160,
+    "completed_inputs": 216,
+    "actual_judgment_count": 12960,
+    "allocated_gpu_seconds": 4640,
+    "full_logit_sanity": {
+      "judgments_checked": 12960,
+      "exact_coverage_and_logit_cache_alignment": true,
+      "answer_label_mass": {
+        "min": 0.9957078682764993,
+        "median": 0.9994146532808275,
+        "mean": 0.9992828665253396,
+        "max": 0.9999864213423892,
+        "count_below_0_1": 0,
+        "count_below_0_5": 0
+      },
+      "analysis_sha256": "07d8c1f810b9b7535a6167079eb64d684a2de6f082ab7f06a1163eb28b4bfa7d"
+    }
+  },
+  "development_analysis": {
+    "status": "COMPLETE_EXPLORATORY",
+    "summary": "results/development_full/analysis_summary.json",
+    "summary_sha256": "07d8c1f810b9b7535a6167079eb64d684a2de6f082ab7f06a1163eb28b4bfa7d",
+    "merged_cache_sha256": "cb34fc13520c5dc299e4b8fd70ff343ea3d3e010ac64d811e833be8497740c73",
+    "policy_comparison": "results/development_full/policy_comparison.json",
+    "scope": "EXPLORATORY_controlled_AI_reviewed_DEVELOPMENT_full_gallery_experiment",
+    "fully_automatic_end_to_end_claim": false,
+    "heldout_inputs_used": false,
+    "public_labels_semantically_certified": false,
+    "primary_exploratory_contrasts": {
+      "disagreement_minus_random:mean_ap10": {
+        "difference": 0.00013965159966593062,
+        "ci95": [
+          -0.0018502876459225626,
+          0.0019731274546426953
+        ],
+        "reference_groups": 36,
+        "intents": 36,
+        "bootstrap_replicates": 2000,
+        "bootstrap_seed": 586,
+        "interval_warning": null
+      },
+      "disagreement_minus_random:worst_wording_ap10": {
+        "difference": 0.001428938859494415,
+        "ci95": [
+          -0.0014021209950029342,
+          0.005910504850088185
+        ],
+        "reference_groups": 36,
+        "intents": 36,
+        "bootstrap_replicates": 2000,
+        "bootstrap_seed": 586,
+        "interval_warning": null
+      },
+      "disagreement_minus_entropy:mean_ap10": {
+        "difference": 0.0004039728031130133,
+        "ci95": [
+          -0.0015626569236233579,
+          0.0022517708858234642
+        ],
+        "reference_groups": 36,
+        "intents": 36,
+        "bootstrap_replicates": 2000,
+        "bootstrap_seed": 586,
+        "interval_warning": null
+      },
+      "disagreement_minus_entropy:worst_wording_ap10": {
+        "difference": 0.00163212815990594,
+        "ci95": [
+          -0.0009002057613168695,
+          0.005778108465608472
+        ],
+        "reference_groups": 36,
+        "intents": 36,
+        "bootstrap_replicates": 2000,
+        "bootstrap_seed": 586,
+        "interval_warning": null
+      },
+      "disagreement_minus_head_margin:mean_ap10": {
+        "difference": -0.0006258442162873384,
+        "ci95": [
+          -0.0037738731680943918,
+          0.0024361913554001788
+        ],
+        "reference_groups": 36,
+        "intents": 36,
+        "bootstrap_replicates": 2000,
+        "bootstrap_seed": 586,
+        "interval_warning": null
+      },
+      "disagreement_minus_head_margin:worst_wording_ap10": {
+        "difference": 0.0009569738389182837,
+        "ci95": [
+          -0.00010288065843621395,
+          0.0024178883744855988
+        ],
+        "reference_groups": 36,
+        "intents": 36,
+        "bootstrap_replicates": 2000,
+        "bootstrap_seed": 586,
+        "interval_warning": null
+      }
+    },
+    "robustness_intervals_all_include_zero": true,
+    "allocation_superiority_established": false,
+    "previous_summary_sha256": "213f1b2ae8c8b6f7f631f97f244111809f7520785f728dc890cc1dad68b80b7d",
+    "summary_hash_refresh_note": "Analysis artifact regenerated; frozen cache hash, all policy point estimates, primary contrasts, and recorded runtimes rechecked against frozen replay/ledger and unchanged.",
+    "ancillary_posthoc_cost_comparison": {
+      "path": "results/development_full/posthoc_cost_comparison.json",
+      "sha256": "2e81d85c25da0ee2dc21daad7ea58bfd971c680e6e0fbe6d60d2cfaf31e27af7",
+      "primary_hypothesis_changed": false,
+      "confirmatory": false,
+      "equivalence_or_noninferiority_established": false
+    }
+  },
+  "development_runtime": {
+    "summed_gpu_forward_seconds": 2350.553632057272,
+    "summed_preprocessing_seconds": 764.5119801000692,
+    "sum_recorded_worker_wall_seconds": 4506.1836179732345,
+    "maximum_recorded_worker_wall_seconds": 1141.2104576909915,
+    "max_peak_allocated_bytes": 17035361792,
+    "rewrite_generation_attempts": 216,
+    "rewrite_generation_gpu_seconds": 259.16051559883635
+  }
+}

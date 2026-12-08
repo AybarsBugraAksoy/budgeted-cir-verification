@@ -1,0 +1,28 @@
+{
+  "metadata_only": true,
+  "performance_outcomes_accessed": false,
+  "gallery_manifest_sha256": "b148f7f5a5b4665001996fe86f31e630b7fd3388e351599afebf756e99284234",
+  "unique_scoring_image_paths": 3543,
+  "shards": [
+    {
+      "shard_id": 0,
+      "image_path_count": 912,
+      "all_match_staged_gallery_hash_dimensions_bytes": true
+    },
+    {
+      "shard_id": 1,
+      "image_path_count": 851,
+      "all_match_staged_gallery_hash_dimensions_bytes": true
+    },
+    {
+      "shard_id": 2,
+      "image_path_count": 988,
+      "all_match_staged_gallery_hash_dimensions_bytes": true
+    },
+    {
+      "shard_id": 3,
+      "image_path_count": 997,
+      "all_match_staged_gallery_hash_dimensions_bytes": true
+    }
+  ]
+}

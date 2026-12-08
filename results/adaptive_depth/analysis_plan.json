@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "study": "ADAPTIVE_VERIFICATION_DEPTH_V1",
+  "document_date": "2026-11-23",
+  "numeric_tolerance": 1e-12,
+  "comparison_convention": "Non-strict lower/upper guards allow 1e-12 slack; strict lower guards exceed boundary by 1e-12; hyperparameter ordering exact lexicographic",
+  "actions": [20, 30, 40, 50],
+  "feature_names": ["p0_max", "p0_mean", "p0_std", "p0_binary_entropy_mean", "p0_fraction_ge_0_5", "p0_sorted_rank10", "p0_gap_rank10_rank11", "p0_gap_rank1_rank2", "retrieval_gap20_21", "retrieval_gap20_50", "retrieval_gap1_20", "p0_retrieval_rank_correlation"],
+  "ridge_alphas": [0.01, 0.1, 1.0, 10.0],
+  "cost_prices": [0.0, 0.005, 0.01, 0.02, 0.04],
+  "model": {
+    "target": "AP10(K)-AP10(20) for K30/40/50; K20 prediction zero",
+    "penalty": "mean squared error plus alpha times squared standardized coefficient norm",
+    "unpenalized_intercept": true,
+    "train_only_population_scaling": true,
+    "std_below_replaced_with_one": 1e-12,
+    "utility": "predicted_delta-price*(K-20)/30",
+    "utility_tie_tolerance": 1e-12,
+    "utility_tie_break": "smaller K"
+  },
+  "cross_validation": {
+    "unit": "whole reference component, all six native wordings",
+    "outer_folds": 6,
+    "outer_salt": "adaptive-depth-outer-v1",
+    "inner_folds": 5,
+    "inner_salt_template": "adaptive-depth-inner-v1:{outer_index}",
+    "outer_index_base": 0,
+    "assignment": "sort components by SHA256(salt + ':' + component_id), round-robin",
+    "final_selection_folds": 6,
+    "final_selection_salt": "adaptive-depth-final-v1"
+  },
+  "inner_selection": {
+    "mean_ap_margin_vs_original50": -0.01,
+    "worst_wording_ap_margin_vs_original50": -0.01,
+    "explicit_negative_margin_vs_original50": 0.005,
+    "selection_order": ["mean_K_ascending", "mean_AP_descending", "negative_exposure_ascending", "alpha_descending", "price_ascending"],
+    "fallback": "fixed50 if no eligible configuration",
+    "static_control": "smallest fixed K meeting the same inner quality constraints; fallback50"
+  },
+  "blind_control": {
+    "unit": "six-wording chosen-depth vector, wordings sorted by query_id",
+    "allocation": "uniform exact expectation over all depth vectors in each outer test fold applied to each recipient component",
+    "worst_metric": "minimum wording AP per assigned vector, then average across vectors",
+    "label_blind_assignment": true,
+    "expected_cost_and_marginal_depth_histogram_matched": true
+  },
+  "label_only_oracle": {
+    "role": "unavailable-label diagnostic only, not an achieved method or gate",
+    "action": "highest known-label AP among four depths per input; smaller K for ties",
+    "same_budget_guaranteed": false
+  },
+  "bootstrap": {
+    "unit": "paired reference components",
+    "replicates": 10000,
+    "seed": 58620261123,
+    "generator": "Python random.Random; sorted component IDs; [rng.randrange(n) for _ in range(n)] per replicate, reused for all policies and metrics",
+    "quantiles": [0.025, 0.975],
+    "quantile_method": "linear",
+    "scope": "nominal descriptive intervals conditional on fixed OOF predictions; overlapping training and prior development design not modeled"
+  },
+  "feasibility_gate": {
+    "all_conditions_required": true,
+    "mean_depth_at_most": 40.0,
+    "mean_AP_delta_vs_original50_CI_lower_strictly_above": -0.01,
+    "worst_wording_AP_point_delta_vs_original50_at_least": -0.01,
+    "negative_exposure_point_delta_vs_original50_at_most": 0.005,
+    "distinct_chosen_depths_at_least": 2,
+    "mean_AP_delta_vs_blind_CI_lower_strictly_above": 0.0,
+    "not_formal_noninferiority_or_confirmation": true
+  },
+  "retrospective_supplement": {
+    "inputs": 96,
+    "selection_allowed": false,
+    "all_outcomes_previously_observed": true,
+    "final_model_fitted_on_development_only": true,
+    "six_wording_robustness_claim_allowed": false
+  },
+  "timing": {
+    "new_GPU_measurement_only_after_cached_feasibility_passes": true,
+    "cached_replay_is_latency_evidence": false,
+    "judgment_count_is_compute_equivalence": false
+  },
+  "old_methods_caches_and_reports_must_remain_unchanged": true,
+  "untouched_validation": false
+}

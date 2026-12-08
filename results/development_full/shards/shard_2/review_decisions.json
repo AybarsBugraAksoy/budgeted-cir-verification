@@ -1,0 +1,739 @@
+{
+  "source_generation_sha256": "bf59ce6c77cdf363501cec5c8c55da58c244c514cabbe2f361d2ea07b3645bc5",
+  "reviewer": "/root/policy_code, AI research assistant; source-only text review with project context available; not independent human certification",
+  "review_scope": "Reviewed only each query ID, original instruction, and its two generated rewrites; no images, relevance labels, candidates, or policy outcomes used for these decisions.",
+  "decisions": [
+    {
+      "query_id": "00986",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Transform the scene by shifting its color scheme towards cooler hues.",
+          "after": "Transform this scene by shifting its color scheme towards cooler hues.",
+          "reason": "Retain the explicit this-scene reference binding."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "00987",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "reduce the temperature of this image",
+          "after": "Please cool down this image.",
+          "reason": "Preserve the ambiguous cool-down request without resolving it into physical temperature."
+        },
+        {
+          "view_index": 2,
+          "before": "lower the heat in this image",
+          "after": "I would like this image cooled down.",
+          "reason": "Avoid introducing heat reduction, which the original instruction does not specify."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "00988",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve cooler colors while keeping the existing scene."
+    },
+    {
+      "query_id": "00989",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you adjust the color palette of this painting to be more subdued?",
+          "after": "Could you adjust this painting to have a cooler tone?",
+          "reason": "Cooler tone does not mean more subdued; preserve the requested tonal direction."
+        },
+        {
+          "view_index": 2,
+          "before": "Would it be possible to lighten the overall hue of this artwork?",
+          "after": "Would it be possible to make the tone of this painting cooler?",
+          "reason": "Do not substitute lightening the hue for making its tone cooler; preserve this painting binding."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "00990",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "The seascape should be recolored towards a cooler color palette.",
+          "after": "Keep the same seascape and recolor it toward a cooler color palette instead of its current one.",
+          "reason": "Retain the same-seascape constraint and replacement of the current palette."
+        },
+        {
+          "view_index": 2,
+          "before": "The current seascape needs to be recolored towards a cooler color palette.",
+          "after": "Recolor the same seascape using a cooler palette in place of the current palette.",
+          "reason": "Make the original sameness and palette-change constraints explicit."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "00991",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve cool grading, reduced warm tones, emphasized cool tones, and unchanged composition."
+    },
+    {
+      "query_id": "01278",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform the interior to midnight blue.",
+          "after": "Transform this interior to midnight blue.",
+          "reason": "Retain this-interior reference binding."
+        },
+        {
+          "view_index": 2,
+          "before": "Alter the interior to match midnight blue.",
+          "after": "Alter this interior to match midnight blue.",
+          "reason": "Retain this-interior reference binding without inferring a particular interior type."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "01279",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "change the interior color to midnight blue",
+          "after": "change this interior's color to midnight blue",
+          "reason": "Preserve the explicit this-interior reference."
+        },
+        {
+          "view_index": 2,
+          "before": "alter the interior to have a midnight blue hue",
+          "after": "alter this interior to have a midnight blue hue",
+          "reason": "Preserve the explicit this-interior reference."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "01280",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Paint the car's interior a deep midnight blue.",
+          "after": "Change the car's interior to midnight blue.",
+          "reason": "Do not require physical painting or add a deeper shade to the original recoloring request."
+        },
+        {
+          "view_index": 2,
+          "before": "Transform the car's interior to a rich midnight blue.",
+          "after": "Transform the car's interior to midnight blue.",
+          "reason": "Remove the additional rich shade qualifier while retaining midnight blue."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "01281",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Could you modify the car interior to feature a midnight-blue color?",
+          "after": "Could you modify this car interior to feature a midnight-blue color?",
+          "reason": "Keep this car interior explicitly bound to the reference."
+        },
+        {
+          "view_index": 2,
+          "before": "Would it be possible to alter the car interior to have a midnight-blue color?",
+          "after": "Would it be possible to alter this car interior to have a midnight-blue color?",
+          "reason": "Keep this car interior explicitly bound to the reference."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "01282",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "The classic car cabin remains unchanged, but it has been recolored to a midnight blue shade.",
+          "after": "Keep the same classic car cabin and change only its color to a midnight blue shade.",
+          "reason": "State same and just-recolored constraints explicitly without an unqualified unchanged assertion."
+        },
+        {
+          "view_index": 2,
+          "before": "The interior of the classic car stays the same, yet it has been painted in a midnight blue shade.",
+          "after": "The same classic car cabin is recolored to a midnight blue shade, with no other changes.",
+          "reason": "Avoid adding physical painting and preserve the same cabin with a color-only change."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "01283",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve the existing interior, midnight-blue palette, and unchanged materials and details."
+    },
+    {
+      "query_id": "02650",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve transforming this unspecified object into earrings without inferring its material."
+    },
+    {
+      "query_id": "02651",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve converting this crystal into earrings."
+    },
+    {
+      "query_id": "02652",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve turning this stone into earrings."
+    },
+    {
+      "query_id": "02653",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both retain a pair of earrings made from this crystal."
+    },
+    {
+      "query_id": "02654",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Create earrings using the crystal piece depicted in the photo.",
+          "after": "Create earrings using this crystal piece depicted in the photo.",
+          "reason": "Retain the explicit this-crystal binding as well as the photo reference."
+        },
+        {
+          "view_index": 2,
+          "before": "Design earrings with the crystal piece visible in the image.",
+          "after": "Design earrings with this crystal piece visible in the image.",
+          "reason": "Retain the explicit this-crystal binding and the image reference."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "02655",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I want designs that convert this crystal from the image into a pair of earrings, maintaining its color and material look.",
+          "after": "I want designs that convert this crystal from the image into a pair of earrings, maintaining its colors and material aesthetic.",
+          "reason": "Preserve plural colors and material aesthetic rather than weakening the palette to one color."
+        },
+        {
+          "view_index": 2,
+          "before": "I need designs that transform this crystal from the image into a pair of earrings, keeping its color and material aesthetic intact.",
+          "after": "I need designs that transform this crystal from the image into a pair of earrings, keeping its colors and material aesthetic intact.",
+          "reason": "Preserve all source colors as well as the material aesthetic and pair quantity."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03268",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform this into a modern style.",
+          "after": "Transform this into a contemporary style.",
+          "reason": "Keep the original contemporary style request rather than resolving it to a modern style."
+        },
+        {
+          "view_index": 2,
+          "before": "Update this to reflect a contemporary aesthetic.",
+          "after": "Update this to have a contemporary style.",
+          "reason": "Retain the source style terminology and this binding without inferring an object class."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03269",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both retain a modern outfit that is entirely white."
+    },
+    {
+      "query_id": "03270",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform this into a contemporary, daily style using the color scheme from the image.",
+          "after": "Transform this into a modern, everyday look using the color palette of the image.",
+          "reason": "Retain modern and everyday together with the image-bound color palette."
+        },
+        {
+          "view_index": 2,
+          "before": "Update this to a modern, regular appearance with the color palette seen in the image.",
+          "after": "Update this to a modern, everyday appearance in the color palette shown in the image.",
+          "reason": "Keep the everyday constraint explicit instead of a merely regular appearance."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03271",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "How could this outfit be updated to reflect a modern style while maintaining its color scheme?",
+          "after": "How could this be reworked into a contemporary outfit while preserving its color palette?",
+          "reason": "Do not assume the input is already an outfit; retain the requested contemporary outfit and palette."
+        },
+        {
+          "view_index": 2,
+          "before": "What modifications can be made to this ensemble to align it with contemporary fashion trends yet preserve its color palette?",
+          "after": "What changes would turn this into a contemporary outfit without changing its color palette?",
+          "reason": "Avoid adding fashion-trend requirements or assuming an ensemble input; retain the original target and palette."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03272",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "A modern take on this outfit, maintaining the color scheme.",
+          "after": "A contemporary streetwear take on this look, retaining the color palette.",
+          "reason": "Restore the omitted streetwear constraint without inferring that the source look is an outfit."
+        },
+        {
+          "view_index": 2,
+          "before": "A trendy streetwear version of this style, preserving the color palette.",
+          "after": "A contemporary streetwear version of this look that preserves the color palette.",
+          "reason": "Preserve contemporary explicitly instead of substituting a merely trendy look."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03273",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Please transform the ensemble in the image into a modern, everyday outfit, maintaining the color scheme.",
+          "after": "Please transform the ensemble in the image into a contemporary, everyday outfit, maintaining the color palette of the image.",
+          "reason": "Keep contemporary and the explicit image color palette without substituting modern."
+        },
+        {
+          "view_index": 2,
+          "before": "Please rework the outfit depicted in the image into a current, daily wear ensemble, keeping the color palette intact.",
+          "after": "Please rework the ensemble shown in the image into a contemporary, day-to-day outfit while keeping the image's color palette unchanged.",
+          "reason": "Keep the requested contemporary day-to-day target and the image-bound palette explicit."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03352",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve elegant plating for this dish."
+    },
+    {
+      "query_id": "03353",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Serve the spaghetti on a plate with elegance.",
+          "after": "Plate this spaghetti with an elegant presentation.",
+          "reason": "Retain the specific this-spaghetti reference and the plating objective."
+        },
+        {
+          "view_index": 2,
+          "before": "Elegantly arrange the spaghetti on a plate.",
+          "after": "Arrange this spaghetti elegantly on a plate.",
+          "reason": "Retain the specific this-spaghetti reference."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03354",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Enhance the presentation of this pasta on the plate.",
+          "after": "Make the presentation of this pasta on the plate look fancy.",
+          "reason": "Generic presentation enhancement does not retain the explicit fancy appearance requirement."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03355",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What are some elegant plating techniques for spaghetti to achieve a refined presentation?",
+          "after": "What are some ways to plate this spaghetti elegantly for a refined presentation?",
+          "reason": "Keep this-spaghetti binding rather than asking about arbitrary spaghetti."
+        },
+        {
+          "view_index": 2,
+          "before": "Can you suggest ways to plate spaghetti to enhance its visual appeal for a sophisticated dining experience?",
+          "after": "Can you suggest how to plate this spaghetti elegantly to achieve a refined presentation?",
+          "reason": "Keep this-spaghetti binding and refined plating instead of broadening to a dining experience."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03356",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Display the dish with elegant, fine-dining presentation, maintaining its original form.",
+          "after": "Show this dish with refined, restaurant-style plating while keeping it intact.",
+          "reason": "Preserve this dish, the restaurant-style presentation, and the intact-dish constraint."
+        },
+        {
+          "view_index": 2,
+          "before": "Serve the dish on a refined, gourmet plate, preserving its current appearance.",
+          "after": "Present this dish intact, using refined plating in a restaurant style.",
+          "reason": "Do not replace plating style with a gourmet physical plate or require the whole appearance to remain unchanged."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03357",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I need examples of elevated, fine-dining plating for this dish, maintaining its color scheme and ingredients.",
+          "after": "I need examples of elevated, fine-dining plating for this dish while keeping its color palette and components unchanged.",
+          "reason": "Components can include more than ingredients; preserve the full components and unchanged palette constraints."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03364",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Transform into a Carolina-inspired style.",
+          "after": "Transform it into Carolina style.",
+          "reason": "Keep the requested Carolina style rather than a weaker inspired interpretation; do not infer an object class."
+        },
+        {
+          "view_index": 2,
+          "before": "Adopt a Carolina-style aesthetic.",
+          "after": "Change it to Carolina style.",
+          "reason": "Preserve the ambiguous regional style request without resolving it to a visual aesthetic."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03365",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Carolina-inspired BBQ sauce",
+          "after": "BBQ sauce in Carolina style.",
+          "reason": "Carolina-inspired sauce weakens the explicit Carolina-style requirement."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03366",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both retain this BBQ sauce and the requested Carolina style."
+    },
+    {
+      "query_id": "03367",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both retain this sauce and the requested Carolina style."
+    },
+    {
+      "query_id": "03368",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Switch the flavor profile of this barbecue sauce from Kansas City to Carolina style.",
+          "after": "Show this barbecue sauce changed from Kansas City style to Carolina style.",
+          "reason": "Do not resolve the requested regional style change specifically into a flavor-profile change."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03369",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "I prefer a Carolina-inspired version of this barbecue sauce, maintaining the sauce's essence but altering the regional style.",
+          "after": "I would like a Carolina-style version of this barbecue sauce, retaining the sauce context while changing its regional style.",
+          "reason": "Preserve Carolina-style, this sauce, and sauce context; essence adds an unspecified preservation requirement."
+        },
+        {
+          "view_index": 2,
+          "before": "I would like a Carolina-inspired barbecue sauce, keeping the sauce's core characteristics intact while shifting the regional style.",
+          "after": "Show a Carolina-style rendition of this barbecue sauce that keeps the sauce context and changes the regional style.",
+          "reason": "Retain this sauce and the original context requirement instead of adding core-characteristic preservation or merely inspired style."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03610",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Update it to have a retro aesthetic.",
+          "after": "Update this to have a retro vibe.",
+          "reason": "Keep the explicit this binding and the original retro-vibe request."
+        },
+        {
+          "view_index": 2,
+          "before": "Give it a vintage look.",
+          "after": "Give this a retro vibe.",
+          "reason": "Vintage can imply age rather than retro styling; preserve retro and this without inferring an object class."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03611",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "retro car with a white finish",
+          "after": "A white car with a retro vibe.",
+          "reason": "Retain the simple white-car appearance without adding a specific physical finish."
+        },
+        {
+          "view_index": 2,
+          "before": "white vehicle with a vintage aesthetic",
+          "after": "A white car that has a retro feel.",
+          "reason": "Keep car rather than broader vehicle, and retro rather than an actual vintage-age implication."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03612",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Enhance the vintage appeal of this car.",
+          "after": "Make this car have a vintage feel.",
+          "reason": "Enhancing existing vintage appeal presupposes a property that the original only asks to create."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03613",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "What would this car appear like if it were styled in a retro fashion?",
+          "after": "What would this car look like in a retro style?",
+          "reason": "Keep the exact retro-style appearance request and this-car binding."
+        },
+        {
+          "view_index": 2,
+          "before": "Could you describe how this car might look if it were given a retro design?",
+          "after": "How might this car appear if it were given a retro style?",
+          "reason": "Keep the source retro-style terminology without adding a separate description task."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03614",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "A vintage-inspired version of this vehicle featuring the color scheme and material texture seen in the image.",
+          "after": "A retro-styled version of this vehicle using the color palette and material aesthetic shown in the image.",
+          "reason": "Vintage-inspired is not the same as retro-styled, and material texture narrows material aesthetic."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "03615",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Redesign this hypercar to resemble a classic retro-era model, keeping its original color palette intact.",
+          "after": "Redesign this hypercar into a classic retro-era model while keeping its original color palette intact.",
+          "reason": "Preserve transformation into the requested model rather than merely resembling it."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "06785",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Straighten the hair so it becomes straight.",
+          "after": "Simplify the hair by making it straight rather than wavy.",
+          "reason": "Restore the explicit simplification and wavy-to-straight change."
+        },
+        {
+          "view_index": 2,
+          "before": "Transform the hair into a straight style.",
+          "after": "Change the wavy hair into a simpler, straight style.",
+          "reason": "Restore the explicit simplification and original wavy texture."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "06786",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "align the hair in the photo",
+          "after": "Make the hair in the photo straight.",
+          "reason": "Aligning hair does not specify straightening its texture."
+        },
+        {
+          "view_index": 2,
+          "before": "correct the hair in the photo",
+          "after": "Change the hair in the photo to a straight style.",
+          "reason": "Correcting hair is too vague to preserve the requested straightening."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "06787",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve sleek, straight hair in the specified picture."
+    },
+    {
+      "query_id": "06788",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve the wavy-to-straight change in the specified photo."
+    },
+    {
+      "query_id": "06789",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 1,
+          "before": "Modify the hairstyle so it transitions from loose waves to a sleek, straight style, maintaining the current length.",
+          "after": "Modify the hairstyle from loose waves to a smooth, straight look while maintaining its current length.",
+          "reason": "Keep smooth rather than potentially adding a sleek finish, and preserve the loose-wave transition and length."
+        },
+        {
+          "view_index": 2,
+          "before": "Alter the hairstyle to achieve a smooth, straight appearance while preserving the existing length.",
+          "after": "Change the hairstyle from loose waves to a smooth and straight appearance, preserving its existing length.",
+          "reason": "Restore the explicit change from loose waves while preserving straightness, smoothness, and length."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "06790",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "Please modify the current wavy texture to a sleek straight style, ensuring the same length and color remain.",
+          "after": "Please change the current wavy texture to a sleek, straight style, preserving the same length and color as shown.",
+          "reason": "Keep the explicit as-shown reference for the preserved length and color."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    },
+    {
+      "query_id": "07253",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve the specific skirt, solid grey color, and removal of plaid."
+    },
+    {
+      "query_id": "07254",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve solid grey rather than plaid for the skirt."
+    },
+    {
+      "query_id": "07255",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve the skirt in the photo and a plain, uniform grey color."
+    },
+    {
+      "query_id": "07256",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both preserve the pictured plaid skirt and its change to solid grey."
+    },
+    {
+      "query_id": "07257",
+      "status": "pass",
+      "edits": [],
+      "notes": "Both retain the plaid grey mini skirt from the image and a flat, uniform solid-grey target."
+    },
+    {
+      "query_id": "07258",
+      "status": "corrected",
+      "edits": [
+        {
+          "view_index": 2,
+          "before": "I need a skirt matching the one displayed, where the plaid design is replaced by a plain grey color.",
+          "after": "I need the same skirt shown, with the plaid pattern removed and replaced by a uniform solid grey color.",
+          "reason": "Matching a skirt can be weaker than the same skirt; retain sameness, pattern removal, and uniform solid grey."
+        }
+      ],
+      "notes": "Corrections use only this incoming instruction; all unedited views were also reviewed for its constraints."
+    }
+  ]
+}

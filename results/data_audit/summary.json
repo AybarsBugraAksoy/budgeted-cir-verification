@@ -1,0 +1,176 @@
+{
+  "current_commit": "059d6e4ae191d3f0775cbe2e9cf77baa0e714126",
+  "current_parquet_sha256": "c17bb95b04488ae09f5c51d9d2f8840dded92e86f648250f068d619945e627e2",
+  "historical_commit": "1dd9d69069f83474be67896139e1763e04bdd414",
+  "historical_parquet_sha256": "1f4c5b2119a94b9f7718f4aa02d94a15c90dc8da10bb8d26a882c02dd1b83434",
+  "gallery_sha256": "eb8a387ca71f70c85d84bb4f764b461bcca2a3500a773f80fbc33f18f533d095",
+  "current_rows": 7635,
+  "historical_rows": 7846,
+  "schema_columns": [
+    "query_id",
+    "query_image_signature",
+    "query_image_signature2",
+    "instruction",
+    "positive_candidates",
+    "negative_candidates",
+    "token_count",
+    "length_category",
+    "is_question",
+    "is_imperative",
+    "is_single",
+    "query_category",
+    "skin_tone_bucket",
+    "l1_interest"
+  ],
+  "gallery_entries": 109600,
+  "unique_gallery_signatures": 109600,
+  "single_reference_rows_by_signature": 6629,
+  "multi_reference_rows_by_signature": 1006,
+  "single_flag_histogram": {
+    "True": 6740,
+    "False": 895
+  },
+  "single_flag_signature_disagreement_rows": 111,
+  "current_metadata_families": 2679,
+  "current_family_size_histogram": {
+    "1": 987,
+    "2": 460,
+    "3": 295,
+    "4": 272,
+    "5": 276,
+    "6": 380,
+    "7": 1,
+    "8": 2,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "17": 1
+  },
+  "historical_metadata_families_full_release": 1298,
+  "historical_family_size_histogram_full_release": {
+    "4": 2,
+    "5": 19,
+    "6": 1265,
+    "11": 2,
+    "12": 8,
+    "17": 1,
+    "18": 1
+  },
+  "current_unique_first_references": 1158,
+  "historical_unique_first_references_retained": 1132,
+  "changed_first_reference_rows": 3410,
+  "unchanged_instruction_rows": 7635,
+  "many_to_one_current_reference_count": 85,
+  "one_to_many_historical_reference_count": 573,
+  "collapsed_signature_rows": 754,
+  "collapsed_signature_distinct_historical_references": 355,
+  "fragmented_historical_metadata_families": 549,
+  "positive_candidates": {
+    "raw_entries": 69278,
+    "valid_entries": 69278,
+    "unique_within_row_entries": 66559,
+    "rows_with_duplicates": 1114,
+    "rows_with_invalid_entries": 0,
+    "invalid_entry_count": 0,
+    "invalid_entry_types": {},
+    "rows_with_outside_gallery": 0
+  },
+  "negative_candidates": {
+    "raw_entries": 264112,
+    "valid_entries": 257383,
+    "unique_within_row_entries": 248527,
+    "rows_with_duplicates": 7579,
+    "rows_with_invalid_entries": 6729,
+    "invalid_entry_count": 6729,
+    "invalid_entry_types": {
+      "NoneType:None": 6729
+    },
+    "rows_with_outside_gallery": 0
+  },
+  "positive_negative_conflict_rows": 310,
+  "reference_component_count": 554,
+  "largest_reference_component_signature_count": 648,
+  "strict_eligible_rows": 990,
+  "strict_eligible_metadata_families": 165,
+  "strict_split": {
+    "development": {
+      "rows": 216,
+      "families": 36,
+      "reference_components": 36
+    },
+    "heldout": {
+      "rows": 774,
+      "families": 129,
+      "reference_components": 123
+    }
+  },
+  "screening_waterfall": [
+    {
+      "criterion": "not_single_reference",
+      "newly_excluded_rows": 1006,
+      "remaining_rows": 6629
+    },
+    {
+      "criterion": "invalid_reference",
+      "newly_excluded_rows": 0,
+      "remaining_rows": 6629
+    },
+    {
+      "criterion": "reference_changed",
+      "newly_excluded_rows": 3178,
+      "remaining_rows": 3451
+    },
+    {
+      "criterion": "positive_negative_conflict",
+      "newly_excluded_rows": 113,
+      "remaining_rows": 3338
+    },
+    {
+      "criterion": "invalid_positive",
+      "newly_excluded_rows": 0,
+      "remaining_rows": 3338
+    },
+    {
+      "criterion": "positive_not_in_gallery",
+      "newly_excluded_rows": 0,
+      "remaining_rows": 3338
+    },
+    {
+      "criterion": "no_valid_positive",
+      "newly_excluded_rows": 0,
+      "remaining_rows": 3338
+    },
+    {
+      "criterion": "not_complete_six_current",
+      "newly_excluded_rows": 2342,
+      "remaining_rows": 996
+    },
+    {
+      "criterion": "not_complete_six_historical",
+      "newly_excluded_rows": 6,
+      "remaining_rows": 990
+    },
+    {
+      "criterion": "family_reference_changed",
+      "newly_excluded_rows": 0,
+      "remaining_rows": 990
+    },
+    {
+      "criterion": "family_label_conflict",
+      "newly_excluded_rows": 0,
+      "remaining_rows": 990
+    }
+  ],
+  "all_exclusion_counts_nonexclusive": {
+    "reference_changed": 3410,
+    "family_reference_changed": 3410,
+    "not_complete_six_current": 5355,
+    "not_complete_six_historical": 5367,
+    "positive_negative_conflict": 310,
+    "family_label_conflict": 310,
+    "not_single_reference": 1006
+  },
+  "semantic_validation_status": "not_manually_validated; metadata-screened candidates only"
+}
